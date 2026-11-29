@@ -60,6 +60,15 @@
             border: 1px solid var(--border); background: var(--card-bg); color: var(--text);
         }
         .mm-clear-btn:hover { border-color: var(--primary); color: var(--primary); }
+        /* ③ 生词汇总：按主题分组，复用 .ph-card/.wn-chip 的页面风格 */
+        .vm-hard { display: inline-flex; align-items: center; gap: 4px; font-size: .82rem; color: var(--text-light); }
+        .vm-item { display: flex; align-items: baseline; gap: 8px; padding: 6px 9px; margin-bottom: 6px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); font-size: .9rem; line-height: 1.5; }
+        .dark .vm-item { background: #1f2937; }
+        .vm-item b { color: var(--text); font-weight: 600; }
+        .vm-item span { color: var(--text-light); font-size: .84rem; flex: 1; min-width: 0; }
+        .vm-item small { color: var(--text-light); font-size: .74rem; white-space: nowrap; }
+        .vm-item a { font-size: .76rem; white-space: nowrap; }
+        #vmFilters select { font-size: .82rem; padding: 4px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--card-bg); color: var(--text); }
     </style>
 </head>
 <body>
@@ -93,6 +102,7 @@
         <div class="vw-bar">
             <button type="button" class="vw-btn on" data-v="near">① 近义词地图</button>
             <button type="button" class="vw-btn" data-v="phrase">② 熟词短语</button>
+            <button type="button" class="vw-btn" data-v="words">③ 生词汇总</button>
         </div>
 
         <section id="viewNear">
@@ -117,9 +127,23 @@
             <div class="wn-count" id="phCount"></div>
             <div id="phContent"><p style="color:var(--text-light)">加载中…</p></div>
         </section>
+
+        <section id="viewWords" hidden>
+            <p class="wn-hint">
+                <b>生词汇总</b>：你在精读里加入生词本的词与词组，按<b>出处文章主题</b>分成 5 类；同一词跨多篇文章只算一条（归首次加入那篇）。<br>
+                主题真源为主题映射表，只覆盖阅读 Text1-4；新题型 / 完形 / 翻译 / 作文无主题标注，统一归入「其他」。默认只看<b>精选难词</b>，取消勾选可看全部。
+            </p>
+            <div class="wn-bar" id="vmFilters"></div>
+            <input id="vmSearch" class="wn-search" type="search" placeholder="搜索词 / 释义">
+            <div class="wn-count" id="vmCount"></div>
+            <div id="vmContent"><p style="color:var(--text-light)">加载中…</p></div>
+        </section>
     </main>
 
     <script src="js/common.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/dict.js"></script>
+    <script src="js/vocabmap.js"></script>
     <script src="js/nearmap.js"></script>
     <script src="js/phrasebook.js"></script>
     <script>
@@ -130,13 +154,14 @@
             function show(v) {
                 document.getElementById('viewNear').hidden = v !== 'near';
                 document.getElementById('viewPhrase').hidden = v !== 'phrase';
+                document.getElementById('viewWords').hidden = v !== 'words';
                 btns.forEach(function (b) { b.classList.toggle('on', b.dataset.v === v); });
                 try { localStorage.setItem(KEY, v); } catch (e) { /* ignore */ }
             }
             btns.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.v); }); });
             var saved = 'near';
             try { saved = localStorage.getItem(KEY) || 'near'; } catch (e) { /* ignore */ }
-            show(saved === 'phrase' ? 'phrase' : 'near');
+            show(saved === 'phrase' || saved === 'words' ? saved : 'near');
         })();
     </script>
 </body>
