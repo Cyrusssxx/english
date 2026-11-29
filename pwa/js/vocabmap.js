@@ -7,6 +7,7 @@
 
     var CATS = ['政法', '商业经济', '科学科技', '教育文化历史', '社会生活', '其他'];
     var TOPIC = {};       // article_id -> {cat, ...}
+    var SRC = {};         // norm(例句) -> {a: article_id, s: sentence_id}
     var ROWS = [];        // 去重后的生词记录
     var HARD_OK = false;
     var F = { exam: '', year: '', cat: '', kind: '', hard: true, q: '' };
@@ -26,6 +27,20 @@
         return (TOPIC[m.id] && TOPIC[m.id].cat) || '其他';
     }
     function isPhrase(w) { return /\s/.test(String(w || '').trim()); }
+    /* 与 tools/build_vocab_src_map.py 的 norm 规则一致 */
+    function vmNorm(s) {
+        return String(s || '').trim().toLowerCase().replace(/\s+/g, ' ')
+            .replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9' ]/g, '').trim();
+    }
+    /* 批量导入的词条常缺 article_id，但带真题例句；按例句反查补来源（只改内存，不写回生词本） */
+    function fillSource(v) {
+        if (v.article_id) return;
+        var m = SRC[vmNorm(v.example_en)];
+        if (m && m.a) {
+            v.article_id = m.a;
+            if (!v.sentence_id) v.sentence_id = m.s || '';
+        }
+    }
 
     function match(v) {
         var m = meta(v);
@@ -130,6 +145,11 @@
                 var r = await fetch('data/topic_map.json');
                 TOPIC = await r.json();
             } catch (e) { TOPIC = {}; }
+            try {
+                var r2 = await fetch('data/vocab_src_map.json');
+                SRC = await r2.json();
+            } catch (e) { SRC = {}; }
+            ROWS.forEach(fillSource);
             try {
                 await loadHardwords();
                 HARD_OK = typeof isHardLoaded === 'function' && isHardLoaded();

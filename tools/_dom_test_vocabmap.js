@@ -7,6 +7,7 @@ const PWA = path.join(__dirname, '..', 'pwa');
 const html = fs.readFileSync(path.join(PWA, 'nearmap.html'), 'utf8');
 const vmjs = fs.readFileSync(path.join(PWA, 'js/vocabmap.js'), 'utf8');
 const topic = fs.readFileSync(path.join(PWA, 'data/topic_map.json'), 'utf8');
+const src = fs.readFileSync(path.join(PWA, 'data/vocab_src_map.json'), 'utf8');
 const inline = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map(m => m[1]);
 const switcher = inline[inline.length - 1];
 
@@ -25,13 +26,16 @@ const DATA = [
   { word: 'take advantage of', meaning: '利用', article_id: '2021_text2', sentence_id: 's3', seq: 4 },
   { word: 'curb', meaning: '抑制', article_id: 'en1_2015_text2', sentence_id: 's4', seq: 3 },
   { word: 'primary', meaning: '首要的', article_id: '2025_writing_a', sentence_id: '', seq: 2 },
-  { word: 'simple', meaning: '简单的', article_id: '', sentence_id: '', seq: 1 }
+  { word: 'Accommodating', meaning: 'v. 接纳', article_id: '', sentence_id: '', seq: 1,
+    example_en: 'Accommodating this new world of people in motion will require new attitudes on both sides of the immigration battle.' }
 ];
-const HARD = new Set(['allocate', 'take advantage of', 'primary']);
+const HARD = new Set(['allocate', 'take advantage of', 'primary', 'accommodating']);
 
 window.fetch = url => Promise.resolve({
-  ok: String(url).indexOf('topic_map.json') >= 0, status: 200,
-  json: () => Promise.resolve(JSON.parse(String(url).indexOf('topic_map.json') >= 0 ? topic : '{}'))
+  ok: true, status: 200,
+  json: () => Promise.resolve(JSON.parse(
+    String(url).indexOf('topic_map.json') >= 0 ? topic :
+    String(url).indexOf('vocab_src_map.json') >= 0 ? src : '{}'))
 });
 window.migrateVocabDecks = async () => {};
 window.vocabByDeck = async () => DATA.slice();
@@ -62,12 +66,18 @@ try { window.eval(switcher); } catch (e) { fail('按钮切换异常: ' + e.messa
   if (items().length && items().every(x => x.parentElement && x.parentElement.classList.contains('vm-list'))) {
     pass('词条包在 .vm-list 内（CSS 多列铺满整行）');
   } else fail('词条未包进 .vm-list，单主题会只占一列');
-  if (items().length !== 3 || !/仅精选难词/.test(cnt())) fail(`默认难词筛选：${items().length} 条 / ${cnt()}`);
-  else pass('默认仅精选难词：3 条（curb / simple 被筛掉）');
+  if (items().length !== 4 || !/仅精选难词/.test(cnt())) fail(`默认难词筛选：${items().length} 条 / ${cnt()}`);
+  else pass('默认仅精选难词：4 条（curb 被筛掉）');
 
   const heads = [...d.querySelectorAll('#vmContent .ph-card h3')].map(h => h.childNodes[0].textContent.trim());
-  if (JSON.stringify(heads) !== JSON.stringify(['商业经济', '科学科技', '其他'])) fail('默认主题分组: ' + JSON.stringify(heads));
-  else pass('主题分组：商业经济 / 科学科技 / 其他');
+  if (JSON.stringify(heads) !== JSON.stringify(['政法', '商业经济', '科学科技', '其他'])) fail('默认主题分组: ' + JSON.stringify(heads));
+  else pass('主题分组：政法 / 商业经济 / 科学科技 / 其他');
+
+  const backfill = [...d.querySelectorAll('#vmContent .ph-card')].find(c => /政法/.test(c.querySelector('h3').textContent));
+  const acc = backfill && [...backfill.querySelectorAll('.vm-item')].find(x => /Accommodating/.test(x.textContent));
+  if (!acc || !/2013/.test(acc.textContent) || !/2013_text2/.test(acc.querySelector('a').getAttribute('href'))) {
+    fail('无来源词条未按例句反查归主题: ' + (acc ? acc.textContent : '未找到'));
+  } else pass('无来源词条按例句反查 2013_text2 → 政法组');
 
   const dup = items().filter(x => /allocate/.test(x.textContent));
   if (dup.length !== 1 || !/2020_text1/.test(dup[0].querySelector('a').getAttribute('href'))) {
@@ -87,8 +97,8 @@ try { window.eval(switcher); } catch (e) { fail('按钮切换异常: ' + e.messa
   const chip = (f, v) => [...d.querySelectorAll('#vmFilters .wn-chip')].find(b => b.getAttribute('data-f') === f && b.getAttribute('data-v') === v);
   chip('cat', '其他').click();
   await wait(20);
-  if (items().length !== 2) fail('主题=其他 后条数 ' + items().length);
-  else pass('主题筛选「其他」→ 2 条');
+  if (items().length !== 1 || !/primary/.test(items()[0].textContent)) fail('主题=其他 后: ' + items().map(x => x.textContent).join(','));
+  else pass('主题筛选「其他」→ 1 条（作文词 primary，无法反查）');
   chip('cat', '').click();
   await wait(20);
 
