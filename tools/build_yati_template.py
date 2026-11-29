@@ -127,7 +127,7 @@ for g in Y['groups']:
                 if len(re.findall(r"[A-Za-z][A-Za-z'-]*", s['cn'])) >= 4:
                     err.append('%d 中文夹杂英文 %s' % (it['no'], s['cn'][:50]))
 
-print('生成 26 篇，逐句 %d 条' % sent_n)
+print('生成 %d 篇，逐句 %d 条' % (len(cur), sent_n))
 swap_n = sum(1 for g in Y['groups'] for it in g['items'] for b in it['blocks']
              for s in b.get('sents', []) if s.get('swap'))
 alt_n = sum(len(s['swap']['alts']) for g in Y['groups'] for it in g['items']

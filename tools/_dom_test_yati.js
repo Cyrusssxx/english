@@ -85,7 +85,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     return ps.length !== 3 || ps.some(b => b.v.length < 60 || !/[.!?]$/.test(b.v));
   });
   if (badBlocks.length) fail('段落块异常 ' + badBlocks.map(b => b.no).join(','));
-  else pass('26 篇范文段落整理正确（大作文均 3 段，无硬换行残留）');
+  else pass('全部范文段落整理正确（大作文均 3 段，无硬换行残留）');
 
   // 6. 左侧目录
   const toc = d.getElementById('ytToc');
@@ -137,7 +137,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   const expectP = it17.blocks.filter(b => b.k === 'p').length;
   if (ps.length !== it17.blocks.length) fail('弹层段落数 ' + ps.length + ' != ' + it17.blocks.length);
   else pass(`弹层范文 ${ps.length} 段（其中正文 ${expectP} 段）`);
-  if (/^\s*\d+\s*\/\s*26/.test(d.getElementById('ytMCnt').textContent) === false) fail('计数显示 ' + d.getElementById('ytMCnt').textContent);
+  const totalN = data.groups.reduce((s, g) => s + g.items.length, 0);
+  if (new RegExp('^\\s*\\d+\\s*/\\s*' + totalN).test(d.getElementById('ytMCnt').textContent) === false) fail('计数显示 ' + d.getElementById('ytMCnt').textContent);
   else pass('计数器 ' + d.getElementById('ytMCnt').textContent);
   d.getElementById('ytNext').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
   if (d.getElementById('ytMTitle').textContent !== data.groups.flatMap(g => g.items).find(i => i.no === 18).title) fail('下一题跳转错误');
