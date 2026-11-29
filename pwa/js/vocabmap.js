@@ -63,7 +63,7 @@
             var list = rows.filter(function (v) { return catOf(v) === cat; });
             if (!list.length) return;
             html += '<div class="ph-card"><h3>' + esc(cat) + '<span class="ph-n">' + list.length + '</span></h3>' +
-                list.map(rowHtml).join('') + '</div>';
+                '<div class="vm-list">' + list.map(rowHtml).join('') + '</div></div>';
         });
         var box = document.getElementById('vmContent');
         if (box) box.innerHTML = html ? '<div class="ph-grid">' + html + '</div>'

@@ -59,6 +59,9 @@ try { window.eval(switcher); } catch (e) { fail('按钮切换异常: ' + e.messa
 
   const items = () => [...d.querySelectorAll('#vmContent .vm-item')];
   const cnt = () => d.getElementById('vmCount').textContent;
+  if (items().length && items().every(x => x.parentElement && x.parentElement.classList.contains('vm-list'))) {
+    pass('词条包在 .vm-list 内（CSS 多列铺满整行）');
+  } else fail('词条未包进 .vm-list，单主题会只占一列');
   if (items().length !== 3 || !/仅精选难词/.test(cnt())) fail(`默认难词筛选：${items().length} 条 / ${cnt()}`);
   else pass('默认仅精选难词：3 条（curb / simple 被筛掉）');
 
