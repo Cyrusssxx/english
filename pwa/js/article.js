@@ -1036,6 +1036,41 @@ async function recordArticleWords() {
     toast(`已加入「${dname}」${added} 个词`);
 }
 
+/** 词组区单条加入/移出生词本：复用词组弹卡落库逻辑，再同步本篇所有同词按钮 */
+async function onPhraseZoneAdd(btn, e) {
+    if (e) e.stopPropagation();
+    await onAddPhraseVocab(btn);
+    refreshPhraseZoneButtons();
+}
+
+/** 词组区按钮状态同步（加入/删除后同词按钮显示一致） */
+function refreshPhraseZoneButtons() {
+    document.querySelectorAll('#phraseZone .pz-add[data-w]').forEach(b => {
+        const on = vocabSet.has(b.getAttribute('data-w'));
+        b.classList.toggle('added', on);
+        b.textContent = on ? '已收 ✓' : '+ 生词';
+    });
+}
+
+/** 一键记录：本篇词组区全部词组 → 当前词书（词组不会被「记录生词」扫到，必须单独走这条） */
+async function recordArticlePhrases() {
+    if (_dataPromise) { try { await _dataPromise; } catch (e) { /* 降级 */ } }
+    const rows = collectArticlePhrases();
+    if (!rows.length) { toast('本篇没有可记录的词组（词典未就绪或本篇无收录词组）'); return; }
+    const todo = rows.filter(x => !vocabSet.has(x.key));
+    if (!todo.length) { toast('本篇词组都已在生词本'); return; }
+    const dname = deckName(getVocabTarget());
+    if (!await confirmAsync(`将本篇 ${todo.length} 个词组加入「${dname}」？`, { okText: '加入', title: '一键记录词组' })) return;
+    const items = todo.map(x => ({
+        word: x.key, meaning: x.meaning || '', phonetic: '',
+        sentence_id: x.sid, article_id: AID, example_en: x.en, example_cn: x.cn
+    }));
+    const added = await addWordsBulk(items, getVocabTarget());
+    for (const it of items) vocabSet.add(it.word);
+    refreshPhraseZoneButtons();
+    toast(`已加入「${dname}」${added} 个词组`);
+}
+
 function closePop() {
     if (popEl) { popEl.remove(); popEl = null; }
 }
@@ -1606,9 +1641,11 @@ function buildPhraseZoneHtml(rows) {
                 <div class="ls-en">${en}</div>${s.cn ? `<div class="ls-cn">${esc(s.cn)}</div>` : ''}
             </div>`;
         }).join('')}</div>`;
-    return `<div class="pz-head">📚 本篇词组 <span class="pz-count">${rows.length} 条</span><span class="pz-tip">精读模式 · 按出现顺序</span></div>
+    return `<div class="pz-head">📚 本篇词组 <span class="pz-count">${rows.length} 条</span><span class="pz-tip">精读模式 · 按出现顺序</span>
+            <button class="pz-add-all" onclick="recordArticlePhrases()" title="把本篇词组全部加入当前词书">一键记录本篇词组</button></div>
         <div class="pz-list">${rows.map((x, i) => `
-            <div class="pz-item"><span class="pz-idx">${i + 1}</span><b>${esc(x.key)}</b><span class="pz-meaning">${esc(x.meaning)}</span></div>`).join('')}
+            <div class="pz-item"><span class="pz-idx">${i + 1}</span><b>${esc(x.key)}</b><span class="pz-meaning">${esc(x.meaning)}</span>
+                <button class="pz-add ${vocabSet.has(x.key) ? 'added' : ''}" data-w="${esc(x.key)}" data-sid="${esc(x.sid)}" onclick="onPhraseZoneAdd(this,event)" title="加入/移出生词本">${vocabSet.has(x.key) ? '已收 ✓' : '+ 生词'}</button></div>`).join('')}
         </div>${lsHtml}`;
 }
 

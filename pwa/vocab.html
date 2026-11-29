@@ -46,6 +46,7 @@
         </div>
         <div class="deck-tabs" id="deckTabs"></div>
         <div class="deck-toolbar" id="deckToolbar"></div>
+        <div class="vocab-filter" id="vocabFilter"></div>
         <div class="batch-bar" id="batchBar" hidden></div>
         <input type="file" id="deckImport" accept="application/json,.json" style="display:none" onchange="onImportDeck(this)">
         <div class="item-list" id="vocabList">
@@ -76,9 +77,106 @@
         let batchMode = false;       // 批量删除模式
         let batchSel = new Set();    // 已勾选的 word
 
+        // 汇总筛选：科目/年份/文章/单词词组/关键词，只作用于当前视图，不落库
+        let vFilter = { exam: '', year: '', article: '', kind: '', q: '' };
+        let articleIndex = [];       // [{id,title,year,exam}]，来自两份真题索引
+        let viewRows = [];           // 当前词书全部记录（筛选前），用于生成实际有词的年份/文章选项
+        let _filterTimer = null;
+
         async function renderAll() {
             await renderDeckBar();
             await renderList();
+            await renderFilterBar();
+        }
+
+        /** 从 article_id 解析年份/科目；无来源的词（自建/导入）归空值 */
+        function vocabMeta(v) {
+            const id = String(v.article_id || '');
+            const m = id.match(/^(?:en1_)?(\d{4})_/);
+            return {
+                exam: id.startsWith('en1_') ? '英语一' : (m ? '英语二' : ''),
+                year: m ? m[1] : '', id
+            };
+        }
+        function articleTitle(id) {
+            const a = articleIndex.find(x => x.id === id);
+            return a ? `${a.year} ${a.title}` : '';
+        }
+        function filterRows(rows) {
+            const f = vFilter;
+            return rows.filter(v => {
+                const meta = vocabMeta(v);
+                if (f.exam && meta.exam !== f.exam) return false;
+                if (f.year && meta.year !== f.year) return false;
+                if (f.article && meta.id !== f.article) return false;
+                const isPhrase = /\s/.test(String(v.word || '').trim());
+                if (f.kind === 'phrase' && !isPhrase) return false;
+                if (f.kind === 'word' && isPhrase) return false;
+                if (f.q) {
+                    const hay = (String(v.word || '') + ' ' + String(v.meaning || '')).toLowerCase();
+                    if (!hay.includes(f.q)) return false;
+                }
+                return true;
+            });
+        }
+        function filterActive() {
+            const f = vFilter;
+            return !!(f.exam || f.year || f.article || f.kind || f.q);
+        }
+        function opt(value, label, current) {
+            return `<option value="${esc(value)}"${value === current ? ' selected' : ''}>${esc(label)}</option>`;
+        }
+        /** 筛选条：科目 → 年份 → 文章 逐级收窄；关键词输入防抖 */
+        function renderFilterBar() {
+            const exams = opt('', '全部科目', vFilter.exam) + opt('英语二', '英语二', vFilter.exam) + opt('英语一', '英语一', vFilter.exam);
+            // 年份/文章只列当前词书里真正有词来源的，避免 100+ 个空选项
+            const metas = viewRows.map(vocabMeta);
+            const years = [...new Set(metas.map(m => m.year).filter(Boolean))].sort((a, b) => b.localeCompare(a));
+            const yearsHtml = opt('', '全部年份', vFilter.year) + years.map(y => opt(y, y + ' 年', vFilter.year)).join('');
+            const arts = [...new Set(metas.map(m => m.id).filter(Boolean))].map(id => {
+                const a = articleIndex.find(x => x.id === id);
+                const m = metas.find(x => x.id === id);
+                return a || { id, title: id, year: m.year, exam: m.exam };
+            }).filter(x =>
+                (!vFilter.exam || x.exam === vFilter.exam) && (!vFilter.year || x.year === vFilter.year))
+              .sort((a, b) => b.year.localeCompare(a.year) || a.id.localeCompare(b.id));
+            const artsHtml = opt('', '全部文章', vFilter.article) + arts.map(x =>
+                opt(x.id, `${x.year} · ${x.title}`, vFilter.article)).join('');
+            const kinds = opt('', '单词/词组', vFilter.kind) + opt('word', '仅单词', vFilter.kind) + opt('phrase', '仅词组', vFilter.kind);
+            document.getElementById('vocabFilter').innerHTML =
+                `<span class="vf-label">汇总筛选</span>
+                 <select onchange="onFilterChange('exam',this.value)">${exams}</select>
+                 <select onchange="onFilterChange('year',this.value)">${yearsHtml}</select>
+                 <select onchange="onFilterChange('article',this.value)" title="只显示从该篇文章加入的词/词组">${artsHtml}</select>
+                 <select onchange="onFilterChange('kind',this.value)">${kinds}</select>
+                 <input type="search" id="vfSearch" placeholder="搜词 / 释义" value="${esc(vFilter.q)}" oninput="onFilterInput(this.value)">
+                 ${filterActive() ? `<button class="vf-clear" onclick="clearFilters()">清除筛选</button>` : ''}`;
+        }
+        function onFilterChange(field, value) {
+            vFilter[field] = value;
+            if (field === 'exam' || field === 'year') vFilter.article = '';   // 上级变了，文章选择失效
+            renderList().then(renderFilterBar);   // 先更新数据，再重建联动选项
+        }
+        function onFilterInput(value) {
+            clearTimeout(_filterTimer);
+            _filterTimer = setTimeout(() => { vFilter.q = String(value || '').trim().toLowerCase(); renderList(); }, 180);
+        }
+        function clearFilters() {
+            vFilter = { exam: '', year: '', article: '', kind: '', q: '' };
+            renderList().then(renderFilterBar);
+        }
+        /** 两份真题索引离线已预缓存；失败时文章下拉为空，年份/科目仍按 article_id 可用 */
+        async function loadArticleIndex() {
+            articleIndex = [];
+            for (const [file, exam] of [['data/index.json', '英语二'], ['data/en1_index.json', '英语一']]) {
+                try {
+                    const res = await fetch(file); if (!res.ok) continue;
+                    const data = await res.json();
+                    for (const y of (data.years || [])) {
+                        for (const a of (y.articles || [])) articleIndex.push({ id: a.id, title: a.title, year: String(y.year), exam });
+                    }
+                } catch (e) { /* 索引不可用 → 静默降级 */ }
+            }
         }
 
         async function renderDeckBar() {
@@ -128,10 +226,17 @@
         async function renderList() {
             curActive = getActiveDeck();
             const src = await vocabByDeck(viewDeck);
-            curRows = src.sort((a, b) => (b.seq ? b.seq : -1) - (a.seq ? a.seq : -1) || (b.added_at || '').localeCompare(a.added_at || ''));
-            document.getElementById('vocabCount').textContent = curRows.length ? `共 ${curRows.length} 个词/词组` : '';
+            src.sort((a, b) => (b.seq ? b.seq : -1) - (a.seq ? a.seq : -1) || (b.added_at || '').localeCompare(a.added_at || ''));
+            viewRows = src;
+            const total = src.length;
+            curRows = filterRows(src);
+            document.getElementById('vocabCount').textContent = curRows.length
+                ? `共 ${curRows.length} 个词/词组${filterActive() ? `（从 ${total} 条筛出）` : ''}`
+                : (total ? `筛选后 0 条（共 ${total} 条）` : '');
             if (!curRows.length) {
-                document.getElementById('vocabList').innerHTML = '<div class="empty">这本词书还没有词。精读时点下划线词加入，或用「记录生词」「导入词书」批量添加。</div>';
+                document.getElementById('vocabList').innerHTML = total
+                    ? '<div class="empty">没有符合筛选条件的词。点「清除筛选」看全部。</div>'
+                    : '<div class="empty">这本词书还没有词。精读时点下划线词加入，或用「记录生词」「记录词组」「导入词书」批量添加。</div>';
                 return;
             }
             const today = dayStr(0);
@@ -147,6 +252,8 @@
 
         /** 生成单张词卡 HTML */
         function cardHtml(v) {
+            const meta = vocabMeta(v);
+            const srcLabel = meta.year ? (articleTitle(meta.id) || meta.id) : String(v.article_id || '');
             const inT = (Array.isArray(v.decks) ? v.decks : ['default']).includes(curActive);
             if (batchMode) {
                 const on = batchSel.has(v.word);
@@ -183,6 +290,7 @@
                     </div>` : ''}
                     <div class="ic-foot">
                         <span>${esc(v.added_at || '')}</span>
+                        ${srcLabel ? `<span class="ic-src" title="来源文章">${esc(srcLabel)}</span>` : ''}
                         <span class="ic-actions">
                             ${v.article_id ? `<a href="article.html?id=${esc(v.article_id)}#${esc(v.sentence_id)}">查看原句 →</a>` : ''}
                             <button class="del" onclick="del('${esc(v.word).replace(/'/g, "\\'")}')">删除</button>
@@ -331,7 +439,7 @@
             setTimeout(() => URL.revokeObjectURL(url), 1000);
         }
 
-        /** 导出当前视图词书为 TXT：一行一个词，无序号，格式「单词 意思」 */
+        /** 导出当前视图（含筛选结果）为 TXT：一行一个词，无序号，格式「单词 意思」 */
         function exportDeckTxt() {
             const rows = (curRows && curRows.length) ? curRows : [];
             if (!rows.length) { toast('当前视图没有词可导出'); return; }
@@ -348,12 +456,12 @@
             const a = document.createElement('a');
             const label = viewDeck === '__all__' ? '全部生词' : (deckName(viewDeck) || '单词本');
             a.href = url;
-            a.download = label + '-' + new Date().toISOString().slice(0, 10) + '.txt';
+            a.download = label + (filterActive() ? '-筛选' : '') + '-' + new Date().toISOString().slice(0, 10) + '.txt';
             document.body.appendChild(a);
             a.click();
             a.remove();
             setTimeout(() => URL.revokeObjectURL(url), 1000);
-            toast(`已导出 ${rows.length} 个词/词组`);
+            toast(`已导出 ${rows.length} 个词/词组${filterActive() ? '（筛选结果）' : ''}`);
         }
 
         async function del(word) {
@@ -515,6 +623,7 @@
             await loadPhrases();
             if (typeof loadHardwords === 'function') { try { await loadHardwords(); } catch (e) { /* 降级 */ } }
             if (typeof loadFreq === 'function') { try { await loadFreq(); } catch (e) { /* 徽标降级 */ } }
+            await loadArticleIndex();   // 汇总筛选的年份/文章选项（离线已预缓存）
             await renderAll();
         })();
     </script>
