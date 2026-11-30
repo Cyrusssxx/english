@@ -36,16 +36,16 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (grps.length !== data.groups.length) fail('分组数 ' + grps.length + ' != ' + data.groups.length);
   else pass('分组 ' + grps.length + ' 个');
 
-  // 2. 分组顺序（用户要求：单图表→小作文→其它图表→图画）
+  // 2. 分组顺序（用户 2026-11-30 定：按命中概率 S→A→B→X，不再按题型）
   const names = grps.map(g => g.querySelector('.yt-grp-name').textContent.trim());
-  const expect = ['单图表', '小作文', '图画+图表', '双图表', '单图画', '双图画'];
+  const expect = ['S 重点背', 'A 可背', 'B 降权', 'X 先跳过'];
   if (JSON.stringify(names) !== JSON.stringify(expect)) fail('分组顺序 ' + JSON.stringify(names));
   else pass('分组顺序正确: ' + expect.join(' → '));
 
   // 3. 默认全部收起
   const openedGrp = grps.filter(g => g.open).length;
   if (openedGrp) fail('默认展开的分组数 ' + openedGrp);
-  else pass('6 组默认全部收起');
+  else pass('4 档默认全部收起');
 
   // 4. 按需加载：收起状态整页 0 张图请求，展开哪组才载哪组
   const cards = [...d.querySelectorAll('.yt-card')];

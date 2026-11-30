@@ -1,17 +1,19 @@
 /* 作文押题页：加载 data/yati.json，卡片网格 + 弹层阅读器（原题图 / 范文并排）。
-   规则沿用：左侧目录、每个题型默认收起、单图表→小作文→其它图表→图画 排序（数据侧已排好）。 */
+   分组按 2027 命中概率分档（用户 2026-11-30 定）：S 重点背 → A 可背 → B 降权 → X 先跳过；
+   每档默认收起，组内按该先背的顺序排（数据侧已排好）。 */
 let YT = null;
 let YT_FLAT = [];          // 全部题目（按渲染顺序），供弹层上/下一题
 let YT_CUR = -1;
 
 const YT_GROUP_META = {
-    t0: { desc: '一幅图表：柱状 · 折线 · 饼图，客观描述数据', color: '#0d9488' },
-    t1: { desc: '书信 · 通知 · 纪要，格式与称谓优先', color: '#7c3aed' },
-    t2: { desc: '图画 + 数据：先描述画面，再引数据佐证', color: '#2563eb' },
-    t3: { desc: '两张图表：先分述，再比较与结论', color: '#0891b2' },
-    t4: { desc: '一幅漫画：描述画面，点出寓意', color: '#ea580c' },
-    t5: { desc: '两幅对比图：对比差异，再作评论', color: '#db2777' },
+    pS: { desc: '真题没考过的热点 + 英二必考题型，优先背', color: '#059669' },
+    pA: { desc: '题材未被英二考过，可作补充储备', color: '#2563eb' },
+    pB: { desc: '同题材近年刚考过，重复概率低', color: '#d97706' },
+    pX: { desc: '英二 17 年零图画，无需背，留作素材', color: '#6b7280' },
 };
+/* 小作文题号集合：NO32 是大作文之后补的小作文，NO31 仍是图表大作文，
+   不能用 no>=19 连续区间判定（会把 NO27/29/30/31 误判为小作文）。 */
+const YT_SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32]);
 
 function ytEsc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -57,12 +59,12 @@ function ytRender() {
     const stats = document.getElementById('ytStats');
     if (stats) {
         const total = YT_FLAT.length;
-        const big = YT_FLAT.filter(it => !/书信|通知|纪要/.test(it.title) && (it.words || 0) >= 130).length;
+        const big = YT_FLAT.filter(it => !YT_SMALL_NOS.has(it.no)).length;
         const wc = YT_FLAT.map(it => it.words || 0).filter(Boolean);
         const lo = Math.min.apply(null, wc), hi = Math.max.apply(null, wc);
         stats.innerHTML = [
             `<span class="yt-chip"><b>${total}</b> 篇</span>`,
-            `<span class="yt-chip"><b>${groups.length}</b> 个题型</span>`,
+            `<span class="yt-chip"><b>${groups.length}</b> 档优先级</span>`,
             `<span class="yt-chip"><b>${big}</b> 大作文 · <b>${total - big}</b> 小作文</span>`,
             `<span class="yt-chip">范文 <b>${lo}–${hi}</b> 词</span>`,
         ].join('');
@@ -306,7 +308,7 @@ function ytWordHtml(text) {
    小作文 8 篇（NO19–26）的范文中，能整句背下来套用的功能句（开头寒暄 / 来意 /
    分点过渡 / 收尾请求 / 通知纪要格式句）打上可见标记，跟每篇独有的内容血肉句区分。
    判定用句式正则——不手改数据，yati.json 由生成器产出，这里纯前端派生，幂等。
-   范围锁 no>=19（小作文组），大作文图表句不参与，避免 "Thank you for" 之类误标。 */
+   范围锁 YT_SMALL_NOS（小作文题号集合），大作文与 NO31 图表句不参与，避免 "Thank you for" 之类误标。 */
 const YT_TPL_PATTERNS = [
     /\bI hope this (?:message|email) finds you well\./i,
     /\bThanks for your (?:email|message)\./i,
@@ -336,7 +338,7 @@ const YT_TPL_PATTERNS = [
     /\bThe meeting concluded with\b/i,
 ];
 function ytIsTplSent(text, no) {
-    if (!(no >= 19)) return false;
+    if (!YT_SMALL_NOS.has(no)) return false;
     return YT_TPL_PATTERNS.some(re => re.test(String(text || '')));
 }
 

@@ -54,9 +54,10 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   await wait(150);
   let smallHi = 0, bigHi = 0, textBad = [];
   const smallNos = [];
+  const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32]);
   for (const g of data.groups) {
-    const isSmall = g.id === 't1';
     for (const it of g.items) {
+      const isSmall = SMALL_NOS.has(it.no);
       window.ytOpen(it.no);
       const essay = d.getElementById('ytMEssay');
       const his = essay.querySelectorAll('.yt-jsent.yt-tpl');
@@ -99,7 +100,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   /* 4. 关键句式覆盖：每类至少一句被高亮 */
   const need = ['I hope this message finds you well.', 'I am writing to', 'I am looking forward to hearing from you soon.', 'The meeting concluded with'];
-  const allSmallEn = data.groups.filter(g => g.id === 't1').flatMap(g => g.items)
+  const allSmallEn = data.groups.flatMap(g => g.items).filter(it => SMALL_NOS.has(it.no))
       .flatMap(it => (it.blocks || []).flatMap(b => (b.sents || []).map(s => s.en)));
   const hitEn = allSmallEn.filter(en => window.ytIsTplSent(en, 20));
   need.forEach(pat => {

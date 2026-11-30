@@ -62,6 +62,7 @@ function checkData(d, label, hasPh) {
     await wait(500);
     const D1 = W1.document;
     const Y = JSON.parse(YJ);
+    const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32]);
     const byNo = {};
     Y.groups.forEach(g => g.items.forEach(it => { byNo[it.no] = it; }));
 
@@ -74,7 +75,7 @@ function checkData(d, label, hasPh) {
         (it.blocks || []).forEach(b => (b.sents || []).forEach(s => {
             if (s.swap) { swSents++; n++; swAlts += (s.swap.alts || []).length; }
         }));
-        if (n) { nos.push(it.no); perNo[it.no] = { n, big: g.id !== 't1' }; }
+        if (n) { nos.push(it.no); perNo[it.no] = { n, big: !SMALL_NOS.has(it.no) }; }
     }));
     if (swSents !== 103) fail(`可替换句 ${swSents} 条，应为 103（NO7 第三段 5 句压成 1 句、5 组替换合并为 1 组：107-4）`);
     else pass(`可替换句 ${swSents} 条 / 替换句 ${swAlts} 条，覆盖 ${nos.length} 篇`);
@@ -84,7 +85,8 @@ function checkData(d, label, hasPh) {
 
     // 大作文：第三段（立场 + 收尾）各 2 句；第二段具体理由句全挂；第一段数据句一句都不挂。
     let bigBad = [];
-    Y.groups.filter(g => g.id !== 't1').forEach(g => g.items.forEach(it => {
+    const bigItems = Y.groups.flatMap(g => g.items).filter(it => !SMALL_NOS.has(it.no));
+    bigItems.forEach(it => {
         const pBlocks = (it.blocks || []).filter(b => b.k === 'p');
         const lastP = pBlocks[pBlocks.length - 1];
         const firstP = pBlocks[0];
@@ -95,7 +97,7 @@ function checkData(d, label, hasPh) {
         // 2026-11-21 用户要求：图表类第三段整段每句都挂替换（NO6 A/B 版 4 句 + 其余 9 篇全段）
         const lastTotal = (lastP.sents || []).length;
         if (inLast !== lastTotal || inFirst !== 0 || total < 3) bigBad.push(`NO${it.no}(${inFirst}/${inLast}/${total}/${lastTotal})`);
-    }));
+    });
     if (bigBad.length) fail('大作文替换句分布不对（首段/第三段应全挂/总数）: ' + bigBad.join(' '));
     else pass('大作文第三段整段全挂、第一段 0 句、第二段理由句全挂（10 篇）');
     const smallBad = Object.keys(perNo).filter(k => !perNo[k].big && perNo[k].n !== 3);

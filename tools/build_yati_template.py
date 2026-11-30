@@ -35,8 +35,32 @@ _spec2 = importlib.util.spec_from_file_location('yati_swaps', SWAP_FILE)
 SW_MOD = importlib.util.module_from_spec(_spec2); _spec2.loader.exec_module(SW_MOD)
 SWAPS = SW_MOD.SWAPS
 
+# ── 概率分档（用户 2026-11-30 定：按英一英二 17 年真题规律重排，替换原题型分组）──
+# 小作文题号集合：NO32 是大作文之后补的小作文，NO31 是大作文，不能用 no>=19 连续区间判定。
+SMALL_NOS = {19, 20, 21, 22, 23, 24, 25, 26, 32}
+# 每档内按「最该先背」排序；分组本身按 S→A→B→X 排列。
+LEVEL_GROUPS = [
+    ('pS', 'S 重点背', [29, 27, 32]),
+    ('pA', 'A 可背',   [10, 15, 6, 8, 24, 26, 19, 20]),
+    ('pB', 'B 降权',   [7, 9, 31, 30, 14, 28, 21, 22, 23, 25]),
+    ('pX', 'X 先跳过', [11, 12, 13, 1, 2, 3, 4, 5, 16, 17, 18]),
+]
+
 with io.open(YATI, encoding='utf-8') as f:
     Y = json.load(f)
+
+# ── 按概率档重建分组（幂等：每次从同一批 items 重排，不依赖运行前的分组）──
+_item_by_no = {it['no']: it for g in Y['groups'] for it in g['items']}
+_want_nos = [n for _gid, _nm, nos in LEVEL_GROUPS for n in nos]
+if set(_item_by_no) != set(_want_nos) or len(_want_nos) != len(set(_want_nos)):
+    raise SystemExit('概率分档题号不齐或重复: data=%d want=%d' % (len(_item_by_no), len(_want_nos)))
+Y['groups'] = [
+    {'id': gid, 'name': name, 'type': name, 'items': [_item_by_no[n] for n in nos]}
+    for gid, name, nos in LEVEL_GROUPS
+]
+if isinstance(Y.get('meta'), dict):
+    Y['meta']['title'] = '作文押题 %d 篇' % len(_item_by_no)
+    Y['meta']['desc'] = '押题精选 %d 道原题 + 配套范文' % len(_item_by_no)
 
 # ── 先对齐断言：骨架 / 译文 / 现有条目三方一致 ──────────────
 cur = {it['no']: it for g in Y['groups'] for it in g['items']}
@@ -71,7 +95,7 @@ for g in Y['groups']:
         it['blocks'] = blocks
         words = len(re.findall(r"[A-Za-z][A-Za-z'-]*", ' '.join(b['v'] for b in it['blocks'])))
         it['words'] = words
-        is_small = g['id'] == 't1'
+        is_small = it['no'] in SMALL_NOS
         lo, hi = (85, 125) if is_small else (130, 200)
         if not (lo <= words <= hi):
             wc_bad.append((no, words, '小' if is_small else '大'))
