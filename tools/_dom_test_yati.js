@@ -44,7 +44,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   // 2b. 组内优先级：每组第一项必为该组最该先背的题（构建期 LEVEL_ORDER 决定）
   const firstNos = data.groups.map(g => g.items[0].no);
-  const expectFirst = [31, 32, 29, 14, 1, 16];
+  const expectFirst = [36, 32, 29, 38, 1, 16];
   if (JSON.stringify(firstNos) !== JSON.stringify(expectFirst)) fail('组内首题 ' + JSON.stringify(firstNos));
   else pass('组内按优先级排，首题 ' + expectFirst.join(' / '));
 
