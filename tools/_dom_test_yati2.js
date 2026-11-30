@@ -49,10 +49,10 @@ for (const g of data.groups) {
     }
   }
 }
-if (bigN !== 22 || smallN !== 8) fail(`题数不符 大${bigN} 小${smallN}`);
-else pass(`30 篇：大作文 ${bigN} + 小作文 ${smallN}`);
+if (bigN !== 23 || smallN !== 9) fail(`题数不符 大${bigN} 小${smallN}`);
+else pass(`32 篇：大作文 ${bigN} + 小作文 ${smallN}`);
 if (badShape.length) fail('结构不符: ' + JSON.stringify(badShape.slice(0, 4)));
-else pass('22 篇大作文均 3 段、逐句齐备且拼回段落原文一致');
+else pass('23 篇大作文均 3 段、逐句齐备且拼回段落原文一致');
 if (noCn || enOnly) fail(`译文异常: 空 ${noCn}，无中文或残留占位符 ${enOnly}`);
 else pass(`逐句中英 ${sentN} 句齐备，无漏译/占位符`);
 if (wcBad.length) fail('词数越界: ' + JSON.stringify(wcBad));

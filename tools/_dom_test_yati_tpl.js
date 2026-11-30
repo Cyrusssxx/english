@@ -78,11 +78,11 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     }
   }
   if (bigHi) fail('大作文出现模板高亮（误标）: ' + bigHi);
-  else pass('大作文 18 篇零模板高亮');
+  else pass('大作文 23 篇零模板高亮');
   if (!smallHi) fail('小作文没有模板高亮');
   else pass(`小作文模板句高亮 ${smallHi} 句，分布篇号 ${smallNos.join(',')}`);
-  if (smallNos.length !== 8) fail(`只有 ${smallNos.length} 篇有小作文模板高亮，应为 8 篇`);
-  else pass('小作文 8 篇都有模板句高亮');
+  if (smallNos.length !== 9) fail(`只有 ${smallNos.length} 篇有小作文模板高亮，应为 9 篇`);
+  else pass('小作文 9 篇都有模板句高亮');
   if (textBad.length) fail('高亮吞了句子文字: ' + JSON.stringify(textBad.slice(0, 3)));
   else pass('所有句子 textContent 严格等于原文');
 
