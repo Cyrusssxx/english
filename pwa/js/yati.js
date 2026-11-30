@@ -1,15 +1,17 @@
 /* 作文押题页：加载 data/yati.json，卡片网格 + 弹层阅读器（原题图 / 范文并排）。
-   分组按 2027 命中概率分档（用户 2026-11-30 定）：S 重点背 → A 可背 → B 降权 → X 先跳过；
-   每档默认收起，组内按该先背的顺序排（数据侧已排好）。 */
+   分组按题型（用户 2026-11-30 最终定）：单图表 → 小作文 → 图画+图表 → 双图表 → 单图画 → 双图画；
+   每组默认收起，组内按 2027 命中概率（真题规律）排，越前越该先背（数据侧已排好）。 */
 let YT = null;
 let YT_FLAT = [];          // 全部题目（按渲染顺序），供弹层上/下一题
 let YT_CUR = -1;
 
 const YT_GROUP_META = {
-    pS: { desc: '真题没考过的热点 + 英二必考题型，优先背', color: '#059669' },
-    pA: { desc: '题材未被英二考过，可作补充储备', color: '#2563eb' },
-    pB: { desc: '同题材近年刚考过，重复概率低', color: '#d97706' },
-    pX: { desc: '英二 17 年零图画，无需背，留作素材', color: '#6b7280' },
+    t0: { desc: '一幅图表：柱状 · 折线 · 饼图，客观描述数据', color: '#0d9488' },
+    t1: { desc: '书信 · 通知 · 纪要，格式与称谓优先', color: '#7c3aed' },
+    t2: { desc: '图画 + 数据：先描述画面，再引数据佐证', color: '#2563eb' },
+    t3: { desc: '两张图表：先分述，再比较与结论', color: '#0891b2' },
+    t4: { desc: '一幅漫画：描述画面，点出寓意', color: '#ea580c' },
+    t5: { desc: '两幅对比图：对比差异，再作评论', color: '#db2777' },
 };
 /* 小作文题号集合：NO32 是大作文之后补的小作文，NO31 仍是图表大作文，
    不能用 no>=19 连续区间判定（会把 NO27/29/30/31 误判为小作文）。 */
@@ -64,7 +66,7 @@ function ytRender() {
         const lo = Math.min.apply(null, wc), hi = Math.max.apply(null, wc);
         stats.innerHTML = [
             `<span class="yt-chip"><b>${total}</b> 篇</span>`,
-            `<span class="yt-chip"><b>${groups.length}</b> 档优先级</span>`,
+            `<span class="yt-chip"><b>${groups.length}</b> 个题型</span>`,
             `<span class="yt-chip"><b>${big}</b> 大作文 · <b>${total - big}</b> 小作文</span>`,
             `<span class="yt-chip">范文 <b>${lo}–${hi}</b> 词</span>`,
         ].join('');

@@ -36,16 +36,27 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (grps.length !== data.groups.length) fail('分组数 ' + grps.length + ' != ' + data.groups.length);
   else pass('分组 ' + grps.length + ' 个');
 
-  // 2. 分组顺序（用户 2026-11-30 定：按命中概率 S→A→B→X，不再按题型）
+  // 2. 分组顺序（用户 2026-11-30 最终定：恢复题型 6 组，组内按命中概率排）
   const names = grps.map(g => g.querySelector('.yt-grp-name').textContent.trim());
-  const expect = ['S 重点背', 'A 可背', 'B 降权', 'X 先跳过'];
+  const expect = ['单图表', '小作文', '图画+图表', '双图表', '单图画', '双图画'];
   if (JSON.stringify(names) !== JSON.stringify(expect)) fail('分组顺序 ' + JSON.stringify(names));
   else pass('分组顺序正确: ' + expect.join(' → '));
+
+  // 2b. 组内优先级：每组第一项必为该组最该先背的题（构建期 LEVEL_ORDER 决定）
+  const firstNos = data.groups.map(g => g.items[0].no);
+  const expectFirst = [10, 32, 29, 14, 1, 16];
+  if (JSON.stringify(firstNos) !== JSON.stringify(expectFirst)) fail('组内首题 ' + JSON.stringify(firstNos));
+  else pass('组内按优先级排，首题 ' + expectFirst.join(' / '));
+
+  // 2c. 双图表组内 NO15 冰激凌排末位（消费渠道撞车，用户 2026-11-30 定）
+  const t3Nos = data.groups.find(g => g.name === '双图表').items.map(x => x.no);
+  if (t3Nos[t3Nos.length - 1] !== 15) fail('双图表组 NO15 未在末位: ' + JSON.stringify(t3Nos));
+  else pass('双图表组 NO15 排末位: ' + t3Nos.join(' → '));
 
   // 3. 默认全部收起
   const openedGrp = grps.filter(g => g.open).length;
   if (openedGrp) fail('默认展开的分组数 ' + openedGrp);
-  else pass('4 档默认全部收起');
+  else pass('5 档默认全部收起');
 
   // 4. 按需加载：收起状态整页 0 张图请求，展开哪组才载哪组
   const cards = [...d.querySelectorAll('.yt-card')];
