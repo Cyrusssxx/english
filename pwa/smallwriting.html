@@ -60,10 +60,11 @@
             <div class="sw-var-note" id="swVarNote" hidden></div>
             <div class="sw-letter" id="swLetter"><p style="color:var(--text-light)">加载中…</p></div>
             <div class="sw-ctrl">
+                <button type="button" class="sw-cbtn" id="swTopicBtn" title="点 {{topic}} 芯片也能挑词">🎯 选主题词：{{topic}}</button>
                 <button type="button" class="sw-cbtn" id="swAllCnBtn" aria-pressed="false">显示全部译文</button>
                 <button type="button" class="sw-cbtn" id="swCopyLetter">复制整封</button>
             </div>
-            <div class="sw-ctrl-tip">💡 <b>点句子</b>看该句中文；点段末「📖 本段译文」看整段译文（分三段）；平时遮住中文，先自己背再对答案。</div>
+            <div class="sw-ctrl-tip">💡 <b>点正文里的 {{topic}}</b>（或上面的「选主题词」）挑一个具体词，整封模板自动嵌进去，复制也带填好的词；<b>点句子</b>看该句中文；点段末「📖 本段译文」看整段译文（分三段）。</div>
         </section>
 
         <section class="sw-block sw-drill" id="swDrillBlock">

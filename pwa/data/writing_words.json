@@ -1195,6 +1195,224 @@
      "tag": "专名"
     }
    ]
+  },
+  {
+   "id": "lettertopic",
+   "name": "小作文主题词 · 点 {{topic}} 选",
+   "icon": "✉️",
+   "desc": "书信模板里 {{topic}} 可替换的具体主题词。小作文页点正文里的 {{topic}} 芯片即可挑词并嵌进模板；这里也能查。",
+   "items": [
+    {
+     "en": "the charity sale",
+     "cn": "义卖活动",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the book donation drive",
+     "cn": "图书捐赠活动",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the campus singing contest",
+     "cn": "校园歌唱比赛",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the English speech contest",
+     "cn": "英语演讲比赛",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the sports meeting",
+     "cn": "运动会",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the volunteer program",
+     "cn": "志愿者项目",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the summer camp",
+     "cn": "夏令营",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the campus reading club",
+     "cn": "校园读书会",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the charity run",
+     "cn": "慈善跑",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the art festival",
+     "cn": "艺术节",
+     "sub": "校园活动"
+    },
+    {
+     "en": "the study group",
+     "cn": "学习小组",
+     "sub": "学习成长"
+    },
+    {
+     "en": "the peer mentoring program",
+     "cn": "朋辈指导项目",
+     "sub": "学习成长"
+    },
+    {
+     "en": "the learning tool",
+     "cn": "学习工具",
+     "sub": "学习成长"
+    },
+    {
+     "en": "the reading plan",
+     "cn": "阅读计划",
+     "sub": "学习成长"
+    },
+    {
+     "en": "the online course",
+     "cn": "在线课程",
+     "sub": "学习成长"
+    },
+    {
+     "en": "the career planning lecture",
+     "cn": "职业规划讲座",
+     "sub": "学习成长"
+    },
+    {
+     "en": "the academic writing workshop",
+     "cn": "学术写作工作坊",
+     "sub": "学习成长"
+    },
+    {
+     "en": "the Chinese culture speech",
+     "cn": "中国文化演讲",
+     "sub": "文化与交流"
+    },
+    {
+     "en": "the traditional culture exhibition",
+     "cn": "传统文化展览",
+     "sub": "文化与交流"
+    },
+    {
+     "en": "the cultural exchange program",
+     "cn": "文化交流项目",
+     "sub": "文化与交流"
+    },
+    {
+     "en": "the paper-cutting workshop",
+     "cn": "剪纸体验课",
+     "sub": "文化与交流"
+    },
+    {
+     "en": "the Chinese calligraphy class",
+     "cn": "书法课",
+     "sub": "文化与交流"
+    },
+    {
+     "en": "the museum visit",
+     "cn": "博物馆参观",
+     "sub": "文化与交流"
+    },
+    {
+     "en": "the traditional art show",
+     "cn": "传统艺术展",
+     "sub": "文化与交流"
+    },
+    {
+     "en": "the food waste campaign",
+     "cn": "反对食物浪费活动",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the green campus initiative",
+     "cn": "绿色校园行动",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the recycling program",
+     "cn": "回收利用项目",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the community service",
+     "cn": "社区服务",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the first-aid training",
+     "cn": "急救培训",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the health lecture",
+     "cn": "健康讲座",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the environmental protection campaign",
+     "cn": "环保宣传活动",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the public transportation plan",
+     "cn": "公共交通方案",
+     "sub": "生活与服务"
+    },
+    {
+     "en": "the pick-up plan",
+     "cn": "接机安排",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the meeting arrangement",
+     "cn": "会议安排",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the schedule change",
+     "cn": "日程变更",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the electronic dictionary order",
+     "cn": "电子词典订单",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the host family arrangement",
+     "cn": "寄宿家庭安排",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the scholarship application",
+     "cn": "奖学金申请",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the recommendation letter",
+     "cn": "推荐信",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the research project",
+     "cn": "研究项目",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the job interview",
+     "cn": "工作面试",
+     "sub": "事务与沟通"
+    },
+    {
+     "en": "the travel plan",
+     "cn": "旅行计划",
+     "sub": "事务与沟通"
+    }
+   ]
   }
  ]
 }

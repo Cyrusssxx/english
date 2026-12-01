@@ -6044,3 +6044,70 @@ html.dark .rc-hw { color: #7fd4c8; }
     .vocab-filter select { max-width: calc(50% - 8px); }
     .vocab-filter input[type="search"] { max-width: none; }
 }
+
+/* ===== 小作文 {{topic}} 点选主题槽位（2026-12-02）=====
+   芯片本身可点；填好词后从蓝斜体占位符变成绿色实词，提示「这里已经嵌进模板」。
+   选词卡固定在导航栏下方（与大作文 topic 预览卡、查词卡分层），内部滚动不关卡。 */
+.sw-topic-ph { cursor: pointer; border-bottom: 1px dashed rgba(98,128,159,.7); }
+.sw-topic-ph:hover { background: rgba(29,111,208,.16); }
+.sw-topic-ph.is-filled {
+    color: #266b4a; font-style: normal; font-weight: 700;
+    background: rgba(16,185,129,.12); border-bottom: 1px solid rgba(16,185,129,.5);
+}
+html.dark .sw-topic-ph { border-bottom-color: #8fb4d8; }
+html.dark .sw-topic-ph.is-filled { color: #6ee7b7; background: rgba(16,185,129,.16); border-bottom-color: rgba(110,231,183,.55); }
+/* 填空自测：topic 也是一道填空，先遮住、点一下才显答案（自测优先级高于选词） */
+body.sw-drill-on .sw-drill-ph.sw-topic-ph.is-filled:not(.on),
+html.dark body.sw-drill-on .sw-drill-ph.sw-topic-ph.is-filled:not(.on) {
+    color: transparent; padding: 0 18px; user-select: none;
+    background: rgba(29,111,208,.05); border-bottom: 2px solid var(--primary);
+}
+html.dark body.sw-drill-on .sw-drill-ph.sw-topic-ph.is-filled:not(.on) { background: rgba(124,192,255,.08); }
+
+.sw-topic-pop {
+    position: fixed; top: calc(var(--nav-h, 56px) + 8px); z-index: 375;
+    width: 430px; max-width: calc(100vw - 24px); max-height: min(70vh, 640px); overflow-y: auto;
+    background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px;
+    box-shadow: 0 6px 28px rgba(0,0,0,.22); padding: 11px 13px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: .86rem; line-height: 1.5; color: var(--text);
+}
+.swt-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+.swt-title { font-weight: 700; color: var(--primary); }
+.swt-x { border: none; background: none; color: var(--text-light); cursor: pointer; font-size: 1rem; padding: 0 3px; }
+.swt-x:hover { color: var(--text); }
+.swt-cur { font-size: .8rem; color: var(--text-light); margin-bottom: 8px; }
+.swt-cur b { color: #266b4a; }
+html.dark .swt-cur b { color: #6ee7b7; }
+.swt-search, .swt-en, .swt-cn {
+    font: inherit; font-size: .82rem; padding: 5px 8px; min-width: 0;
+    border: 1px solid var(--border); border-radius: 6px; background: var(--card-bg); color: var(--text);
+}
+.swt-search { width: 100%; margin-bottom: 8px; }
+.swt-list { max-height: 270px; overflow-y: auto; border: 1px solid var(--border); border-radius: 7px; padding: 7px 8px; background: var(--ann-bg); }
+.swt-grp { margin-bottom: 7px; }
+.swt-grp:last-child { margin-bottom: 0; }
+.swt-grp-n { font-size: .74rem; font-weight: 700; color: var(--text-light); margin-bottom: 3px; }
+.swt-item {
+    display: inline-flex; flex-direction: column; align-items: flex-start; gap: 0;
+    margin: 0 5px 5px 0; padding: 2px 8px; border-radius: 5px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card-bg); color: var(--text); text-align: left;
+}
+.swt-item:hover { border-color: var(--primary); background: var(--primary-soft); }
+.swt-en { font-family: Georgia, "Times New Roman", serif; font-size: .84rem; color: var(--text); }
+.swt-cn { color: var(--text-light); font-size: .74rem; }
+.swt-custom { display: grid; grid-template-columns: 1fr 1fr auto; gap: 6px; align-items: center; margin-top: 9px; }
+.swt-custom-t { grid-column: 1 / -1; font-size: .76rem; font-weight: 700; color: var(--text-light); }
+.swt-apply, .swt-clear {
+    font: inherit; font-size: .8rem; font-weight: 600; padding: 5px 10px; cursor: pointer;
+    border: 1px solid var(--border); border-radius: 6px; background: var(--card-bg); color: var(--text);
+}
+.swt-apply { border-color: var(--primary); color: var(--primary); }
+.swt-clear { width: 100%; margin-top: 8px; color: var(--text-light); }
+.swt-apply:hover, .swt-clear:hover { background: var(--primary-soft); }
+.swt-loading, .swt-none { font-size: .8rem; color: var(--text-light); }
+@media (max-width: 640px) {
+    .sw-topic-pop { width: calc(100vw - 24px); }
+    .swt-custom { grid-template-columns: 1fr; }
+    .swt-list { max-height: 220px; }
+}

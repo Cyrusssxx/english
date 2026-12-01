@@ -390,6 +390,65 @@ groups.remove(_t26)
 groups.insert(_topic_idx + 1, _t26)
 
 # ============================================================
+# 小作文 {{topic}} 专用主题词：都是能直接嵌进书信模板的名词短语
+# （invite you to ... / regarding ... / promote ...），与大作文图表话题分开。
+# 2026-12-02：smallwriting.html 点 {{topic}} 弹选词卡从这里取。
+# ============================================================
+groups.append({
+    'id': 'lettertopic', 'name': '小作文主题词 · 点 {{topic}} 选', 'icon': '✉️',
+    'desc': '书信模板里 {{topic}} 可替换的具体主题词。小作文页点正文里的 {{topic}} 芯片即可挑词并嵌进模板；这里也能查。',
+    'items': [
+        # 校园活动
+        I('the charity sale', '义卖活动', sub='校园活动'),
+        I('the book donation drive', '图书捐赠活动', sub='校园活动'),
+        I('the campus singing contest', '校园歌唱比赛', sub='校园活动'),
+        I('the English speech contest', '英语演讲比赛', sub='校园活动'),
+        I('the sports meeting', '运动会', sub='校园活动'),
+        I('the volunteer program', '志愿者项目', sub='校园活动'),
+        I('the summer camp', '夏令营', sub='校园活动'),
+        I('the campus reading club', '校园读书会', sub='校园活动'),
+        I('the charity run', '慈善跑', sub='校园活动'),
+        I('the art festival', '艺术节', sub='校园活动'),
+        # 学习成长
+        I('the study group', '学习小组', sub='学习成长'),
+        I('the peer mentoring program', '朋辈指导项目', sub='学习成长'),
+        I('the learning tool', '学习工具', sub='学习成长'),
+        I('the reading plan', '阅读计划', sub='学习成长'),
+        I('the online course', '在线课程', sub='学习成长'),
+        I('the career planning lecture', '职业规划讲座', sub='学习成长'),
+        I('the academic writing workshop', '学术写作工作坊', sub='学习成长'),
+        # 文化与交流
+        I('the Chinese culture speech', '中国文化演讲', sub='文化与交流'),
+        I('the traditional culture exhibition', '传统文化展览', sub='文化与交流'),
+        I('the cultural exchange program', '文化交流项目', sub='文化与交流'),
+        I('the paper-cutting workshop', '剪纸体验课', sub='文化与交流'),
+        I('the Chinese calligraphy class', '书法课', sub='文化与交流'),
+        I('the museum visit', '博物馆参观', sub='文化与交流'),
+        I('the traditional art show', '传统艺术展', sub='文化与交流'),
+        # 生活与服务
+        I('the food waste campaign', '反对食物浪费活动', sub='生活与服务'),
+        I('the green campus initiative', '绿色校园行动', sub='生活与服务'),
+        I('the recycling program', '回收利用项目', sub='生活与服务'),
+        I('the community service', '社区服务', sub='生活与服务'),
+        I('the first-aid training', '急救培训', sub='生活与服务'),
+        I('the health lecture', '健康讲座', sub='生活与服务'),
+        I('the environmental protection campaign', '环保宣传活动', sub='生活与服务'),
+        I('the public transportation plan', '公共交通方案', sub='生活与服务'),
+        # 事务与沟通
+        I('the pick-up plan', '接机安排', sub='事务与沟通'),
+        I('the meeting arrangement', '会议安排', sub='事务与沟通'),
+        I('the schedule change', '日程变更', sub='事务与沟通'),
+        I('the electronic dictionary order', '电子词典订单', sub='事务与沟通'),
+        I('the host family arrangement', '寄宿家庭安排', sub='事务与沟通'),
+        I('the scholarship application', '奖学金申请', sub='事务与沟通'),
+        I('the recommendation letter', '推荐信', sub='事务与沟通'),
+        I('the research project', '研究项目', sub='事务与沟通'),
+        I('the job interview', '工作面试', sub='事务与沟通'),
+        I('the travel plan', '旅行计划', sub='事务与沟通'),
+    ],
+})
+
+# ============================================================
 # 高频前置：按「范文里反复出现 / 写作最常用的词」把每组内的词条往前排。
 # 这里是稳定排序：表里列出的按出现顺序置顶，其余保持原相对顺序。
 # topics26 组保持题目原序（大1..大18/小19..小26），不参与重排。
