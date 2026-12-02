@@ -787,7 +787,7 @@ SWAPS = {
              {'en': 'This email is to explain how our peer mentoring program works for new students.',
               'cn': '这封邮件是要说明我们的新生朋辈指导项目如何运作。'},
          ]},
-        {'match': 'To be specific, the program offers the following activities',
+        {'match': 'To start with, the program offers the following activities',
          'tag': '分点过渡',
          'tips': '下面要分条说，用一句过渡把结构交代清楚',
          'alts': [
@@ -923,7 +923,7 @@ SWAPS = {
              {'en': 'I would like to be considered for the volunteer position at the Center for Cultural Interchange; I am currently studying English at university.',
               'cn': '我希望申请文化交流中心的志愿者岗位；我目前在大学学习英语。'},
          ]},
-        {'match': 'I believe I am well qualified for this position',
+        {'match': 'To start with, I believe I am well qualified for this position',
          'tag': '自荐过渡',
          'tips': '这句是「下面要讲资历」的信号，后半段必须接具体经历',
          'alts': [
@@ -1383,7 +1383,7 @@ SWAPS = {
          {'en': 'We would benefit a lot from your guidance and the students would enjoy the evening more.',
           'cn': '我们会从您的指导中受益很多，学生们也会更享受这个夜晚。'},
      ]},
-    {'match': 'Please let me know whether you can come at your earliest convenience',
+    {'match': 'I would appreciate it if you could let me know whether you can come',
      'tag': '收尾询问',
      'alts': [
          {'en': 'Could you please tell me whether you are free to come?',
@@ -1437,7 +1437,7 @@ SWAPS = {
          {'en': 'I gladly accept your invitation and am writing to outline my talk.',
           'cn': '我很乐意接受您的邀请，写信概述一下我的演讲。'},
      ]},
-    {'match': 'Please tell me if the arrangement suits your schedule',
+    {'match': 'I would appreciate it if you could tell me if the arrangement suits your schedule',
      'tag': '收尾询问',
      'alts': [
          {'en': 'Please let me know whether this arrangement works for you.',
@@ -1464,7 +1464,7 @@ SWAPS = {
          {'en': 'Would you be able to come at this time and place?',
           'cn': '这个时间和地点你能来吗？'},
      ]},
-    {'match': 'Your suggestions on the route would be very welcome',
+    {'match': 'I would appreciate it if you could share your suggestions on the route',
      'tag': '收尾邀请建议',
      'alts': [
          {'en': 'I would be glad to hear any suggestions you have about the route.',
