@@ -3,7 +3,7 @@
    两种视图：按段落（第一/二/三段） · 按信件类型（建议/邀请/道歉/祝贺/介绍/通知）
    正文可划词高亮 + 行批注（浮条交互，模块与作文页同源，见文件末尾） */
 let SW = null;                 // 数据
-let swView = 'part';           // part | type
+let swView = 'type';           // type（动线，默认） | theme（功能主题） | part（按段落检索）
 const SW_VIEW_KEY = 'sw_view_v1';
 
 function swEsc(s) {
@@ -434,20 +434,28 @@ function swBuildKeyMap() {
             (vr.rows || []).forEach((_, i) => swKeyIdxOf('L:' + t + ':' + vr.id + '#' + i));
         });
     });
+    // 功能主题视图复用 func_cards.pool 的句子，用独立键 TH:<card>#<i>，同样追加在最后。
+    // 按 card.id 分组，序号为该句在 pool 中的下标（与视图渲染一致）。
+    (SW.func_cards || []).forEach(c => {
+        (c.pool || []).forEach((_, i) => swKeyIdxOf('TH:' + c.id + '#' + i));
+    });
 }
 
 /* ---------- 渲染 ---------- */
 
-function swLine(it, no, key) {
+function swLine(it, no, key, useDef, role) {
     const ex = (it.ex || []).map(e => `
         <div class="sw-ex">
             <div class="sw-ex-tag">✍ 真题示例${e.src ? ' · ' + swEsc(e.src) : ''}</div>
             <div class="sw-ex-en">${swKwPh(e.en)}</div>
             ${e.cn ? `<div class="sw-ex-cn">${swPh(e.cn)}</div>` : ''}
         </div>`).join('');
+    // useDef：功能主题视图复用 func_cards.pool，句子自带 def，显示填好的词（与本句功能句卡一致）
+    const enTxt = useDef ? swFuncPh(it.en, it.def) : swKwPh(it.en);
+    const cnTxt = it.cn ? (useDef ? swFuncPh(it.cn, it.def) : swPh(it.cn)) : '';
     return `<li class="sw-line" data-k="${key}">
-        <div class="sw-en"><span class="sw-no">${no}</span>${swStars(it)}${it.tag ? `<span class="sw-tag">${swEsc(it.tag)}</span>` : ''}<span class="sw-en-txt">${swKwPh(it.en)}</span></div>
-        ${it.cn ? `<div class="sw-cn">${swPh(it.cn)}</div>` : ''}
+        <div class="sw-en"><span class="sw-no">${no}</span>${role ? `<span class="sw-role">${swEsc(role)}</span>` : ''}${swStars(it)}${it.tag ? `<span class="sw-tag">${swEsc(it.tag)}</span>` : ''}<span class="sw-en-txt">${enTxt}</span></div>
+        ${cnTxt ? `<div class="sw-cn">${cnTxt}</div>` : ''}
         ${it.alts ? swAlts(it.alts) : ''}
         ${ex}
     </li>`;
@@ -494,6 +502,62 @@ function swPartNote(part) {
     return ns.length ? `<div class="sw-note" data-k="note${part}">💡 ${ns.map(swEsc).join('<br>')}</div>` : '';
 }
 
+/** 类型动线：一类一条连续编号的背诵线（开头→通用首句→本类二三四句→收尾），
+    句子按拼装顺序排好、不再拆成多个折叠卡。key 仍用 bank.id#序号，老高亮不跳。 */
+function swRouteCard(t) {
+    const bs = (t.banks || []).map(swBank).filter(Boolean);
+    if (!bs.length) return '';
+    const rows = [];
+    let no = 0;
+    bs.forEach(b => {
+        const items = (b.items || []).filter(x => !x.hidden);
+        const role = b.part === 1 ? (b.id === 'p1s1' ? '开头·问候' : '开头·来意')
+            : b.part === 3 ? '收尾' : (b.id === 'p2s1' ? '主体·引出' : b.label.replace('第二段 · ', '').replace(/（.*?）/g, '').trim());
+        items.forEach((it, i) => {
+            no += 1;
+            rows.push(swLine(it, no, b.id + '#' + i, false, role));
+        });
+    });
+    const copies = bs.map(b => b.id).join(',');
+    return `<details class="sw-card sw-route" open id="swRoute-${swEsc(t.id)}" data-route="${swEsc(t.id)}">
+        <summary class="sw-card-head">
+            <span class="sw-card-title">${swEsc(t.name)}</span>
+            <span class="sw-route-n">${no} 句 · 一条线背完</span>
+            <button type="button" class="sw-copy sw-copy-route" data-route="${swEsc(t.id)}" title="复制这条动线的所有句子">复制</button>
+        </summary>
+        <div class="sw-route-flow">${bs.map(b => `<span class="sw-path-node">${swEsc(b.label.replace('第一段 · ', '').replace('第二段 · ', '').replace('第三段 · ', ''))}</span>`).join('<span class="sw-path-arrow">→</span>')}</div>
+        <ol class="sw-list sw-route-list">${rows.join('')}</ol>
+    </details>`;
+}
+
+/** 功能主题视图：把 func_cards.pool 按主题组聚合（建议三步法 / 介绍说明 / …），
+    跨段落挑弹药。key 用 TH:<card>#<i>，在 swBuildKeyMap 末尾注册，老高亮零位移。 */
+function swThemeView() {
+    if (!(SW.func_cards || []).length) return '';
+    let html = '';
+    (SW.func_cards || []).forEach(c => {
+        const groups = c.pool_groups || [];
+        if (!groups.length || !(c.pool || []).length) return;
+        const seg = groups.map(g => {
+            const items = c.pool.map((it, i) => ({ it, i })).filter(x => x.it.cat === g.name);
+            if (!items.length) return '';
+            return `<div class="sw-theme-grp">
+                <div class="sw-theme-grp-head"><b>${swEsc(g.name)}</b><span>${items.length} 句 · ${swEsc(g.desc || '')}</span></div>
+                <ol class="sw-list">${items.map(({ it, i }) => swLine(it, i + 1, 'TH:' + c.id + '#' + i, true)).join('')}</ol>
+            </div>`;
+        }).join('');
+        const total = c.pool.length;
+        html += `<details class="sw-card sw-theme-card" open id="swTheme-${swEsc(c.id)}">
+            <summary class="sw-card-head">
+                <span class="sw-card-title">${swEsc(c.title.replace('小作文 · ', ''))} · 按主题</span>
+                <span class="sw-card-n">${total} 句 · ${groups.length} 组</span>
+            </summary>
+            ${seg}
+        </details>`;
+    });
+    return html;
+}
+
 function swRender() {
     const box = document.getElementById('swContent');
     if (!box || !SW) return;
@@ -507,15 +571,17 @@ function swRender() {
             html += `<section class="sw-part"><h2 class="sw-h2" id="swP${p}">${heads[p]}</h2>`
                 + swPartNote(p) + bs.map(b => swCard(b, '', 'swB-p-' + b.id)).join('') + '</section>';
         });
-    } else {
-        html += `<div class="sw-note" data-k="noteType">💡 小作文第二段极其灵活：可以<b>跨类型混搭</b>——比如从「建议类」挑 2 句、从「祝贺类」挑 1 句。下面每一类按<b>拼装顺序</b>排好了（首句 / 来意 / 通用首句 → 该类型二三四句 → 收尾），照着从上往下挑 2~4 句即可。</div>`;
-        SW.types.forEach(t => {
-            const bs = (t.banks || []).map(swBank).filter(Boolean);
-            if (!bs.length) return;
+    } else if (swView === 'theme') {
+        html += `<div class="sw-note" data-k="noteTheme">💡 按<b>功能主题</b>把句子聚在一起（建议三步法 / 介绍说明 / 通知安排 / 原因解释 / 询问反馈 / 道歉感谢…），跨信件类型挑着用。句子已填好默认词，点占位符可换；想按真题一封封背，切到「按类型 · 动线」。</div>`;
+        html += swThemeView();
+    } else {  // type（默认）：按信件类型的背诵动线
+        html += `<div class="sw-note" data-k="noteType">💡 每一类按<b>成文顺序连成一条线</b>：开头 → 通用首句 → 该类主体 → 收尾，序号连续。拿到题先定类型，顺着一条线背；想跨类型混搭弹药，切到「按功能主题」。</div>`;
+        (SW.types || []).forEach(t => {
+            const r = swRouteCard(t);
+            if (!r) return;
             html += `<section class="sw-part"><h2 class="sw-h2" id="swT-${swEsc(t.id)}">${swEsc(t.name)}</h2>
                 ${t.note ? `<div class="sw-note">⚠ ${swEsc(t.note)}</div>` : ''}
-                <div class="sw-path">${bs.map(b => `<span class="sw-path-node">${swEsc(b.label.replace('第一段 · ', '').replace('第二段 · ', '').replace('第三段 · ', ''))}</span>`).join('<span class="sw-path-arrow">→</span>')}</div>
-                ${bs.map(b => swCard(b, b.id === 'p1s1' || b.id === 'p2s1' || b.id === 'p3' ? '共用' : '本类', 'swB-t-' + t.id + '-' + b.id)).join('')}</section>`;
+                ${r}</section>`;
         });
     }
     box.innerHTML = html;
@@ -897,9 +963,21 @@ function swBind() {
         if (!c) return;
         e.preventDefault();
         e.stopPropagation();
-        const b = swBank(c.dataset.copy);
-        if (!b) return;
-        const txt = b.items.map((it, i) => (i + 1) + '. ' + swTopicFillText(it.en)).join('\n');
+        let txt = '';
+        if (c.classList.contains('sw-copy-route')) {
+            // 动线：按拼装顺序拼该类型所有 bank 的句子，连续编号
+            const t = (SW.types || []).find(x => x.id === c.dataset.route);
+            if (!t) return;
+            let n = 0;
+            txt = (t.banks || []).map(swBank).filter(Boolean).reduce((acc, b) => {
+                (b.items || []).filter(x => !x.hidden).forEach(it => { acc.push((++n) + '. ' + swTopicFillText(it.en)); });
+                return acc;
+            }, []).join('\n');
+        } else {
+            const b = swBank(c.dataset.copy);
+            if (!b) return;
+            txt = b.items.map((it, i) => (i + 1) + '. ' + swTopicFillText(it.en)).join('\n');
+        }
         const done = () => { c.textContent = '已复制'; setTimeout(() => { c.textContent = '复制'; }, 1200); };
         if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(txt).then(done, done);
@@ -941,8 +1019,8 @@ async function swInit() {
     const d = document.getElementById('swDesc');
     if (d) d.innerHTML = swEsc(m.desc || '');
     document.title = (m.title || '小作文') + ' - 英语真题精翻';
-    try { swView = localStorage.getItem(SW_VIEW_KEY) || 'part'; } catch (e) { swView = 'part'; }
-    if (swView !== 'type') swView = 'part';
+    try { swView = localStorage.getItem(SW_VIEW_KEY) || 'type'; } catch (e) { swView = 'type'; }
+    if (['type', 'theme', 'part'].indexOf(swView) < 0) swView = 'type';
     swMkLoad();          // 载入已存的划词高亮 + 行批注（此前漏调会被空数组覆盖，2026-09-22 修复）
     swBuildKeyMap();
     swRenderLegend();

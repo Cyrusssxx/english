@@ -6182,3 +6182,21 @@ html.dark .sw-fill-ph.is-default:hover { background: rgba(124, 192, 255, .25); }
 
 /* 场景骨架含称呼/落款换行（2026-12-02） */
 .sw-func-card .sw-skel-en, .sw-func-card .wr-tpl .wr-cn { white-space: pre-line; }
+
+/* ===== 句子库三种背法（2026-12-02）：动线 / 功能主题 ===== */
+.sw-route-n { font-size: .76rem; color: var(--primary); background: var(--primary-soft); border-radius: 999px; padding: 2px 9px; }
+.sw-copy-route { margin-left: auto; }
+.sw-route-flow { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 8px 14px 2px; font-size: .78rem; }
+.sw-route-list .sw-line { display: block; }
+.sw-role {
+    display: inline-block; flex: 0 0 auto; font-family: system-ui, sans-serif; font-size: .68rem; font-weight: 600;
+    color: var(--primary-dark); background: var(--primary-soft); border-radius: 4px;
+    padding: 1px 6px; margin-right: 5px; vertical-align: 1px;
+}
+html.dark .sw-role { color: #7dd3fc; }
+.sw-theme-card .sw-theme-grp { padding: 8px 14px 6px; border-top: 1px dashed var(--border); }
+.sw-theme-card .sw-theme-grp:first-of-type { border-top: none; }
+.sw-theme-grp-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 6px 0 2px; }
+.sw-theme-grp-head b { font-size: .92rem; color: var(--primary-dark); }
+html.dark .sw-theme-grp-head b { color: #7dd3fc; }
+.sw-theme-grp-head span { font-size: .76rem; color: var(--text-light); }
