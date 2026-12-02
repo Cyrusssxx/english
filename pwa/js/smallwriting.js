@@ -39,27 +39,43 @@ swFillLoadState();
 /** 中文译文里嵌中文主题词，英文句嵌英文；整段有汉字即判中文 */
 function swTopicIsCn(s) { return /[\u4e00-\u9fff]/.test(String(s || '')); }
 
-/** 占位符芯片：所有 {{token}} 都可点替换；topic 另有顶部选词按钮，走同一套填词逻辑 */
-function swChip(tok, cn) {
-    const v = tok === 'topic' ? swTopic : swFills[tok];
-    const filled = !!(v && String(v.en || '').trim());
-    const cls = 'sw-ph sw-fill-ph' + (tok === 'topic' ? ' sw-topic-ph' : '') + (filled ? ' is-filled' : '');
-    const label = filled ? (cn ? (v.cn || v.en) : v.en) : '{{' + tok + '}}';
-    const title = filled
+/** 占位符芯片：所有 {{token}} 都可点替换。
+   显示优先级：用户选过的词 > 本句默认词(def) > 全局默认词 > {{token}}。
+   is-default 只标「自动填的默认词」，颜色弱于用户填的 is-filled；仍可点换。 */
+function swChip(tok, cn, defs) {
+    const own = tok === 'topic' ? swTopic : swFills[tok];
+    const def = (defs && defs[tok]) || null;
+    const isOwn = !!(own && String(own.en || '').trim());
+    const isDef = !isOwn && !!(def && String(def.en || '').trim());
+    const v = isOwn ? own : (isDef ? def : null);
+    const cls = 'sw-ph sw-fill-ph' + (tok === 'topic' ? ' sw-topic-ph' : '')
+        + (isOwn ? ' is-filled' : (isDef ? ' is-default' : ''));
+    const label = v ? (cn ? (v.cn || v.en) : v.en) : '{{' + tok + '}}';
+    const title = isOwn
         ? '当前：' + v.en + (v.cn ? '（' + v.cn + '）' : '') + ' · 点击更换或恢复 {{' + tok + '}}'
-        : '点这里填 {{' + tok + '}}';
+        : (isDef ? '默认：' + v.en + (v.cn ? '（' + v.cn + '）' : '') + ' · 点击换成自己的词或恢复 {{' + tok + '}}'
+                 : '点这里填 {{' + tok + '}}');
     return '<span class="' + cls + '" data-sw-token="' + swEsc(tok) + '"'
-        + (tok === 'topic' ? ' data-sw-topic="1"' : '') + ' title="' + swEsc(title) + '">' + swEsc(label) + '</span>';
+        + (tok === 'topic' ? ' data-sw-topic="1"' : '')
+        + (isDef ? ' data-sw-def-en="' + swEsc(v.en) + '" data-sw-def-cn="' + swEsc(v.cn || '') + '"' : '')
+        + ' title="' + swEsc(title) + '">' + swEsc(label) + '</span>';
 }
 
-/** 先把 {{token}} 抽出来做成占位符芯片，再转义其余文本 */
-function swPh(s) {
+/** 先把 {{token}} 抽出来做成占位符芯片，再转义其余文本。
+   defs 传逐句默认词（s.def）或全局默认词（SW.func_defaults）；不传就保持旧行为（空槽）。 */
+function swPh(s, defs) {
     const str = String(s == null ? '' : s);
     const cn = swTopicIsCn(str);
     return str.split(/(\{\{[^}]+\}\})/g).map(seg => {
         const m = /^\{\{([^}]+)\}\}$/.exec(seg);
-        return m ? swChip(m[1], cn) : swEsc(seg);
+        return m ? swChip(m[1], cn, defs) : swEsc(seg);
     }).join('');
+}
+
+/** 功能句卡专用：本句 def 优先，其余 token 用全局默认词 */
+function swFuncPh(s, defs) {
+    const all = Object.assign({}, (SW && SW.func_defaults) || {}, defs || {});
+    return swPh(s, all);
 }
 
 /** 重点短语版：占位符照旧成芯片，其余片段交给范文重点词库标 .kw（点击弹释义/用法/例句） */
@@ -268,7 +284,11 @@ function swFillOpen(token, anchor) {
     swFillToken = token;
     if (typeof wrCloseWordPops === 'function') wrCloseWordPops();   // 与查词卡互斥，不叠两层
     if (typeof wrTopicClose === 'function') wrTopicClose();         // 大作文那张 topic 预览卡（本页不会命中）
-    const cur = swFillValue(token);
+    // 当前值：用户选过的优先；没选过则用芯片上的默认词（data-sw-def-*）
+    let cur = swFillValue(token);
+    if (!cur && anchor && anchor.dataset && anchor.dataset.swDefEn) {
+        cur = { en: anchor.dataset.swDefEn, cn: anchor.dataset.swDefCn || anchor.dataset.swDefEn };
+    }
     const ph = '{{' + token + '}}';
     const pop = document.createElement('div');
     pop.className = 'sw-topic-pop';
@@ -973,7 +993,7 @@ function swSkelHtml(card, sel) {
     if (!list) {
         const sk = card.skeleton || {};
         return '<div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架（背熟这段，结构就稳了）</span></div>'
-            + '<div class="sw-skel-en">' + swPh(sk.en) + '</div><div class="wr-cn">' + swPh(sk.cn) + '</div>';
+            + '<div class="sw-skel-en">' + swFuncPh(sk.en) + '</div><div class="wr-cn">' + swFuncPh(sk.cn) + '</div>';
     }
     const sk = list[sel] || list[0];
     const tabs = list.map((s, i) => '<button type="button" class="sw-skel-tab' + (i === sel ? ' on' : '')
@@ -982,7 +1002,7 @@ function swSkelHtml(card, sel) {
     return '<div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架 · 挑一套背</span></div>'
         + '<div class="sw-skel-tabs">' + tabs + '</div>'
         + (sk.tip ? '<div class="sw-skel-tip">' + swEsc(sk.tip) + '</div>' : '')
-        + '<div class="sw-skel-en">' + swPh(sk.en) + '</div><div class="wr-cn">' + swPh(sk.cn) + '</div>';
+        + '<div class="sw-skel-en">' + swFuncPh(sk.en) + '</div><div class="wr-cn">' + swFuncPh(sk.cn) + '</div>';
 }
 function swFuncRender() {
     const box = document.getElementById('swFuncCards');
@@ -994,9 +1014,8 @@ function swFuncRender() {
         let no = 0;
         const sentItem = s => `
             <li class="wr-sent">
-                <div class="wr-sent-en"><span class="wr-sent-no">${++no}</span>${s.freq ? `<span class="wr-freq">${'★'.repeat(s.freq)}</span>` : ''}${s.tag ? `<span class="wr-tag">${swEsc(s.tag)}</span>` : ''}<span class="wr-sent-txt">${swPh(s.en)}</span></div>
-                <div class="wr-sent-cn">${swPh(s.cn)}</div>
-                ${s.eg ? `<div class="wr-sent-eg"><span class="wr-sent-eg-t">例</span>${swPh(s.eg)}</div><div class="wr-sent-eg-cn">${swPh(s.egCn)}</div>` : ''}
+                <div class="wr-sent-en"><span class="wr-sent-no">${++no}</span>${s.freq ? `<span class="wr-freq">${'★'.repeat(s.freq)}</span>` : ''}${s.tag ? `<span class="wr-tag">${swEsc(s.tag)}</span>` : ''}<span class="wr-sent-txt">${swFuncPh(s.en, s.def)}</span></div>
+                <div class="wr-sent-cn">${swFuncPh(s.cn, s.def)}</div>
             </li>`;
         const groupHtml = g => {
             const list = pool.filter(s => s.cat === g.name);

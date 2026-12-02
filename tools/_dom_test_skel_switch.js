@@ -54,7 +54,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   await wait(30);
   const afterTabs = [...d.getElementById('sw_func_p2').querySelectorAll('.sw-skel-tab')];
   const afterEn = d.getElementById('sw_func_p2').querySelector('.wr-tpl .sw-skel-en').textContent;
-  if (!afterEn.includes('Before {{action}}')) fail('切到「因果链」后英文未变: ' + afterEn.slice(0, 60));
+  if (!afterEn.includes('Before starting your job search')) fail('切到「因果链」后英文未变: ' + afterEn.slice(0, 60));
   else pass('点击 tab 切换骨架英文生效');
   if (!afterTabs[1].classList.contains('on') || afterTabs[0].classList.contains('on')) fail('切换后 on 态未跟随');
   else pass('切换后选中态跟随');

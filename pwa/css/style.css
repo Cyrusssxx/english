@@ -6168,3 +6168,13 @@ html.dark .sw-skel-tab.on { color: #fff; }
 }
 .wr-sent-eg-cn { font-size: .78rem; color: var(--text-light); margin: 2px 0 0 9px; line-height: 1.5; }
 html.dark .wr-sent-eg-t { color: #8fb4d8; }
+
+/* 功能句默认填词：弱于用户自选词的绿色，仍保留虚线可点提示（2026-12-02） */
+.sw-fill-ph.is-default {
+    color: var(--text); font-style: normal; font-weight: 500;
+    background: rgba(29, 111, 208, .04);
+    border-bottom: 1px dashed rgba(98, 128, 159, .5);
+}
+html.dark .sw-fill-ph.is-default { color: var(--text); background: rgba(124, 192, 255, .06); }
+.sw-fill-ph.is-default:hover { background: rgba(29, 111, 208, .13); }
+html.dark .sw-fill-ph.is-default:hover { background: rgba(124, 192, 255, .16); }

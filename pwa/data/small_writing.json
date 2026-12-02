@@ -2421,8 +2421,20 @@
     {
      "en": "Before {{action}}, it is worth {{prep}}, so that {{result}}.",
      "cn": "在{{action}}之前，先{{prep}}是值得的，这样你就能{{result}}。",
-     "eg": "Before starting your job search, it is worth learning about different cities in China, so that you can decide where you would like to work.",
-     "egCn": "在开始求职之前，了解一下中国不同城市是值得的，这样你才能决定想去哪里工作。",
+     "def": {
+      "action": {
+       "en": "starting your job search",
+       "cn": "开始求职"
+      },
+      "prep": {
+       "en": "learning about different cities in China",
+       "cn": "了解中国不同城市"
+      },
+      "result": {
+       "en": "you can decide where you would like to work",
+       "cn": "决定想去哪里工作"
+      }
+     },
      "tag": "前置准备",
      "cat": "建议·三步法",
      "freq": 3
@@ -2430,8 +2442,28 @@
     {
      "en": "First, {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.",
      "cn": "首先，{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。",
-     "eg": "First, adequate nutrition is critical for students to maintain good health, so I suggest that the university canteen offer more dishes rich in protein.",
-     "egCn": "首先，充足的营养对于学生保持健康至关重要，因此我建议大学食堂提供更多富含蛋白质的菜品。",
+     "def": {
+      "noun": {
+       "en": "adequate nutrition",
+       "cn": "充足的营养"
+      },
+      "audience": {
+       "en": "students",
+       "cn": "学生"
+      },
+      "goal": {
+       "en": "maintain good health",
+       "cn": "保持健康"
+      },
+      "person": {
+       "en": "the university canteen",
+       "cn": "大学食堂"
+      },
+      "verb": {
+       "en": "offer more dishes rich in protein",
+       "cn": "提供更多富含蛋白质的菜品"
+      }
+     },
      "tag": "重要性→建议",
      "cat": "建议·三步法",
      "freq": 3
@@ -2439,8 +2471,20 @@
     {
      "en": "To {{goal}}, you can {{task}}. This way, you can {{result}}.",
      "cn": "为了{{goal}}，你可以{{task}}。这样你就能{{result}}。",
-     "eg": "To improve your translation skills, you can take an online course or seek professional guidance. This way, you can learn useful translation techniques more quickly and avoid common mistakes.",
-     "egCn": "为了提高翻译技能，你可以参加在线课程或寻求专业指导。这样能更快学到有用的翻译技巧并避免常见错误。",
+     "def": {
+      "goal": {
+       "en": "improve your translation skills",
+       "cn": "提高翻译技能"
+      },
+      "task": {
+       "en": "take an online course or seek professional guidance",
+       "cn": "参加在线课程或寻求专业指导"
+      },
+      "result": {
+       "en": "learn useful translation techniques more quickly and avoid common mistakes",
+       "cn": "更快学到有用的翻译技巧并避免常见错误"
+      }
+     },
      "tag": "做法→效果",
      "cat": "建议·三步法",
      "freq": 3
@@ -2448,8 +2492,20 @@
     {
      "en": "If you intend to {{goal}}, it is advisable to {{task}}. For example, you can {{action}}.",
      "cn": "如果你想{{goal}}，建议{{task}}。比如你可以{{action}}。",
-     "eg": "If you intend to make steady progress in translation, it is advisable to practise regularly. For example, you can translate a short passage every day.",
-     "egCn": "如果你想在翻译上稳步进步，建议定期练习。例如，你可以每天翻译一小段。",
+     "def": {
+      "goal": {
+       "en": "make steady progress in translation",
+       "cn": "在翻译上稳步进步"
+      },
+      "task": {
+       "en": "practise regularly",
+       "cn": "定期练习"
+      },
+      "action": {
+       "en": "translate a short passage every day",
+       "cn": "每天翻译一小段"
+      }
+     },
      "tag": "进阶做法",
      "cat": "建议·三步法",
      "freq": 2
@@ -2457,8 +2513,16 @@
     {
      "en": "Finally, try to {{task}} if possible. By doing so, you will be able to {{benefit}}.",
      "cn": "最后，如果可能的话尽量{{task}}。这样你就能{{benefit}}。",
-     "eg": "Finally, try to find a partner who is learning translation if possible. By doing so, you will be able to stay more motivated.",
-     "egCn": "最后，如果可能的话，尽量找一个也在学习翻译的伙伴。这样一来，你就能保持更强的动力。",
+     "def": {
+      "task": {
+       "en": "find a partner who is learning translation",
+       "cn": "找一个也在学习翻译的伙伴"
+      },
+      "benefit": {
+       "en": "stay more motivated",
+       "cn": "保持更强的动力"
+      }
+     },
      "tag": "补充提醒",
      "cat": "建议·三步法",
      "freq": 2
@@ -2466,8 +2530,20 @@
     {
      "en": "Finally, remember to {{task}}, as {{reason}}. Otherwise, {{bad_result}}.",
      "cn": "最后，记得{{task}}，因为{{reason}}。否则{{bad_result}}。",
-     "eg": "Finally, remember to wear comfortable shoes, as the tour involves a lot of walking. Otherwise, you may get tired halfway through the visit.",
-     "egCn": "最后，记得穿舒适的鞋子，因为游览需要大量步行。否则，你可能会在参观途中累坏。",
+     "def": {
+      "task": {
+       "en": "wear comfortable shoes",
+       "cn": "穿舒适的鞋子"
+      },
+      "reason": {
+       "en": "the tour involves a lot of walking",
+       "cn": "游览需要大量步行"
+      },
+      "bad_result": {
+       "en": "you may get tired halfway through the visit",
+       "cn": "你可能会在参观途中累坏"
+      }
+     },
      "tag": "避坑提醒",
      "cat": "建议·三步法",
      "freq": 2
@@ -2636,8 +2712,6 @@
     {
      "en": "I hope you will find these suggestions useful.",
      "cn": "希望你觉得这些建议有用。",
-     "eg": "I hope you will find these suggestions useful / helpful.",
-     "egCn": "希望你觉得这些建议有用 / 有帮助。",
      "tag": "建议有用",
      "cat": "期待回复",
      "freq": 3
@@ -2694,6 +2768,144 @@
    ]
   }
  ],
+ "func_defaults": {
+  "topic": {
+   "en": "the charity sale",
+   "cn": "义卖活动"
+  },
+  "task": {
+   "en": "take an online course",
+   "cn": "参加在线课程"
+  },
+  "goal": {
+   "en": "improve your translation skills",
+   "cn": "提高翻译技能"
+  },
+  "audience": {
+   "en": "students",
+   "cn": "学生"
+  },
+  "action": {
+   "en": "starting your job search",
+   "cn": "开始求职"
+  },
+  "result": {
+   "en": "make a wiser choice",
+   "cn": "做出更明智的选择"
+  },
+  "benefit": {
+   "en": "build up your confidence",
+   "cn": "建立信心"
+  },
+  "reason": {
+   "en": "a heavy workload",
+   "cn": "学业负担重"
+  },
+  "purpose": {
+   "en": "ask for advice",
+   "cn": "征求意见"
+  },
+  "point1": {
+   "en": "regular practice is the key",
+   "cn": "定期练习是关键"
+  },
+  "point2": {
+   "en": "feedback can speed up your progress",
+   "cn": "反馈能加快进步"
+  },
+  "point3": {
+   "en": "small steps add up",
+   "cn": "小步骤累积起来很有效"
+  },
+  "prep": {
+   "en": "learning about the basics",
+   "cn": "了解基础知识"
+  },
+  "noun": {
+   "en": "regular practice",
+   "cn": "定期练习"
+  },
+  "person": {
+   "en": "your teacher",
+   "cn": "你的老师"
+  },
+  "verb": {
+   "en": "offer more practical courses",
+   "cn": "开设更多实用课程"
+  },
+  "theme": {
+   "en": "traditional Chinese culture",
+   "cn": "中国传统文化"
+  },
+  "feature": {
+   "en": "paper cutting and calligraphy",
+   "cn": "剪纸和书法"
+  },
+  "value": {
+   "en": "persistence",
+   "cn": "坚持"
+  },
+  "activity": {
+   "en": "the English speech contest",
+   "cn": "英语演讲比赛"
+  },
+  "gain": {
+   "en": "useful translation techniques",
+   "cn": "实用翻译技巧"
+  },
+  "bad_result": {
+   "en": "you may lose motivation",
+   "cn": "你可能失去动力"
+  },
+  "feature1": {
+   "en": "paper cutting",
+   "cn": "剪纸"
+  },
+  "feature2": {
+   "en": "calligraphy",
+   "cn": "书法"
+  },
+  "feature3": {
+   "en": "traditional music",
+   "cn": "传统音乐"
+  },
+  "value1": {
+   "en": "family ties",
+   "cn": "家庭纽带"
+  },
+  "value2": {
+   "en": "respect for elders",
+   "cn": "尊老"
+  },
+  "value3": {
+   "en": "perseverance",
+   "cn": "毅力"
+  },
+  "time": {
+   "en": "next Friday",
+   "cn": "下周五"
+  },
+  "time1": {
+   "en": "9 a.m.",
+   "cn": "上午9点"
+  },
+  "time2": {
+   "en": "11 a.m.",
+   "cn": "上午11点"
+  },
+  "expect": {
+   "en": "reply to me",
+   "cn": "给我回信"
+  },
+  "deadline": {
+   "en": "this Friday",
+   "cn": "本周五"
+  },
+  "experience": {
+   "en": "the English speech contest",
+   "cn": "英语演讲比赛"
+  }
+ },
  "stats": {
   "items": 67,
   "banks": 29,
