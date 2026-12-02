@@ -60,6 +60,16 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!txt.includes('建议·三步法')) fail('建议·三步法分组标题缺失');
   else pass('用户点名的建议三步法句子与分组就位');
 
+  const egRows = [...d.querySelectorAll('#sw_func_p2 .wr-sent-eg')].map(x => x.textContent.trim());
+  const srcP2 = data.func_cards.find(c => c.id === 'sw_func_p2');
+  const egCount = (srcP2.pool || []).filter(s => s.eg).length;
+  if (egRows.length !== egCount) fail('例句行数 ' + egRows.length + ' != 数据 ' + egCount);
+  else pass('默认填词例句渲染 ' + egRows.length + ' 条');
+  if (!egRows.some(x => x.includes('Before starting your job search'))) fail('缺「前置准备」笔记原例句');
+  if (!egRows.some(x => x.includes('the university canteen offer more dishes'))) fail('缺「重要性→建议」笔记原例句');
+  if (!egRows.some(x => x.includes('take an online course or seek professional guidance'))) fail('缺「做法→效果」笔记原例句');
+  else pass('笔记三条主力例句（求职/食堂/网课）就位');
+
   const fb = d.getElementById('swFuncBlock');
   if (!fb || fb.tagName !== 'SECTION') fail('功能句区不是默认展开的 section');
   if (fb && fb.querySelector('details:not([open])')) fail('功能句区内存在默认收起的 details');

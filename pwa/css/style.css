@@ -6154,3 +6154,17 @@ html.dark .sw-skel-tab.on { color: #fff; }
     .sw-skel-tabs { gap: 5px; }
     .sw-skel-tab { font-size: .74rem; padding: 3px 9px; }
 }
+
+/* 功能句·默认填词例句（照笔记例句，模板下面一行看懂怎么用） */
+.wr-sent-eg {
+    font-size: .82rem; color: var(--text); line-height: 1.6; margin-top: 5px;
+    padding: 5px 9px; border-left: 2px solid var(--primary-soft); background: var(--bg);
+    border-radius: 0 5px 5px 0;
+}
+.wr-sent-eg-t {
+    display: inline-block; margin-right: 6px; padding: 0 5px;
+    font-size: .68rem; font-weight: 700; color: var(--primary);
+    background: var(--primary-soft); border-radius: 3px;
+}
+.wr-sent-eg-cn { font-size: .78rem; color: var(--text-light); margin: 2px 0 0 9px; line-height: 1.5; }
+html.dark .wr-sent-eg-t { color: #8fb4d8; }

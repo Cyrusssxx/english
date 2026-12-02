@@ -112,6 +112,26 @@ const SW_FILL_WORDS = {
         { en: 'build up your confidence', cn: '建立信心' },
         { en: 'save a lot of time', cn: '节省大量时间' },
     ],
+    noun: [
+        { en: 'regular practice', cn: '定期练习' },
+        { en: 'a clear plan', cn: '清晰的计划' },
+    ],
+    audience: [
+        { en: 'students', cn: '学生' },
+        { en: 'beginners', cn: '初学者' },
+    ],
+    person: [
+        { en: 'the university', cn: '学校' },
+        { en: 'your teacher', cn: '你的老师' },
+    ],
+    verb: [
+        { en: 'offer more practical courses', cn: '开设更多实用课程' },
+        { en: 'give more feedback', cn: '提供更多反馈' },
+    ],
+    bad_result: [
+        { en: 'you may lose motivation', cn: '你可能失去动力' },
+        { en: 'you may fall behind', cn: '你可能落后' },
+    ],
     purpose: [
         { en: 'ask for advice', cn: '征求意见' },
         { en: 'share some practical suggestions', cn: '分享几条实用建议' },
@@ -976,6 +996,7 @@ function swFuncRender() {
             <li class="wr-sent">
                 <div class="wr-sent-en"><span class="wr-sent-no">${++no}</span>${s.freq ? `<span class="wr-freq">${'★'.repeat(s.freq)}</span>` : ''}${s.tag ? `<span class="wr-tag">${swEsc(s.tag)}</span>` : ''}<span class="wr-sent-txt">${swPh(s.en)}</span></div>
                 <div class="wr-sent-cn">${swPh(s.cn)}</div>
+                ${s.eg ? `<div class="wr-sent-eg"><span class="wr-sent-eg-t">例</span>${swPh(s.eg)}</div><div class="wr-sent-eg-cn">${swPh(s.egCn)}</div>` : ''}
             </li>`;
         const groupHtml = g => {
             const list = pool.filter(s => s.cat === g.name);
