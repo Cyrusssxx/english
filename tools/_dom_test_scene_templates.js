@@ -147,6 +147,14 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!/Finally, /.test(swAll) || !/Finally, /.test(apAll)) fail('小作文收尾新口径 Finally 未就位');
   else pass('句子库 + 示范文收尾统一为 Finally，无 Last but not least 残留');
 
+  // 8. 来意句 a few → several（2026-12-02 用户口径）：禁「a few + 建议/想法/看法」弱语气
+  const goldenAll = fs.readFileSync(path.join(PWA, 'data/golden_sentences.json'), 'utf8');
+  [['句子库', swAll], ['示范文', apAll], ['精选好句', goldenAll]].forEach(([name, txt]) => {
+    if (/a few (practical )?(suggestions|reflective thoughts|ideas)/.test(txt)) fail(name + ' 来意句仍有 a few suggestions/thoughts');
+  });
+  if (!/several reflective thoughts/.test(swAll)) fail('p1s2#1 来意句 several 未就位');
+  else pass('来意句 a few → several 全链路一致（句子库/示范文/精选好句）');
+
   console.log(ok ? '\nSCENE TEMPLATES ALL PASS' : '\nSCENE TEMPLATES FAILED');
   process.exit(ok ? 0 : 1);
 })();

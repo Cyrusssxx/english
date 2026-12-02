@@ -5143,13 +5143,13 @@
   ]
  },
  "2026": {
-  "wc": 109,
+  "wc": 108,
   "req": 95,
   "salutation": "Dear Jack,",
   "close": "Yours sincerely,\nLi Ming",
   "paras": [
    {
-    "wc": 30,
+    "wc": 29,
     "sents": [
      {
       "kind": "tpl",
@@ -5188,7 +5188,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "I am writing to share with you a few reflective thoughts on "
+        "x": "I am writing to share with you several reflective thoughts on "
        },
        {
         "t": "s",
@@ -5334,7 +5334,7 @@
     "src": "第一段 · 首句（问候 / 自我介绍） · 模板第2句"
    },
    {
-    "en": "I am writing to share with you a few reflective thoughts on {{topic}}.",
+    "en": "I am writing to share with you several reflective thoughts on {{topic}}.",
     "cn": "我想和你分享我对{{topic}}的几点看法。",
     "src": "第一段 · 第二句（表明来意） · 模板第2句"
    },

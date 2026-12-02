@@ -274,35 +274,42 @@
    "bank": "第一段 · 首句（问候 / 自我介绍）"
   },
   {
-   "en": "With this letter, I would like to share my views on {{topic}}.",
-   "cn": "借此来信，我想与你分享我对{{topic}}的看法。",
+   "en": "I am writing to share with you several reflective thoughts on {{topic}}.",
+   "cn": "我想和你分享我对{{topic}}的几点看法。",
    "tag": "观点",
    "freq": 3,
    "bank": "第一段 · 第二句（表明来意）"
   },
   {
    "en": "In order to further promote {{topic}}, our school has decided to issue the following notice.",
-   "cn": "为了进一步推进{{topic}}，学校决定发布如下通知。",
+   "cn": "为进一步推动{{topic}}，学校决定发布以下通知。",
    "tag": "通知",
    "freq": 3,
    "bank": "第一段 · 第二句（表明来意）"
   },
   {
-   "en": "This letter is intended to offer a sincere apology for the problems caused by {{topic}}.",
-   "cn": "这封信旨在就{{topic}}所带来的问题向你致以诚挚的歉意。",
+   "en": "Please accept my sincere apology for any inconvenience and trouble that {{topic}} has brought you.",
+   "cn": "请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。",
    "tag": "道歉",
    "freq": 3,
    "bank": "第一段 · 第二句（表明来意）"
   },
   {
    "en": "In this letter, I would like to introduce {{topic}} to you as an excellent option.",
-   "cn": "在这封信中，我想向你介绍{{topic}}，把它作为一个极佳的选择推荐给你。",
+   "cn": "在这封信里，我想把{{topic}}作为一个很好的选择介绍给你。",
    "tag": "推荐 / 介绍",
    "freq": 3,
    "bank": "第一段 · 第二句（表明来意）"
   },
   {
-   "en": "As for the practical measures, my suggestions are listed as follows.",
+   "en": "I am writing to introduce {{topic}} and invite you to {{join}} it.",
+   "cn": "我写信是想向你介绍{{topic}}，并邀请你来{{join}}。",
+   "tag": "来意·结合型",
+   "freq": 3,
+   "bank": "第一段 · 第二句（表明来意）"
+  },
+  {
+   "en": "As for the practical measures, my suggestions are as follows.",
    "cn": "至于具体措施，我的建议如下。",
    "tag": "建议",
    "freq": 3,
@@ -310,56 +317,56 @@
   },
   {
    "en": "As for the planned event, the main arrangements are as follows.",
-   "cn": "至于本次活动的具体安排，主要如下。",
+   "cn": "至于本次活动，具体安排如下。",
    "tag": "活动安排",
    "freq": 3,
    "bank": "第二段 · 通用首句（引出下文）"
   },
   {
-   "en": "Last but not least, it is advisable for you to {{task}}. Only in this way can you truly {{benefit}}.",
-   "cn": "最后，需要指出的是，你最好{{task}}。唯有如此，你才能真正{{benefit}}。",
+   "en": "Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
+   "cn": "最后，我建议你{{task}}，从长远看这会帮助你真正{{benefit}}。",
    "tag": "意义 / 号召",
    "freq": 3,
    "bank": "第二段 · 建议类 第四句"
   },
   {
-   "en": "Last but not least, your presence will make {{topic}} more meaningful and enable you to {{benefit}}.",
-   "cn": "最后，你的到来将使{{topic}}更加有意义，并使你得以{{benefit}}。",
+   "en": "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
+   "cn": "最后，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
    "tag": "意义 / 号召",
    "freq": 3,
    "bank": "第二段 · 邀请类 第四句"
   },
   {
-   "en": "Last but not least, this achievement in {{topic}} will surely encourage you to {{next step}}, helping you reach {{goal}}.",
+   "en": "Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
    "cn": "最后，{{topic}}上的这一成就必将激励你{{next step}}，助你迈向{{goal}}。",
    "tag": "意义 / 号召",
    "freq": 3,
    "bank": "第二段 · 祝贺类 第四句"
   },
   {
-   "en": "Taken together, these features make {{topic}} an ideal choice for {{audience}} who wish to {{need}}.",
-   "cn": "总的来看，这些特征使{{topic}}成为{{audience}}实现{{need}}的理想选择。",
+   "en": "Taken together, these compelling features render {{topic}} an ideal candidate for {{audience}} striving to {{need}}.",
+   "cn": "总的来说，这些特点使{{topic}}成为希望{{need}}的{{audience}}的理想选择。",
    "tag": "意义 / 号召",
    "freq": 3,
    "bank": "第二段 · 介绍类 第四句"
   },
   {
-   "en": "Last but not least, all {{audience}} are required to {{requirement}}, so that {{topic}} can proceed in an orderly way.",
-   "cn": "最后，要求全体{{audience}}{{requirement}}，以确保{{topic}}有序开展。",
+   "en": "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+   "cn": "最后，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
    "tag": "意义 / 号召",
    "freq": 3,
    "bank": "第二段 · 通知类 第四句"
   },
   {
-   "en": "You are kindly requested to {{expect}} so that {{topic}} can be implemented more effectively.",
-   "cn": "请你{{expect}}，以便{{topic}}能够得到更为有效的落实。",
+   "en": "You are kindly requested to {{expect}} so that {{topic}} can be properly arranged.",
+   "cn": "请你{{expect}}，以便{{topic}}能够得到妥善安排。",
    "tag": "收尾",
    "freq": 3,
    "bank": "第三段 · 收尾 / 客套"
   },
   {
    "en": "Thank you for your time and attention, and I look forward to your positive response.",
-   "cn": "感谢你的时间与关注，期待你给予积极回应。",
+   "cn": "感谢你抽时间阅读这封信，期待你的回复。",
    "tag": "收尾",
    "freq": 3,
    "bank": "第三段 · 收尾 / 客套"
@@ -373,29 +380,22 @@
   },
   {
    "en": "I sincerely hope that you will make full use of this opportunity to {{outcome}}.",
-   "cn": "我真诚希望你能充分利用这次机会{{outcome}}。",
+   "cn": "我衷心希望你能充分利用这次机会{{outcome}}。",
    "tag": "展望",
    "freq": 3,
    "bank": "第三段 · 收尾 / 客套"
   },
   {
    "en": "Please read this notice carefully and pass it on to those concerned.",
-   "cn": "请认真阅读本通知，并转告相关人员。",
+   "cn": "请仔细阅读本通知并转告相关人员。",
    "tag": "收尾",
    "freq": 3,
    "bank": "第三段 · 收尾 / 客套"
   },
   {
-   "en": "I am writing to express my sincere gratitude for your help.",
-   "cn": "我写信是为表达我对你帮助的诚挚感谢。",
+   "en": "I am writing to express my profound gratitude for the generous assistance you have extended to me.",
+   "cn": "非常感谢你给予我的慷慨帮助。",
    "tag": "感谢",
-   "freq": 2,
-   "bank": "第一段 · 第二句（表明来意）"
-  },
-  {
-   "en": "I am writing to invite you to take part in {{topic}}.",
-   "cn": "我写信是邀请你参加{{topic}}。",
-   "tag": "邀请",
    "freq": 2,
    "bank": "第一段 · 第二句（表明来意）"
   }

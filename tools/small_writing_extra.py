@@ -527,7 +527,7 @@ LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s1#1', 'It was a genuine pleasure to receive your thoughtful communication.', '收到你用心写来的信函，我感到十分欣喜。'],
-            ['p1s2#1', 'I am writing to share with you a few reflective thoughts on {{topic}}.', '借此信，我想就{{topic}}与你交流几点思考。'],
+            ['p1s2#1', 'I am writing to share with you several reflective thoughts on {{topic}}.', '借此信，我想就{{topic}}与你交流几点思考。'],
             ['p2s1#0', 'From my perspective, several distinct dimensions of your work resonate particularly strongly with me.', '在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。'],
             ['p2_opinion_s2#0', 'First, I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.', '首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。'],
             ['p2_opinion_s2#1', 'Without doubt, this creation demonstrates both keen observation and an authentic reverence for everyday existence.', '毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。'],
@@ -741,7 +741,7 @@ CN_FIX3 = {
 EN_FIX3 = {
     'p1s2': {
         0: 'This letter concerns {{topic}}, and I would appreciate your thoughts on it.',
-        1: 'I am writing to share with you a few reflective thoughts on {{topic}}.',
+        1: 'I am writing to share with you several reflective thoughts on {{topic}}.',
         3: 'Please accept my sincere apology for any inconvenience and trouble that {{topic}} has brought you.',
         5: 'I am writing to express my profound gratitude for the generous assistance you have extended to me.',
         6: 'It gives me great pleasure to invite you to {{topic}}.',
