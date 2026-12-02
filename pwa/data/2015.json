@@ -4372,8 +4372,8 @@
     "template": "该思路适用于招募职员或者志愿者之类的服务者。We are looking for ____ for ____. ____ is organized to facilitate ____ and more importantly ____ through activities including but not limited to ____. ____ are required to help ____ and cope with daily affairs during ____. Ideal candidates should be ____. Having relevant experience is preferred. Anyone interested please contact us by ____ or reach us at 12345678."
    },
    "apply": {
-    "apply_en": "Volunteers Needed for the Summer Camp\nIn order to further promote the summer camp for high school students, our school has decided to issue the following notice.\n\nFirst, July 15 has been designated as the official schedule for the summer camp, and all volunteers are expected to be present punctually. Furthermore, the core agenda of the summer camp will center around academic workshops, team-building games and outdoor field trips, all of which align closely with the overarching theme. Finally, all volunteers are requested to strictly abide by sign up at the student union office before July 10, thereby ensuring that the recruitment proceeds in an orderly way.\n\nPlease read this notice carefully and pass it on to those concerned.",
-    "apply_cn": "Volunteers Needed for the Summer Camp\n为进一步推动面向高中生的夏令营，学校决定发布以下通知。\n\n首先，7月15日定为夏令营的正式时间，届时全体志愿者须准时参加。此外，夏令营的核心议程将围绕学业辅导、团队拓展游戏和户外考察展开，均与总体主题高度契合。最后，全体志愿者须于7月10日前到学生会办公室报名，以确保本次招募有序进行。\n\n请仔细阅读本通知并转告相关人员。",
+    "apply_en": "Volunteers Needed for the Summer Camp\nIn order to further promote the summer camp for high school students, our school has decided to issue the following notice.\n\nOne point worth noting is that July 15 has been designated as the official schedule for the summer camp, and all volunteers are expected to be present punctually. Beyond that, the core agenda of the summer camp will center around academic workshops, team-building games and outdoor field trips, all of which align closely with the overarching theme. Last but not least, all volunteers are requested to strictly abide by sign up at the student union office before July 10, thereby ensuring that the recruitment proceeds in an orderly way.\n\nPlease read this notice carefully and pass it on to those concerned.",
+    "apply_cn": "Volunteers Needed for the Summer Camp\n为进一步推动面向高中生的夏令营，学校决定发布以下通知。\n\n值得注意的一点是，7月15日定为夏令营的正式时间，届时全体志愿者须准时参加。除此之外，夏令营的核心议程将围绕学业辅导、团队拓展游戏和户外考察展开，均与总体主题高度契合。最后但同样重要的是，全体志愿者须于7月10日前到学生会办公室报名，以确保本次招募有序进行。\n\n请仔细阅读本通知并转告相关人员。",
     "tips": [
      "通知与书信的差别就在这里：**标题顶格代替称呼**，结尾不写落款（题目明确要求不写自己的名字和学校名）。",
      "「介绍活动」用通知类第二、三句：{{time}} 给时间，{{content1~3}} 三项并列列出活动内容——三项都填、不要漏。",
@@ -4443,18 +4443,18 @@
       "src": "第一段 · 第二句（表明来意） · 模板第3句"
      },
      {
-      "en": "First, {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
-      "cn": "首先，{{time}}定为{{topic}}的正式时间，届时全体{{audience}}须准时参加。",
+      "en": "One point worth noting is that {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
+      "cn": "值得注意的一点是，{{time}}定为{{topic}}的正式时间，届时全体{{audience}}须准时参加。",
       "src": "第二段 · 通知类 第二句 · 模板第1句"
      },
      {
-      "en": "Furthermore, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
-      "cn": "此外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。",
+      "en": "Beyond that, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
+      "cn": "除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。",
       "src": "第二段 · 通知类 第三句 · 模板第1句"
      },
      {
-      "en": "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-      "cn": "最后，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
+      "en": "Last but not least, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+      "cn": "最后但同样重要的是，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
       "src": "第二段 · 通知类 第四句 · 模板第1句"
      },
      {

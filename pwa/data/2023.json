@@ -4469,8 +4469,8 @@
     "template": "本模板由【优秀范文】提炼、改编而来，适用于撰写“在两场活动中择一参加”的建议信。Dear ____, I am so glad to hear from you. You mentioned in your previous email/letter that you are torn between 选择对象1 and 选择对象2. It seems to me that the former/latter is a better choice. For one thing, it is said that this upcoming event features 所选对象的特色之处, among which 最值得期待的部分 is most anticipated. For ________ lovers like you, this is an opportunity not to be missed. For another, this event will bring together industry experts and 活动所涉类型 enthusiasts to share insights. Trying to establish contact with them is definitely conducive to your professional development in 与所选对象相关的领域. For all these reasons, I believe that 所选对象 will suit your tastes and needs better. Hope you can fully enjoy it! Yours sincerely, Li Ming"
    },
    "apply": {
-    "apply_en": "Dear David,\nI am so delighted to receive your letter. I would like to offer a few suggestions on which event to visit on Sunday, which I hope may be of use to you.\n\nAs for the practical measures, my suggestions are as follows. In particular, you are advised to go to the robot show around your choice so that you can gradually improve the direction technology is moving in. In addition, you might consider taking concrete steps to book the tickets online in advance so as to optimize the current situation.\n\nI sincerely hope that you will make full use of this opportunity to enjoy a memorable Sunday.\nYours sincerely,\nLi Ming",
-    "apply_cn": "Dear David,\n非常高兴收到你的来信。我想就周日该去看哪一个活动提几点建议，希望能对你有用。\n\n至于具体措施，我的建议如下。具体来说，建议你围绕你的选择来去看机器人展，这样能逐步改善技术发展的方向。此外，你或许可以考虑采取切实举措来提前在网上订票，以优化现状。\n\n我衷心希望你能充分利用这次机会度过一个难忘的周日。\nYours sincerely,\nLi Ming",
+    "apply_en": "Dear David,\nI am so delighted to receive your letter. I would like to offer several suggestions on which event to visit on Sunday, which I hope may be of use to you.\n\nAs for the practical measures, my suggestions are as follows. In particular, you are advised to go to the robot show around your choice so that you can gradually improve the direction technology is moving in. Equally importantly, it is advisable to book the tickets online in advance regularly, so that you can make steady progress.\n\nI sincerely hope that you will make full use of this opportunity to enjoy a memorable Sunday.\nYours sincerely,\nLi Ming",
+    "apply_cn": "Dear David,\n非常高兴收到你的来信。我想就周日该去看哪一个活动提几点建议，希望能对你有用。\n\n至于具体措施，我的建议如下。具体来说，建议你围绕你的选择来去看机器人展，这样能逐步改善技术发展的方向。同样重要的是，建议定期提前在网上订票，这样你就能稳步进步。\n\n我衷心希望你能充分利用这次机会度过一个难忘的周日。\nYours sincerely,\nLi Ming",
     "tips": [
      "「二选一」题必须<b>明确表态</b>：{{action}} 直接填 go to the robot show，不要写 it depends。",
      "「理由」用 {{detail}} 一句话交代即可，再补一句可执行建议（提前订票），两问就都完成了。",
@@ -4522,7 +4522,7 @@
       "src": "第一段 · 首句（问候 / 自我介绍） · 模板第2句"
      },
      {
-      "en": "I would like to offer a few suggestions on {{topic}}, which I hope may be of use to you.",
+      "en": "I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.",
       "cn": "我想就{{topic}}提几点建议，希望能对你有用。",
       "src": "第一段 · 第二句（表明来意） · 模板第10句"
      },
@@ -4537,8 +4537,8 @@
       "src": "第二段 · 建议类 第二句 · 模板第2句"
      },
      {
-      "en": "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-      "cn": "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+      "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+      "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
       "src": "第二段 · 建议类 第三句 · 模板第1句"
      },
      {

@@ -6200,3 +6200,13 @@ html.dark .sw-role { color: #7dd3fc; }
 .sw-theme-grp-head b { font-size: .92rem; color: var(--primary-dark); }
 html.dark .sw-theme-grp-head b { color: #7dd3fc; }
 .sw-theme-grp-head span { font-size: .76rem; color: var(--text-light); }
+
+/* 逐词点译：语境义优先（2026-12-02）。仅虚线提示，不加粗——用户要求高亮别加粗。 */
+.sw-w { cursor: pointer; border-bottom: 1px dotted rgba(98,128,159,.5); border-radius: 2px; transition: background .13s ease; }
+.sw-w:hover, .sw-w.on { background: var(--primary-soft); border-bottom-color: var(--primary); }
+html.dark .sw-w { border-bottom-color: #7a9bc0; }
+html.dark .sw-w:hover, html.dark .sw-w.on { background: rgba(45, 212, 191, .2); }
+.sw-wpop-tag { margin-top: 6px; font-size: .72rem; color: var(--primary); opacity: .85; }
+
+/* 默认填词高亮：去掉加粗，只留底色 + 虚线（用户 2026-12-02 要求） */
+.sw-fill-ph.is-default { font-weight: 400; }

@@ -3848,8 +3848,8 @@
     "template": "该思路适用于邀请对方参加某项活动。Dear ____, It is a great honor to inform you that ____ is scheduled for 日期 from ____ a.m. to ____ p.m. ____ is going to be held in 地点 for the sake of ____.（具体介绍目的）Your participation is necessary to achieve this aim. Hopefully, you can come and ____. You will happily find ____（暗示活动能给参与者带来的利益）. Yours sincerely, Li Ming"
    },
    "apply": {
-    "apply_en": "Dear classmates,\nI hope this message finds you well. This letter concerns the charity sale for children in need, and I would appreciate your thoughts on it.\n\nAs for the planned event, the main arrangements are as follows. To begin with, the charity sale will take place at the school auditorium, which is convenient for all classmates. In particular, I would be delighted to invite you to join us in the charity sale, which will provide you with a chance to do something meaningful for children in need.\n\nYou are kindly requested to let me know if you can come so that all the money raised can be properly arranged.\nYours sincerely,\nLi Ming",
-    "apply_cn": "Dear classmates,\n希望收到此信时你一切安好。这封信是关于为困境儿童举办的慈善义卖的，希望听听你的看法。\n\n至于本次活动，具体安排如下。首先，本次义卖将在学校礼堂举行，全体同学前往都很方便。具体而言，我非常高兴邀请你参加我们这次义卖，这将为你带来为困境儿童做点实事的机会。\n\n请你告诉我你能否参加，以便所筹得的善款能够得到妥善安排。\nYours sincerely,\nLi Ming",
+    "apply_en": "Dear classmates,\nI hope this message finds you well. This letter concerns the charity sale for children in need, and I would appreciate your thoughts on it.\n\nAs for the planned event, the main arrangements are as follows. One point worth noting is that the charity sale will take place at the school auditorium, which is convenient for all classmates. In particular, I would be delighted to invite you to join us in the charity sale, which will provide you with a chance to do something meaningful for children in need.\n\nYou are kindly requested to let me know if you can come so that all the money raised can be properly arranged.\nYours sincerely,\nLi Ming",
+    "apply_cn": "Dear classmates,\n希望收到此信时你一切安好。这封信是关于为困境儿童举办的慈善义卖的，希望听听你的看法。\n\n至于本次活动，具体安排如下。值得注意的一点是，本次义卖将在学校礼堂举行，全体同学前往都很方便。具体而言，我非常高兴邀请你参加我们这次义卖，这将为你带来为困境儿童做点实事的机会。\n\n请你告诉我你能否参加，以便所筹得的善款能够得到妥善安排。\nYours sincerely,\nLi Ming",
     "tips": [
      "本题两问 = 「告知细节」+「鼓励参加」：第二段先用<b>通知类</b>交代时间地点，再用<b>邀请类</b>拉人。",
      "{{place}} 一定要填具体场地（学校礼堂 / 操场），这是「细节」的评分点。",
@@ -3929,8 +3929,8 @@
       "src": "第二段 · 通用首句（引出下文） · 模板第3句"
      },
      {
-      "en": "To begin with, {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
-      "cn": "首先，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
+      "en": "One point worth noting is that {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
+      "cn": "值得注意的一点是，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
       "src": "第二段 · 通知类 第二句 · 模板第2句"
      },
      {

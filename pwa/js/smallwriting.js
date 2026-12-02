@@ -3,6 +3,7 @@
    两种视图：按段落（第一/二/三段） · 按信件类型（建议/邀请/道歉/祝贺/介绍/通知）
    正文可划词高亮 + 行批注（浮条交互，模块与作文页同源，见文件末尾） */
 let SW = null;                 // 数据
+let SW_CTX = null;             // 逐词语境义词表（data/sw_ctx.json）：点词优先显示在此
 let swView = 'type';           // type（动线，默认） | theme（功能主题） | part（按段落检索）
 const SW_VIEW_KEY = 'sw_view_v1';
 
@@ -72,21 +73,102 @@ function swPh(s, defs) {
     }).join('');
 }
 
-/** 功能句卡专用：本句 def 优先，其余 token 用全局默认词 */
+/** 功能句卡专用：本句 def 优先，其余 token 用全局默认词；英文句同时带逐词点译 */
 function swFuncPh(s, defs) {
     const all = Object.assign({}, (SW && SW.func_defaults) || {}, defs || {});
-    return swPh(s, all);
+    return swRichPh(s, all);
 }
 
-/** 重点短语版：占位符照旧成芯片，其余片段交给范文重点词库标 .kw（点击弹释义/用法/例句） */
-function swKwPh(s) {
-    if (typeof kwMarkText !== 'function' || typeof KW_BY_KEY === 'undefined' || !KW_BY_KEY || !KW_BY_KEY.size) return swPh(s);
+/** 普通词可点：词组(.kw) 之外的英文词拆成 .sw-w，点开优先显示语境义词表 SW_CTX，未命中回退词典。
+    占位符/数字时间不拆（拆了会拿到查不到的 token）。传入 defs 时占位符照旧是替换芯片。 */
+const SW_WORD_STOP = new Set(('a an the and or but of to in on at for as by with from into over under about '
+    + 'is are was were be been being am it its this that these those there here their they them we our us '
+    + 'he she his her you your i my me not no nor so than then thus such can could may might must should would will '
+    + 'if when while which who whom what how why where whether also just only very more most much many few several '
+    + 'has have had do does did done one two three all any each every both other another').split(' '));
+function swCtxWords(str) {
+    const out = [];
+    let last = 0, m;
+    const W = /[A-Za-z][A-Za-z'’-]*/g;
+    while ((m = W.exec(str)) !== null) {
+        out.push(swEsc(str.slice(last, m.index)));
+        const low = m[0].toLowerCase();
+        const cx = SW_CTX && SW_CTX[low];
+        const attr = cx ? ' data-cx="' + swEsc(cx) + '"' : '';
+        out.push(SW_WORD_STOP.has(low) ? swEsc(m[0])
+            : '<span class="sw-w" data-w="' + swEsc(low) + '"' + attr + '>' + swEsc(m[0]) + '</span>');
+        last = m.index + m[0].length;
+    }
+    out.push(swEsc(str.slice(last)));
+    return out.join('');
+}
+/** 英文富文本：占位符 → .kw 词组 → 普通词 .sw-w → 点句翻译。中文句不用它。 */
+function swRichSeg(seg) {
+    if (typeof kwMarkText === 'function' && typeof KW_BY_KEY !== 'undefined' && KW_BY_KEY && KW_BY_KEY.size) {
+        return kwMarkText(seg, swCtxWords);
+    }
+    return swCtxWords(seg);
+}
+function swRichPh(s, defs) {
     const str = String(s == null ? '' : s);
     const cn = swTopicIsCn(str);
+    if (cn) return swPh(s, defs);   // 中文句：占位符成芯片，不拆词
     return str.split(/(\{\{[^}]+\}\})/g).map(seg => {
         const m = /^\{\{([^}]+)\}\}$/.exec(seg);
-        return m ? swChip(m[1], cn) : kwMarkText(seg, swEsc);
+        return m ? swChip(m[1], false, defs) : swRichSeg(seg);
     }).join('');
+}
+/** 重点短语版（旧名保留兼容）：现在也带逐词点译 */
+function swKwPh(s) { return swRichPh(s); }
+
+/* ---------- 逐词点译：优先语境义(data-cx)，未命中查离线词典 ---------- */
+let SW_WPOP = null;
+function swWClose() {
+    if (SW_WPOP) { SW_WPOP.remove(); SW_WPOP = null; }
+    document.querySelectorAll('.sw-w.on').forEach(el => el.classList.remove('on'));
+}
+function swWOpen(el) {
+    const word = el.getAttribute('data-w') || '';
+    const cx = el.getAttribute('data-cx') || '';
+    const entry = cx ? null : ((typeof dictLookup === 'function') ? dictLookup(word) : null);
+    if (typeof wrCancelPopTimers === 'function') wrCancelPopTimers();
+    if (typeof wrCloseUpgPop === 'function') wrCloseUpgPop();
+    if (typeof wrSwClose === 'function') wrSwClose();
+    if (typeof wrTopicClose === 'function') wrTopicClose();
+    if (typeof kwClose === 'function') kwClose();
+    if (typeof ytWClose === 'function') ytWClose();
+    swWClose();
+    const pop = document.createElement('div');
+    pop.className = 'word-pop kw-pop sw-wpop';
+    pop.innerHTML = '<span class="wp-word">' + swEsc(el.textContent) + '</span>'
+        + (entry ? '<span class="wp-phonetic">' + swEsc(entry.p || '') + '</span>' : '')
+        + '<div class="wp-meaning">' + swEsc(cx || (entry ? entry.t : '（常用词，离线词典只收难词）')) + '</div>'
+        + (cx ? '<div class="sw-wpop-tag">语境义 · 本句</div>' : (entry && typeof freqBadge === 'function' ? freqBadge(word) : ''));
+    document.body.appendChild(pop);
+    SW_WPOP = pop;
+    el.classList.add('on');
+    if (typeof popNear === 'function') popNear(el, pop, 7);
+}
+function swWBind() {
+    if (document.body.dataset.swWBound === '1') return;
+    document.body.dataset.swWBound = '1';
+    document.addEventListener('click', e => {
+        if (!e.target || !e.target.closest) return;
+        const el = e.target.closest('.sw-w');
+        if (el) {
+            e.preventDefault();
+            e.stopPropagation();   // 捕获阶段拦住，别冒泡给点句翻译/划词
+            swWOpen(el);
+            return;
+        }
+        if (SW_WPOP && !(e.target.closest && e.target.closest('.sw-wpop'))) swWClose();
+    }, true);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') swWClose(); });
+    window.addEventListener('resize', swWClose, { passive: true });
+    document.addEventListener('scroll', e => {
+        if (e.target && e.target.closest && e.target.closest('.word-pop')) return;
+        swWClose();
+    }, { capture: true, passive: true });
 }
 
 /* ---------- 占位符选词卡（topic 与其它 token 通用，2026-12-02） ---------- */
@@ -994,12 +1076,15 @@ async function swInit() {
     const box = document.getElementById('swContent');
     await kwLoad();            // 范文重点短语：先就绪，首帧渲染就能点
     kwBind();
+    swWBind();                 // 逐词点译（语境义优先）
     try {
-        const [res, wres] = await Promise.all([
+        const [res, wres, cres] = await Promise.all([
             fetch('data/small_writing.json', { cache: 'no-cache' }),
-            fetch('data/writing_words.json', { cache: 'no-cache' }).catch(() => null)
+            fetch('data/writing_words.json', { cache: 'no-cache' }).catch(() => null),
+            fetch('data/sw_ctx.json', { cache: 'no-cache' }).catch(() => null)
         ]);
         SW = await res.json();
+        try { SW_CTX = cres && cres.ok ? (await cres.json()).ctx || null : null; } catch (e3) { SW_CTX = null; }
         if (wres && wres.ok) {
             try {
                 const wd = await wres.json();

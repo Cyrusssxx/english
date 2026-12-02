@@ -1,6 +1,6 @@
 {
  "2010": {
-  "wc": 103,
+  "wc": 107,
   "req": 95,
   "salutation": "Dear Michael,",
   "close": "Yours sincerely,\nLi Ming",
@@ -43,14 +43,14 @@
     ]
    },
    {
-    "wc": 61,
+    "wc": 65,
     "sents": [
      {
       "kind": "tpl",
       "spans": [
        {
         "t": "t",
-        "x": "To begin with, I was deeply moved by the warm and gracious reception you accorded me during my stay."
+        "x": "One point worth noting is that I was deeply moved by the warm and gracious reception you accorded me during my stay."
        }
       ],
       "spans_cn": [
@@ -66,13 +66,13 @@
       "spans": [
        {
         "t": "t",
-        "x": "Furthermore, your unfailing patience and thoughtful guidance genuinely made me feel at home."
+        "x": "Beyond that, your unfailing patience and thoughtful guidance genuinely made me feel at home."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "此外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。"
+        "x": "除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。"
        }
       ],
       "src": "第二段 · 感谢类 第三句（说影响 / 感受） · 模板第1句"
@@ -215,13 +215,13 @@
     "src": "第一段 · 第二句（表明来意） · 模板第6句"
    },
    {
-    "en": "To begin with, I was deeply moved by the warm and gracious reception you accorded me during my stay.",
+    "en": "One point worth noting is that I was deeply moved by the warm and gracious reception you accorded me during my stay.",
     "cn": "我想衷心感谢你在我逗留期间给予的热情接待。",
     "src": "第二段 · 感谢类 第二句（具体谢什么） · 模板第1句"
    },
    {
-    "en": "Furthermore, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
-    "cn": "此外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。",
+    "en": "Beyond that, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
+    "cn": "除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。",
     "src": "第二段 · 感谢类 第三句（说影响 / 感受） · 模板第1句"
    },
    {
@@ -807,7 +807,7 @@
   ]
  },
  "2013": {
-  "wc": 108,
+  "wc": 111,
   "req": 95,
   "salutation": "Dear classmates,",
   "close": "Yours sincerely,\nLi Ming",
@@ -866,7 +866,7 @@
     ]
    },
    {
-    "wc": 61,
+    "wc": 64,
     "sents": [
      {
       "kind": "tpl",
@@ -889,7 +889,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "To begin with, "
+        "x": "One point worth noting is that "
        },
        {
         "t": "s",
@@ -919,7 +919,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "首先，"
+        "x": "值得注意的一点是，"
        },
        {
         "t": "s",
@@ -1137,8 +1137,8 @@
     "src": "第二段 · 通用首句（引出下文） · 模板第3句"
    },
    {
-    "en": "To begin with, {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
-    "cn": "首先，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
+    "en": "One point worth noting is that {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
+    "cn": "值得注意的一点是，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
     "src": "第二段 · 通知类 第二句 · 模板第2句"
    },
    {
@@ -1154,7 +1154,7 @@
   ]
  },
  "2014": {
-  "wc": 111,
+  "wc": 114,
   "req": 95,
   "salutation": "Dear John,",
   "close": "Yours sincerely,\nLi Ming",
@@ -1213,7 +1213,7 @@
     ]
    },
    {
-    "wc": 66,
+    "wc": 69,
     "sents": [
      {
       "kind": "tpl",
@@ -1284,7 +1284,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "To begin with, I am eager to know how I can adapt to the local customs and lifestyle more smoothly."
+        "x": "One point worth noting is that I am eager to know how I can adapt to the local customs and lifestyle more smoothly."
        }
       ],
       "spans_cn": [
@@ -1422,7 +1422,7 @@
     "src": "第二段 · 介绍类 第二句 · 模板第3句"
    },
    {
-    "en": "To begin with, I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
+    "en": "One point worth noting is that I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
     "cn": "具体而言，我想知道如何更好地适应当地的生活。",
     "src": "第二段 · 询问类 第二句（想问什么） · 模板第1句"
    },
@@ -1439,7 +1439,7 @@
   ]
  },
  "2015": {
-  "wc": 113,
+  "wc": 122,
   "req": 95,
   "salutation": "Volunteers Needed for the Summer Camp",
   "close": "",
@@ -1482,14 +1482,14 @@
     ]
    },
    {
-    "wc": 80,
+    "wc": 89,
     "sents": [
      {
       "kind": "tpl",
       "spans": [
        {
         "t": "t",
-        "x": "First, "
+        "x": "One point worth noting is that "
        },
        {
         "t": "s",
@@ -1519,7 +1519,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "首先，"
+        "x": "值得注意的一点是，"
        },
        {
         "t": "s",
@@ -1553,7 +1553,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "Furthermore, the core agenda of "
+        "x": "Beyond that, the core agenda of "
        },
        {
         "t": "s",
@@ -1591,7 +1591,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "此外，"
+        "x": "除此之外，"
        },
        {
         "t": "s",
@@ -1633,7 +1633,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "Finally, all "
+        "x": "Last but not least, all "
        },
        {
         "t": "s",
@@ -1663,7 +1663,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "最后，全体"
+        "x": "最后但同样重要的是，全体"
        },
        {
         "t": "s",
@@ -1779,18 +1779,18 @@
     "src": "第一段 · 第二句（表明来意） · 模板第3句"
    },
    {
-    "en": "First, {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
-    "cn": "首先，{{time}}定为{{topic}}的正式时间，届时全体{{audience}}须准时参加。",
+    "en": "One point worth noting is that {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
+    "cn": "值得注意的一点是，{{time}}定为{{topic}}的正式时间，届时全体{{audience}}须准时参加。",
     "src": "第二段 · 通知类 第二句 · 模板第1句"
    },
    {
-    "en": "Furthermore, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
-    "cn": "此外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。",
+    "en": "Beyond that, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
+    "cn": "除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。",
     "src": "第二段 · 通知类 第三句 · 模板第1句"
    },
    {
-    "en": "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-    "cn": "最后，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
+    "en": "Last but not least, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+    "cn": "最后但同样重要的是，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
     "src": "第二段 · 通知类 第四句 · 模板第1句"
    },
    {
@@ -1801,7 +1801,7 @@
   ]
  },
  "2016": {
-  "wc": 102,
+  "wc": 100,
   "req": 95,
   "salutation": "Dear Jack,",
   "close": "Yours sincerely,\nLi Ming",
@@ -1844,7 +1844,7 @@
     ]
    },
    {
-    "wc": 59,
+    "wc": 57,
     "sents": [
      {
       "kind": "tpl",
@@ -1947,7 +1947,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "In addition, you might consider taking concrete steps to "
+        "x": "Equally importantly, it is advisable to "
        },
        {
         "t": "s",
@@ -1955,13 +1955,13 @@
        },
        {
         "t": "t",
-        "x": " so as to optimize the current situation."
+        "x": " regularly, so that you can make steady progress."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "此外，你或许可以考虑采取切实举措来"
+        "x": "同样重要的是，建议定期"
        },
        {
         "t": "s",
@@ -1969,7 +1969,7 @@
        },
        {
         "t": "t",
-        "x": "，以优化现状。"
+        "x": "，这样你就能稳步进步。"
        }
       ],
       "src": "第二段 · 建议类 第三句 · 模板第1句"
@@ -2068,8 +2068,8 @@
     "src": "第二段 · 建议类 第二句 · 模板第2句"
    },
    {
-    "en": "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-    "cn": "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+    "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+    "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
     "src": "第二段 · 建议类 第三句 · 模板第1句"
    },
    {
@@ -2080,7 +2080,7 @@
   ]
  },
  "2017": {
-  "wc": 118,
+  "wc": 124,
   "req": 95,
   "salutation": "Dear Professor Williams,",
   "close": "Yours sincerely,\nLi Ming",
@@ -2139,7 +2139,7 @@
     ]
    },
    {
-    "wc": 75,
+    "wc": 81,
     "sents": [
      {
       "kind": "tpl",
@@ -2210,7 +2210,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "To begin with, it encompasses "
+        "x": "One point worth noting is that it encompasses "
        },
        {
         "t": "s",
@@ -2240,7 +2240,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "首先，它涵盖"
+        "x": "值得注意的一点是，它涵盖"
        },
        {
         "t": "s",
@@ -2274,7 +2274,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "Finally, your distinguished presence will enrich "
+        "x": "Last but not least, your distinguished presence will enrich "
        },
        {
         "t": "s",
@@ -2296,7 +2296,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "最后，你的到来将使"
+        "x": "最后但同样重要的是，你的到来将使"
        },
        {
         "t": "s",
@@ -2436,13 +2436,13 @@
     "src": "第二段 · 介绍类 第二句 · 模板第1句"
    },
    {
-    "en": "To begin with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
-    "cn": "首先，它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
+    "en": "One point worth noting is that it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
+    "cn": "值得注意的一点是，它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
     "src": "第二段 · 介绍类 第三句 · 模板第1句"
    },
    {
-    "en": "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
-    "cn": "最后，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
+    "en": "Last but not least, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
+    "cn": "最后但同样重要的是，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
     "src": "第二段 · 邀请类 第四句 · 模板第1句"
    },
    {
@@ -2453,7 +2453,7 @@
   ]
  },
  "2018": {
-  "wc": 119,
+  "wc": 117,
   "req": 95,
   "salutation": "Dear Professor Smith,",
   "close": "Yours sincerely,\nLi Ming",
@@ -2512,7 +2512,7 @@
     ]
    },
    {
-    "wc": 71,
+    "wc": 69,
     "sents": [
      {
       "kind": "tpl",
@@ -2615,7 +2615,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "In addition, you might consider taking concrete steps to "
+        "x": "Equally importantly, it is advisable to "
        },
        {
         "t": "s",
@@ -2623,13 +2623,13 @@
        },
        {
         "t": "t",
-        "x": " so as to optimize the current situation."
+        "x": " regularly, so that you can make steady progress."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "此外，你或许可以考虑采取切实举措来"
+        "x": "同样重要的是，建议定期"
        },
        {
         "t": "s",
@@ -2637,7 +2637,7 @@
        },
        {
         "t": "t",
-        "x": "，以优化现状。"
+        "x": "，这样你就能稳步进步。"
        }
       ],
       "src": "第二段 · 建议类 第三句 · 模板第1句"
@@ -2770,8 +2770,8 @@
     "src": "第二段 · 道歉类 第三句 · 模板第1句"
    },
    {
-    "en": "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-    "cn": "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+    "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+    "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
     "src": "第二段 · 建议类 第三句 · 模板第1句"
    },
    {
@@ -2782,13 +2782,13 @@
   ]
  },
  "2019": {
-  "wc": 122,
+  "wc": 119,
   "req": 95,
   "salutation": "Dear Professor Smith,",
   "close": "Yours sincerely,\nLi Ming",
   "paras": [
    {
-    "wc": 33,
+    "wc": 32,
     "sents": [
      {
       "kind": "tpl",
@@ -2811,7 +2811,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "I would like to offer a few suggestions on "
+        "x": "I would like to offer several suggestions on "
        },
        {
         "t": "s",
@@ -2841,7 +2841,7 @@
     ]
    },
    {
-    "wc": 71,
+    "wc": 69,
     "sents": [
      {
       "kind": "tpl",
@@ -2928,7 +2928,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "In addition, you might consider taking concrete steps to "
+        "x": "Equally importantly, it is advisable to "
        },
        {
         "t": "s",
@@ -2936,13 +2936,13 @@
        },
        {
         "t": "t",
-        "x": " so as to optimize the current situation."
+        "x": " regularly, so that you can make steady progress."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "此外，你或许可以考虑采取切实举措来"
+        "x": "同样重要的是，建议定期"
        },
        {
         "t": "s",
@@ -2950,7 +2950,7 @@
        },
        {
         "t": "t",
-        "x": "，以优化现状。"
+        "x": "，这样你就能稳步进步。"
        }
       ],
       "src": "第二段 · 建议类 第三句 · 模板第1句"
@@ -3062,7 +3062,7 @@
     "src": "第一段 · 首句（问候 / 自我介绍） · 模板第1句"
    },
    {
-    "en": "I would like to offer a few suggestions on {{topic}}, which I hope may be of use to you.",
+    "en": "I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.",
     "cn": "我想就{{topic}}提几点建议，希望能对你有用。",
     "src": "第一段 · 第二句（表明来意） · 模板第10句"
    },
@@ -3077,8 +3077,8 @@
     "src": "第二段 · 建议类 第二句 · 模板第2句"
    },
    {
-    "en": "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-    "cn": "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+    "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+    "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
     "src": "第二段 · 建议类 第三句 · 模板第1句"
    },
    {
@@ -3089,7 +3089,7 @@
   ]
  },
  "2020": {
-  "wc": 124,
+  "wc": 127,
   "req": 95,
   "salutation": "Dear Friends,",
   "close": "Yours sincerely,\nLi Ming",
@@ -3148,7 +3148,7 @@
     ]
    },
    {
-    "wc": 79,
+    "wc": 82,
     "sents": [
      {
       "kind": "tpl",
@@ -3219,7 +3219,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "To begin with, it encompasses "
+        "x": "One point worth noting is that it encompasses "
        },
        {
         "t": "s",
@@ -3249,7 +3249,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "首先，它涵盖"
+        "x": "值得注意的一点是，它涵盖"
        },
        {
         "t": "s",
@@ -3467,8 +3467,8 @@
     "src": "第二段 · 介绍类 第二句 · 模板第1句"
    },
    {
-    "en": "To begin with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
-    "cn": "首先，它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
+    "en": "One point worth noting is that it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
+    "cn": "值得注意的一点是，它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
     "src": "第二段 · 介绍类 第三句 · 模板第1句"
    },
    {
@@ -3484,7 +3484,7 @@
   ]
  },
  "2021": {
-  "wc": 111,
+  "wc": 114,
   "req": 95,
   "salutation": "Dear Jack,",
   "close": "Yours sincerely,\nLi Ming",
@@ -3543,7 +3543,7 @@
     ]
    },
    {
-    "wc": 60,
+    "wc": 63,
     "sents": [
      {
       "kind": "tpl",
@@ -3566,7 +3566,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "To begin with, "
+        "x": "One point worth noting is that "
        },
        {
         "t": "s",
@@ -3596,7 +3596,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "首先，"
+        "x": "值得注意的一点是，"
        },
        {
         "t": "s",
@@ -3830,8 +3830,8 @@
     "src": "第二段 · 通用首句（引出下文） · 模板第3句"
    },
    {
-    "en": "To begin with, {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
-    "cn": "首先，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
+    "en": "One point worth noting is that {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
+    "cn": "值得注意的一点是，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
     "src": "第二段 · 通知类 第二句 · 模板第2句"
    },
    {
@@ -3852,7 +3852,7 @@
   ]
  },
  "2022": {
-  "wc": 118,
+  "wc": 121,
   "req": 95,
   "salutation": "Dear international students,",
   "close": "Yours sincerely,\nLi Ming",
@@ -3911,14 +3911,14 @@
     ]
    },
    {
-    "wc": 76,
+    "wc": 79,
     "sents": [
      {
       "kind": "tpl",
       "spans": [
        {
         "t": "t",
-        "x": "To begin with, "
+        "x": "One point worth noting is that "
        },
        {
         "t": "s",
@@ -3948,7 +3948,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "首先，"
+        "x": "值得注意的一点是，"
        },
        {
         "t": "s",
@@ -4042,7 +4042,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "In addition, by "
+        "x": "Equally importantly, by "
        },
        {
         "t": "s",
@@ -4072,7 +4072,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "此外，在"
+        "x": "同样重要的是，在"
        },
        {
         "t": "s",
@@ -4237,8 +4237,8 @@
     "src": "第一段 · 第二句（表明来意） · 模板第5句"
    },
    {
-    "en": "To begin with, {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
-    "cn": "首先，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
+    "en": "One point worth noting is that {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
+    "cn": "值得注意的一点是，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
     "src": "第二段 · 通知类 第二句 · 模板第2句"
    },
    {
@@ -4247,8 +4247,8 @@
     "src": "第二段 · 邀请类 第二句 · 模板第1句"
    },
    {
-    "en": "In addition, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
-    "cn": "此外，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。",
+    "en": "Equally importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
+    "cn": "同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。",
     "src": "第二段 · 邀请类 第三句 · 模板第1句"
    },
    {
@@ -4259,13 +4259,13 @@
   ]
  },
  "2023": {
-  "wc": 107,
+  "wc": 104,
   "req": 95,
   "salutation": "Dear David,",
   "close": "Yours sincerely,\nLi Ming",
   "paras": [
    {
-    "wc": 32,
+    "wc": 31,
     "sents": [
      {
       "kind": "tpl",
@@ -4288,7 +4288,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "I would like to offer a few suggestions on "
+        "x": "I would like to offer several suggestions on "
        },
        {
         "t": "s",
@@ -4318,7 +4318,7 @@
     ]
    },
    {
-    "wc": 58,
+    "wc": 56,
     "sents": [
      {
       "kind": "tpl",
@@ -4405,7 +4405,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "In addition, you might consider taking concrete steps to "
+        "x": "Equally importantly, it is advisable to "
        },
        {
         "t": "s",
@@ -4413,13 +4413,13 @@
        },
        {
         "t": "t",
-        "x": " so as to optimize the current situation."
+        "x": " regularly, so that you can make steady progress."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "此外，你或许可以考虑采取切实举措来"
+        "x": "同样重要的是，建议定期"
        },
        {
         "t": "s",
@@ -4427,7 +4427,7 @@
        },
        {
         "t": "t",
-        "x": "，以优化现状。"
+        "x": "，这样你就能稳步进步。"
        }
       ],
       "src": "第二段 · 建议类 第三句 · 模板第1句"
@@ -4517,7 +4517,7 @@
     "src": "第一段 · 首句（问候 / 自我介绍） · 模板第2句"
    },
    {
-    "en": "I would like to offer a few suggestions on {{topic}}, which I hope may be of use to you.",
+    "en": "I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.",
     "cn": "我想就{{topic}}提几点建议，希望能对你有用。",
     "src": "第一段 · 第二句（表明来意） · 模板第10句"
    },
@@ -4532,8 +4532,8 @@
     "src": "第二段 · 建议类 第二句 · 模板第2句"
    },
    {
-    "en": "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-    "cn": "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+    "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+    "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
     "src": "第二段 · 建议类 第三句 · 模板第1句"
    },
    {
@@ -5143,7 +5143,7 @@
   ]
  },
  "2026": {
-  "wc": 104,
+  "wc": 109,
   "req": 95,
   "salutation": "Dear Jack,",
   "close": "Yours sincerely,\nLi Ming",
@@ -5218,14 +5218,14 @@
     ]
    },
    {
-    "wc": 59,
+    "wc": 64,
     "sents": [
      {
       "kind": "tpl",
       "spans": [
        {
         "t": "t",
-        "x": "First, I was immensely impressed by the delicate emotional nuance captured in your narrative, especially "
+        "x": "One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, especially "
        },
        {
         "t": "s",
@@ -5239,7 +5239,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是"
+        "x": "值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是"
        },
        {
         "t": "s",
@@ -5339,8 +5339,8 @@
     "src": "第一段 · 第二句（表明来意） · 模板第2句"
    },
    {
-    "en": "First, I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
-    "cn": "首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。",
+    "en": "One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
+    "cn": "值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。",
     "src": "第二段 · 观点类 第二句（我的看法） · 模板第1句"
    },
    {

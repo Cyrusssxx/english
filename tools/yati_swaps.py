@@ -811,7 +811,7 @@ SWAPS = {
          'tag': '点明来意',
          'tips': '建议信的标准来意句，可直接说「为演讲提几点建议」',
          'alts': [
-             {'en': 'I am writing with a few suggestions for your speech.',
+             {'en': 'I am writing with several suggestions for your speech.',
               'cn': '我写信是想为你的演讲提几点建议。'},
              {'en': 'Here are a few ideas that may help with your speech.',
               'cn': '这里有几点想法，或许对你的演讲有帮助。'},

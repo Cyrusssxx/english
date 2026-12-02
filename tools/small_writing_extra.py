@@ -377,7 +377,7 @@ LETTERS = {
     'advice': {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
-            ['p1s2#9', 'I would like to offer a few suggestions on {{topic}}, which I hope may be of use to you.', '我想就{{topic}}提几点建议，希望能对你有用。'],
+            ['p1s2#9', 'I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.', '我想就{{topic}}提几点建议，希望能对你有用。'],
             ['p2s1#1', 'To put these ideas into concrete terms, the proposed measures are outlined below.', '为将这些想法落到实处，具体举措列述如下。'],
             ['p2_advice_s2#0', 'To start with, {{ving}} {{topic}} into practice can help you understand {{detail}} better.', '首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。'],
             ['p2_advice_s3#0', 'Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.', '同样重要的是，建议定期{{task}}，这样你就能稳步进步。'],
@@ -749,7 +749,7 @@ EN_FIX3 = {
         5: 'I am writing to express my profound gratitude for the generous assistance you have extended to me.',
         6: 'It gives me great pleasure to invite you to {{topic}}.',
         8: 'I would appreciate the chance to discuss {{topic}} with you in more detail.',
-        9: 'I would like to offer a few suggestions on {{topic}}, which I hope may be of use to you.',
+        9: 'I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.',
         10: 'It is with great regret that I write to lodge a formal complaint regarding recent defects in {{topic}}.',
     },
     'p2s1': {0: 'To be more specific, several aspects of this matter warrant your attention.',
@@ -902,12 +902,12 @@ FUNC_CARDS = [
         ],
         'pool': [
             {'en': 'I hope this message finds you well!', 'cn': '展信好！', 'tag': '问候', 'cat': '万能开场', 'freq': 3},
-            {'en': 'I am writing to share a few practical suggestions on {{topic}}.', 'cn': '我写信想就{{topic}}分享几条实用建议。', 'tag': '来意', 'cat': '万能开场', 'freq': 3},
+            {'en': 'I am writing to share several practical suggestions on {{topic}}.', 'cn': '我写信想就{{topic}}分享几条实用建议。', 'tag': '来意', 'cat': '万能开场', 'freq': 3},
             {'en': 'I would be glad to share some details about {{topic}}.', 'cn': '我很乐意分享关于{{topic}}的一些细节。', 'tag': '介绍', 'cat': '万能开场', 'freq': 2},
-            {'en': 'I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I am writing to share a few practical suggestions.', 'cn': '很高兴得知你计划{{task}}。为了帮你{{goal}}，我写信分享几条实用建议。', 'tag': '建议信', 'cat': '按题型开场', 'freq': 3},
+            {'en': 'I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I am writing to share several practical suggestions.', 'cn': '很高兴得知你计划{{task}}。为了帮你{{goal}}，我写信分享几条实用建议。', 'tag': '建议信', 'cat': '按题型开场', 'freq': 3},
             # 蛋挞包 p3：共同任务 / 推荐 / 取消 / 询问回信 / 主动介绍
             {'en': 'Having given some thought to our {{task}}, I would like to share my plan with you and hear your views.',
-             'cn': '关于我们的{{task}}，我思考了一下，想和你分享我的计划并听听你的看法。',
+             'cn': '仔细想了想我们的{{task}}，我想和你分享计划，也听听你的看法。',
              'def': {'task': {'en': 'group project', 'cn': '小组项目'}},
              'tag': '共同任务', 'cat': '按题型开场', 'freq': 2},
             {'en': 'Since you mentioned your interest in {{topic}}, I would like to tell you more about it and invite you to join us.',

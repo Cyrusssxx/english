@@ -4639,8 +4639,8 @@
     "template": "本模板由【优秀范文】提炼而来，适用于撰写以\"建议某项活动\"为切入点的建议信。\nDear ____,\nThank you for trusting me to arrange 活动. Now the 活动 is ready except for 主题, so I'm writing to offer my advice regarding 主题.\nI suggest 建议内容. Given that 原因一, people/students will surely benefit from it in terms of 益处. Moreover, 原因二, which is a great way to 目的.\n活动 will be held from 时间1 to 时间2 at/in 地点. I am waiting for your response on this matter.\nYours sincerely,\nLi Ming"
    },
    "apply": {
-    "apply_en": "Dear Professor Smith,\nI hope this message finds you well. I would like to offer a few suggestions on the topic of the debate on city traffic, which I hope may be of use to you.\n\nAs for the practical measures, my suggestions are as follows. In particular, you are advised to choose \"Is Traffic Jam Caused by Poor Road Planning\" as the topic around city traffic so that you can gradually improve the quality of the debate on both sides. In addition, you might consider taking concrete steps to set the debate for next Friday afternoon in Room 302 so as to optimize the current situation.\n\nI would appreciate it very much if you could confirm the topic and the date by this Friday.\nYours sincerely,\nLi Ming",
-    "apply_cn": "Dear Professor Smith,\n希望收到此信时你一切安好。我想就本次城市交通辩论赛的辩题提几点建议，希望能对你有用。\n\n至于具体措施，我的建议如下。具体来说，建议你围绕城市交通来选用「交通拥堵源于道路规划不足吗」作为辩题，这样能逐步改善正反双方交锋的质量。此外，你或许可以考虑采取切实举措来把辩论安排在下周五下午302教室，以优化现状。\n\n如果你能在本周五前确认辩题和日期，我将不胜感激。\nYours sincerely,\nLi Ming",
+    "apply_en": "Dear Professor Smith,\nI hope this message finds you well. I would like to offer several suggestions on the topic of the debate on city traffic, which I hope may be of use to you.\n\nAs for the practical measures, my suggestions are as follows. In particular, you are advised to choose \"Is Traffic Jam Caused by Poor Road Planning\" as the topic around city traffic so that you can gradually improve the quality of the debate on both sides. Equally importantly, it is advisable to set the debate for next Friday afternoon in Room 302 regularly, so that you can make steady progress.\n\nI would appreciate it very much if you could confirm the topic and the date by this Friday.\nYours sincerely,\nLi Ming",
+    "apply_cn": "Dear Professor Smith,\n希望收到此信时你一切安好。我想就本次城市交通辩论赛的辩题提几点建议，希望能对你有用。\n\n至于具体措施，我的建议如下。具体来说，建议你围绕城市交通来选用「交通拥堵源于道路规划不足吗」作为辩题，这样能逐步改善正反双方交锋的质量。同样重要的是，建议定期把辩论安排在下周五下午302教室，这样你就能稳步进步。\n\n如果你能在本周五前确认辩题和日期，我将不胜感激。\nYours sincerely,\nLi Ming",
     "tips": [
      "两问 = 「建议辩题 + 说明安排」，正好各用一句建议类：第一句给辩题，第二句给时间地点。",
      "辩题写成<b>一个疑问句</b>（Is Traffic Jam Caused by…）才像辩题，这是本题的得分细节。",
@@ -4698,7 +4698,7 @@
       "src": "第一段 · 首句（问候 / 自我介绍） · 模板第1句"
      },
      {
-      "en": "I would like to offer a few suggestions on {{topic}}, which I hope may be of use to you.",
+      "en": "I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.",
       "cn": "我想就{{topic}}提几点建议，希望能对你有用。",
       "src": "第一段 · 第二句（表明来意） · 模板第10句"
      },
@@ -4713,8 +4713,8 @@
       "src": "第二段 · 建议类 第二句 · 模板第2句"
      },
      {
-      "en": "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-      "cn": "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+      "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+      "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
       "src": "第二段 · 建议类 第三句 · 模板第1句"
      },
      {
