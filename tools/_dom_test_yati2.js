@@ -26,7 +26,7 @@ for (const g of data.groups) {
     isSmall ? smallN++ : bigN++;
     const bs = it.blocks || [];
     const words = bs.map(b => b.v).join(' ').match(/[A-Za-z][A-Za-z'-]*/g) || [];
-    if (isSmall) { if (words.length < 85 || words.length > 125) wcBad.push([it.no, words.length, 'small']); }
+    if (isSmall) { if (words.length < 85 || words.length > 130) wcBad.push([it.no, words.length, 'small']); }
     else {
       if (words.length < 130 || words.length > 200) wcBad.push([it.no, words.length, 'big']);
       // 大作文 3 段正文，每段都有逐句
@@ -58,7 +58,7 @@ else pass(`${bigN} 篇大作文均 3 段、逐句齐备且拼回段落原文一�
 if (noCn || enOnly) fail(`译文异常: 空 ${noCn}，无中文或残留占位符 ${enOnly}`);
 else pass(`逐句中英 ${sentN} 句齐备，无漏译/占位符`);
 if (wcBad.length) fail('词数越界: ' + JSON.stringify(wcBad));
-else pass('词数全部落在大作文 130–200 / 小作文 85–125');
+else pass('词数全部落在大作文 130–200 / 小作文 85–130（衔接词升级后上限放宽）');
 
 /* 图表类 NO6–15：首段用用户骨架，第二段用 P2_FRAMEWORK（用户 2026-11-20 定） */
 const flat = data.groups.reduce((a, g) => a.concat(g.items), []);

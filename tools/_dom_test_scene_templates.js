@@ -1,0 +1,99 @@
+/* 2026-12-02：小作文三套场景骨架 + 押题范文衔接词同步 专项回归。 */
+const fs = require('fs');
+const path = require('path');
+const { JSDOM } = require('E:/deps_cache/jsdom-test/node_modules/jsdom');
+
+const PWA = path.join(__dirname, '..', 'pwa');
+const html = fs.readFileSync(path.join(PWA, 'smallwriting.html'), 'utf8');
+const swjson = fs.readFileSync(path.join(PWA, 'data/small_writing.json'), 'utf8');
+const yatijson = fs.readFileSync(path.join(PWA, 'data/yati.json'), 'utf8');
+
+let ok = true;
+const fail = m => { ok = false; console.log('FAIL ' + m); };
+const pass = m => console.log('OK   ' + m);
+
+const dom = new JSDOM(html, { runScripts: 'outside-only', url: 'http://localhost/smallwriting.html', pretendToBeVisual: true });
+const { window } = dom;
+window.fetch = url => {
+  let body = null;
+  if (url.indexOf('small_writing.json') >= 0) body = swjson;
+  return Promise.resolve({ ok: body !== null, status: body !== null ? 200 : 404, json: () => Promise.resolve(JSON.parse(body || '{}')) });
+};
+try { window.eval(fs.readFileSync(path.join(PWA, 'js/common.js'), 'utf8')); } catch (e) {}
+try { window.eval(fs.readFileSync(path.join(PWA, 'js/kwpop.js'), 'utf8')); } catch (e) {}
+try { window.eval(fs.readFileSync(path.join(PWA, 'js/smallwriting.js'), 'utf8')); } catch (e) { fail('脚本执行异常: ' + e.message); }
+
+const d = window.document;
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+(async () => {
+  await wait(250);
+  const sw = JSON.parse(swjson);
+
+  // 1. 三段骨架都有三套场景，名字固定
+  ['sw_func_p1', 'sw_func_p2', 'sw_func_p3'].forEach(id => {
+    const c = sw.func_cards.find(x => x.id === id);
+    const names = (c.skeletons || []).map(s => s.name);
+    if (names.slice(0, 3).join('/') !== '建议信/通知邀请/倡议书') {
+      fail(id + ' 前三套场景骨架不符: ' + names.join('/'));
+    }
+  });
+  pass('三段骨架前三套均为 建议信 / 通知邀请 / 倡议书');
+
+  // 2. 三套场景骨架的关键写法在位（第一点 worth noting / 递进 / 收尾 By doing so / Otherwise）
+  const p2 = sw.func_cards.find(x => x.id === 'sw_func_p2');
+  const advice = p2.skeletons.find(s => s.name === '建议信');
+  const notice = p2.skeletons.find(s => s.name === '通知邀请');
+  const init = p2.skeletons.find(s => s.name === '倡议书');
+  if (!/One point worth noting is that/.test(advice.en) || !/More importantly/.test(advice.en) || !/By doing so/.test(advice.en)) fail('建议信骨架写法不符');
+  if (!/Beyond that/.test(notice.en) || !/Otherwise/.test(notice.en)) fail('通知邀请骨架缺 Beyond that / Otherwise');
+  if (!/More significantly/.test(init.en) || !/it is high time that we took action/.test(init.en)) fail('倡议书骨架写法不符');
+  else pass('三套场景骨架关键写法（worth noting / Beyond that / Otherwise / More significantly）在位');
+
+  // 3. 三套场景骨架逐句默认词填出完整句（无空槽）
+  function fill(s, defs) {
+    const f = Object.assign({}, sw.func_defaults, defs || {});
+    return s.replace(/\{\{(\w+)\}\}/g, (m, k) => (f[k] && f[k].en) || m);
+  }
+  [advice, notice, init].forEach(s => {
+    if (/\\{\{/.test(fill(s.en, s.def))) fail('场景骨架残留空槽: ' + s.name);
+  });
+  pass('三套场景骨架默认填词后无空槽');
+
+  // 4. 前端渲染：三段都有 tab，第二段落款/换行生效
+  ['sw_func_p1', 'sw_func_p2', 'sw_func_p3'].forEach(id => {
+    const c = d.getElementById(id);
+    const n = c ? c.querySelectorAll('.sw-skel-tab').length : 0;
+    const src = sw.func_cards.find(x => x.id === id);
+    if (n !== (src.skeletons || []).length) fail(id + ' tab 数 ' + n + ' != ' + (src.skeletons || []).length);
+  });
+  pass('前端三段骨架 tab 全部渲染');
+
+  // 5. 押题小作文范文衔接词同步：无旧三连，新的 worth noting / Equally importantly 在位
+  const yati = JSON.parse(yatijson);
+  const g = yati.groups.find(x => x.name === '小作文');
+  let old = [], upgraded = 0;
+  (g.items || []).forEach(it => {
+    const en = (it.blocks || []).map(b => b.v || '').join(' ');
+    if (/To start with|More importantly|Last but not least/.test(en)) old.push(it.no);
+    if (/One point worth noting is that/.test(en)) upgraded++;
+  });
+  if (old.length) fail('押题小作文残留旧衔接词: NO' + old.join(',NO'));
+  if (upgraded < 10) fail('押题小作文升级篇数偏少: ' + upgraded);
+  else pass('押题 13 篇小作文衔接词已同步（' + upgraded + ' 篇含第一点新写法）');
+
+  // 6. 中文中性直译：值得注意的一点是 / 同样重要的是 / 最后， （无旧词）
+  let cnOld = 0, cnNew = 0;
+  (g.items || []).forEach(it => {
+    (it.blocks || []).forEach(b => (b.sents || []).forEach(s => {
+      if (/首先，|更重要的是，|最后但同样重要的是，/.test(s.cn)) cnOld++;
+      if (/值得注意的一点是，|同样重要的是，|除此之外，/.test(s.cn)) cnNew++;
+    }));
+  });
+  if (cnOld) fail('押题中文残留旧衔接词 ' + cnOld + ' 句');
+  if (cnNew < 20) fail('押题中文新衔接词偏少: ' + cnNew);
+  else pass('押题中文中性直译同步（' + cnNew + ' 句）');
+
+  console.log(ok ? '\nSCENE TEMPLATES ALL PASS' : '\nSCENE TEMPLATES FAILED');
+  process.exit(ok ? 0 : 1);
+})();

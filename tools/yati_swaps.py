@@ -787,7 +787,7 @@ SWAPS = {
              {'en': 'This email is to explain how our peer mentoring program works for new students.',
               'cn': '这封邮件是要说明我们的新生朋辈指导项目如何运作。'},
          ]},
-        {'match': 'To start with, the program offers the following activities',
+        {'match': 'One point worth noting is that the program offers the following activities',
          'tag': '分点过渡',
          'tips': '下面要分条说，用一句过渡把结构交代清楚',
          'alts': [
@@ -816,7 +816,7 @@ SWAPS = {
              {'en': 'Here are a few ideas that may help with your speech.',
               'cn': '这里有几点想法，或许对你的演讲有帮助。'},
          ]},
-        {'match': 'To start with, I would highly recommend Chinese tea culture',
+        {'match': 'One point worth noting is that I would highly recommend Chinese tea culture',
          'tag': '提出建议',
          'tips': '推荐要给出理由，for 后面就是理由',
          'alts': [
@@ -903,7 +903,7 @@ SWAPS = {
              {'en': 'Your generous help made all the difference to my time abroad.',
               'cn': '你的热心帮助让我在海外的时光截然不同。'},
          ]},
-        {'match': 'Last but not least, I wonder if you could visit China',
+        {'match': 'Finally, I wonder if you could visit China',
          'tag': '发出邀请',
          'tips': '邀请句用 I wonder if you could 最稳，后面给出「来了我带你做什么」',
          'alts': [
@@ -923,7 +923,7 @@ SWAPS = {
              {'en': 'I would like to be considered for the volunteer position at the Center for Cultural Interchange; I am currently studying English at university.',
               'cn': '我希望申请文化交流中心的志愿者岗位；我目前在大学学习英语。'},
          ]},
-        {'match': 'To start with, I believe I am well qualified for this position',
+        {'match': 'One point worth noting is that I believe I am well qualified for this position',
          'tag': '自荐过渡',
          'tips': '这句是「下面要讲资历」的信号，后半段必须接具体经历',
          'alts': [
@@ -952,7 +952,7 @@ SWAPS = {
              {'en': 'We are glad to announce that student volunteers are now being recruited by the Cultural and Tourism Association.',
               'cn': '我们很高兴地宣布，文化旅游协会正在招募学生志愿者。'},
          ]},
-        {'match': 'To start with, applicants should be interested in local culture',
+        {'match': 'One point worth noting is that applicants should be interested in local culture',
          'tag': '招募条件',
          'tips': '条件句用 Applicants should + 并列三项，简洁好读',
          'alts': [
@@ -990,7 +990,7 @@ SWAPS = {
              {'en': 'The meeting agreed on a practical measure: students should order less, plan purchases carefully and keep leftovers properly.',
               'cn': '会议就一项务实举措达成一致：学生应少点一些、仔细规划采购、妥善保存剩饭。'},
          ]},
-        {'match': 'Last but not least, the meeting concluded with an agreement',
+        {'match': 'Finally, the meeting concluded with an agreement',
          'tag': '会议收尾',
          'tips': '纪要结尾写「下次怎么跟进」，会议才算闭环',
          'alts': [

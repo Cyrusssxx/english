@@ -119,7 +119,9 @@ for g in Y['groups']:
         words = len(re.findall(r"[A-Za-z][A-Za-z'-]*", ' '.join(b['v'] for b in it['blocks'])))
         it['words'] = words
         is_small = it['no'] in SMALL_NOS
-        lo, hi = (85, 125) if is_small else (130, 200)
+        # 小作文上限 130（2026-12-02）：衔接词升级为 One point worth noting is that 后
+        # NO39/42 由 125 涨到 128/127；用户定词数为软限制，不删正文，放宽到 130。
+        lo, hi = (85, 130) if is_small else (130, 200)
         if not (lo <= words <= hi):
             wc_bad.append((no, words, '小' if is_small else '大'))
 

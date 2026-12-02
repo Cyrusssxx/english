@@ -45,7 +45,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   if (!tabs[0].classList.contains('on')) fail('首套骨架未默认选中');
   const startEn = box.querySelector('.sw-skel-en').textContent;
-  if (!startEn.includes('To start with')) fail('默认骨架非「序号稳组」: ' + startEn.slice(0, 50));
+  if (!startEn.includes('One point worth noting is that')) fail('默认骨架非「建议信」: ' + startEn.slice(0, 60));
 
   const sentBefore = [...card.querySelectorAll('.wr-sent')].map(x => x.textContent).join('|');
   const tipBefore = box.querySelector('.sw-skel-tip').textContent;
@@ -54,7 +54,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   await wait(30);
   const afterTabs = [...d.getElementById('sw_func_p2').querySelectorAll('.sw-skel-tab')];
   const afterEn = d.getElementById('sw_func_p2').querySelector('.wr-tpl .sw-skel-en').textContent;
-  if (!afterEn.includes('Before starting your job search')) fail('切到「因果链」后英文未变: ' + afterEn.slice(0, 60));
+  if (!afterEn.includes('paper-cutting and calligraphy')) fail('切到「通知邀请」后英文未变: ' + afterEn.slice(0, 60));
   else pass('点击 tab 切换骨架英文生效');
   if (!afterTabs[1].classList.contains('on') || afterTabs[0].classList.contains('on')) fail('切换后 on 态未跟随');
   else pass('切换后选中态跟随');
@@ -76,12 +76,14 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!reTabs[1].classList.contains('on')) fail('重渲染后未恢复记忆选择');
   else pass('重渲染恢复记忆选择');
 
-  // 第一 / 三段保持单骨架（无 tab）
+  // 第一 / 三段也按三套场景做了可切换骨架（2026-12-02）
   ['sw_func_p1', 'sw_func_p3'].forEach(id => {
     const c = d.getElementById(id);
-    if (!c || c.querySelectorAll('.sw-skel-tab').length) fail('卡片 ' + id + ' 不该有骨架 tab');
+    const src = data.func_cards.find(x => x.id === id);
+    const n = c ? c.querySelectorAll('.sw-skel-tab').length : 0;
+    if (n !== (src.skeletons || []).length) fail('卡片 ' + id + ' tab 数 ' + n + ' != ' + (src.skeletons || []).length);
   });
-  pass('第一 / 三段仍单骨架，无 tab');
+  pass('第一 / 三段也各有三套场景骨架 tab');
 
   console.log(ok ? '\nSKEL SWITCH ALL PASS' : '\nSKEL SWITCH FAILED');
   process.exit(ok ? 0 : 1);

@@ -6179,3 +6179,6 @@ html.dark .wr-sent-eg-t { color: #8fb4d8; }
 html.dark .sw-fill-ph.is-default { color: #cfe4fa; background: rgba(124, 192, 255, .15); border-bottom-color: rgba(124, 192, 255, .65); }
 .sw-fill-ph.is-default:hover { background: rgba(29, 111, 208, .2); }
 html.dark .sw-fill-ph.is-default:hover { background: rgba(124, 192, 255, .25); }
+
+/* 场景骨架含称呼/落款换行（2026-12-02） */
+.sw-func-card .sw-skel-en, .sw-func-card .wr-tpl .wr-cn { white-space: pre-line; }
