@@ -98,10 +98,11 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!/简单正确 > 华丽套话/.test(better)) fail('缺「简单正确 > 华丽套话」原则');
   else pass('衔接词口径统一：禁用旧三连、推荐稳组/换皮组、含简单正确原则');
 
-  // 7. 拼装框架第 4 步与真实必背句衔接词一致
+  // 7. 拼装框架不再写死旧三连衔接词，指向功能句卡骨架口径
   const fw = (data.framework || []).map(x => x.en).join(' ');
-  if (!/More importantly,/.test(fw)) fail('拼装框架第4步衔接词未与必背句对齐');
-  else pass('拼装框架衔接词与必背句一致（More importantly）');
+  if (/More importantly, \+ 要点/.test(fw) || /To start with, \+ 要点/.test(fw)) fail('拼装框架仍写死旧三连衔接词');
+  if (!/Equally importantly,/.test(fw)) fail('拼装框架缺骨架口径 Equally importantly');
+  else pass('拼装框架衔接词改为骨架口径（不写死旧三连）');
 
   // 8. 结合型口径：框架含双动词来意句 + 第二功能取 s2 的规则；p1s2 末尾有 ammo 双动词句
   const fwCn = (data.framework || []).map(x => x.cn || '').join(' ');

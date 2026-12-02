@@ -321,7 +321,7 @@ ALTS = {
 }
 # 高级衔接词（信件专用；banned = 烂大街，better = 高级替换）
 LINKERS = [
-    {'banned': 'To begin with / In addition / Furthermore（三连模板腔）', 'better': '稳组：To start with → More importantly → Last but not least（全站已统一）'},
+    {'banned': 'To begin with / In addition / Furthermore（三连模板腔）', 'better': '稳组（材料原句）：so that / This way / By doing so 自带因果；要序号用 To start with → Equally importantly → Finally（功能句卡 5 套骨架可切）'},
     {'banned': '换皮组只有一套，和别人撞句', 'better': '换皮组：First and foremost → Beyond that → One last point concerns ...（同难度，换着用）'},
     {'banned': 'I hope you can ...（请求太软）', 'better': 'I would appreciate it if you could ...（p3 必背句）'},
     {'banned': '一封短信堆 3 个以上连接词（显得刻意）', 'better': '要点 2~3 个，每组最多用三个衔接词；简单正确 > 华丽套话'},
@@ -334,10 +334,10 @@ FRAMEWORK = [
      'cn': '① 问候句：所有信通用；给老师/长辈换 Dear Professor / Dear Sir or Madam。'},
     {'en': 'I am writing to ...（单一型：invite you to / make a complaint about ...；结合型：introduce {{topic}} and invite you to {{join}} it）', 'trans': '我写信是为了……',
      'cn': '② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。'},
-    {'en': 'To start with, + 要点①（该类型 s2 必背句）', 'trans': '首先，……',
-     'cn': '③ 主体第一点：衔接词开头 + 从第二段对应类型挑第 2 句。换皮组可写 First and foremost, ...'},
-    {'en': 'More importantly, + 要点②（单一型：本类型 s3；结合型：第二个功能的 s2）', 'trans': '更重要的是，……',
-     'cn': '④ 主体第二点：单一型用本类型 s3；结合型用第二个功能的 s2（如介绍+邀请＝intro_s2＋invite_s2），两个功能各占一句、缺一扣分。第二段 2~4 句就够，衔接词用必背句自带的，别自己换。'},
+    {'en': '要点①（该类型 s2 必背句；要序号用 To start with, / Equally importantly, 或直接 so that 自带因果）', 'trans': '首先，……',
+     'cn': '③ 主体第一点：从第二段对应类型挑第 2 句。衔接词按功能句卡第二段那套骨架走，序号稳组用 To start with / Equally importantly / Finally，因果链靠 so that / This way 自带逻辑，别再套旧三连。'},
+    {'en': '要点②（单一型：本类型 s3；结合型：第二个功能的 s2；用 Equally importantly, / By doing so 接）', 'trans': '同样重要的是，……',
+     'cn': '④ 主体第二点：单一型用本类型 s3；结合型用第二个功能的 s2（如介绍+邀请＝intro_s2＋invite_s2），两个功能各占一句、缺一扣分。第二段 2~4 句就够，衔接词跟着骨架走，别自己换。'},
     {'en': 'I would appreciate it if you could ... / Looking forward to your early reply.', 'trans': '如蒙……将不胜感激 / 期待您的早日回复。',
      'cn': '⑤ 收尾（p3 必背）：行动请求或期待回复；落款 Yours sincerely, Li Ming。'},
 ]
@@ -366,15 +366,15 @@ LETTERS = {
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s2#9', 'I would like to offer a few suggestions on {{topic}}, which I hope may be of use to you.', '我想就{{topic}}提几点建议，希望能对你有用。'],
             ['p2s1#1', 'To put these ideas into concrete terms, the proposed measures are outlined below.', '为将这些想法落到实处，具体举措列述如下。'],
-            ['p2_advice_s2#0', 'To begin with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.', '首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。'],
-            ['p2_advice_s3#0', 'In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.', '此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。'],
+            ['p2_advice_s2#0', 'To start with, {{ving}} {{topic}} into practice can help you understand {{detail}} better.', '首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。'],
+            ['p2_advice_s3#0', 'Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.', '同样重要的是，建议定期{{task}}，这样你就能稳步进步。'],
             ['p2_advice_s4#0', 'Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.', '最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。'],
             ['p3#0', 'I would appreciate it very much if you could take these points into consideration by {{deadline}}.', '如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。'],
             ['p3#2', 'Thank you for your time and attention, and I look forward to your positive response.', '感谢你的关注与时间，期待你的回复。'],
         ],
         'cn_paras': [
             '希望收到此信时你一切安好。我想就{{topic}}提几点建议，希望能对你有用。',
-            '为将这些想法落到实处，具体举措列述如下。首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。',
+            '为将这些想法落到实处，具体举措列述如下。首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。同样重要的是，建议定期{{task}}，这样你就能稳步进步。最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。',
             '如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。感谢你的关注与时间，期待你的回复。',
         ],
     },
@@ -710,8 +710,8 @@ CN_FIX3 = {
         10: '很遗憾，我不得不就近期{{topic}}出现的问题正式投诉。',
     },
     'p2s1': {0: '更具体地说，主要有以下几点。'},
-    'p2_advice_s2': {0: '首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。'},
-    'p2_advice_s3': {0: '此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。'},
+    'p2_advice_s2': {0: '首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。'},
+    'p2_advice_s3': {0: '同样重要的是，建议定期{{task}}，这样你就能稳步进步。'},
     'p2_apology_s2': {0: '我必须坦承，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。'},
     'p2_apology_s3': {0: '尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。'},
     'p2_congrats_s2': {1: '你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。'},
@@ -741,8 +741,8 @@ EN_FIX3 = {
     },
     'p2s1': {0: 'To be more specific, several aspects of this matter warrant your attention.',
               1: 'As for the practical measures, my suggestions are as follows.'},
-    'p2_advice_s2': {0: 'To begin with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.'},
-    'p2_advice_s3': {0: 'In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.'},
+    'p2_advice_s2': {0: 'To start with, {{ving}} {{topic}} into practice can help you understand {{detail}} better.'},
+    'p2_advice_s3': {0: 'Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.'},
     'p2_advice_s4': {0: 'Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.'},
     'p2_invite_s2': {0: 'In particular, I would be delighted to invite you to {{join}} {{topic}}, which will provide you with {{gain}}.'},
     'p2_invite_s3': {0: 'In addition, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.'},
@@ -805,10 +805,10 @@ EXTRA_APPEND_ITEMS = {
     ],
 }
 
-# md 遗留说明仍在教旧衔接词，构建期同步成全站稳组
+# md 遗留说明仍在教旧衔接词，构建期同步成「换骨架」口径（不再点名某套三连）
 NOTES_LINKER_FIX = (
     '把 First、what’s more 这种前缀换一换就好了',
-    '把 To start with、More importantly、Last but not least 这种前缀换一换就好了',
+    '把功能句卡第二段那套骨架换一换就好了',
 )
 
 # 2026-12-02：功能句占位符默认填词（token → {en, cn}）。
@@ -849,6 +849,9 @@ FUNC_DEFAULTS = {
     'expect': {'en': 'reply to me', 'cn': '给我回信'},
     'deadline': {'en': 'this Friday', 'cn': '本周五'},
     'experience': {'en': 'the English speech contest', 'cn': '英语演讲比赛'},
+    # 2026-12-02 补：蛋挞包新材料引入的槽位
+    'item': {'en': 'a book about Chinese culture', 'cn': '一本关于中国文化的书'},
+    'work': {'en': 'the classic Chinese novel The White Snake', 'cn': '中国经典小说《白蛇传》'},
 }
 
 # 2026-12-02：照大作文「必备骨架 + 弹药句池」格式新增的功能句卡。
@@ -873,6 +876,22 @@ FUNC_CARDS = [
             {'en': 'I am writing to share a few practical suggestions on {{topic}}.', 'cn': '我写信想就{{topic}}分享几条实用建议。', 'tag': '来意', 'cat': '万能开场', 'freq': 3},
             {'en': 'I would be glad to share some details about {{topic}}.', 'cn': '我很乐意分享关于{{topic}}的一些细节。', 'tag': '介绍', 'cat': '万能开场', 'freq': 2},
             {'en': 'I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I am writing to share a few practical suggestions.', 'cn': '很高兴得知你计划{{task}}。为了帮你{{goal}}，我写信分享几条实用建议。', 'tag': '建议信', 'cat': '按题型开场', 'freq': 3},
+            # 蛋挞包 p3：共同任务 / 推荐 / 取消 / 询问回信 / 主动介绍
+            {'en': 'Having given some thought to our {{task}}, I would like to share my plan with you and hear your views.',
+             'cn': '关于我们的{{task}}，我思考了一下，想和你分享我的计划并听听你的看法。',
+             'def': {'task': {'en': 'group project', 'cn': '小组项目'}},
+             'tag': '共同任务', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'Since you mentioned your interest in {{topic}}, I would like to tell you more about it and invite you to join us.',
+             'cn': '既然你提到对{{topic}}感兴趣，我想向你详细介绍并邀请你加入。', 'tag': '主动介绍+邀请', 'cat': '按题型开场', 'freq': 2},
+            {'en': "As you mentioned your interest in {{topic}}, I'd like to recommend my favourite one, {{item}}.",
+             'cn': '既然你提到对{{topic}}感兴趣，我想推荐我最喜欢的一个，{{item}}。',
+             'def': {'topic': {'en': 'traditional Chinese culture', 'cn': '中国传统文化'},
+                     'item': {'en': 'a book about paper cutting', 'cn': '一本关于剪纸的书'}},
+             'tag': '推荐', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'I have been looking forward to our scheduled meeting, but I am afraid I will be unable to attend. Please accept my sincere apologies and allow me to explain the situation.',
+             'cn': '我一直很期待我们原定的会面，但恐怕无法参加。请接受我诚挚的歉意，允许我解释一下情况。', 'tag': '取消+解释', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'In response to your inquiry, I would be glad to share some details about {{topic}}.',
+             'cn': '针对你的询问，我很乐意分享关于{{topic}}的一些细节。', 'tag': '询问回信', 'cat': '按题型开场', 'freq': 2},
             {'en': 'I recently came across an announcement inviting suggestions on how to {{topic}}. I am therefore writing to offer several practical recommendations.', 'cn': '我最近看到一则征集关于如何{{topic}}的建议的通知。因此我写信提出几点切实可行的建议。', 'tag': '给机构建议', 'cat': '按题型开场', 'freq': 2},
             {'en': 'Delighted to learn of your interest in {{topic}}. I would be happy to share some further details with you.', 'cn': '很高兴得知你对{{topic}}感兴趣。我很乐意与你分享更多细节。', 'tag': '介绍', 'cat': '按题型开场', 'freq': 3},
             {'en': 'Our university is going to hold {{activity}}, and I would like to invite you to participate.', 'cn': '我们大学将举办{{activity}}，我想邀请你来参加。', 'tag': '通知邀请', 'cat': '按题型开场', 'freq': 2},
@@ -960,9 +979,21 @@ FUNC_CARDS = [
             {'en': 'These customs reflect the value people place on {{value1}}, {{value2}} and {{value3}}.', 'cn': '这些习俗反映了人们对{{value1}}、{{value2}}和{{value3}}的重视。', 'tag': '价值', 'cat': '介绍·说明', 'freq': 3},
             {'en': '{{topic}} is widely used in China and has become an important part of daily life.', 'cn': '{{topic}}在中国被广泛使用，已成为日常生活的重要组成部分。', 'tag': '现状', 'cat': '介绍·说明', 'freq': 2},
             {'en': 'Its popularity reflects the value people place on {{value}}.', 'cn': '它的普及反映了人们对{{value}}的重视。', 'tag': '意义', 'cat': '介绍·说明', 'freq': 2},
+            # 蛋挞包 p4：作品介绍 / 个人感受（介绍·说明）
+            {'en': 'Our play is based on {{work}}, a well-known story that has inspired many adaptations.',
+             'cn': '我们的短剧改编自{{work}}，这是一个著名的故事，已被多次改编。', 'tag': '作品来源', 'cat': '介绍·说明', 'freq': 2},
+            {'en': 'It will feature lively dialogue, touching scenes and expressive performances, reflecting Chinese ideas of love, loyalty and family unity.',
+             'cn': '它将有生动的对白、感人的场景和富有表现力的表演，反映中国人对爱、忠诚和家庭团聚的理念。', 'tag': '作品亮点', 'cat': '介绍·说明', 'freq': 1},
+            {'en': 'I especially enjoy {{activity}}, as it gives us time to catch up and enjoy each other\'s company.',
+             'cn': '我特别喜欢{{activity}}，因为这给了我们叙旧和享受彼此陪伴的时间。', 'tag': '个人感受', 'cat': '介绍·说明', 'freq': 2},
             {'en': 'Scheduled for {{time}}, the event will run from {{time1}} to {{time2}}.', 'cn': '活动定于{{time}}举行，时间为{{time1}}至{{time2}}。', 'tag': '时间地点', 'cat': '通知·安排', 'freq': 3},
             {'en': 'Several teachers will serve as judges and offer professional feedback.', 'cn': '几位老师将担任评委并提供专业点评。', 'tag': '亮点', 'cat': '通知·安排', 'freq': 2},
             {'en': 'Preference will be given to students who are proficient in English and available throughout the camp.', 'cn': '英语熟练且能全程参与的同学将优先考虑。', 'tag': '要求', 'cat': '通知·安排', 'freq': 2},
+            # 蛋挞包 p1–p3：志愿者职责 / 互动环节（通知·安排）
+            {'en': 'The main duties include guiding visitors, assisting with group activities and answering questions.',
+             'cn': '主要职责包括引导参观者、协助小组活动以及回答问题。', 'tag': '职责', 'cat': '通知·安排', 'freq': 2},
+            {'en': 'An interactive session will allow participants to make their own paper-cut decorations and ask the craftspeople questions.',
+             'cn': '互动环节将让参与者自己动手制作剪纸装饰，并向手艺人提问。', 'tag': '互动环节', 'cat': '通知·安排', 'freq': 1},
             {'en': 'Here is the relevant information:', 'cn': '以下是相关信息：', 'tag': '信息导入', 'cat': '通知·安排', 'freq': 2},
             {'en': 'There are probably several reasons for this change in {{topic}}.', 'cn': '{{topic}}出现这一变化可能有几个原因。', 'tag': '原因', 'cat': '原因·解释', 'freq': 3},
             {'en': 'Perhaps the main reason is {{reason}}.', 'cn': '也许主要原因是{{reason}}。', 'tag': '主因', 'cat': '原因·解释', 'freq': 3},
@@ -970,7 +1001,15 @@ FUNC_CARDS = [
             {'en': "Equally importantly, it is closely related to {{audience}}'s daily life.", 'cn': '同样重要的是，它与{{audience}}的日常生活密切相关。', 'tag': '次因', 'cat': '原因·解释', 'freq': 2},
             {'en': 'Could you tell me more about {{topic}}? I would like to {{purpose}}.', 'cn': '你能多告诉我一些关于{{topic}}的事吗？我想{{purpose}}。', 'tag': '询问信息', 'cat': '询问·反馈', 'freq': 3},
             {'en': 'Would the plan I have outlined work for you? I would be happy to make adjustments.', 'cn': '我概述的计划对你可行吗？我很乐意做出调整。', 'tag': '征求意见', 'cat': '询问·反馈', 'freq': 2},
-            {'en': 'I would also appreciate your suggestions on {{topic}}.', 'cn': '我也很感激你关于{{topic}}的建议。', 'tag': '请求建议', 'cat': '询问·反馈', 'freq': 2},
+            {'en': 'I would also appreciate your suggestions on {{topic}}. This would mean a lot to me.', 'cn': '我也很感激你关于{{topic}}的建议。这对我意义重大。', 'tag': '请求建议', 'cat': '询问·反馈', 'freq': 2},
+            # 蛋挞包 p5：取消原因 / 改期询问（原因·解释 / 询问·反馈）
+            {'en': 'The primary reason for {{topic}} is that {{reason}}.',
+             'cn': '{{topic}}的首要原因是{{reason}}。',
+             'def': {'topic': {'en': 'cancelling my visit', 'cn': '取消我的拜访'},
+                     'reason': {'en': 'a flu outbreak has recently hit our area', 'cn': '近期我们地区爆发了流感'}},
+             'tag': '取消主因', 'cat': '原因·解释', 'freq': 2},
+            {'en': 'Could we reschedule our meeting for {{time}}? If that does not suit your schedule, I would be happy to meet at another time.',
+             'cn': '我们能将见面改到{{time}}吗？如果那不符合你的日程，我很乐意在另一个时间见面。', 'tag': '改期询问', 'cat': '询问·反馈', 'freq': 2},
             {'en': 'I must admit that the delay was primarily due to an oversight on my part.', 'cn': '我必须承认，延误主要是由于我的疏忽。', 'tag': '道歉', 'cat': '道歉·感谢', 'freq': 3},
             {'en': 'I was deeply moved by the warm reception you accorded me during my stay.', 'cn': '你在我逗留期间的热情接待让我深受感动。', 'tag': '感谢', 'cat': '道歉·感谢', 'freq': 2},
             {'en': 'Your patient guidance genuinely made me feel at home.', 'cn': '你的耐心指导真的让我感到宾至如归。', 'tag': '感谢+影响', 'cat': '道歉·感谢', 'freq': 2},
@@ -989,9 +1028,9 @@ FUNC_CARDS = [
             {'name': '客套收尾', 'desc': '锦上添花，别堆两条以上'},
         ],
         'pool': [
-            {'en': 'I hope you will find these suggestions useful.', 'cn': '希望你觉得这些建议有用。',
+            {'en': 'I hope you will find these suggestions useful / helpful.', 'cn': '希望你觉得这些建议有用。',
              'tag': '建议有用', 'cat': '期待回复', 'freq': 3},
-            {'en': 'We look forward to your participation.', 'cn': '期待你的参与。', 'tag': '期待参与', 'cat': '期待回复', 'freq': 3},
+            {'en': 'We look forward to your participation / application.', 'cn': '期待你的参与 / 报名。', 'tag': '期待参与', 'cat': '期待回复', 'freq': 3},
             {'en': 'I look forward to your feedback / reply.', 'cn': '期待你的反馈/回复。', 'tag': '期待回复', 'cat': '期待回复', 'freq': 3},
             {'en': 'Should you have any further questions, please feel free to contact me.', 'cn': '如有任何问题，请随时联系我。', 'tag': '疑问联系', 'cat': '期待回复', 'freq': 2},
             {'en': 'I would appreciate it if you could {{expect}} by {{deadline}}.', 'cn': '如果你能在{{deadline}}前{{expect}}，我将不胜感激。', 'tag': '请求回信', 'cat': '客套收尾', 'freq': 3},

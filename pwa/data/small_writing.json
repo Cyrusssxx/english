@@ -46,7 +46,7 @@
   {
    "part": 2,
    "slot": "第二段第二句功能句挑选",
-   "text": "难道第二段第二句就一定写在第二句吗？也可以写在第三句第四句！大家只需要把 To start with、More importantly、Last but not least 这种前缀换一换就好了！"
+   "text": "难道第二段第二句就一定写在第二句吗？也可以写在第三句第四句！大家只需要把功能句卡第二段那套骨架换一换就好了！"
   }
  ],
  "placeholders": [
@@ -736,8 +736,8 @@
    "label": "第二段 · 建议类 第二句",
    "items": [
     {
-     "en": "To start with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.",
-     "cn": "首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。",
+     "en": "To start with, {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
+     "cn": "首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -776,8 +776,8 @@
    "label": "第二段 · 建议类 第三句",
    "items": [
     {
-     "en": "More importantly, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-     "cn": "更重要的是，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+     "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+     "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1454,13 +1454,13 @@
     ],
     [
      "p2_advice_s2#0",
-     "To start with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.",
-     "首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。"
+     "To start with, {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
+     "首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。"
     ],
     [
      "p2_advice_s3#0",
-     "More importantly, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-     "更重要的是，你或许可以考虑采取切实举措来{{task}}，以优化现状。"
+     "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
+     "同样重要的是，建议定期{{task}}，这样你就能稳步进步。"
     ],
     [
      "p2_advice_s4#0",
@@ -1480,7 +1480,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。我想就{{topic}}提几点建议，希望能对你有用。",
-    "为将这些想法落到实处，具体举措列述如下。首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。更重要的是，你或许可以考虑采取切实举措来{{task}}，以优化现状。最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
+    "为将这些想法落到实处，具体举措列述如下。首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。同样重要的是，建议定期{{task}}，这样你就能稳步进步。最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
     "如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。感谢你的关注与时间，期待你的回复。"
    ]
   },
@@ -2232,14 +2232,14 @@
    "cn": "② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。"
   },
   {
-   "en": "To start with, + 要点①（该类型 s2 必背句）",
+   "en": "要点①（该类型 s2 必背句；要序号用 To start with, / Equally importantly, 或直接 so that 自带因果）",
    "trans": "首先，……",
-   "cn": "③ 主体第一点：衔接词开头 + 从第二段对应类型挑第 2 句。换皮组可写 First and foremost, ..."
+   "cn": "③ 主体第一点：从第二段对应类型挑第 2 句。衔接词按功能句卡第二段那套骨架走，序号稳组用 To start with / Equally importantly / Finally，因果链靠 so that / This way 自带逻辑，别再套旧三连。"
   },
   {
-   "en": "More importantly, + 要点②（单一型：本类型 s3；结合型：第二个功能的 s2）",
-   "trans": "更重要的是，……",
-   "cn": "④ 主体第二点：单一型用本类型 s3；结合型用第二个功能的 s2（如介绍+邀请＝intro_s2＋invite_s2），两个功能各占一句、缺一扣分。第二段 2~4 句就够，衔接词用必背句自带的，别自己换。"
+   "en": "要点②（单一型：本类型 s3；结合型：第二个功能的 s2；用 Equally importantly, / By doing so 接）",
+   "trans": "同样重要的是，……",
+   "cn": "④ 主体第二点：单一型用本类型 s3；结合型用第二个功能的 s2（如介绍+邀请＝intro_s2＋invite_s2），两个功能各占一句、缺一扣分。第二段 2~4 句就够，衔接词跟着骨架走，别自己换。"
   },
   {
    "en": "I would appreciate it if you could ... / Looking forward to your early reply.",
@@ -2250,7 +2250,7 @@
  "linkers": [
   {
    "banned": "To begin with / In addition / Furthermore（三连模板腔）",
-   "better": "稳组：To start with → More importantly → Last but not least（全站已统一）"
+   "better": "稳组（材料原句）：so that / This way / By doing so 自带因果；要序号用 To start with → Equally importantly → Finally（功能句卡 5 套骨架可切）"
   },
   {
    "banned": "换皮组只有一套，和别人撞句",
@@ -2320,6 +2320,57 @@
      "tag": "建议信",
      "cat": "按题型开场",
      "freq": 3
+    },
+    {
+     "en": "Having given some thought to our {{task}}, I would like to share my plan with you and hear your views.",
+     "cn": "关于我们的{{task}}，我思考了一下，想和你分享我的计划并听听你的看法。",
+     "def": {
+      "task": {
+       "en": "group project",
+       "cn": "小组项目"
+      }
+     },
+     "tag": "共同任务",
+     "cat": "按题型开场",
+     "freq": 2
+    },
+    {
+     "en": "Since you mentioned your interest in {{topic}}, I would like to tell you more about it and invite you to join us.",
+     "cn": "既然你提到对{{topic}}感兴趣，我想向你详细介绍并邀请你加入。",
+     "tag": "主动介绍+邀请",
+     "cat": "按题型开场",
+     "freq": 2
+    },
+    {
+     "en": "As you mentioned your interest in {{topic}}, I'd like to recommend my favourite one, {{item}}.",
+     "cn": "既然你提到对{{topic}}感兴趣，我想推荐我最喜欢的一个，{{item}}。",
+     "def": {
+      "topic": {
+       "en": "traditional Chinese culture",
+       "cn": "中国传统文化"
+      },
+      "item": {
+       "en": "a book about paper cutting",
+       "cn": "一本关于剪纸的书"
+      }
+     },
+     "tag": "推荐",
+     "cat": "按题型开场",
+     "freq": 2
+    },
+    {
+     "en": "I have been looking forward to our scheduled meeting, but I am afraid I will be unable to attend. Please accept my sincere apologies and allow me to explain the situation.",
+     "cn": "我一直很期待我们原定的会面，但恐怕无法参加。请接受我诚挚的歉意，允许我解释一下情况。",
+     "tag": "取消+解释",
+     "cat": "按题型开场",
+     "freq": 2
+    },
+    {
+     "en": "In response to your inquiry, I would be glad to share some details about {{topic}}.",
+     "cn": "针对你的询问，我很乐意分享关于{{topic}}的一些细节。",
+     "tag": "询问回信",
+     "cat": "按题型开场",
+     "freq": 2
     },
     {
      "en": "I recently came across an announcement inviting suggestions on how to {{topic}}. I am therefore writing to offer several practical recommendations.",
@@ -2591,6 +2642,27 @@
      "freq": 2
     },
     {
+     "en": "Our play is based on {{work}}, a well-known story that has inspired many adaptations.",
+     "cn": "我们的短剧改编自{{work}}，这是一个著名的故事，已被多次改编。",
+     "tag": "作品来源",
+     "cat": "介绍·说明",
+     "freq": 2
+    },
+    {
+     "en": "It will feature lively dialogue, touching scenes and expressive performances, reflecting Chinese ideas of love, loyalty and family unity.",
+     "cn": "它将有生动的对白、感人的场景和富有表现力的表演，反映中国人对爱、忠诚和家庭团聚的理念。",
+     "tag": "作品亮点",
+     "cat": "介绍·说明",
+     "freq": 1
+    },
+    {
+     "en": "I especially enjoy {{activity}}, as it gives us time to catch up and enjoy each other's company.",
+     "cn": "我特别喜欢{{activity}}，因为这给了我们叙旧和享受彼此陪伴的时间。",
+     "tag": "个人感受",
+     "cat": "介绍·说明",
+     "freq": 2
+    },
+    {
      "en": "Scheduled for {{time}}, the event will run from {{time1}} to {{time2}}.",
      "cn": "活动定于{{time}}举行，时间为{{time1}}至{{time2}}。",
      "tag": "时间地点",
@@ -2610,6 +2682,20 @@
      "tag": "要求",
      "cat": "通知·安排",
      "freq": 2
+    },
+    {
+     "en": "The main duties include guiding visitors, assisting with group activities and answering questions.",
+     "cn": "主要职责包括引导参观者、协助小组活动以及回答问题。",
+     "tag": "职责",
+     "cat": "通知·安排",
+     "freq": 2
+    },
+    {
+     "en": "An interactive session will allow participants to make their own paper-cut decorations and ask the craftspeople questions.",
+     "cn": "互动环节将让参与者自己动手制作剪纸装饰，并向手艺人提问。",
+     "tag": "互动环节",
+     "cat": "通知·安排",
+     "freq": 1
     },
     {
      "en": "Here is the relevant information:",
@@ -2661,9 +2747,33 @@
      "freq": 2
     },
     {
-     "en": "I would also appreciate your suggestions on {{topic}}.",
-     "cn": "我也很感激你关于{{topic}}的建议。",
+     "en": "I would also appreciate your suggestions on {{topic}}. This would mean a lot to me.",
+     "cn": "我也很感激你关于{{topic}}的建议。这对我意义重大。",
      "tag": "请求建议",
+     "cat": "询问·反馈",
+     "freq": 2
+    },
+    {
+     "en": "The primary reason for {{topic}} is that {{reason}}.",
+     "cn": "{{topic}}的首要原因是{{reason}}。",
+     "def": {
+      "topic": {
+       "en": "cancelling my visit",
+       "cn": "取消我的拜访"
+      },
+      "reason": {
+       "en": "a flu outbreak has recently hit our area",
+       "cn": "近期我们地区爆发了流感"
+      }
+     },
+     "tag": "取消主因",
+     "cat": "原因·解释",
+     "freq": 2
+    },
+    {
+     "en": "Could we reschedule our meeting for {{time}}? If that does not suit your schedule, I would be happy to meet at another time.",
+     "cn": "我们能将见面改到{{time}}吗？如果那不符合你的日程，我很乐意在另一个时间见面。",
+     "tag": "改期询问",
      "cat": "询问·反馈",
      "freq": 2
     },
@@ -2710,15 +2820,15 @@
    ],
    "pool": [
     {
-     "en": "I hope you will find these suggestions useful.",
+     "en": "I hope you will find these suggestions useful / helpful.",
      "cn": "希望你觉得这些建议有用。",
      "tag": "建议有用",
      "cat": "期待回复",
      "freq": 3
     },
     {
-     "en": "We look forward to your participation.",
-     "cn": "期待你的参与。",
+     "en": "We look forward to your participation / application.",
+     "cn": "期待你的参与 / 报名。",
      "tag": "期待参与",
      "cat": "期待回复",
      "freq": 3
@@ -2904,6 +3014,14 @@
   "experience": {
    "en": "the English speech contest",
    "cn": "英语演讲比赛"
+  },
+  "item": {
+   "en": "a book about Chinese culture",
+   "cn": "一本关于中国文化的书"
+  },
+  "work": {
+   "en": "the classic Chinese novel The White Snake",
+   "cn": "中国经典小说《白蛇传》"
   }
  },
  "stats": {
@@ -2913,7 +3031,7 @@
   "core": 4,
   "core_words": 43,
   "must": 20,
-  "must_words": 357,
+  "must_words": 343,
   "ammo": 43,
   "freq3": 43,
   "guide": 17
