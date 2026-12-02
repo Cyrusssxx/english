@@ -844,9 +844,28 @@ FUNC_CARDS = [
         'title': '小作文 · 第二段（主体）',
         'subtitle': '分点建议 / 介绍 / 解释 / 询问',
         'skeleton': {
-            'en': 'To start with, {{point1}}. More importantly, {{point2}}.',
-            'cn': '首先，{{point1}}。更重要的是，{{point2}}。',
+            'en': 'To start with, {{point1}}. Equally importantly, {{point2}}. Finally, {{point3}}.',
+            'cn': '首先，{{point1}}。同样重要的是，{{point2}}。最后，{{point3}}。',
         },
+        # 可切换骨架（2026-12-02）：5 套风格，tab 直接标名字，前端按 card.id 记住选择。
+        # 全部出自两份材料（蛋挞包小作文笔记 p2/p5 + 108 黄金句 #17/#19），只收好写不绕的。
+        'skeletons': [
+            {'name': '序号稳组', 'tip': '三点罗列，阅卷一眼数清 · 建议信 / 通用',
+             'en': 'To start with, {{point1}}. Equally importantly, {{point2}}. Finally, {{point3}}.',
+             'cn': '首先，{{point1}}。同样重要的是，{{point2}}。最后，{{point3}}。'},
+            {'name': '因果链', 'tip': '不靠序号词，靠 so that / This way 自带因果 · 给朋友建议',
+             'en': 'Before {{action}}, it is worth {{prep}}, so that {{result}}. To {{goal}}, you can {{task}}. This way, you can {{gain}}.',
+             'cn': '在{{action}}之前，先{{prep}}是值得的，这样你就能{{result}}。为了{{goal}}，你可以{{task}}。这样你就能{{gain}}。'},
+            {'name': '重要性→建议', 'tip': '给校长 / 机构提建议 · suggest that 后动词原形',
+             'en': '{{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}. By doing so, you will be able to {{benefit}}.',
+             'cn': '{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。这样你就能{{benefit}}。'},
+            {'name': '理由解释', 'tip': '推荐信 / 解释取消计划 · 蛋挞包 p5 原句',
+             'en': "The primary reason for {{topic}} is that {{reason}}. Equally importantly, it is closely related to {{audience}}'s daily life.",
+             'cn': '{{topic}}的首要原因是{{reason}}。同样重要的是，它与{{audience}}的日常生活密切相关。'},
+            {'name': '介绍说明', 'tip': '介绍活动 / 作品 / 传统节日 · 蛋挞包介绍类原句',
+             'en': 'Themed "{{theme}}", the event will feature {{feature}}. It also reflects the value people place on {{value}}.',
+             'cn': '活动以"{{theme}}"为主题，将重点展示{{feature}}。它也体现了人们对{{value}}的重视。'},
+        ],
         'pool_groups': [
             {'name': '建议·三步法', 'desc': '做起来 → 做好 → 做稳，建议信主力'},
             {'name': '介绍·说明', 'desc': '活动 / 作品 / 传统 / 趋势'},

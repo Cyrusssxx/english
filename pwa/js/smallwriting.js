@@ -932,7 +932,38 @@ async function swInit() {
 
 /* ==================== 功能句骨架 + 弹药池（2026-12-02，照大作文 wrSectionCard 格式） ====================
    真源 tools/small_writing_extra.py 的 FUNC_CARDS → data/small_writing.json 的 func_cards。
-   每张卡 = 一段必背骨架 + 分类弹药句池；句池默认全展开，纯展示不写 swKeyMap（不影响划词键位）。 */
+   每张卡 = 一段必背骨架 + 分类弹药句池；句池默认全展开，纯展示不写 swKeyMap（不影响划词键位）。
+   骨架可为多套（card.skeletons），tab 标名字切换、按 card.id 记住选择；只有一套时用 skeleton。 */
+const SW_SKEL_SEL_KEY = 'sw_skel_sel_v1';
+function swSkelSelected(card, count) {
+    let raw = {};
+    try { raw = JSON.parse(localStorage.getItem(SW_SKEL_SEL_KEY) || '{}') || {}; } catch (e) {}
+    const i = Number(raw[card.id]);
+    return Number.isInteger(i) && i >= 0 && i < count ? i : 0;
+}
+function swSkelSave(cardId, i) {
+    let raw = {};
+    try { raw = JSON.parse(localStorage.getItem(SW_SKEL_SEL_KEY) || '{}') || {}; } catch (e) {}
+    raw[cardId] = i;
+    try { localStorage.setItem(SW_SKEL_SEL_KEY, JSON.stringify(raw)); } catch (e) {}
+}
+/** 骨架区 HTML：多套给 tab + 提示，单套照旧。sel 为当前下标 */
+function swSkelHtml(card, sel) {
+    const list = card.skeletons && card.skeletons.length ? card.skeletons : null;
+    if (!list) {
+        const sk = card.skeleton || {};
+        return '<div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架（背熟这段，结构就稳了）</span></div>'
+            + '<div class="sw-skel-en">' + swPh(sk.en) + '</div><div class="wr-cn">' + swPh(sk.cn) + '</div>';
+    }
+    const sk = list[sel] || list[0];
+    const tabs = list.map((s, i) => '<button type="button" class="sw-skel-tab' + (i === sel ? ' on' : '')
+        + '" data-skel-card="' + swEsc(card.id) + '" data-skel-i="' + i + '" title="' + swEsc(s.tip || s.name) + '">'
+        + swEsc(s.name) + '</button>').join('');
+    return '<div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架 · 挑一套背</span></div>'
+        + '<div class="sw-skel-tabs">' + tabs + '</div>'
+        + (sk.tip ? '<div class="sw-skel-tip">' + swEsc(sk.tip) + '</div>' : '')
+        + '<div class="sw-skel-en">' + swPh(sk.en) + '</div><div class="wr-cn">' + swPh(sk.cn) + '</div>';
+}
 function swFuncRender() {
     const box = document.getElementById('swFuncCards');
     if (!box || !SW || !SW.func_cards || !SW.func_cards.length) return;
@@ -955,7 +986,8 @@ function swFuncRender() {
         };
         const poolHtml = groups.map(groupHtml).join('')
             + (rest.length ? `<div class="wr-pool-group"><div class="wr-pool-head"><span class="wr-pool-name">其他</span><span class="wr-pool-n">${rest.length}</span></div><ol class="wr-sent-list">${rest.map(sentItem).join('')}</ol></div>` : '');
-        const sk = card.skeleton || {};
+        const skCount = (card.skeletons || []).length;
+        const skSel = swSkelSelected(card, skCount || 1);
         return `
         <section class="wr-card sw-func-card" id="${swEsc(card.id)}">
             <div class="wr-card-head">
@@ -963,16 +995,12 @@ function swFuncRender() {
                     <h3 class="wr-card-title">${swEsc(card.title)}</h3>
                     ${card.subtitle ? `<div class="wr-card-sub">${swEsc(card.subtitle)}</div>` : ''}
                     <div class="wr-badges">
-                        <span class="wr-badge wr-badge-must">⭐ 必背骨架 1 套</span>
+                        <span class="wr-badge wr-badge-must">⭐ 必背骨架 ${skCount || 1} 套</span>
                         <span class="wr-badge wr-badge-ammo">⚡ 弹药 ${pool.length} 句</span>
                     </div>
                 </div>
             </div>
-            <div class="wr-tpl">
-                <div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架（背熟这段，结构就稳了）</span></div>
-                <div class="wr-en">${swPh(sk.en)}</div>
-                <div class="wr-cn">${swPh(sk.cn)}</div>
-            </div>
+            <div class="wr-tpl" data-skel-box="${swEsc(card.id)}">${swSkelHtml(card, skSel)}</div>
             <div class="wr-sents">
                 <div class="wr-sents-title">⚡ 弹药句池（挑 1~2 句接在骨架后面，共 ${pool.length} 句${groups.length ? ` · 分 ${groups.length} 类` : ''}）
                     <span class="wr-sents-legend"><b>★★★</b> 通用 · 跨话题都能接，优先挑；<b>★★</b> 常用；<b>★</b> 专场${groups.length ? '；<b>挑法</b> 先扫「建议·三步法」，再进题目所属那一类' : ''}</span>
@@ -981,6 +1009,22 @@ function swFuncRender() {
             </div>
         </section>`;
     }).join('');
+}
+
+/* 骨架切换：冒泡委托，只重绘该卡的 .wr-tpl，句池 DOM 与划词键位一律不动 */
+if (typeof document !== 'undefined') {
+    document.addEventListener('click', e => {
+        if (!e.target || !e.target.closest) return;
+        const tab = e.target.closest('.sw-skel-tab');
+        if (!tab) return;
+        const cardId = tab.getAttribute('data-skel-card');
+        const i = Number(tab.getAttribute('data-skel-i'));
+        const card = ((SW && SW.func_cards) || []).find(c => c.id === cardId);
+        if (!card || !card.skeletons || !card.skeletons[i]) return;
+        swSkelSave(cardId, i);
+        const box = tab.closest('.wr-tpl');
+        if (box) box.innerHTML = swSkelHtml(card, i);
+    });
 }
 
 /* ==================== 24 句必背 · 集中清单（背诵主入口） ====================

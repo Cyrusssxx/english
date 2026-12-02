@@ -41,8 +41,9 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   cards.forEach((c, i) => {
     const src = data.func_cards[i];
-    const sk = c.querySelector('.wr-tpl .wr-en');
-    if (!sk || !sk.textContent.includes(src.skeleton.en.slice(0, 20))) fail('卡片 ' + src.id + ' 缺必背骨架');
+    const sk = c.querySelector('.wr-tpl .sw-skel-en') || c.querySelector('.wr-tpl .wr-en');
+    const wantSk = (src.skeletons && src.skeletons.length ? src.skeletons[0] : src.skeleton) || {};
+    if (!sk || !sk.textContent.includes((wantSk.en || '').slice(0, 20))) fail('卡片 ' + src.id + ' 缺必背骨架');
     const groups = c.querySelectorAll('.wr-pool-group');
     if (groups.length !== src.pool_groups.length) fail('卡片 ' + src.id + ' 分组数 ' + groups.length + ' != ' + src.pool_groups.length);
     const nos = [...c.querySelectorAll('.wr-sent-no')].map(x => Number(x.textContent));
