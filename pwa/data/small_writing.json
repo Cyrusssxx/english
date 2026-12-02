@@ -2437,9 +2437,19 @@
     },
     {
      "name": "介绍说明",
-     "tip": "介绍活动 / 作品 / 传统节日 · 蛋挞包介绍类原句",
-     "en": "Themed \"{{theme}}\", the event will feature {{feature}}. It also reflects the value people place on {{value}}.",
-     "cn": "活动以\"{{theme}}\"为主题，将重点展示{{feature}}。它也体现了人们对{{value}}的重视。"
+     "tip": "介绍活动 / 作品 / 传统节日 · Themed around + showcase + highlighting",
+     "en": "Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public's appreciation for {{value}}.",
+     "cn": "以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。",
+     "def": {
+      "feature": {
+       "en": "paper-cutting and calligraphy",
+       "cn": "剪纸和书法"
+      },
+      "value": {
+       "en": "perseverance",
+       "cn": "坚持"
+      }
+     }
     }
    ],
    "pool_groups": [
@@ -2607,8 +2617,18 @@
      "freq": 2
     },
     {
-     "en": "Themed \"{{theme}}\", the event will feature {{feature}}.",
-     "cn": "活动以\"{{theme}}\"为主题，将重点展示{{feature}}。",
+     "en": "Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public's appreciation for {{value}}.",
+     "cn": "以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。",
+     "def": {
+      "feature": {
+       "en": "paper-cutting and calligraphy",
+       "cn": "剪纸和书法"
+      },
+      "value": {
+       "en": "perseverance",
+       "cn": "坚持"
+      }
+     },
      "tag": "主题特点",
      "cat": "介绍·说明",
      "freq": 3

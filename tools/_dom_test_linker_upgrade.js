@@ -52,5 +52,22 @@ const p2 = data.func_cards.find(c => c.id === 'sw_func_p2');
 if (!p2 || (p2.skeletons || []).length !== 5) fail('第二段 5 套骨架被误改');
 else pass('可切换骨架 5 套保持原样');
 
+// 6. 介绍说明骨架升级：Themed around + showcase + highlighting（2026-12-02）
+const intro = (p2.skeletons || []).find(s => s.name === '介绍说明');
+if (!intro || !/Themed around/.test(intro.en || '') || !/will showcase/.test(intro.en || '')
+    || !/highlighting the public's appreciation for/.test(intro.en || '')) {
+    fail('介绍说明骨架未升级到 Themed around / showcase / highlighting');
+} else {
+    const f = Object.assign({}, data.func_defaults, intro.def || {});
+    const filled = (intro.en || '').replace(/\{\{(\w+)\}\}/g, (m, k) => (f[k] && f[k].en) || m);
+    if (filled !== "Themed around traditional Chinese culture, the event will showcase paper-cutting and calligraphy, highlighting the public's appreciation for perseverance.") {
+        fail('介绍说明骨架填默认词后不符: ' + filled);
+    } else pass('介绍说明骨架升级 + 逐句默认词填出用户给的句子');
+}
+const themedPool = (p2.pool || []).find(s => /Themed around/.test(s.en || ''));
+if (!themedPool || !/showcase/.test(themedPool.en) || !themedPool.def || !themedPool.def.value) {
+    fail('功能句池 Themed around 句未同步升级或缺逐句默认词');
+} else pass('功能句池 Themed around 句同步升级');
+
 console.log(ok ? '\nLINKER UPGRADE ALL PASS' : '\nLINKER UPGRADE FAILED');
 process.exit(ok ? 0 : 1);

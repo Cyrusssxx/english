@@ -993,7 +993,7 @@ function swSkelHtml(card, sel) {
     if (!list) {
         const sk = card.skeleton || {};
         return '<div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架（背熟这段，结构就稳了）</span></div>'
-            + '<div class="sw-skel-en">' + swFuncPh(sk.en) + '</div><div class="wr-cn">' + swFuncPh(sk.cn) + '</div>';
+            + '<div class="sw-skel-en">' + swFuncPh(sk.en, sk.def) + '</div><div class="wr-cn">' + swFuncPh(sk.cn, sk.def) + '</div>';
     }
     const sk = list[sel] || list[0];
     const tabs = list.map((s, i) => '<button type="button" class="sw-skel-tab' + (i === sel ? ' on' : '')
@@ -1002,7 +1002,7 @@ function swSkelHtml(card, sel) {
     return '<div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架 · 挑一套背</span></div>'
         + '<div class="sw-skel-tabs">' + tabs + '</div>'
         + (sk.tip ? '<div class="sw-skel-tip">' + swEsc(sk.tip) + '</div>' : '')
-        + '<div class="sw-skel-en">' + swFuncPh(sk.en) + '</div><div class="wr-cn">' + swFuncPh(sk.cn) + '</div>';
+        + '<div class="sw-skel-en">' + swFuncPh(sk.en, sk.def) + '</div><div class="wr-cn">' + swFuncPh(sk.cn, sk.def) + '</div>';
 }
 function swFuncRender() {
     const box = document.getElementById('swFuncCards');
