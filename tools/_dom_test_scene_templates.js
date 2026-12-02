@@ -47,8 +47,16 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   const init = p2.skeletons.find(s => s.name === '倡议书');
   if (!/One point worth noting is that/.test(advice.en) || !/More importantly/.test(advice.en) || !/By doing so/.test(advice.en)) fail('建议信骨架写法不符');
   if (!/Beyond that/.test(notice.en) || !/Otherwise/.test(notice.en)) fail('通知邀请骨架缺 Beyond that / Otherwise');
-  if (!/More significantly/.test(init.en) || !/it is high time that we took action/.test(init.en)) fail('倡议书骨架写法不符');
+  if (!/More significantly/.test(init.en) || !/One point worth noting is that/.test(init.en)) fail('倡议书骨架写法不符');
   else pass('三套场景骨架关键写法（worth noting / Beyond that / Otherwise / More significantly）在位');
+
+  // 2b. p2 三套骨架首句不得重复 p1 的来意/背景句（2026-12-02 修）
+  const p1 = sw.func_cards.find(x => x.id === 'sw_func_p1');
+  p1.skeletons.slice(0, 3).forEach((s, i) => {
+    const first = s.en.split('\n').pop().replace(/\.$/, '');
+    if ((p2.skeletons[i].en || '').indexOf(first) !== -1) fail('p2 首句重复 p1: ' + s.name);
+  });
+  pass('p2 三套骨架首句不与 p1 来意/背景句重复');
 
   // 3. 三套场景骨架逐句默认词填出完整句（无空槽）
   function fill(s, defs) {
@@ -59,6 +67,13 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     if (/\\{\{/.test(fill(s.en, s.def))) fail('场景骨架残留空槽: ' + s.name);
   });
   pass('三套场景骨架默认填词后无空槽');
+
+  // 3b. 因果链骨架补逐句 def：so that / can 后必须是完整谓语（2026-12-02 修）
+  const causal = p2.skeletons.find(s => s.name === '因果链');
+  const cf = fill(causal.en, causal.def);
+  if (/so that make\b|can useful\b/.test(cf)) fail('因果链默认词仍缺主语/动词: ' + cf);
+  if (/\{\{/.test(cf)) fail('因果链残留空槽: ' + cf);
+  pass('因果链骨架默认填词后 so that / can 后语法完整');
 
   // 4. 前端渲染：三段都有 tab，第二段落款/换行生效
   ['sw_func_p1', 'sw_func_p2', 'sw_func_p3'].forEach(id => {
