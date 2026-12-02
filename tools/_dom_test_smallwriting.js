@@ -93,10 +93,10 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   // 6. 衔接词口径：禁用栏点名旧三连，推荐栏给稳组/换皮组，保留简单正确原则
   const banned = data.linkers.map(x => x.banned).join(' | ');
   const better = data.linkers.map(x => x.better).join(' ');
-  if (!/To begin with/.test(banned)) fail('衔接词禁用栏未点名旧三连 To begin with');
-  if (!/稳组/.test(better) || !/换皮组/.test(better)) fail('衔接词推荐栏缺稳组/换皮组');
+  if (!/First \/ To start with/.test(banned)) fail('衔接词禁用栏未点名 First / To start with');
+  if (!/One point deserves particular attention/.test(better) || !/Equally importantly/.test(better)) fail('衔接词推荐栏缺高级词 One point deserves / Equally importantly');
   if (!/简单正确 > 华丽套话/.test(better)) fail('缺「简单正确 > 华丽套话」原则');
-  else pass('衔接词口径统一：禁用旧三连、推荐稳组/换皮组、含简单正确原则');
+  else pass('衔接词口径统一：禁用 First/To start with、推荐高级词、含简单正确原则');
 
   // 7. 拼装框架不再写死旧三连衔接词，指向功能句卡骨架口径
   const fw = (data.framework || []).map(x => x.en).join(' ');

@@ -53,12 +53,12 @@
   [
    "ving",
    "动词ing形式，比如 putting",
-   "To start with, {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
+   "One point deserves particular attention: {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
   ],
   [
    "detail",
    "题目相关短语或者词",
-   "To start with, {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
+   "One point deserves particular attention: {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
   ],
   [
    "action",
@@ -158,7 +158,7 @@
   [
    "persistence",
    "长期坚持的行为",
-   "More importantly, your persistence in {{persistence}} regarding {{topic}} has turned difficulties into opportunities."
+   "Equally importantly, your persistence in {{persistence}} regarding {{topic}} has turned difficulties into opportunities."
   ],
   [
    "behavior",
@@ -288,12 +288,12 @@
   [
    "aspect1",
    "方面 1",
-   "To start with, it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
+   "One point deserves particular attention: it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
   ],
   [
    "gain1",
    "具体收获 1",
-   "To start with, it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
+   "One point deserves particular attention: it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
   ],
   [
    "aspect2",
@@ -308,12 +308,12 @@
   [
    "content1",
    "内容 1",
-   "More importantly, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
+   "Equally importantly, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
   ],
   [
    "content2",
    "内容 2",
-   "More importantly, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
+   "Equally importantly, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
   ],
   [
    "highlight",
@@ -358,12 +358,12 @@
   [
    "time",
    "时间信息",
-   "First, {{time}} has been set as the official time for {{topic}}, and all {{audience}} are required to attend on time."
+   "One point deserves particular attention: {{time}} has been set as the official time for {{topic}}, and all {{audience}} are required to attend on time."
   ],
   [
    "place",
    "地点信息",
-   "To start with, {{topic}} will take place at {{place}}, providing a fixed venue for all {{audience}}."
+   "One point deserves particular attention: {{topic}} will take place at {{place}}, providing a fixed venue for all {{audience}}."
   ],
   [
    "time1",
@@ -418,12 +418,12 @@
   [
    "session1",
    "重点环节 1",
-   "More importantly, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
+   "Equally importantly, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
   ],
   [
    "session2",
    "重点环节 2",
-   "More importantly, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
+   "Equally importantly, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
   ],
   [
    "arrangement",
@@ -736,8 +736,8 @@
    "label": "第二段 · 建议类 第二句",
    "items": [
     {
-     "en": "To start with, {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
-     "cn": "首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。",
+     "en": "One point deserves particular attention: {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
+     "cn": "有一点尤其值得注意：把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -833,8 +833,8 @@
    "label": "第二段 · 邀请类 第三句",
    "items": [
     {
-     "en": "More importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
-     "cn": "更重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。",
+     "en": "Equally importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
+     "cn": "同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -993,8 +993,8 @@
    "label": "第二段 · 介绍类 第三句",
    "items": [
     {
-     "en": "To start with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
-     "cn": "首先，它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
+     "en": "One point deserves particular attention: it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
+     "cn": "有一点尤其值得注意：它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1025,16 +1025,16 @@
    "label": "第二段 · 通知类 第二句",
    "items": [
     {
-     "en": "First, {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
-     "cn": "首先，{{time}}定为{{topic}}的正式时间，届时全体{{audience}}须准时参加。",
+     "en": "One point deserves particular attention: {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
+     "cn": "有一点尤其值得注意：{{time}}定为{{topic}}的正式时间，届时全体{{audience}}须准时参加。",
      "tier": "must",
      "must": true,
      "freq": 3,
      "tag": "具体展开"
     },
     {
-     "en": "To start with, {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
-     "cn": "首先，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
+     "en": "One point deserves particular attention: {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
+     "cn": "有一点尤其值得注意：{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -1163,7 +1163,7 @@
    "label": "第二段 · 感谢类 第二句（具体谢什么）",
    "items": [
     {
-     "en": "To start with, I was deeply moved by the warm and gracious reception you accorded me during my stay.",
+     "en": "One point deserves particular attention: I was deeply moved by the warm and gracious reception you accorded me during my stay.",
      "cn": "我想衷心感谢你在我逗留期间给予的热情接待。",
      "tag": "具体展开",
      "tier": "must",
@@ -1243,7 +1243,7 @@
    "label": "第二段 · 询问类 第二句（想问什么）",
    "items": [
     {
-     "en": "To start with, I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
+     "en": "One point deserves particular attention: I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
      "cn": "具体而言，我想知道如何更好地适应当地的生活。",
      "tag": "具体展开",
      "tier": "must",
@@ -1283,8 +1283,8 @@
    "label": "第二段 · 观点类 第二句（我的看法）",
    "items": [
     {
-     "en": "First, I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
-     "cn": "首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。",
+     "en": "One point deserves particular attention: I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
+     "cn": "有一点尤其值得注意：你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
@@ -1454,8 +1454,8 @@
     ],
     [
      "p2_advice_s2#0",
-     "To start with, {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
-     "首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。"
+     "One point deserves particular attention: {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
+     "有一点尤其值得注意：把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。"
     ],
     [
      "p2_advice_s3#0",
@@ -1480,7 +1480,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。我想就{{topic}}提几点建议，希望能对你有用。",
-    "为将这些想法落到实处，具体举措列述如下。首先，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。同样重要的是，建议定期{{task}}，这样你就能稳步进步。最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
+    "为将这些想法落到实处，具体举措列述如下。有一点尤其值得注意：把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。同样重要的是，建议定期{{task}}，这样你就能稳步进步。最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
     "如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。感谢你的关注与时间，期待你的回复。"
    ]
   },
@@ -1508,8 +1508,8 @@
     ],
     [
      "p2_invite_s3#0",
-     "More importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
-     "更重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。"
+     "Equally importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
+     "同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。"
     ],
     [
      "p2_invite_s4#0",
@@ -1529,7 +1529,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。很高兴邀请你参加{{topic}}。",
-    "至于本次活动，具体安排如下。具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。更重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后但同样重要的是，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
+    "至于本次活动，具体安排如下。具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后但同样重要的是，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
     "我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。"
    ]
   },
@@ -1552,8 +1552,8 @@
     ],
     [
      "p2_thanks_s2#0",
-     "To start with, I was deeply moved by the warm and gracious reception you accorded me during my stay.",
-     "首先，在我逗留期间你所给予的热情款待让我深受触动。"
+     "One point deserves particular attention: I was deeply moved by the warm and gracious reception you accorded me during my stay.",
+     "有一点尤其值得注意：在我逗留期间你所给予的热情款待让我深受触动。"
     ],
     [
      "p2_thanks_s3#0",
@@ -1578,7 +1578,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。我写此信，旨在对你给予我的无私帮助表达由衷的谢意。",
-    "具体而言，你的多方面善意格外值得我由衷感激。首先，在我逗留期间你所给予的热情款待让我深受触动。除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。",
+    "具体而言，你的多方面善意格外值得我由衷感激。有一点尤其值得注意：在我逗留期间你所给予的热情款待让我深受触动。除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。",
     "再次向你致以诚挚的谢意，并衷心希望我们能保持密切联系。感谢你的宝贵时间与长久善意，祝你一切顺遂。"
    ]
   },
@@ -1748,8 +1748,8 @@
     ],
     [
      "p2_intro_s3#0",
-     "To start with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
-     "首先，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。"
+     "One point deserves particular attention: it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
+     "有一点尤其值得注意：它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。"
     ],
     [
      "p2_intro_s2#2",
@@ -1801,8 +1801,8 @@
       ],
       [
        "p2_intro_s3#0",
-       "To start with, it encompasses a moving story of an old fisherman, thereby empowering readers to gain a deeper understanding of perseverance.",
-       "首先，它包含一个老渔夫的动人故事，使读者能够更深入地理解坚持的意义。"
+       "One point deserves particular attention: it encompasses a moving story of an old fisherman, thereby empowering readers to gain a deeper understanding of perseverance.",
+       "有一点尤其值得注意：它包含一个老渔夫的动人故事，使读者能够更深入地理解坚持的意义。"
       ],
       [
        "p2_intro_s4#0",
@@ -1842,8 +1842,8 @@
     ],
     [
      "p2_notice_s2#0",
-     "First, {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
-     "首先，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。"
+     "One point deserves particular attention: {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
+     "有一点尤其值得注意：{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。"
     ],
     [
      "p2_notice_s3#0",
@@ -1868,7 +1868,7 @@
    ],
    "cn_paras": [
     "为进一步推动{{topic}}，学校决定发布以下通知。",
-    "现将本次活动的具体安排通知如下。首先，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后但同样重要的是，全体参会人员须严格遵守{{requirement}}，从而确保活动有序开展。",
+    "现将本次活动的具体安排通知如下。有一点尤其值得注意：{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后但同样重要的是，全体参会人员须严格遵守{{requirement}}，从而确保活动有序开展。",
     "请你{{expect}}，以便{{topic}}能够得到妥善安排。请仔细查阅本通知，并将有关详情转告给所有相关人员。"
    ],
    "variants": [
@@ -1890,8 +1890,8 @@
       ],
       [
        "p2_notice_s2#1",
-       "To start with, the volunteer training will take place at the Student Center, which is convenient for all volunteers.",
-       "首先，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。"
+       "One point deserves particular attention: the volunteer training will take place at the Student Center, which is convenient for all volunteers.",
+       "有一点尤其值得注意：志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。"
       ],
       [
        "p2_notice_s3#0",
@@ -1916,7 +1916,7 @@
      ],
      "cn_paras": [
       "为招募夏令营志愿者，学校决定发布以下通知。",
-      "本次活动的具体安排如下。首先，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后但同样重要的是，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
+      "本次活动的具体安排如下。有一点尤其值得注意：志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后但同样重要的是，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
       "请于 6 月 20 日前将报名表交至学生会办公室，以便活动得到妥善安排。请仔细阅读本通知并转告相关人员。"
      ]
     }
@@ -1941,8 +1941,8 @@
     ],
     [
      "p2_inquire_s2#0",
-     "To start with, I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
-     "首先，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。"
+     "One point deserves particular attention: I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
+     "有一点尤其值得注意：我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。"
     ],
     [
      "p2_inquire_s2#1",
@@ -1967,7 +1967,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。希望能有机会和你更详细地谈谈{{topic}}。",
-    "具体而言，对于以下几点，若能得到您的宝贵指点我将不胜感激。首先，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。除此之外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。",
+    "具体而言，对于以下几点，若能得到您的宝贵指点我将不胜感激。有一点尤其值得注意：我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。除此之外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。",
     "若您能在百忙之中尽早赐复（如能在{{deadline}}前更好），我将感激不尽。万分感谢您的慷慨与宝贵时间，诚挚期待您的回音。"
    ]
   },
@@ -1995,8 +1995,8 @@
     ],
     [
      "p2_opinion_s2#0",
-     "First, I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
-     "首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。"
+     "One point deserves particular attention: I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
+     "有一点尤其值得注意：你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。"
     ],
     [
      "p2_opinion_s2#1",
@@ -2021,7 +2021,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。收到你用心写来的信函，我感到十分欣喜。借此信，我想就{{topic}}与你交流几点思考。",
-    "在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
+    "在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。有一点尤其值得注意：你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
     "若时间允许，我也极其好奇并期待了解你对这些见解的看法。感谢你慷慨分享你的创作历程，期待我们能保持持续的交流。"
    ]
   }
@@ -2232,9 +2232,9 @@
    "cn": "② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。"
   },
   {
-   "en": "要点①（该类型 s2 必背句；要序号用 To start with, / Equally importantly, 或直接 so that 自带因果）",
-   "trans": "首先，……",
-   "cn": "③ 主体第一点：从第二段对应类型挑第 2 句。衔接词按功能句卡第二段那套骨架走，序号稳组用 To start with / Equally importantly / Finally，因果链靠 so that / This way 自带逻辑，别再套旧三连。"
+   "en": "要点①（该类型 s2 必背句；第一点用 One point deserves particular attention:，或 so that 自带因果）",
+   "trans": "有一点尤其值得注意，……",
+   "cn": "③ 主体第一点：从第二段对应类型挑第 2 句。第一点衔接词已升级为 One point deserves particular attention:，第二点用 Equally importantly,；因果链靠 so that / This way 自带逻辑，别再写 First / To start with。"
   },
   {
    "en": "要点②（单一型：本类型 s3；结合型：第二个功能的 s2；用 Equally importantly, / By doing so 接）",
@@ -2249,8 +2249,8 @@
  ],
  "linkers": [
   {
-   "banned": "To begin with / In addition / Furthermore（三连模板腔）",
-   "better": "稳组（材料原句）：so that / This way / By doing so 自带因果；要序号用 To start with → Equally importantly → Finally（功能句卡 5 套骨架可切）"
+   "banned": "First / To start with / To begin with（太简单）",
+   "better": "第一点用 One point deserves particular attention:，第二点用 Equally importantly,，收尾靠 By doing so / Otherwise；材料原句因果链 so that / This way 也通用（功能句卡 5 套骨架可切）"
   },
   {
    "banned": "换皮组只有一套，和别人撞句",
@@ -2491,8 +2491,8 @@
      "freq": 3
     },
     {
-     "en": "First, {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.",
-     "cn": "首先，{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。",
+     "en": "One point deserves particular attention: {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.",
+     "cn": "有一点尤其值得注意：{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。",
      "def": {
       "noun": {
        "en": "adequate nutrition",
@@ -3031,7 +3031,7 @@
   "core": 4,
   "core_words": 43,
   "must": 20,
-  "must_words": 343,
+  "must_words": 359,
   "ammo": 43,
   "freq3": 43,
   "guide": 17
