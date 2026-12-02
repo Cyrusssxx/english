@@ -75,6 +75,28 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (/\{\{/.test(cf)) fail('因果链残留空槽: ' + cf);
   pass('因果链骨架默认填词后 so that / can 后语法完整');
 
+  // 3c. 全功能句卡弹药句：默认词填出后不得有语病/空槽（2026-12-02 逐句审查）
+  const allFill = [];
+  sw.func_cards.forEach(c => {
+    (c.pool || []).forEach((it, i) => {
+      const en = fill(it.en, it.def), cn = fill(it.cn, it.def);
+      allFill.push({ id: c.id + '#pool' + i, en, cn });
+    });
+    (c.skeletons || []).forEach((s, i) => allFill.push({ id: c.id + '#skel' + i, en: fill(s.en, s.def), cn: fill(s.cn, s.def) }));
+  });
+  const badPattern = [
+    [/how to (the|a|an) /, 'how to + 名词'],
+    [/of (take|make|do|get|learn|read|write|improve|join|use) /, 'of + 动词原形'],
+    [/gain (build|make|take|get|learn|improve|enjoy) /, 'gain + 动词短语'],
+    [/^[a-z]/, '英文句首小写'],
+    [/'s daily life/, '复数 + s 所有格'],
+    [/\{\{/, '残留空槽'],
+  ];
+  const hits = [];
+  allFill.forEach(x => badPattern.forEach(([re, why]) => { if (re.test(x.en)) hits.push(x.id + ' [' + why + '] ' + x.en.slice(0, 60)); }));
+  if (hits.length) fail('默认填词语病:\n    ' + hits.join('\n    '));
+  pass('全部骨架+弹药句 ' + allFill.length + ' 条默认填词无语法硬伤');
+
   // 4. 前端渲染：三段都有 tab，第二段落款/换行生效
   ['sw_func_p1', 'sw_func_p2', 'sw_func_p3'].forEach(id => {
     const c = d.getElementById(id);

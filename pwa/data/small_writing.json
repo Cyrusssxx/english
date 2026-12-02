@@ -2417,6 +2417,12 @@
     {
      "en": "I recently came across an announcement inviting suggestions on how to {{topic}}. I am therefore writing to offer several practical recommendations.",
      "cn": "我最近看到一则征集关于如何{{topic}}的建议的通知。因此我写信提出几点切实可行的建议。",
+     "def": {
+      "topic": {
+       "en": "organize a charity sale on campus",
+       "cn": "在校内组织一场义卖"
+      }
+     },
      "tag": "给机构建议",
      "cat": "按题型开场",
      "freq": 2
@@ -2734,6 +2740,12 @@
     {
      "en": "We should get into the good habit of {{task}}.",
      "cn": "我们应该养成{{task}}的好习惯。",
+     "def": {
+      "task": {
+       "en": "taking notes in class",
+       "cn": "上课记笔记"
+      }
+     },
      "tag": "习惯",
      "cat": "建议·三步法",
      "freq": 2
@@ -2772,6 +2784,12 @@
     {
      "en": "{{topic}} is widely used in China and has become an important part of daily life.",
      "cn": "{{topic}}在中国被广泛使用，已成为日常生活的重要组成部分。",
+     "def": {
+      "topic": {
+       "en": "Paper cutting",
+       "cn": "剪纸"
+      }
+     },
      "tag": "现状",
      "cat": "介绍·说明",
      "freq": 2
@@ -2874,8 +2892,14 @@
      "freq": 2
     },
     {
-     "en": "Equally importantly, it is closely related to {{audience}}'s daily life.",
+     "en": "Equally importantly, it is closely related to the daily life of {{audience}}.",
      "cn": "同样重要的是，它与{{audience}}的日常生活密切相关。",
+     "def": {
+      "audience": {
+       "en": "young people",
+       "cn": "年轻人"
+      }
+     },
      "tag": "次因",
      "cat": "原因·解释",
      "freq": 2
@@ -3025,6 +3049,12 @@
     {
      "en": "I am sure you will not only enjoy {{experience}} but also gain {{benefit}}.",
      "cn": "我相信你不仅能享受{{experience}}，还能收获{{benefit}}。",
+     "def": {
+      "benefit": {
+       "en": "a great deal of useful experience",
+       "cn": "大量有用的经验"
+      }
+     },
      "tag": "额外收获",
      "cat": "客套收尾",
      "freq": 2
