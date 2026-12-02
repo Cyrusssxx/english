@@ -6111,3 +6111,24 @@ html.dark .swt-cur b { color: #6ee7b7; }
     .swt-custom { grid-template-columns: 1fr; }
     .swt-list { max-height: 220px; }
 }
+
+/* 2026-12-02：所有 {{占位符}} 都可点替换——非 topic 芯片也要有可点外观与填好态。
+   用 :not(.sw-topic-ph) 隔开，避免覆盖 topic 原有绿色填充样式。 */
+.sw-fill-ph:not(.sw-topic-ph) { cursor: pointer; border-bottom: 1px dashed rgba(98,128,159,.55); }
+.sw-fill-ph:not(.sw-topic-ph):hover { background: rgba(29,111,208,.14); }
+.sw-fill-ph:not(.sw-topic-ph).is-filled {
+    color: #0f766e; font-style: normal; background: rgba(13,148,136,.1);
+    border-bottom-color: rgba(13,148,136,.5);
+}
+html.dark .sw-fill-ph:not(.sw-topic-ph) { border-bottom-color: #8fb4d8; }
+html.dark .sw-fill-ph:not(.sw-topic-ph).is-filled {
+    color: #6ee7b7; background: rgba(16,185,129,.14); border-bottom-color: rgba(110,231,183,.5);
+}
+body.sw-drill-on .sw-drill-ph.sw-fill-ph:not(.sw-topic-ph).is-filled:not(.on),
+html.dark body.sw-drill-on .sw-drill-ph.sw-fill-ph:not(.sw-topic-ph).is-filled:not(.on) {
+    color: transparent; background: rgba(13,148,136,.06); border-bottom: 2px solid var(--primary);
+}
+body.sw-drill-on .sw-drill-ph.sw-fill-ph:not(.sw-topic-ph).is-filled.on,
+html.dark body.sw-drill-on .sw-drill-ph.sw-fill-ph:not(.sw-topic-ph).is-filled.on {
+    color: #0f766e; background: rgba(13,148,136,.14);
+}

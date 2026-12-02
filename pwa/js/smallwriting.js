@@ -16,31 +16,40 @@ function swEsc(s) {
    候选词真源：tools/build_writing_words.py 的 lettertopic 组 → data/writing_words.json。
    与点句翻译/查词/划词互不抢事件：选词卡在 document 捕获阶段拦 click。 */
 const SW_TOPIC_KEY = 'sw_topic_v1';
+const SW_FILL_KEY = 'sw_fills_v1';
 let swTopic = null;          // { en, cn }，null = 保留 {{topic}} 模板
+let swFills = {};            // 其它占位符：{ token: { en, cn } }，全篇按 token 统一替换
 let swTopicWords = null;     // lettertopic 组候选词
-let swTopicPop = null;
+let swFillPop = null, swFillAnchor = null;
+let swFillToken = 'topic';
 
-function swTopicLoadState() {
+function swFillLoadState() {
     try {
         const raw = JSON.parse(localStorage.getItem(SW_TOPIC_KEY) || 'null');
         swTopic = (raw && typeof raw.en === 'string' && raw.en.trim())
             ? { en: raw.en.trim(), cn: String(raw.cn || raw.en).trim() } : null;
     } catch (e) { swTopic = null; }
+    try {
+        const raw = JSON.parse(localStorage.getItem(SW_FILL_KEY) || '{}');
+        swFills = (raw && typeof raw === 'object' && !Array.isArray(raw)) ? raw : {};
+    } catch (e) { swFills = {}; }
 }
-swTopicLoadState();
+swFillLoadState();
 
 /** 中文译文里嵌中文主题词，英文句嵌英文；整段有汉字即判中文 */
 function swTopicIsCn(s) { return /[\u4e00-\u9fff]/.test(String(s || '')); }
 
-/** 占位符芯片：topic 单独做成可点、可填的槽位，其余占位符照旧 */
+/** 占位符芯片：所有 {{token}} 都可点替换；topic 另有顶部选词按钮，走同一套填词逻辑 */
 function swChip(tok, cn) {
-    if (tok !== 'topic') return '<span class="sw-ph">{{' + swEsc(tok) + '}}</span>';
-    const cls = 'sw-ph sw-topic-ph' + (swTopic ? ' is-filled' : '');
-    const label = swTopic ? (cn ? swTopic.cn : swTopic.en) : '{{topic}}';
-    const title = swTopic
-        ? '当前主题词：' + swTopic.en + '（' + swTopic.cn + '）· 点击更换或恢复占位符'
-        : '点这里选具体主题词，嵌进整封模板';
-    return '<span class="' + cls + '" data-sw-topic="1" title="' + swEsc(title) + '">' + swEsc(label) + '</span>';
+    const v = tok === 'topic' ? swTopic : swFills[tok];
+    const filled = !!(v && String(v.en || '').trim());
+    const cls = 'sw-ph sw-fill-ph' + (tok === 'topic' ? ' sw-topic-ph' : '') + (filled ? ' is-filled' : '');
+    const label = filled ? (cn ? (v.cn || v.en) : v.en) : '{{' + tok + '}}';
+    const title = filled
+        ? '当前：' + v.en + (v.cn ? '（' + v.cn + '）' : '') + ' · 点击更换或恢复 {{' + tok + '}}'
+        : '点这里填 {{' + tok + '}}';
+    return '<span class="' + cls + '" data-sw-token="' + swEsc(tok) + '"'
+        + (tok === 'topic' ? ' data-sw-topic="1"' : '') + ' title="' + swEsc(title) + '">' + swEsc(label) + '</span>';
 }
 
 /** 先把 {{token}} 抽出来做成占位符芯片，再转义其余文本 */
@@ -64,7 +73,66 @@ function swKwPh(s) {
     }).join('');
 }
 
-/* ---------- {{topic}} 选词卡 ---------- */
+/* ---------- 占位符选词卡（topic 与其它 token 通用，2026-12-02） ---------- */
+
+/** 其它 token 的候选填法：每个 2~3 条，少而准；不在表里的 token 只给「自己写」 */
+const SW_FILL_WORDS = {
+    task: [
+        { en: 'take an online course', cn: '参加在线课程' },
+        { en: 'practise regularly', cn: '定期练习' },
+        { en: 'seek professional guidance', cn: '寻求专业指导' },
+    ],
+    goal: [
+        { en: 'improve your translation skills', cn: '提高翻译能力' },
+        { en: 'make steady progress', cn: '稳步进步' },
+        { en: 'build up your confidence', cn: '建立信心' },
+    ],
+    activity: [
+        { en: 'the English speech contest', cn: '英语演讲比赛' },
+        { en: 'the charity sale', cn: '义卖活动' },
+        { en: 'the book donation drive', cn: '图书捐赠活动' },
+    ],
+    action: [
+        { en: 'practise every day', cn: '每天练习' },
+        { en: 'ask for feedback', cn: '寻求反馈' },
+    ],
+    prep: [
+        { en: 'learning about the basics', cn: '了解基础知识' },
+        { en: 'making a simple plan', cn: '制定简单计划' },
+    ],
+    result: [
+        { en: 'make a wiser choice', cn: '做出更明智的选择' },
+        { en: 'avoid common mistakes', cn: '避免常见错误' },
+    ],
+    reason: [
+        { en: 'a heavy workload', cn: '学业负担重' },
+        { en: 'a lack of practice', cn: '缺乏练习' },
+    ],
+    benefit: [
+        { en: 'build up your confidence', cn: '建立信心' },
+        { en: 'save a lot of time', cn: '节省大量时间' },
+    ],
+    purpose: [
+        { en: 'ask for advice', cn: '征求意见' },
+        { en: 'share some practical suggestions', cn: '分享几条实用建议' },
+    ],
+    point1: [
+        { en: 'regular practice is the key', cn: '定期练习是关键' },
+        { en: 'a clear plan comes first', cn: '先要有清晰的计划' },
+    ],
+    point2: [
+        { en: 'feedback can speed up your progress', cn: '反馈能加快进步' },
+        { en: 'small steps add up', cn: '小步骤累积起来很有效' },
+    ],
+    expect: [
+        { en: 'reply to me', cn: '给我回信' },
+        { en: 'let me know your decision', cn: '告诉我你的决定' },
+    ],
+    deadline: [
+        { en: 'this Friday', cn: '本周五' },
+        { en: 'the end of this month', cn: '本月底' },
+    ],
+};
 
 /** fetch 失败时也能 lazily 重试；词表为空仍可用「自己写」 */
 function swTopicEnsureWords() {
@@ -72,21 +140,48 @@ function swTopicEnsureWords() {
     return fetch('data/writing_words.json', { cache: 'no-cache' })
         .then(r => r.json()).then(d => {
             const g = (d.groups || []).find(x => x.id === 'lettertopic');
+            const seen = Object.create(null);
             swTopicWords = ((g && g.items) || []).map(x => ({
                 en: String(x.en || ''), cn: String(x.cn || ''), sub: String(x.sub || '')
-            }));
+            })).filter(w => {
+                const k = w.en.trim().toLowerCase();
+                if (!k || seen[k]) return false;
+                seen[k] = 1;
+                return true;
+            });
             return swTopicWords;
         }).catch(() => { swTopicWords = []; return swTopicWords; });
 }
 
-function swTopicClose() {
-    if (swTopicPop) { swTopicPop.remove(); swTopicPop = null; }
+/** 按 token 取候选，统一按 en 小写去重（topic 走外部词表） */
+function swFillWords(tok) {
+    if (tok === 'topic') return swTopicEnsureWords();
+    const seen = Object.create(null), out = [];
+    (SW_FILL_WORDS[tok] || []).forEach(w => {
+        const k = String(w.en || '').trim().toLowerCase();
+        if (!k || seen[k]) return;
+        seen[k] = 1;
+        out.push({ en: String(w.en).trim(), cn: String(w.cn || w.en).trim(), sub: '常用填法' });
+    });
+    return Promise.resolve(out);
 }
 
-function swTopicFillText(s) {
-    if (!swTopic || !s) return s;
-    return String(s).replace(/\{\{topic\}\}/g, swTopic.en);
+function swFillClose() {
+    if (swFillPop) { swFillPop.remove(); swFillPop = null; swFillAnchor = null; }
 }
+function swTopicClose() { swFillClose(); }
+
+function swFillValue(tok) { return tok === 'topic' ? swTopic : swFills[tok]; }
+
+/** 复制整封/组复制时把已填占位符全部嵌进去（英文填 en） */
+function swFillText(s) {
+    if (!s) return s;
+    return String(s).replace(/\{\{([^}]+)\}\}/g, (m, tok) => {
+        const v = swFillValue(tok);
+        return (v && String(v.en || '').trim()) ? v.en : m;
+    });
+}
+function swTopicFillText(s) { return swFillText(s); }
 
 /** 填好主题词后重渲染所有用到占位符芯片的区域；高亮按主题词分桶，避免字符偏移错位 */
 function swTopicSyncBtn() {
@@ -108,24 +203,32 @@ function swTopicRerender() {
     swTopicSyncBtn();
 }
 
-function swTopicApply(next) {
-    swTopic = (next && String(next.en || '').trim())
+function swFillApply(token, next) {
+    const v = (next && String(next.en || '').trim())
         ? { en: String(next.en).trim(), cn: String(next.cn || next.en).trim() }
         : null;
-    try {
-        if (swTopic) localStorage.setItem(SW_TOPIC_KEY, JSON.stringify(swTopic));
-        else localStorage.removeItem(SW_TOPIC_KEY);
-    } catch (e) { /* ignore */ }
-    swTopicClose();
+    if (token === 'topic') {
+        swTopic = v;
+        try {
+            if (v) localStorage.setItem(SW_TOPIC_KEY, JSON.stringify(v));
+            else localStorage.removeItem(SW_TOPIC_KEY);
+        } catch (e) { /* ignore */ }
+    } else {
+        if (v) swFills[token] = v; else delete swFills[token];
+        try { localStorage.setItem(SW_FILL_KEY, JSON.stringify(swFills)); } catch (e) { /* ignore */ }
+    }
+    swFillClose();
     swTopicRerender();
 }
+function swTopicApply(next) { swFillApply('topic', next); }
 
 /** 候选列表（可搜索）；按 sub 分块，顺序即数据顺序 */
 function swTopicPaintList(pop, q) {
     const list = pop.querySelector('.swt-list');
-    if (!list || !swTopicWords) return;
+    if (!list) return;
+    const words = pop._swWords || [];
     const needle = String(q || '').trim().toLowerCase();
-    const hit = swTopicWords.filter(w => !needle
+    const hit = words.filter(w => !needle
         || w.en.toLowerCase().indexOf(needle) >= 0
         || w.cn.indexOf(needle) >= 0
         || w.sub.indexOf(needle) >= 0);
@@ -139,47 +242,55 @@ function swTopicPaintList(pop, q) {
         + '</div>').join('');
 }
 
-function swTopicOpen(anchor) {
-    swTopicClose();
+function swFillOpen(token, anchor) {
+    swFillClose();
+    token = token || 'topic';
+    swFillToken = token;
     if (typeof wrCloseWordPops === 'function') wrCloseWordPops();   // 与查词卡互斥，不叠两层
     if (typeof wrTopicClose === 'function') wrTopicClose();         // 大作文那张 topic 预览卡（本页不会命中）
+    const cur = swFillValue(token);
+    const ph = '{{' + token + '}}';
     const pop = document.createElement('div');
     pop.className = 'sw-topic-pop';
-    pop.innerHTML = '<div class="swt-head"><span class="swt-title">替换 {{topic}}</span>'
+    pop.dataset.token = token;
+    pop._swWords = [];
+    pop.innerHTML = '<div class="swt-head"><span class="swt-title">替换 ' + swEsc(ph) + '</span>'
         + '<button type="button" class="swt-x" title="关闭">✕</button></div>'
-        + '<div class="swt-cur">当前：' + (swTopic
-            ? '<b>' + swEsc(swTopic.en) + '</b> · ' + swEsc(swTopic.cn)
-            : '<b>{{topic}}</b> · 未填') + '</div>'
-        + '<input type="search" class="swt-search" placeholder="搜主题词：中文 / 英文 / 分类">'
+        + '<div class="swt-cur">当前：' + (cur && String(cur.en || '').trim()
+            ? '<b>' + swEsc(cur.en) + '</b> · ' + swEsc(cur.cn || '')
+            : '<b>' + swEsc(ph) + '</b> · 未填') + '</div>'
+        + '<input type="search" class="swt-search" placeholder="搜填法：中文 / 英文 / 分类">'
         + '<div class="swt-list"><span class="swt-loading">加载中…</span></div>'
         + '<div class="swt-custom"><span class="swt-custom-t">自己写</span>'
-        + '<input type="text" class="swt-en" placeholder="英文主题词，如 the charity sale">'
+        + '<input type="text" class="swt-en" placeholder="英文填法，如 the charity sale">'
         + '<input type="text" class="swt-cn" placeholder="中文（可留空）">'
         + '<button type="button" class="swt-apply">套用</button></div>'
-        + '<button type="button" class="swt-clear">↩ 恢复 {{topic}}</button>';
+        + '<button type="button" class="swt-clear">↩ 恢复 ' + swEsc(ph) + '</button>';
     document.body.appendChild(pop);
-    swTopicPop = pop;
+    swFillPop = pop;
+    swFillAnchor = anchor;
     if (typeof wrPopPlace === 'function') wrPopPlace(pop, anchor);
     else { pop.style.left = '12px'; }
 
-    swTopicEnsureWords().then(() => {
-        if (swTopicPop !== pop) return;
+    swFillWords(token).then(words => {
+        if (swFillPop !== pop) return;
+        pop._swWords = words;
         const search = pop.querySelector('.swt-search');
         swTopicPaintList(pop, search ? search.value : '');
     });
 
     pop.addEventListener('click', e => {
         if (!e.target.closest) return;
-        if (e.target.closest('.swt-x')) { swTopicClose(); return; }
+        if (e.target.closest('.swt-x')) { swFillClose(); return; }
         const it = e.target.closest('.swt-item');
-        if (it) { swTopicApply({ en: it.dataset.en, cn: it.dataset.cn }); return; }
+        if (it) { swFillApply(token, { en: it.dataset.en, cn: it.dataset.cn }); return; }
         if (e.target.closest('.swt-apply')) {
             const en = pop.querySelector('.swt-en');
             const cn = pop.querySelector('.swt-cn');
-            if (en && en.value.trim()) swTopicApply({ en: en.value, cn: cn && cn.value.trim() ? cn.value : en.value });
+            if (en && en.value.trim()) swFillApply(token, { en: en.value, cn: cn && cn.value.trim() ? cn.value : en.value });
             return;
         }
-        if (e.target.closest('.swt-clear')) { swTopicApply(null); return; }
+        if (e.target.closest('.swt-clear')) { swFillApply(token, null); return; }
     });
     const search = pop.querySelector('.swt-search');
     if (search) search.addEventListener('input', () => swTopicPaintList(pop, search.value));
@@ -189,31 +300,36 @@ function swTopicOpen(anchor) {
         });
     });
 }
+function swTopicOpen(anchor) { swFillOpen('topic', anchor); }
 
 /* 捕获阶段拦 click：芯片在 .sw-ls 内，冒泡会给点句翻译；查词/划词也在冒泡阶段。
    这里 stopPropagation 一次性全挡住，且点选卡内部点击不往外漏。 */
 if (typeof document !== 'undefined') {
     document.addEventListener('click', e => {
         if (!e.target || !e.target.closest) return;
-        const chip = e.target.closest('.sw-topic-ph');
+        const chip = e.target.closest('.sw-fill-ph');
         if (chip) {
-            // 填空自测里 topic 也是一道填空：这一下先给「显示答案」，不弹选词卡
+            // 填空自测里这一下先给「显示答案」，不弹选词卡
             if (chip.classList.contains('sw-drill-ph') && swDrillFill) return;
             e.preventDefault();
             e.stopPropagation();
-            swTopicOpen(chip);
+            swFillOpen(chip.dataset.swToken || 'topic', chip);
             return;
         }
-        if (swTopicPop && !e.target.closest('.sw-topic-pop')) swTopicClose();
+        if (swFillPop && !e.target.closest('.sw-topic-pop')) swFillClose();
     }, true);
     document.addEventListener('keydown', e => {
-        if (e.key === 'Escape' && swTopicPop) swTopicClose();
+        if (e.key === 'Escape' && swFillPop) swFillClose();
     });
-    window.addEventListener('scroll', e => {
-        if (e.target && e.target.closest && e.target.closest('.sw-topic-pop')) return;
-        swTopicClose();
-    }, { capture: true, passive: true });
-    window.addEventListener('resize', swTopicClose, { passive: true });
+    /* 滚动/缩放不再关卡（滚轮滚到列表尽头会串到页面滚动，老逻辑误关）。
+       改为跟着锚点重新定位；锚点随重渲染失效时静默忽略。 */
+    const swFillReposition = () => {
+        if (!swFillPop || !swFillAnchor || typeof wrPopPlace !== 'function') return;
+        if (!swFillAnchor.isConnected || !document.body.contains(swFillPop)) return;
+        try { wrPopPlace(swFillPop, swFillAnchor); } catch (e) { /* ignore */ }
+    };
+    window.addEventListener('scroll', swFillReposition, { passive: true });
+    window.addEventListener('resize', swFillReposition, { passive: true });
 }
 
 function swBank(id) { return (SW.banks || []).find(b => b.id === id); }
@@ -879,12 +995,17 @@ function swDrillEn(en) {
     return String(en == null ? '' : en).split(/(\{\{[^}]+\}\})/g).map(seg => {
         const m = /^\{\{([^}]+)\}\}$/.exec(seg);
         if (!m) return swEsc(seg);
-        if (m[1] === 'topic') {
-            return '<span class="sw-drill-ph sw-topic-ph' + (swTopic ? ' is-filled' : '') + '" data-sw-topic="1" tabindex="0" role="button" title="'
-                + swEsc(swTopic ? ('当前主题词：' + swTopic.en + ' · 点击更换') : '点这里选具体主题词，嵌进整封模板') + '">'
-                + swEsc(swTopic ? swTopic.en : 'topic') + '</span>';
-        }
-        return '<span class="sw-drill-ph" tabindex="0" role="button" title="点开看填什么">' + swEsc(m[1]) + '</span>';
+        const tok = m[1];
+        const v = swFillValue(tok);
+        const filled = !!(v && String(v.en || '').trim());
+        const cls = 'sw-drill-ph sw-fill-ph' + (tok === 'topic' ? ' sw-topic-ph' : '') + (filled ? ' is-filled' : '');
+        const title = filled
+            ? '当前：' + v.en + ' · 点击更换或恢复 {{' + tok + '}}'
+            : '点这里填 {{' + tok + '}}';
+        return '<span class="' + cls + '" data-sw-token="' + swEsc(tok) + '"'
+            + (tok === 'topic' ? ' data-sw-topic="1"' : '')
+            + ' tabindex="0" role="button" title="' + swEsc(title) + '">'
+            + swEsc(filled ? v.en : tok) + '</span>';
     }).join('');
 }
 
