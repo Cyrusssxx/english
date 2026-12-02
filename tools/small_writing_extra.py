@@ -942,8 +942,8 @@ FUNC_CARDS = [
         # 前端按 card.id 记住选择；中文中性直译、方便背诵。
         'skeletons': [
             {'name': '建议信', 'tip': '给朋友 / 学弟学妹提建议 · 第一点是具体动作，别写抽象',
-             'en': 'One point worth noting is that you should {{action1}}. More importantly, it is highly recommended that you {{action2}}. Finally, you must {{action3}}. By doing so, you will {{benefit}}.',
-             'cn': '值得注意的一点是，你应该{{action1}}。更重要的是，强烈建议你{{action2}}。最后，你必须{{action3}}。这样你就能{{benefit}}。',
+             'en': 'One point worth noting is that you should {{action1}}. Equally importantly, it is highly recommended that you {{action2}}. Finally, you can also {{action3}}. By doing so, you will {{benefit}}.',
+             'cn': '值得注意的一点是，你应该{{action1}}。同样重要的是，强烈建议你{{action2}}。最后，你还可以{{action3}}。这样你就能{{benefit}}。',
              'def': {'action1': {'en': 'read English newspapers every day', 'cn': '每天读英文报纸'},
                      'action2': {'en': 'find a language partner to practice speaking', 'cn': '找个语伴练习口语'},
                      'action3': {'en': 'stick to this habit for at least a month', 'cn': '把这个习惯至少坚持一个月'},
@@ -955,9 +955,9 @@ FUNC_CARDS = [
                      'feature2': {'en': 'experience traditional crafts in person', 'cn': '亲身体验传统手工艺'},
                      'task': {'en': 'sign up before Thursday', 'cn': '周四前报名'},
                      'bad_result': {'en': 'miss the chance to join us', 'cn': '错过参加的机会'}}},
-            {'name': '倡议书', 'tip': '呼吁低碳出行 / 节约资源 · More significantly 递进，收尾落到共同行动',
-             'en': 'One point worth noting is that we should {{action1}}. More significantly, we must {{action2}}. Finally, everyone is supposed to {{action3}}. By doing so, we can {{benefit}}.',
-             'cn': '值得注意的一点是，我们应该{{action1}}。更重要的是，我们必须{{action2}}。最后，每个人都应该{{action3}}。这样我们就能{{benefit}}。',
+            {'name': '倡议书', 'tip': '呼吁低碳出行 / 节约资源 · 第二点同样用 Equally importantly 递进，收尾落到共同行动',
+             'en': 'One point worth noting is that we should {{action1}}. Equally importantly, we must {{action2}}. Finally, everyone is supposed to {{action3}}. By doing so, we can {{benefit}}.',
+             'cn': '值得注意的一点是，我们应该{{action1}}。同样重要的是，我们必须{{action2}}。最后，每个人都应该{{action3}}。这样我们就能{{benefit}}。',
              'def': {'action1': {'en': 'choose public transport instead of private cars', 'cn': '选择公共交通而非私家车'},
                      'action2': {'en': 'reduce the use of disposable plastic bags', 'cn': '减少使用一次性塑料袋'},
                      'action3': {'en': 'take the initiative to sort the garbage', 'cn': '主动垃圾分类'},

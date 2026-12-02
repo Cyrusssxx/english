@@ -2462,8 +2462,8 @@
     {
      "name": "建议信",
      "tip": "给朋友 / 学弟学妹提建议 · 第一点是具体动作，别写抽象",
-     "en": "One point worth noting is that you should {{action1}}. More importantly, it is highly recommended that you {{action2}}. Finally, you must {{action3}}. By doing so, you will {{benefit}}.",
-     "cn": "值得注意的一点是，你应该{{action1}}。更重要的是，强烈建议你{{action2}}。最后，你必须{{action3}}。这样你就能{{benefit}}。",
+     "en": "One point worth noting is that you should {{action1}}. Equally importantly, it is highly recommended that you {{action2}}. Finally, you can also {{action3}}. By doing so, you will {{benefit}}.",
+     "cn": "值得注意的一点是，你应该{{action1}}。同样重要的是，强烈建议你{{action2}}。最后，你还可以{{action3}}。这样你就能{{benefit}}。",
      "def": {
       "action1": {
        "en": "read English newspapers every day",
@@ -2509,9 +2509,9 @@
     },
     {
      "name": "倡议书",
-     "tip": "呼吁低碳出行 / 节约资源 · More significantly 递进，收尾落到共同行动",
-     "en": "One point worth noting is that we should {{action1}}. More significantly, we must {{action2}}. Finally, everyone is supposed to {{action3}}. By doing so, we can {{benefit}}.",
-     "cn": "值得注意的一点是，我们应该{{action1}}。更重要的是，我们必须{{action2}}。最后，每个人都应该{{action3}}。这样我们就能{{benefit}}。",
+     "tip": "呼吁低碳出行 / 节约资源 · 第二点同样用 Equally importantly 递进，收尾落到共同行动",
+     "en": "One point worth noting is that we should {{action1}}. Equally importantly, we must {{action2}}. Finally, everyone is supposed to {{action3}}. By doing so, we can {{benefit}}.",
+     "cn": "值得注意的一点是，我们应该{{action1}}。同样重要的是，我们必须{{action2}}。最后，每个人都应该{{action3}}。这样我们就能{{benefit}}。",
      "def": {
       "action1": {
        "en": "choose public transport instead of private cars",

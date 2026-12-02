@@ -45,10 +45,17 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   const advice = p2.skeletons.find(s => s.name === '建议信');
   const notice = p2.skeletons.find(s => s.name === '通知邀请');
   const init = p2.skeletons.find(s => s.name === '倡议书');
-  if (!/One point worth noting is that/.test(advice.en) || !/More importantly/.test(advice.en) || !/By doing so/.test(advice.en)) fail('建议信骨架写法不符');
+  if (!/One point worth noting is that/.test(advice.en) || !/Equally importantly/.test(advice.en) || !/By doing so/.test(advice.en)) fail('建议信骨架写法不符');
   if (!/Beyond that/.test(notice.en) || !/Otherwise/.test(notice.en)) fail('通知邀请骨架缺 Beyond that / Otherwise');
-  if (!/More significantly/.test(init.en) || !/One point worth noting is that/.test(init.en)) fail('倡议书骨架写法不符');
-  else pass('三套场景骨架关键写法（worth noting / Beyond that / Otherwise / More significantly）在位');
+  if (!/Equally importantly/.test(init.en) || !/One point worth noting is that/.test(init.en)) fail('倡议书骨架写法不符');
+  else pass('三套场景骨架关键写法（worth noting / Equally importantly / Beyond that / Otherwise）在位');
+
+  // 2c. 三套场景骨架第二点衔接词口径统一（2026-12-02）：Equally importantly / Beyond that，禁 More importantly / More significantly
+  [advice, notice, init].forEach(s => {
+    if (/More importantly|More significantly/.test(s.en)) fail('第二点衔接词未统一口径: ' + s.name);
+  });
+  if (!/Equally importantly/.test(advice.en) || !/Equally importantly/.test(init.en)) fail('建议信/倡议书第二点缺 Equally importantly');
+  pass('建议信/倡议书第二点统一 Equally importantly，通知邀请保留 Beyond that');
 
   // 2b. p2 三套骨架首句不得重复 p1 的来意/背景句（2026-12-02 修）
   const p1 = sw.func_cards.find(x => x.id === 'sw_func_p1');
