@@ -614,6 +614,8 @@ def main():
                 it['alts'] = m
     for _ph in data['placeholders']:
         if len(_ph) >= 3:
+            # 图例句取自 merge_extra 之前的旧句，口径单独对齐到 Finally
+            _ph[2] = _ph[2].replace('Last but not least, ', 'Finally, ')
             _ph[2], _ = _upgrade_linker(_ph[2], '')
     for _tid, _lv in data['letters'].items():
         for _letter in [_lv] + list(_lv.get('variants', [])):

@@ -73,7 +73,7 @@
   [
    "benefit",
    "好处是什么",
-   "Last but not least, it is advisable for you to {{task}}. Only in this way can you truly {{benefit}}."
+   "Finally, it is advisable for you to {{task}}. Only in this way can you truly {{benefit}}."
   ],
   [
    "join",
@@ -183,12 +183,12 @@
   [
    "next step",
    "未来行动",
-   "Last but not least, this achievement in {{topic}} will surely encourage you to {{next step}}, helping you reach {{goal}}."
+   "Finally, this achievement in {{topic}} will surely encourage you to {{next step}}, helping you reach {{goal}}."
   ],
   [
    "goal",
    "下一阶段目标",
-   "Last but not least, this achievement in {{topic}} will surely encourage you to {{next step}}, helping you reach {{goal}}."
+   "Finally, this achievement in {{topic}} will surely encourage you to {{next step}}, helping you reach {{goal}}."
   ],
   [
    "subject",
@@ -433,17 +433,17 @@
   [
    "requirement",
    "注意事项或要求",
-   "Last but not least, all {{audience}} are required to {{requirement}}, so that {{topic}} can proceed in an orderly way."
+   "Finally, all {{audience}} are required to {{requirement}}, so that {{topic}} can proceed in an orderly way."
   ],
   [
    "item",
    "携带物品或准备事项",
-   "Last but not least, participants should {{item}}, which is necessary for the smooth progress of {{topic}}."
+   "Finally, participants should {{item}}, which is necessary for the smooth progress of {{topic}}."
   ],
   [
    "rule",
    "纪律或安全要求",
-   "Last but not least, please pay special attention to {{rule}}, so as to maintain a safe and tidy environment for {{topic}}."
+   "Finally, please pay special attention to {{rule}}, so as to maintain a safe and tidy environment for {{topic}}."
   ],
   [
    "channel",
@@ -792,8 +792,8 @@
    "label": "第二段 · 建议类 第四句",
    "items": [
     {
-     "en": "Last but not least, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
-     "cn": "最后但同样重要的是，我建议你{{task}}，从长远看这会帮助你真正{{benefit}}。",
+     "en": "Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
+     "cn": "最后，我建议你{{task}}，从长远看这会帮助你真正{{benefit}}。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -849,8 +849,8 @@
    "label": "第二段 · 邀请类 第四句",
    "items": [
     {
-     "en": "Last but not least, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
-     "cn": "最后但同样重要的是，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
+     "en": "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
+     "cn": "最后，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -945,8 +945,8 @@
    "label": "第二段 · 祝贺类 第四句",
    "items": [
     {
-     "en": "Last but not least, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
-     "cn": "最后但同样重要的是，{{topic}}上的这一成就必将激励你{{next step}}，助你迈向{{goal}}。",
+     "en": "Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
+     "cn": "最后，{{topic}}上的这一成就必将激励你{{next step}}，助你迈向{{goal}}。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -1073,8 +1073,8 @@
    "label": "第二段 · 通知类 第四句",
    "items": [
     {
-     "en": "Last but not least, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-     "cn": "最后但同样重要的是，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
+     "en": "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+     "cn": "最后，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -1464,8 +1464,8 @@
     ],
     [
      "p2_advice_s4#0",
-     "Last but not least, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
-     "最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。"
+     "Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
+     "最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。"
     ],
     [
      "p3#0",
@@ -1480,7 +1480,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。我想就{{topic}}提几点建议，希望能对你有用。",
-    "为将这些想法落到实处，具体举措列述如下。值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。同样重要的是，建议定期{{task}}，这样你就能稳步进步。最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
+    "为将这些想法落到实处，具体举措列述如下。值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。同样重要的是，建议定期{{task}}，这样你就能稳步进步。最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
     "如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。感谢你的关注与时间，期待你的回复。"
    ]
   },
@@ -1513,8 +1513,8 @@
     ],
     [
      "p2_invite_s4#0",
-     "Last but not least, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
-     "最后但同样重要的是，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。"
+     "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
+     "最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。"
     ],
     [
      "p3#4",
@@ -1529,7 +1529,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。很高兴邀请你参加{{topic}}。",
-    "至于本次活动，具体安排如下。具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后但同样重要的是，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
+    "至于本次活动，具体安排如下。具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
     "我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。"
    ]
   },
@@ -1611,8 +1611,8 @@
     ],
     [
      "p2_congrats_s4#0",
-     "Last but not least, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
-     "最后但同样重要的是，这一重大突破必将推动你在后续的进取之路上迈向更高峰。"
+     "Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
+     "最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。"
     ],
     [
      "p3#4",
@@ -1627,7 +1627,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。请允许我对你取得的骄人成绩致以最热烈的祝贺。",
-    "更具体地说，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。在很大程度上，这一当之无愧的胜利源自你在{{topic}}中展现出的持续专注与毅力。最后但同样重要的是，这一重大突破必将推动你在后续的进取之路上迈向更高峰。",
+    "更具体地说，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。在很大程度上，这一当之无愧的胜利源自你在{{topic}}中展现出的持续专注与毅力。最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。",
     "我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。愿你在未来的各项追求中继续斩获更辉煌的成就。"
    ]
   },
@@ -1852,8 +1852,8 @@
     ],
     [
      "p2_notice_s4#0",
-     "Last but not least, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-     "最后但同样重要的是，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。"
+     "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+     "最后，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。"
     ],
     [
      "p3#1",
@@ -1868,7 +1868,7 @@
    ],
    "cn_paras": [
     "为进一步推动{{topic}}，学校决定发布以下通知。",
-    "现将本次活动的具体安排通知如下。值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后但同样重要的是，全体参会人员须严格遵守{{requirement}}，从而确保活动有序开展。",
+    "现将本次活动的具体安排通知如下。值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后，全体参会人员须严格遵守{{requirement}}，从而确保活动有序开展。",
     "请你{{expect}}，以便{{topic}}能够得到妥善安排。请仔细查阅本通知，并将有关详情转告给所有相关人员。"
    ],
    "variants": [
@@ -1900,8 +1900,8 @@
       ],
       [
        "p2_notice_s4#0",
-       "Last but not least, all volunteers are requested to strictly abide by the camp rules and the instructions of the organizing committee, thereby ensuring that the program proceeds in an orderly way.",
-       "最后但同样重要的是，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。"
+       "Finally, all volunteers are requested to strictly abide by the camp rules and the instructions of the organizing committee, thereby ensuring that the program proceeds in an orderly way.",
+       "最后，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。"
       ],
       [
        "p3#1",
@@ -1916,7 +1916,7 @@
      ],
      "cn_paras": [
       "为招募夏令营志愿者，学校决定发布以下通知。",
-      "本次活动的具体安排如下。值得注意的一点是，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后但同样重要的是，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
+      "本次活动的具体安排如下。值得注意的一点是，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
       "请于 6 月 20 日前将报名表交至学生会办公室，以便活动得到妥善安排。请仔细阅读本通知并转告相关人员。"
      ]
     }
@@ -2455,8 +2455,8 @@
    "title": "小作文 · 第二段（主体）",
    "subtitle": "分点建议 / 介绍 / 解释 / 询问",
    "skeleton": {
-    "en": "To start with, {{point1}}. Equally importantly, {{point2}}. Finally, {{point3}}.",
-    "cn": "首先，{{point1}}。同样重要的是，{{point2}}。最后，{{point3}}。"
+    "en": "One point worth noting is that {{point1}}. Equally importantly, {{point2}}. Finally, {{point3}}.",
+    "cn": "值得注意的一点是，{{point1}}。同样重要的是，{{point2}}。最后，{{point3}}。"
    },
    "skeletons": [
     {

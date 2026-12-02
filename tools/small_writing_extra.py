@@ -287,7 +287,6 @@ SWAP = [
     ('To begin with, ', 'To start with, '),
     ('In addition, ', 'More importantly, '),
     ('Furthermore, ', 'Beyond that, '),
-    ('Finally, ', 'Last but not least, '),
 ]
 # 同一替换的中文联动（英文前缀 → 中文旧词 → 中文新词）
 LINKER_SWAP = [
@@ -300,21 +299,19 @@ LINKER_SWAP = [
     ('In addition, ', 'Equally importantly, ', '此外，', '同样重要的是，'),
     ('More importantly, ', 'Equally importantly, ', '更重要的是，', '同样重要的是，'),
     ('Furthermore, ', 'Beyond that, ', '此外，', '除此之外，'),
-    ('Finally, ', 'Last but not least, ', '最后，', '最后但同样重要的是，'),
 ]
 # 整信段落译文的联动（按类型区分「此外」来源）
 # 2026-12-02：与 LINKER_SWAP 的高级衔接词对齐。
 # 注意「此外」按类型分流：advice/invite 的英文是 In addition/More importantly→Equally importantly，
 # 中文对应「同样重要的是」；thanks/inquire/notice 的英文是 Furthermore→Beyond that，中文对应「除此之外」。
-# 「首先」统一升级为高级词的中文直译；「最后」沿用 Last but not least。
+# 「首先」统一升级为高级词的中文直译；「最后」沿用 Finally / 最后，与骨架、押题范文口径一致。
 _FIRST_PAIR = ('首先，', '值得注意的一点是，')
-_LAST_PAIR = ('最后，', '最后但同样重要的是，')
 LINKER_CN_PARAS = {
-    'advice':   [_FIRST_PAIR, ('此外，', '同样重要的是，'), _LAST_PAIR],
-    'invite':   [_FIRST_PAIR, ('此外，', '同样重要的是，'), _LAST_PAIR],
+    'advice':   [_FIRST_PAIR, ('此外，', '同样重要的是，')],
+    'invite':   [_FIRST_PAIR, ('此外，', '同样重要的是，')],
     'thanks':   [_FIRST_PAIR, ('此外，', '除此之外，')],
-    'congrats': [_FIRST_PAIR, _LAST_PAIR],
-    'notice':   [_FIRST_PAIR, ('此外，', '除此之外，'), _LAST_PAIR],
+    'congrats': [_FIRST_PAIR],
+    'notice':   [_FIRST_PAIR, ('此外，', '除此之外，')],
     'inquire':  [_FIRST_PAIR, ('此外，', '除此之外，')],
     'opinion':  [_FIRST_PAIR],
 }
@@ -934,8 +931,8 @@ FUNC_CARDS = [
         'title': '小作文 · 第二段（主体）',
         'subtitle': '分点建议 / 介绍 / 解释 / 询问',
         'skeleton': {
-            'en': 'To start with, {{point1}}. Equally importantly, {{point2}}. Finally, {{point3}}.',
-            'cn': '首先，{{point1}}。同样重要的是，{{point2}}。最后，{{point3}}。',
+            'en': 'One point worth noting is that {{point1}}. Equally importantly, {{point2}}. Finally, {{point3}}.',
+            'cn': '值得注意的一点是，{{point1}}。同样重要的是，{{point2}}。最后，{{point3}}。',
         },
         # 可切换骨架（2026-12-02）：场景三套（用户给的三段式材料）+ 保留两套老风格。
         # 三套场景骨架：第一点 One point worth noting is that + 递进 + 收尾 By doing so / Otherwise。

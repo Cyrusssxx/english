@@ -7,6 +7,7 @@ const PWA = path.join(__dirname, '..', 'pwa');
 const html = fs.readFileSync(path.join(PWA, 'smallwriting.html'), 'utf8');
 const swjson = fs.readFileSync(path.join(PWA, 'data/small_writing.json'), 'utf8');
 const yatijson = fs.readFileSync(path.join(PWA, 'data/yati.json'), 'utf8');
+const applyjson = fs.readFileSync(path.join(PWA, 'data/small_apply.json'), 'utf8');
 
 let ok = true;
 const fail = m => { ok = false; console.log('FAIL ' + m); };
@@ -137,6 +138,14 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (cnOld) fail('押题中文残留旧衔接词 ' + cnOld + ' 句');
   if (cnNew < 20) fail('押题中文新衔接词偏少: ' + cnNew);
   else pass('押题中文中性直译同步（' + cnNew + ' 句）');
+
+  // 7. 小作文句子库 + 17 篇真题套用示范：收尾口径与骨架/押题范文一致（Finally / 最后，）
+  const swData = JSON.parse(swjson), apData = JSON.parse(applyjson);
+  const swAll = JSON.stringify(swData), apAll = JSON.stringify(apData);
+  if (/Last but not least|最后但同样重要的是/.test(swAll)) fail('小作文句子库残留 Last but not least');
+  if (/Last but not least|最后但同样重要的是/.test(apAll)) fail('小作文真题套用示范残留 Last but not least');
+  if (!/Finally, /.test(swAll) || !/Finally, /.test(apAll)) fail('小作文收尾新口径 Finally 未就位');
+  else pass('句子库 + 示范文收尾统一为 Finally，无 Last but not least 残留');
 
   console.log(ok ? '\nSCENE TEMPLATES ALL PASS' : '\nSCENE TEMPLATES FAILED');
   process.exit(ok ? 0 : 1);

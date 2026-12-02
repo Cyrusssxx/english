@@ -1439,7 +1439,7 @@
   ]
  },
  "2015": {
-  "wc": 122,
+  "wc": 119,
   "req": 95,
   "salutation": "Volunteers Needed for the Summer Camp",
   "close": "",
@@ -1482,7 +1482,7 @@
     ]
    },
    {
-    "wc": 89,
+    "wc": 86,
     "sents": [
      {
       "kind": "tpl",
@@ -1633,7 +1633,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "Last but not least, all "
+        "x": "Finally, all "
        },
        {
         "t": "s",
@@ -1663,7 +1663,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "最后但同样重要的是，全体"
+        "x": "最后，全体"
        },
        {
         "t": "s",
@@ -1789,8 +1789,8 @@
     "src": "第二段 · 通知类 第三句 · 模板第1句"
    },
    {
-    "en": "Last but not least, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-    "cn": "最后但同样重要的是，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
+    "en": "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+    "cn": "最后，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
     "src": "第二段 · 通知类 第四句 · 模板第1句"
    },
    {
@@ -2080,7 +2080,7 @@
   ]
  },
  "2017": {
-  "wc": 124,
+  "wc": 121,
   "req": 95,
   "salutation": "Dear Professor Williams,",
   "close": "Yours sincerely,\nLi Ming",
@@ -2139,7 +2139,7 @@
     ]
    },
    {
-    "wc": 81,
+    "wc": 78,
     "sents": [
      {
       "kind": "tpl",
@@ -2274,7 +2274,7 @@
       "spans": [
        {
         "t": "t",
-        "x": "Last but not least, your distinguished presence will enrich "
+        "x": "Finally, your distinguished presence will enrich "
        },
        {
         "t": "s",
@@ -2296,7 +2296,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "最后但同样重要的是，你的到来将使"
+        "x": "最后，你的到来将使"
        },
        {
         "t": "s",
@@ -2441,8 +2441,8 @@
     "src": "第二段 · 介绍类 第三句 · 模板第1句"
    },
    {
-    "en": "Last but not least, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
-    "cn": "最后但同样重要的是，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
+    "en": "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
+    "cn": "最后，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
     "src": "第二段 · 邀请类 第四句 · 模板第1句"
    },
    {
