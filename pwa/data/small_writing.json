@@ -2663,8 +2663,14 @@
      "freq": 2
     },
     {
-     "en": "Scheduled for {{time}}, the event will run from {{time1}} to {{time2}}.",
+     "en": "Scheduled for {{time}}, the event will take place from {{time1}} to {{time2}}",
      "cn": "活动定于{{time}}举行，时间为{{time1}}至{{time2}}。",
+     "def": {
+      "time2": {
+       "en": "11 a.m.",
+       "cn": "上午11点"
+      }
+     },
      "tag": "时间地点",
      "cat": "通知·安排",
      "freq": 3

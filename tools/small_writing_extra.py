@@ -999,7 +999,10 @@ FUNC_CARDS = [
              'cn': '它将有生动的对白、感人的场景和富有表现力的表演，反映中国人对爱、忠诚和家庭团聚的理念。', 'tag': '作品亮点', 'cat': '介绍·说明', 'freq': 1},
             {'en': 'I especially enjoy {{activity}}, as it gives us time to catch up and enjoy each other\'s company.',
              'cn': '我特别喜欢{{activity}}，因为这给了我们叙旧和享受彼此陪伴的时间。', 'tag': '个人感受', 'cat': '介绍·说明', 'freq': 2},
-            {'en': 'Scheduled for {{time}}, the event will run from {{time1}} to {{time2}}.', 'cn': '活动定于{{time}}举行，时间为{{time1}}至{{time2}}。', 'tag': '时间地点', 'cat': '通知·安排', 'freq': 3},
+            {'en': 'Scheduled for {{time}}, the event will take place from {{time1}} to {{time2}}',
+             'cn': '活动定于{{time}}举行，时间为{{time1}}至{{time2}}。',
+             'def': {'time2': {'en': '11 a.m.', 'cn': '上午11点'}},
+             'tag': '时间地点', 'cat': '通知·安排', 'freq': 3},
             {'en': 'Several teachers will serve as judges and offer professional feedback.', 'cn': '几位老师将担任评委并提供专业点评。', 'tag': '亮点', 'cat': '通知·安排', 'freq': 2},
             {'en': 'Preference will be given to students who are proficient in English and available throughout the camp.', 'cn': '英语熟练且能全程参与的同学将优先考虑。', 'tag': '要求', 'cat': '通知·安排', 'freq': 2},
             # 蛋挞包 p1–p3：志愿者职责 / 互动环节（通知·安排）
