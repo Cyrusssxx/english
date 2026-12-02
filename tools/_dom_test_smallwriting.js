@@ -90,18 +90,18 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (d.querySelector('#swDrill [data-k]')) fail('集中清单误挂 data-k，会打乱高亮键位');
   else pass('集中清单纯展示，不进高亮键位');
 
-  // 6. 衔接词口径：禁用栏不再列必背句在用的词
+  // 6. 衔接词口径：禁用栏点名旧三连，推荐栏给稳组/换皮组，保留简单正确原则
   const banned = data.linkers.map(x => x.banned).join(' | ');
-  ['In addition', 'Furthermore', 'To be more specific'].forEach(w => {
-    if (banned.indexOf(w) >= 0) fail('衔接词禁用栏仍列必背句在用的 ' + w);
-  });
-  if (!/简单正确 > 华丽套话/.test(data.linkers.map(x => x.better).join(' '))) fail('缺「简单正确 > 华丽套话」原则');
-  else pass('衔接词口径统一：禁用栏不含必背句用词，含简单正确原则');
+  const better = data.linkers.map(x => x.better).join(' ');
+  if (!/To begin with/.test(banned)) fail('衔接词禁用栏未点名旧三连 To begin with');
+  if (!/稳组/.test(better) || !/换皮组/.test(better)) fail('衔接词推荐栏缺稳组/换皮组');
+  if (!/简单正确 > 华丽套话/.test(better)) fail('缺「简单正确 > 华丽套话」原则');
+  else pass('衔接词口径统一：禁用旧三连、推荐稳组/换皮组、含简单正确原则');
 
   // 7. 拼装框架第 4 步与真实必背句衔接词一致
   const fw = (data.framework || []).map(x => x.en).join(' ');
-  if (!/In addition,/.test(fw)) fail('拼装框架第4步衔接词未与必背句对齐');
-  else pass('拼装框架衔接词与必背句一致（In addition）');
+  if (!/More importantly,/.test(fw)) fail('拼装框架第4步衔接词未与必背句对齐');
+  else pass('拼装框架衔接词与必背句一致（More importantly）');
 
   // 8. 结合型口径：框架含双动词来意句 + 第二功能取 s2 的规则；p1s2 末尾有 ammo 双动词句
   const fwCn = (data.framework || []).map(x => x.cn || '').join(' ');

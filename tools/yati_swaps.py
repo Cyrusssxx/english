@@ -787,7 +787,7 @@ SWAPS = {
              {'en': 'This email is to explain how our peer mentoring program works for new students.',
               'cn': '这封邮件是要说明我们的新生朋辈指导项目如何运作。'},
          ]},
-        {'match': 'The details can be listed as follows',
+        {'match': 'To be specific, the program offers the following activities',
          'tag': '分点过渡',
          'tips': '下面要分条说，用一句过渡把结构交代清楚',
          'alts': [
@@ -816,7 +816,7 @@ SWAPS = {
              {'en': 'Here are a few ideas that may help with your speech.',
               'cn': '这里有几点想法，或许对你的演讲有帮助。'},
          ]},
-        {'match': 'I would highly recommend Chinese tea culture',
+        {'match': 'To start with, I would highly recommend Chinese tea culture',
          'tag': '提出建议',
          'tips': '推荐要给出理由，for 后面就是理由',
          'alts': [
@@ -903,7 +903,7 @@ SWAPS = {
              {'en': 'Your generous help made all the difference to my time abroad.',
               'cn': '你的热心帮助让我在海外的时光截然不同。'},
          ]},
-        {'match': 'I wonder if you could visit China during your next holiday',
+        {'match': 'Last but not least, I wonder if you could visit China',
          'tag': '发出邀请',
          'tips': '邀请句用 I wonder if you could 最稳，后面给出「来了我带你做什么」',
          'alts': [
@@ -952,7 +952,7 @@ SWAPS = {
              {'en': 'We are glad to announce that student volunteers are now being recruited by the Cultural and Tourism Association.',
               'cn': '我们很高兴地宣布，文化旅游协会正在招募学生志愿者。'},
          ]},
-        {'match': 'Applicants should be interested in local culture',
+        {'match': 'To start with, applicants should be interested in local culture',
          'tag': '招募条件',
          'tips': '条件句用 Applicants should + 并列三项，简洁好读',
          'alts': [
@@ -990,7 +990,7 @@ SWAPS = {
              {'en': 'The meeting agreed on a practical measure: students should order less, plan purchases carefully and keep leftovers properly.',
               'cn': '会议就一项务实举措达成一致：学生应少点一些、仔细规划采购、妥善保存剩饭。'},
          ]},
-        {'match': 'The meeting concluded with an agreement to review progress',
+        {'match': 'Last but not least, the meeting concluded with an agreement',
          'tag': '会议收尾',
          'tips': '纪要结尾写「下次怎么跟进」，会议才算闭环',
          'alts': [
@@ -1363,4 +1363,114 @@ SWAPS = {
               'cn': "个人可以定下简单的每周目标，相关组织则可以提供便利的场地和基础训练。"},
          ]},
     ],
+
+
+# ── NO39-42 小作文押题（功能句替换：开场/点明来意/过渡/收尾；主体与落款不动）──
+39: [
+    {'match': 'I am writing to introduce our campus English Corner and invite you to join us',
+     'tag': '点明来意',
+     'alts': [
+         {'en': 'I am writing to tell you about our campus English Corner and invite you to take part.',
+          'cn': '我写信是想介绍我们的校园英语角，并邀请您参加。'},
+         {'en': 'This email is to introduce our English Corner and see whether you could come and join us.',
+          'cn': '这封邮件是想介绍我们的英语角，看看您能否来参加。'},
+     ]},
+    {'match': 'Your presence would give us valuable guidance and make the evening more memorable',
+     'tag': '邀请理由',
+     'alts': [
+         {'en': 'Your advice would be valuable to our students and would make the evening special.',
+          'cn': '您的建议对我们的学生很宝贵，也会让这个夜晚格外特别。'},
+         {'en': 'We would benefit a lot from your guidance and the students would enjoy the evening more.',
+          'cn': '我们会从您的指导中受益很多，学生们也会更享受这个夜晚。'},
+     ]},
+    {'match': 'Please let me know whether you can come at your earliest convenience',
+     'tag': '收尾询问',
+     'alts': [
+         {'en': 'Could you please tell me whether you are free to come?',
+          'cn': '您能告诉我您是否有空来吗？'},
+         {'en': 'Please let me know if you can make it so that I can prepare in advance.',
+          'cn': '请告诉我您能否前来，以便我提前准备。'},
+     ]},
+],
+
+40: [
+    {'match': 'I am writing to complain about the seat occupation in the reading room',
+     'tag': '点明来意',
+     'alts': [
+         {'en': 'I am writing to draw your attention to the occupied seats in the reading room.',
+          'cn': '我写信是想请您注意阅览室里被占的座位。'},
+         {'en': 'This email is to report the problem of seats taken by bags and books in the reading room.',
+          'cn': '这封邮件是想反映阅览室里座位被书包和书本占着的问题。'},
+     ]},
+    {'match': 'I sincerely hope that clear rules can be posted near the entrance',
+     'tag': '提出建议',
+     'alts': [
+         {'en': 'I hope that clear rules can be put up where everyone can see them.',
+          'cn': '我希望能把明确的规定张贴在大家都能看到的地方。'},
+         {'en': 'It would be helpful if clear rules were posted at the entrance.',
+          'cn': '如果在入口处张贴明确规定，会很有帮助。'},
+     ]},
+    {'match': 'Thank you for taking my complaint seriously',
+     'tag': '收尾致谢',
+     'alts': [
+         {'en': 'Thank you for your attention to this matter.',
+          'cn': '感谢您对此事的关注。'},
+         {'en': 'I would appreciate it if you could look into this problem.',
+          'cn': '如果能调查一下这个问题，我将不胜感激。'},
+     ]},
+],
+
+41: [
+    {'match': 'Thank you for inviting me to give a talk at the international culture festival',
+     'tag': '感谢邀请',
+     'alts': [
+         {'en': 'Thank you for your invitation to speak at the international culture festival.',
+          'cn': '感谢您邀请我在国际文化节上发言。'},
+         {'en': 'I appreciate your invitation to give a talk at the international culture festival.',
+          'cn': '感谢您邀请我在国际文化节上做一次演讲。'},
+     ]},
+    {'match': 'I am delighted to accept this invitation and write to share my plan',
+     'tag': '接受邀请',
+     'alts': [
+         {'en': 'I am happy to accept this invitation and would like to share my plan with you.',
+          'cn': '我很高兴接受这个邀请，并想和你分享我的计划。'},
+         {'en': 'I gladly accept your invitation and am writing to outline my talk.',
+          'cn': '我很乐意接受您的邀请，写信概述一下我的演讲。'},
+     ]},
+    {'match': 'Please tell me if the arrangement suits your schedule',
+     'tag': '收尾询问',
+     'alts': [
+         {'en': 'Please let me know whether this arrangement works for you.',
+          'cn': '请告诉我这样的安排是否适合您。'},
+         {'en': 'I would be grateful if you could confirm that this plan fits your schedule.',
+          'cn': '如果您能确认这个计划适合您的日程，我将很感激。'},
+     ]},
+],
+
+42: [
+    {'match': 'I am writing to share our plan for a class hiking trip and ask for your opinion',
+     'tag': '点明来意',
+     'alts': [
+         {'en': 'I am writing to tell you about our class hiking trip and hear what you think.',
+          'cn': '我写信是想告诉你我们班级徒步的计划，听听你的想法。'},
+         {'en': 'This email is to share our plan for a class hike and ask for your suggestions.',
+          'cn': '这封邮件是想分享我们班级徒步的计划，并征求你的建议。'},
+     ]},
+    {'match': 'Would this time and place be convenient for you',
+     'tag': '征求意见',
+     'alts': [
+         {'en': 'Does this time and place work for you?',
+          'cn': '这个时间和地点对你合适吗？'},
+         {'en': 'Would you be able to come at this time and place?',
+          'cn': '这个时间和地点你能来吗？'},
+     ]},
+    {'match': 'Your suggestions on the route would be very welcome',
+     'tag': '收尾邀请建议',
+     'alts': [
+         {'en': 'I would be glad to hear any suggestions you have about the route.',
+          'cn': '我很乐意听听你对路线的任何建议。'},
+         {'en': 'Any advice you have on the route would be very helpful.',
+          'cn': '你对路线的任何建议都会很有帮助。'},
+     ]},
+],
 }

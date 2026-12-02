@@ -15,7 +15,7 @@ const YT_GROUP_META = {
 };
 /* 小作文题号集合：NO32 是大作文之后补的小作文，NO31 仍是图表大作文，
    不能用 no>=19 连续区间判定（会把 NO27/29/30/31 误判为小作文）。 */
-const YT_SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32]);
+const YT_SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32, 39, 40, 41, 42]);
 
 function ytEsc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

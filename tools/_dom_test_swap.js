@@ -62,7 +62,7 @@ function checkData(d, label, hasPh) {
     await wait(500);
     const D1 = W1.document;
     const Y = JSON.parse(YJ);
-    const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32]);
+    const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32, 39, 40, 41, 42]);
     const byNo = {};
     Y.groups.forEach(g => g.items.forEach(it => { byNo[it.no] = it; }));
 
@@ -80,9 +80,9 @@ function checkData(d, label, hasPh) {
     // 替换总数按真源动态核对：老图表 10 篇 55 + 小作文 8 篇 24 + 新押 4 篇 16 = 95？实际以构建输出为准，只校验无异常即可
     if (swSents < 100) fail(`可替换句异常偏少 ${swSents} 条`);
     else pass(`可替换句 ${swSents} 条 / 替换句 ${swAlts} 条，覆盖 ${nos.length} 篇`);
-    const wantNos = [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 19, 20, 21, 22, 23, 24, 25, 26, 34, 35, 36, 37, 38];
+    const wantNos = [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 19, 20, 21, 22, 23, 24, 25, 26, 34, 35, 36, 37, 38, 39, 40, 41, 42];
     if (nos.slice().sort((a, b) => a - b).join(',') !== wantNos.join(',')) fail('覆盖篇号不符: ' + nos.join(','));
-    else pass('覆盖篇号 = 图表 10 篇 + 小作文 8 篇 + 新押 4 篇');
+    else pass('覆盖篇号 = 图表 10 篇 + 新押 5 篇 + 小作文 12 篇');
 
     // 大作文：第三段（立场 + 收尾）各 2 句；第二段具体理由句全挂；第一段数据句一句都不挂。
     let bigBad = [];

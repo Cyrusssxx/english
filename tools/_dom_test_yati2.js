@@ -18,7 +18,7 @@ const pass = m => console.log('OK   ' + m);
    断言只验「3 段 + 每段成句 + 逐句中英齐备 + 词数合理」，不再要求模板句式。 */
 const CJK = /[\u4e00-\u9fff]/;
 
-const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32]);
+const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32, 39, 40, 41, 42]);
 let bigN = 0, smallN = 0, sentN = 0, noCn = 0, enOnly = 0, badShape = [], wcBad = [];
 for (const g of data.groups) {
   for (const it of g.items) {

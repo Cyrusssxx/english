@@ -55,7 +55,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   // 2d. 小作文组内按文种频率（用户 2026-11-30 定）：建议信→邀请/介绍→感谢/道歉→申请/纪要/通知
   const t1Nos = data.groups.find(g => g.name === '小作文').items.map(x => x.no);
-  const expectT1 = [32, 20, 21, 19, 23, 22, 24, 26, 25];
+  const expectT1 = [32, 20, 21, 39, 19, 23, 41, 22, 40, 42, 24, 26, 25];
   if (JSON.stringify(t1Nos) !== JSON.stringify(expectT1)) fail('小作文组顺序 ' + JSON.stringify(t1Nos));
   else pass('小作文组按文种频率排: ' + t1Nos.join(' → '));
 

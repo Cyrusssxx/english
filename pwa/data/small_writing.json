@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "小作文（应用文）功能句库",
-  "desc": "英语二 A 节 · 应用文（书信 / 通知 / 会议纪要），约 100 词。下面按「第几句」收集了可直接套用的功能句；{{ }} 包住的是按题目替换的槽位，词句本身不要动。",
+  "desc": "英语二 A 节 · 应用文（书信 / 通知），约 100 词。下面按「第几句」收集了可直接套用的功能句；{{ }} 包住的是按题目替换的槽位，词句本身不要动。",
   "note": "数据源：考研英语小作文功能句全集（用户提供）。第 1、5 步的称呼与落款原文未含，为本站补充。"
  },
  "steps": [
@@ -53,12 +53,12 @@
   [
    "ving",
    "动词ing形式，比如 putting",
-   "First and foremost, {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
+   "To start with, {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
   ],
   [
    "detail",
    "题目相关短语或者词",
-   "First and foremost, {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
+   "To start with, {{ving}} {{topic}} into practice is strongly recommended, as it can help you have a clearer insight into {{detail}}."
   ],
   [
    "action",
@@ -68,7 +68,7 @@
   [
    "task",
    "要做的事",
-   "Furthermore, there is no denying that it is of great necessity for you to {{task}}."
+   "Beyond that, there is no denying that it is of great necessity for you to {{task}}."
   ],
   [
    "benefit",
@@ -158,7 +158,7 @@
   [
    "persistence",
    "长期坚持的行为",
-   "In addition, your persistence in {{persistence}} regarding {{topic}} has turned difficulties into opportunities."
+   "More importantly, your persistence in {{persistence}} regarding {{topic}} has turned difficulties into opportunities."
   ],
   [
    "behavior",
@@ -178,7 +178,7 @@
   [
    "duty",
    "其他任务或责任",
-   "Furthermore, your ability to balance {{topic}} with {{duty}} shows impressive self-discipline."
+   "Beyond that, your ability to balance {{topic}} with {{duty}} shows impressive self-discipline."
   ],
   [
    "next step",
@@ -288,12 +288,12 @@
   [
    "aspect1",
    "方面 1",
-   "To begin with, it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
+   "To start with, it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
   ],
   [
    "gain1",
    "具体收获 1",
-   "To begin with, it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
+   "To start with, it covers {{aspect1}}, enabling {{audience}} to {{gain1}}."
   ],
   [
    "aspect2",
@@ -308,12 +308,12 @@
   [
    "content1",
    "内容 1",
-   "In addition, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
+   "More importantly, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
   ],
   [
    "content2",
    "内容 2",
-   "In addition, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
+   "More importantly, by integrating {{content1}} with {{content2}}, {{topic}} provides a comprehensive way to {{effect}}."
   ],
   [
    "highlight",
@@ -333,7 +333,7 @@
   [
    "improve",
    "提升点",
-   "Furthermore, the clear structure of {{topic}} makes it convenient for users to {{action}}, improving {{improve}}."
+   "Beyond that, the clear structure of {{topic}} makes it convenient for users to {{action}}, improving {{improve}}."
   ],
   [
    "need",
@@ -363,7 +363,7 @@
   [
    "place",
    "地点信息",
-   "To begin with, {{topic}} will take place at {{place}}, providing a fixed venue for all {{audience}}."
+   "To start with, {{topic}} will take place at {{place}}, providing a fixed venue for all {{audience}}."
   ],
   [
    "time1",
@@ -403,7 +403,7 @@
   [
    "content3",
    "内容 3",
-   "Furthermore, the main contents of {{topic}} include {{content1}}, {{content2}} and {{content3}}, forming a clear structure."
+   "Beyond that, the main contents of {{topic}} include {{content1}}, {{content2}} and {{content3}}, forming a clear structure."
   ],
   [
    "form1",
@@ -418,12 +418,12 @@
   [
    "session1",
    "重点环节 1",
-   "In addition, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
+   "More importantly, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
   ],
   [
    "session2",
    "重点环节 2",
-   "In addition, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
+   "More importantly, key parts such as {{session1}} and {{session2}} will be highlighted to ensure substantial gains for {{audience}}."
   ],
   [
    "arrangement",
@@ -720,7 +720,7 @@
    "label": "第二段 · 建议类 第二句",
    "items": [
     {
-     "en": "To begin with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.",
+     "en": "To start with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.",
      "cn": "首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。",
      "tier": "must",
      "must": true,
@@ -744,8 +744,8 @@
    "label": "第二段 · 建议类 第三句",
    "items": [
     {
-     "en": "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-     "cn": "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
+     "en": "More importantly, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
+     "cn": "更重要的是，你或许可以考虑采取切实举措来{{task}}，以优化现状。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -760,8 +760,8 @@
    "label": "第二段 · 建议类 第四句",
    "items": [
     {
-     "en": "Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
-     "cn": "最后，我建议你{{task}}，从长远看这会帮助你真正{{benefit}}。",
+     "en": "Last but not least, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
+     "cn": "最后但同样重要的是，我建议你{{task}}，从长远看这会帮助你真正{{benefit}}。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -801,8 +801,8 @@
    "label": "第二段 · 邀请类 第三句",
    "items": [
     {
-     "en": "In addition, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
-     "cn": "此外，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。",
+     "en": "More importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
+     "cn": "更重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -817,8 +817,8 @@
    "label": "第二段 · 邀请类 第四句",
    "items": [
     {
-     "en": "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
-     "cn": "最后，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
+     "en": "Last but not least, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
+     "cn": "最后但同样重要的是，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -913,8 +913,8 @@
    "label": "第二段 · 祝贺类 第四句",
    "items": [
     {
-     "en": "Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
-     "cn": "最后，{{topic}}上的这一成就必将激励你{{next step}}，助你迈向{{goal}}。",
+     "en": "Last but not least, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
+     "cn": "最后但同样重要的是，{{topic}}上的这一成就必将激励你{{next step}}，助你迈向{{goal}}。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -961,7 +961,7 @@
    "label": "第二段 · 介绍类 第三句",
    "items": [
     {
-     "en": "To begin with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
+     "en": "To start with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
      "cn": "首先，它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
      "tier": "must",
      "must": true,
@@ -1001,7 +1001,7 @@
      "tag": "具体展开"
     },
     {
-     "en": "To begin with, {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
+     "en": "To start with, {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
      "cn": "首先，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
      "tier": "ammo",
      "must": false,
@@ -1017,8 +1017,8 @@
    "label": "第二段 · 通知类 第三句",
    "items": [
     {
-     "en": "Furthermore, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
-     "cn": "此外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。",
+     "en": "Beyond that, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
+     "cn": "除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1033,8 +1033,8 @@
    "label": "第二段 · 通知类 第四句",
    "items": [
     {
-     "en": "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-     "cn": "最后，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
+     "en": "Last but not least, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+     "cn": "最后但同样重要的是，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -1107,7 +1107,7 @@
    "label": "第二段 · 感谢类 第二句（具体谢什么）",
    "items": [
     {
-     "en": "To begin with, I was deeply moved by the warm and gracious reception you accorded me during my stay.",
+     "en": "To start with, I was deeply moved by the warm and gracious reception you accorded me during my stay.",
      "cn": "我想衷心感谢你在我逗留期间给予的热情接待。",
      "tag": "具体展开",
      "tier": "must",
@@ -1131,8 +1131,8 @@
    "label": "第二段 · 感谢类 第三句（说影响 / 感受）",
    "items": [
     {
-     "en": "Furthermore, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
-     "cn": "此外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。",
+     "en": "Beyond that, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
+     "cn": "除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。",
      "tag": "理由 / 深化",
      "tier": "must",
      "must": true,
@@ -1187,7 +1187,7 @@
    "label": "第二段 · 询问类 第二句（想问什么）",
    "items": [
     {
-     "en": "To begin with, I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
+     "en": "To start with, I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
      "cn": "具体而言，我想知道如何更好地适应当地的生活。",
      "tag": "具体展开",
      "tier": "must",
@@ -1257,74 +1257,6 @@
      "tier": "must",
      "must": true,
      "freq": 3
-    }
-   ]
-  },
-  {
-   "id": "m_s1",
-   "part": 1,
-   "type": "会议纪要",
-   "label": "第一段 · 会议纪要 目的句",
-   "items": [
-    {
-     "en": "This meeting was for the purpose of discussing {{topic}}, and all participants finally came to the same conclusion.",
-     "cn": "本次会议旨在讨论{{topic}}，全体与会者最终达成了共识。",
-     "alts": "was for the purpose of discussing → was held to discuss / was aimed at discussing（介词后接 ving）",
-     "tag": "纪要必背",
-     "freq": 3,
-     "tier": "ammo",
-     "must": false
-    }
-   ]
-  },
-  {
-   "id": "m_s2",
-   "part": 2,
-   "type": "会议纪要",
-   "label": "第二段 · 会议纪要 会议要素句",
-   "items": [
-    {
-     "en": "The meeting began at {{time}} on {{date}} in {{place}} and lasted for {{duration}}.",
-     "cn": "会议于{{date}}{{time}}在{{place}}开始，持续{{duration}}。",
-     "alts": "began at → was held at；lasted for → ran for / continued for（时长用 for + 时间段）",
-     "tag": "纪要必背",
-     "freq": 3,
-     "tier": "ammo",
-     "must": false
-    }
-   ]
-  },
-  {
-   "id": "m_s3",
-   "part": 2,
-   "type": "会议纪要",
-   "label": "第二段 · 会议纪要 讨论与共识句",
-   "items": [
-    {
-     "en": "{{speaker}} raised the question and pointed out that {{finding}}. Then, all participants agreed that this issue is particularly worth attention.",
-     "cn": "{{speaker}}提出了这一问题，并指出{{finding}}。随后，全体与会者一致认为这一现象尤其值得关注。",
-     "alts": "raised the question → introduced the topic；pointed out → noted / observed；worth attention → deserves close attention",
-     "tag": "纪要必背",
-     "freq": 3,
-     "tier": "ammo",
-     "must": false
-    }
-   ]
-  },
-  {
-   "id": "m_s4",
-   "part": 3,
-   "type": "会议纪要",
-   "label": "第三段 · 会议纪要 结论与行动句",
-   "items": [
-    {
-     "en": "The conclusion is that we are supposed to take immediate actions to {{action}}, such as {{example}}.",
-     "cn": "会议结论是：我们应当立即采取行动{{action}}，例如{{example}}。",
-     "alts": "The conclusion is that → It was finally agreed that；are supposed to → ought to / are advised to",
-     "tag": "纪要必背",
-     "freq": 3,
-     "tier": "ammo",
-     "must": false
     }
    ]
   }
@@ -1444,17 +1376,6 @@
     "p2_opinion_s3",
     "p3"
    ]
-  },
-  {
-   "id": "minutes",
-   "name": "会议纪要",
-   "banks": [
-    "m_s1",
-    "m_s2",
-    "m_s3",
-    "m_s4"
-   ],
-   "note": "2024 年起列入大纲，2024–2026 三年真题未考。全篇会议内容用过去时（was / began / lasted / raised / agreed），只有结论句用现在时（The conclusion is…）；标题写 Minutes，落款写 Minutes recorder: Li Ming，不写称呼与 Yours sincerely。不计入 24 句必背额度。"
   }
  ],
  "letters": {
@@ -1477,18 +1398,18 @@
     ],
     [
      "p2_advice_s2#0",
-     "To begin with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.",
+     "To start with, it would be highly beneficial to put {{ving}} {{topic}} into practice, as this allows you to gain a deeper understanding of {{detail}}.",
      "首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。"
     ],
     [
      "p2_advice_s3#0",
-     "In addition, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
-     "此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。"
+     "More importantly, you might consider taking concrete steps to {{task}} so as to optimize the current situation.",
+     "更重要的是，你或许可以考虑采取切实举措来{{task}}，以优化现状。"
     ],
     [
      "p2_advice_s4#0",
-     "Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
-     "最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。"
+     "Last but not least, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
+     "最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。"
     ],
     [
      "p3#0",
@@ -1503,7 +1424,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。我想就{{topic}}提几点建议，希望能对你有用。",
-    "为将这些想法落到实处，具体举措列述如下。首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。此外，你或许可以考虑采取切实举措来{{task}}，以优化现状。最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
+    "为将这些想法落到实处，具体举措列述如下。首先，把{{ving}}{{topic}}付诸实践大有裨益，这能帮你对{{detail}}有更深入的理解。更重要的是，你或许可以考虑采取切实举措来{{task}}，以优化现状。最后但同样重要的是，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。",
     "如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。感谢你的关注与时间，期待你的回复。"
    ]
   },
@@ -1531,13 +1452,13 @@
     ],
     [
      "p2_invite_s3#0",
-     "In addition, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
-     "此外，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。"
+     "More importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
+     "更重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。"
     ],
     [
      "p2_invite_s4#0",
-     "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
-     "最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。"
+     "Last but not least, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
+     "最后但同样重要的是，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。"
     ],
     [
      "p3#4",
@@ -1552,7 +1473,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。很高兴邀请你参加{{topic}}。",
-    "至于本次活动，具体安排如下。具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。此外，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
+    "至于本次活动，具体安排如下。具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。更重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后但同样重要的是，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
     "我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。"
    ]
   },
@@ -1575,13 +1496,13 @@
     ],
     [
      "p2_thanks_s2#0",
-     "First and foremost, I was deeply moved by the warm and gracious reception you accorded me during my stay.",
+     "To start with, I was deeply moved by the warm and gracious reception you accorded me during my stay.",
      "首先，在我逗留期间你所给予的热情款待让我深受触动。"
     ],
     [
      "p2_thanks_s3#0",
-     "Furthermore, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
-     "此外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。"
+     "Beyond that, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
+     "除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。"
     ],
     [
      "p2_thanks_s2#1",
@@ -1601,7 +1522,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。我写此信，旨在对你给予我的无私帮助表达由衷的谢意。",
-    "具体而言，你的多方面善意格外值得我由衷感激。首先，在我逗留期间你所给予的热情款待让我深受触动。此外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。",
+    "具体而言，你的多方面善意格外值得我由衷感激。首先，在我逗留期间你所给予的热情款待让我深受触动。除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。",
     "再次向你致以诚挚的谢意，并衷心希望我们能保持密切联系。感谢你的宝贵时间与长久善意，祝你一切顺遂。"
    ]
   },
@@ -1634,8 +1555,8 @@
     ],
     [
      "p2_congrats_s4#0",
-     "Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
-     "最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。"
+     "Last but not least, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
+     "最后但同样重要的是，这一重大突破必将推动你在后续的进取之路上迈向更高峰。"
     ],
     [
      "p3#4",
@@ -1650,7 +1571,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。请允许我对你取得的骄人成绩致以最热烈的祝贺。",
-    "更具体地说，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。在很大程度上，这一当之无愧的胜利源自你在{{topic}}中展现出的持续专注与毅力。最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。",
+    "更具体地说，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。在很大程度上，这一当之无愧的胜利源自你在{{topic}}中展现出的持续专注与毅力。最后但同样重要的是，这一重大突破必将推动你在后续的进取之路上迈向更高峰。",
     "我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。愿你在未来的各项追求中继续斩获更辉煌的成就。"
    ]
   },
@@ -1771,7 +1692,7 @@
     ],
     [
      "p2_intro_s3#0",
-     "To begin with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
+     "To start with, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
      "首先，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。"
     ],
     [
@@ -1824,7 +1745,7 @@
       ],
       [
        "p2_intro_s3#0",
-       "To begin with, it encompasses a moving story of an old fisherman, thereby empowering readers to gain a deeper understanding of perseverance.",
+       "To start with, it encompasses a moving story of an old fisherman, thereby empowering readers to gain a deeper understanding of perseverance.",
        "首先，它包含一个老渔夫的动人故事，使读者能够更深入地理解坚持的意义。"
       ],
       [
@@ -1870,13 +1791,13 @@
     ],
     [
      "p2_notice_s3#0",
-     "Furthermore, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
-     "此外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。"
+     "Beyond that, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
+     "除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。"
     ],
     [
      "p2_notice_s4#0",
-     "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-     "最后，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。"
+     "Last but not least, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
+     "最后但同样重要的是，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。"
     ],
     [
      "p3#1",
@@ -1891,7 +1812,7 @@
    ],
    "cn_paras": [
     "为进一步推动{{topic}}，学校决定发布以下通知。",
-    "现将本次活动的具体安排通知如下。首先，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。此外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后，全体参会人员须严格遵守{{requirement}}，从而确保活动有序开展。",
+    "现将本次活动的具体安排通知如下。首先，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后但同样重要的是，全体参会人员须严格遵守{{requirement}}，从而确保活动有序开展。",
     "请你{{expect}}，以便{{topic}}能够得到妥善安排。请仔细查阅本通知，并将有关详情转告给所有相关人员。"
    ],
    "variants": [
@@ -1913,18 +1834,18 @@
       ],
       [
        "p2_notice_s2#1",
-       "To begin with, the volunteer training will take place at the Student Center, which is convenient for all volunteers.",
+       "To start with, the volunteer training will take place at the Student Center, which is convenient for all volunteers.",
        "首先，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。"
       ],
       [
        "p2_notice_s3#0",
-       "Furthermore, the core agenda of the program will center around camp guidance, team activities and daily care for children, all of which align closely with the overarching theme.",
-       "此外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。"
+       "Beyond that, the core agenda of the program will center around camp guidance, team activities and daily care for children, all of which align closely with the overarching theme.",
+       "除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。"
       ],
       [
        "p2_notice_s4#0",
-       "Finally, all volunteers are requested to strictly abide by the camp rules and the instructions of the organizing committee, thereby ensuring that the program proceeds in an orderly way.",
-       "最后，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。"
+       "Last but not least, all volunteers are requested to strictly abide by the camp rules and the instructions of the organizing committee, thereby ensuring that the program proceeds in an orderly way.",
+       "最后但同样重要的是，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。"
       ],
       [
        "p3#1",
@@ -1939,7 +1860,7 @@
      ],
      "cn_paras": [
       "为招募夏令营志愿者，学校决定发布以下通知。",
-      "本次活动的具体安排如下。首先，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。此外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
+      "本次活动的具体安排如下。首先，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后但同样重要的是，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
       "请于 6 月 20 日前将报名表交至学生会办公室，以便活动得到妥善安排。请仔细阅读本通知并转告相关人员。"
      ]
     }
@@ -1964,13 +1885,13 @@
     ],
     [
      "p2_inquire_s2#0",
-     "First and foremost, I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
+     "To start with, I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
      "首先，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。"
     ],
     [
      "p2_inquire_s2#1",
-     "Furthermore, I am seeking your professional judgment as to whether my preliminary proposal is practically feasible.",
-     "此外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。"
+     "Beyond that, I am seeking your professional judgment as to whether my preliminary proposal is practically feasible.",
+     "除此之外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。"
     ],
     [
      "p2_inquire_s3#0",
@@ -1990,7 +1911,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。希望能有机会和你更详细地谈谈{{topic}}。",
-    "具体而言，对于以下几点，若能得到您的宝贵指点我将不胜感激。首先，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。此外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。",
+    "具体而言，对于以下几点，若能得到您的宝贵指点我将不胜感激。首先，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。除此之外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。",
     "若您能在百忙之中尽早赐复（如能在{{deadline}}前更好），我将感激不尽。万分感谢您的慷慨与宝贵时间，诚挚期待您的回音。"
    ]
   },
@@ -2046,35 +1967,6 @@
     "希望收到此信时你一切安好。收到你用心写来的信函，我感到十分欣喜。借此信，我想就{{topic}}与你交流几点思考。",
     "在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
     "若时间允许，我也极其好奇并期待了解你对这些见解的看法。感谢你慷慨分享你的创作历程，期待我们能保持持续的交流。"
-   ]
-  },
-  "minutes": {
-   "rows": [
-    [
-     "m_s1#0",
-     "This meeting was for the purpose of discussing {{topic}}, and all participants finally came to the same conclusion.",
-     "本次会议旨在讨论{{topic}}，全体与会者最终达成了共识。"
-    ],
-    [
-     "m_s2#0",
-     "The meeting began at {{time}} on {{date}} in {{place}} and lasted for {{duration}}.",
-     "会议于{{date}}{{time}}在{{place}}开始，持续{{duration}}。"
-    ],
-    [
-     "m_s3#0",
-     "{{speaker}} raised the question and pointed out that {{finding}}. Then, all participants agreed that this issue is particularly worth attention.",
-     "{{speaker}}提出了这一问题，并指出{{finding}}。随后，全体与会者一致认为这一现象尤其值得关注。"
-    ],
-    [
-     "m_s4#0",
-     "The conclusion is that we are supposed to take immediate actions to {{action}}, such as {{example}}.",
-     "会议结论是：我们应当立即采取行动{{action}}，例如{{example}}。"
-    ]
-   ],
-   "cn_paras": [
-    "本次会议旨在讨论{{topic}}，全体与会者最终达成了共识。",
-    "会议于{{date}}{{time}}在{{place}}开始，持续{{duration}}。{{speaker}}提出了这一问题，并指出{{finding}}。随后，全体与会者一致认为这一现象尤其值得关注。",
-    "会议结论是：我们应当立即采取行动{{action}}，例如{{example}}。"
    ]
   }
  },
@@ -2238,10 +2130,6 @@
    "a": "来意句用 <b>I am writing to you regarding the matter of {{topic}}.</b>（万能），第二段一律用「建议类」或「介绍类」的 ⭐ 必背句顶——这两类最能兜底。"
   },
   {
-   "q": "考到会议纪要（大纲有、真题未考）怎么写？",
-   "a": "四块顺序：<b>目的 → 会议要素（时间/地点/时长/参会人）→ 讨论与共识 → 结论与行动</b>。标题写 <b>Minutes</b>，不写称呼；落款写 <b>Minutes recorder: Li Ming</b>，不写 Yours sincerely。会议内容全用过去时，结论句用现在时。这 4 句不计入 24 句必背额度，单独 1 天过即可。"
-  },
-  {
    "q": "考到「招募志愿者」怎么写？",
    "a": "本质还是<b>通知</b>：来意句用通知类（…has decided to issue the following notice），第二段写「培训/地点 + 工作内容 + 纪律要求」，<b>报名动作放第三段</b>（You are kindly requested to submit your application form … by June 20）。落款写组织名，不写人名。到「整封背诵 → 通知 → 招募志愿者」看填好的整封。"
   },
@@ -2288,13 +2176,13 @@
    "cn": "② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。"
   },
   {
-   "en": "To begin with, + 要点①（该类型 s2 必背句）",
+   "en": "To start with, + 要点①（该类型 s2 必背句）",
    "trans": "首先，……",
-   "cn": "③ 主体第一点：衔接词开头 + 从第二段对应类型挑第 2 句。"
+   "cn": "③ 主体第一点：衔接词开头 + 从第二段对应类型挑第 2 句。换皮组可写 First and foremost, ..."
   },
   {
-   "en": "In addition, + 要点②（单一型：本类型 s3；结合型：第二个功能的 s2）",
-   "trans": "此外，……",
+   "en": "More importantly, + 要点②（单一型：本类型 s3；结合型：第二个功能的 s2）",
+   "trans": "更重要的是，……",
    "cn": "④ 主体第二点：单一型用本类型 s3；结合型用第二个功能的 s2（如介绍+邀请＝intro_s2＋invite_s2），两个功能各占一句、缺一扣分。第二段 2~4 句就够，衔接词用必背句自带的，别自己换。"
   },
   {
@@ -2305,8 +2193,12 @@
  ],
  "linkers": [
   {
-   "banned": "First and foremost / Last but not least（句首烂大街）",
-   "better": "To begin with, ... / Finally, ...（必背句已在用，直接用）"
+   "banned": "To begin with / In addition / Furthermore（三连模板腔）",
+   "better": "稳组：To start with → More importantly → Last but not least（全站已统一）"
+  },
+  {
+   "banned": "换皮组只有一套，和别人撞句",
+   "better": "换皮组：First and foremost → Beyond that → One last point concerns ...（同难度，换着用）"
   },
   {
    "banned": "I hope you can ...（请求太软）",
@@ -2314,27 +2206,27 @@
   },
   {
    "banned": "一封短信堆 3 个以上连接词（显得刻意）",
-   "better": "In addition, / Furthermore, / First, — 必背句用的就这几个，够用"
+   "better": "要点 2~3 个，每组最多用三个衔接词；简单正确 > 华丽套话"
   },
   {
    "banned": "To spell it out / To put it another way（生硬套话）",
-   "better": "To be more specific, ...（必背句在用，自然）"
+   "better": "To be specific, ...（必背句在用，自然）"
   },
   {
-   "banned": "为了「高级」而换掉必背句（背了再用等于白背）",
-   "better": "原则：简单正确 > 华丽套话；连接词不是评分点"
+   "banned": "把大作文 Primary among these is / A further driver is 套进小作文",
+   "better": "那是议论文因果机制句；应用文写要点罗列，两套功能不通用"
   }
  ],
  "stats": {
-  "items": 63,
-  "banks": 33,
-  "types": 11,
+  "items": 60,
+  "banks": 29,
+  "types": 10,
   "core": 4,
   "core_words": 43,
   "must": 20,
-  "must_words": 355,
-  "ammo": 39,
-  "freq3": 42,
+  "must_words": 357,
+  "ammo": 36,
+  "freq3": 43,
   "guide": 17
  }
 }

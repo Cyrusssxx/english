@@ -594,15 +594,38 @@ def main():
             if k < len(hit[0]['items']):
                 hit[0]['items'][k]['hidden'] = True
 
-    # 去烂大街衔接词（句首 First and foremost / Last but not least → 高级版）+ 同义升级挂载
+    # 小作文衔接词统一（2026-12-02）：稳组 To start with / More importantly / Last but not least
+    # 英文与中文逐句联动；整信段落译文按类型单独联动。
+    def _upgrade_linker(en, cn):
+        for a2, b2, ca, cb in EXTRA.LINKER_SWAP:
+            if a2 in (en or ''):
+                en = en.replace(a2, b2)
+                if cn and ca in cn:
+                    cn = cn.replace(ca, cb)
+        return en, cn
+
     for b_ in data['banks']:
         for it in b_['items']:
-            for a2, b2 in EXTRA.SWAP:
-                if a2 in it.get('en', ''):
-                    it['en'] = it['en'].replace(a2, b2)
+            it['en'], it['cn'] = _upgrade_linker(it.get('en', ''), it.get('cn', ''))
             m = EXTRA.ALTS.get(it.get('en', ''))
             if m:
                 it['alts'] = m
+    for _ph in data['placeholders']:
+        if len(_ph) >= 3:
+            _ph[2], _ = _upgrade_linker(_ph[2], '')
+    for _tid, _lv in data['letters'].items():
+        for _letter in [_lv] + list(_lv.get('variants', [])):
+            for row in _letter.get('rows', []):
+                if len(row) >= 3:
+                    row[1], row[2] = _upgrade_linker(row[1], row[2])
+            for _old, _new in EXTRA.LINKER_CN_PARAS.get(_tid, []):
+                _letter['cn_paras'] = [p.replace(_old, _new) for p in _letter.get('cn_paras', [])]
+
+    # 结合型双动词来意句：真源在外部 md，重建后按常量补回末尾（不动老键位）
+    _p1s2 = next((b for b in data['banks'] if b['id'] == 'p1s2'), None)
+    _patch = getattr(EXTRA, 'COMBINED_P1S2_PATCH', None)
+    if _p1s2 and _patch and not any(it.get('en') == _patch['en'] for it in _p1s2['items']):
+        _p1s2['items'].append(copy.deepcopy(_patch))
 
     all_items = [it for b in data['banks'] for it in b['items']]
 

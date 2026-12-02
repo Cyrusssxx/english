@@ -283,9 +283,29 @@ SLOT_TAGS = {
 # —— 按大作文规格优化（2026-09-16）：去烂大街 / 同义升级 / 高级衔接词 / 拼装框架 ——
 # 句首烂大街衔接词 → 高级版（逐词替换进句子；注意替换后 ALTS 的 key 要对应新文本）
 SWAP = [
-    ('First and foremost, ', 'To begin with, '),
-    ('Last but not least, ', 'Finally, '),
+    ('First and foremost, ', 'To start with, '),
+    ('To begin with, ', 'To start with, '),
+    ('In addition, ', 'More importantly, '),
+    ('Furthermore, ', 'Beyond that, '),
+    ('Finally, ', 'Last but not least, '),
 ]
+# 同一替换的中文联动（英文前缀 → 中文旧词 → 中文新词）
+LINKER_SWAP = [
+    ('First and foremost, ', 'To start with, ', '首先，', '首先，'),
+    ('To begin with, ', 'To start with, ', '首先，', '首先，'),
+    ('In addition, ', 'More importantly, ', '此外，', '更重要的是，'),
+    ('Furthermore, ', 'Beyond that, ', '此外，', '除此之外，'),
+    ('Finally, ', 'Last but not least, ', '最后，', '最后但同样重要的是，'),
+]
+# 整信段落译文的联动（按类型区分「此外」来源）
+LINKER_CN_PARAS = {
+    'advice':   [('此外，', '更重要的是，'), ('最后，', '最后但同样重要的是，')],
+    'invite':   [('此外，', '更重要的是，'), ('最后，', '最后但同样重要的是，')],
+    'thanks':   [('此外，', '除此之外，')],
+    'congrats': [('最后，', '最后但同样重要的是，')],
+    'notice':   [('此外，', '除此之外，'), ('最后，', '最后但同样重要的是，')],
+    'inquire':  [('此外，', '除此之外，')],
+}
 # 同义升级（key = 句子替换后的原文，value = 替换串，背一句会三句）
 ALTS = {
     'I hope this message finds you well.': 'I hope this email reaches you well / I hope everything is going well with you.',
@@ -301,11 +321,12 @@ ALTS = {
 }
 # 高级衔接词（信件专用；banned = 烂大街，better = 高级替换）
 LINKERS = [
-    {'banned': 'First and foremost / Last but not least（句首烂大街）', 'better': 'To begin with, ... / Finally, ...（必背句已在用，直接用）'},
+    {'banned': 'To begin with / In addition / Furthermore（三连模板腔）', 'better': '稳组：To start with → More importantly → Last but not least（全站已统一）'},
+    {'banned': '换皮组只有一套，和别人撞句', 'better': '换皮组：First and foremost → Beyond that → One last point concerns ...（同难度，换着用）'},
     {'banned': 'I hope you can ...（请求太软）', 'better': 'I would appreciate it if you could ...（p3 必背句）'},
-    {'banned': '一封短信堆 3 个以上连接词（显得刻意）', 'better': 'In addition, / Furthermore, / First, — 必背句用的就这几个，够用'},
-    {'banned': 'To spell it out / To put it another way（生硬套话）', 'better': 'To be more specific, ...（必背句在用，自然）'},
-    {'banned': '为了「高级」而换掉必背句（背了再用等于白背）', 'better': '原则：简单正确 > 华丽套话；连接词不是评分点'},
+    {'banned': '一封短信堆 3 个以上连接词（显得刻意）', 'better': '要点 2~3 个，每组最多用三个衔接词；简单正确 > 华丽套话'},
+    {'banned': 'To spell it out / To put it another way（生硬套话）', 'better': 'To be specific, ...（必背句在用，自然）'},
+    {'banned': '把大作文 Primary among these is / A further driver is 套进小作文', 'better': '那是议论文因果机制句；应用文写要点罗列，两套功能不通用'},
 ]
 # 信件拼装框架（5 步，所有信都这么拼）
 FRAMEWORK = [
@@ -313,9 +334,9 @@ FRAMEWORK = [
      'cn': '① 问候句：所有信通用；给老师/长辈换 Dear Professor / Dear Sir or Madam。'},
     {'en': 'I am writing to ...（单一型：invite you to / make a complaint about ...；结合型：introduce {{topic}} and invite you to {{join}} it）', 'trans': '我写信是为了……',
      'cn': '② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。'},
-    {'en': 'To begin with, + 要点①（该类型 s2 必背句）', 'trans': '首先，……',
-     'cn': '③ 主体第一点：衔接词开头 + 从第二段对应类型挑第 2 句。'},
-    {'en': 'In addition, + 要点②（单一型：本类型 s3；结合型：第二个功能的 s2）', 'trans': '此外，……',
+    {'en': 'To start with, + 要点①（该类型 s2 必背句）', 'trans': '首先，……',
+     'cn': '③ 主体第一点：衔接词开头 + 从第二段对应类型挑第 2 句。换皮组可写 First and foremost, ...'},
+    {'en': 'More importantly, + 要点②（单一型：本类型 s3；结合型：第二个功能的 s2）', 'trans': '更重要的是，……',
      'cn': '④ 主体第二点：单一型用本类型 s3；结合型用第二个功能的 s2（如介绍+邀请＝intro_s2＋invite_s2），两个功能各占一句、缺一扣分。第二段 2~4 句就够，衔接词用必背句自带的，别自己换。'},
     {'en': 'I would appreciate it if you could ... / Looking forward to your early reply.', 'trans': '如蒙……将不胜感激 / 期待您的早日回复。',
      'cn': '⑤ 收尾（p3 必背）：行动请求或期待回复；落款 Yours sincerely, Li Ming。'},

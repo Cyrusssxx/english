@@ -54,7 +54,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   await wait(150);
   let smallHi = 0, bigHi = 0, textBad = [];
   const smallNos = [];
-  const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32]);
+  const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32, 39, 40, 41, 42]);
   for (const g of data.groups) {
     for (const it of g.items) {
       const isSmall = SMALL_NOS.has(it.no);
@@ -82,8 +82,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   else pass('大作文 23 篇零模板高亮');
   if (!smallHi) fail('小作文没有模板高亮');
   else pass(`小作文模板句高亮 ${smallHi} 句，分布篇号 ${smallNos.join(',')}`);
-  if (smallNos.length !== 9) fail(`只有 ${smallNos.length} 篇有小作文模板高亮，应为 9 篇`);
-  else pass('小作文 9 篇都有模板句高亮');
+  if (smallNos.length !== 13) fail(`只有 ${smallNos.length} 篇有小作文模板高亮，应为 13 篇`);
+  else pass(`小作文 ${smallNos.length} 篇都有模板句高亮`);
   if (textBad.length) fail('高亮吞了句子文字: ' + JSON.stringify(textBad.slice(0, 3)));
   else pass('所有句子 textContent 严格等于原文');
 
@@ -99,7 +99,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   else pass('大作文图例不含「模板」项');
 
   /* 4. 关键句式覆盖：每类至少一句被高亮 */
-  const need = ['I hope this message finds you well.', 'I am writing to', 'I am looking forward to hearing from you soon.', 'The meeting concluded with'];
+  const need = ['I hope this message finds you well.', 'I am writing to', 'I am looking forward to hearing from you soon.', 'the meeting concluded with'];
   const allSmallEn = data.groups.flatMap(g => g.items).filter(it => SMALL_NOS.has(it.no))
       .flatMap(it => (it.blocks || []).flatMap(b => (b.sents || []).map(s => s.en)));
   const hitEn = allSmallEn.filter(en => window.ytIsTplSent(en, 20));
