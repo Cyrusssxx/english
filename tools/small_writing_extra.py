@@ -768,3 +768,45 @@ EN_FIX3 = {
     'p2_opinion_s3': {0: 'Works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in ordinary moments.'},
     'p3': {1: 'You are kindly requested to {{expect}} so that {{topic}} can be properly arranged.'},
 }
+
+# ---------------- 2026-12-02：补 7 条「短句 + 考研级搭配」兜底句 ----------------
+# 真源在外部 md，重跑 build_small_writing.py 不会带出；构建期按本常量追加到各 bank 末尾。
+# 全部复用已有占位符，tier=ammo、不设必背、不动老键位与必背数。
+# p1s2 两条必须排在 COMBINED_P1S2_PATCH 之前（测试锁死 p1s2 末项为结合型双动词句）。
+EXTRA_APPEND_ITEMS = {
+    'p1s2': [
+        {'en': "On behalf of the Students' Union, I am writing to invite you to {{join}} {{topic}}.",
+         'cn': '我代表学生会写信邀请你参加{{topic}}。',
+         'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '来意·邀请'},
+        {'en': "On behalf of the Students' Union, I am writing to inform you of the details of {{topic}}.",
+         'cn': '我代表学生会写信通知你{{topic}}的具体安排。',
+         'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '来意·通知'},
+    ],
+    'p2_advice_s2': [
+        {'en': 'It would be wise to {{action}} regularly, which will help you improve {{detail}}.',
+         'cn': '定期{{action}}是明智的，这会帮助你提高{{detail}}。',
+         'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '具体展开'},
+        {'en': 'It is advisable to {{task}} before reaching a final decision.',
+         'cn': '在做最后决定前先{{task}}是明智的。',
+         'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '具体展开'},
+    ],
+    'p2_notice_s2': [
+        {'en': 'The activity is scheduled from {{time1}} to {{time2}} at {{place}}.',
+         'cn': '活动定于{{time1}}至{{time2}}在{{place}}举行。',
+         'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '具体展开'},
+    ],
+    'p3': [
+        {'en': 'Feel free to contact me if you have any further questions.',
+         'cn': '如有任何问题，欢迎随时联系我。',
+         'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '收尾'},
+        {'en': 'I hope you find these suggestions practical and easy to follow.',
+         'cn': '希望你觉得这些建议实用、好操作。',
+         'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '收尾'},
+    ],
+}
+
+# md 遗留说明仍在教旧衔接词，构建期同步成全站稳组
+NOTES_LINKER_FIX = (
+    '把 First、what’s more 这种前缀换一换就好了',
+    '把 To start with、More importantly、Last but not least 这种前缀换一换就好了',
+)

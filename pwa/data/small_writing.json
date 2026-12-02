@@ -46,7 +46,7 @@
   {
    "part": 2,
    "slot": "第二段第二句功能句挑选",
-   "text": "难道第二段第二句就一定写在第二句吗？也可以写在第三句第四句！大家只需要把 First、what’s more 这种前缀换一换就好了！"
+   "text": "难道第二段第二句就一定写在第二句吗？也可以写在第三句第四句！大家只需要把 To start with、More importantly、Last but not least 这种前缀换一换就好了！"
   }
  ],
  "placeholders": [
@@ -665,6 +665,22 @@
      "tag": "投诉"
     },
     {
+     "en": "On behalf of the Students' Union, I am writing to invite you to {{join}} {{topic}}.",
+     "cn": "我代表学生会写信邀请你参加{{topic}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "来意·邀请"
+    },
+    {
+     "en": "On behalf of the Students' Union, I am writing to inform you of the details of {{topic}}.",
+     "cn": "我代表学生会写信通知你{{topic}}的具体安排。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "来意·通知"
+    },
+    {
      "en": "I am writing to introduce {{topic}} and invite you to {{join}} it.",
      "cn": "我写信是想向你介绍{{topic}}，并邀请你来{{join}}。",
      "ex": [
@@ -730,6 +746,22 @@
     {
      "en": "In particular, you are advised to {{action}} around {{topic}} so that you can gradually improve {{detail}}.",
      "cn": "具体来说，建议你围绕{{topic}}来{{action}}，这样能逐步改善{{detail}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "具体展开"
+    },
+    {
+     "en": "It would be wise to {{action}} regularly, which will help you improve {{detail}}.",
+     "cn": "定期{{action}}是明智的，这会帮助你提高{{detail}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "具体展开"
+    },
+    {
+     "en": "It is advisable to {{task}} before reaching a final decision.",
+     "cn": "在做最后决定前先{{task}}是明智的。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -1007,6 +1039,14 @@
      "must": false,
      "freq": 2,
      "tag": "具体展开"
+    },
+    {
+     "en": "The activity is scheduled from {{time1}} to {{time2}} at {{place}}.",
+     "cn": "活动定于{{time1}}至{{time2}}在{{place}}举行。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "具体展开"
     }
    ]
   },
@@ -1096,6 +1136,22 @@
      "tier": "ammo",
      "must": false,
      "freq": 3,
+     "tag": "收尾"
+    },
+    {
+     "en": "Feel free to contact me if you have any further questions.",
+     "cn": "如有任何问题，欢迎随时联系我。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "收尾"
+    },
+    {
+     "en": "I hope you find these suggestions practical and easy to follow.",
+     "cn": "希望你觉得这些建议实用、好操作。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
      "tag": "收尾"
     }
    ]
@@ -2218,14 +2274,14 @@
   }
  ],
  "stats": {
-  "items": 60,
+  "items": 67,
   "banks": 29,
   "types": 10,
   "core": 4,
   "core_words": 43,
   "must": 20,
   "must_words": 357,
-  "ammo": 36,
+  "ammo": 43,
   "freq3": 43,
   "guide": 17
  }

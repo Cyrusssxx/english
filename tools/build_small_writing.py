@@ -621,6 +621,22 @@ def main():
             for _old, _new in EXTRA.LINKER_CN_PARAS.get(_tid, []):
                 _letter['cn_paras'] = [p.replace(_old, _new) for p in _letter.get('cn_paras', [])]
 
+    # 2026-12-02 补充兜底句：短句 + 考研级搭配，追加到各 bank 末尾（tier=ammo，不动老键位与必背数）
+    # 必须放在 COMBINED_P1S2_PATCH 之前，保证 p1s2 末项仍是结合型双动词句
+    for _bid, _adds in getattr(EXTRA, 'EXTRA_APPEND_ITEMS', {}).items():
+        _bank = next((b for b in data['banks'] if b['id'] == _bid), None)
+        if not _bank:
+            continue
+        for _add in _adds:
+            if not any(it.get('en') == _add['en'] for it in _bank['items']):
+                _bank['items'].append(copy.deepcopy(_add))
+
+    # md 遗留说明仍教旧衔接词，构建期同步成全站稳组
+    _nf = getattr(EXTRA, 'NOTES_LINKER_FIX', None)
+    if _nf:
+        for _note in data['notes']:
+            _note['text'] = _note.get('text', '').replace(_nf[0], _nf[1])
+
     # 结合型双动词来意句：真源在外部 md，重建后按常量补回末尾（不动老键位）
     _p1s2 = next((b for b in data['banks'] if b['id'] == 'p1s2'), None)
     _patch = getattr(EXTRA, 'COMBINED_P1S2_PATCH', None)
