@@ -810,3 +810,101 @@ NOTES_LINKER_FIX = (
     '把 First、what’s more 这种前缀换一换就好了',
     '把 To start with、More importantly、Last but not least 这种前缀换一换就好了',
 )
+
+# 2026-12-02：照大作文「必备骨架 + 弹药句池」格式新增的功能句卡。
+# 句子来源：小红书_蛋挞包_周思成小作文笔记整理.md + 小红书_杏子学姐_周思成108黄金句.md
+# 只收好写、不绕、能迁移的句子；长难句（108 高级档）不收。
+# freq: 3=★★★通用 / 2=★★常用 / 1=★专场；cat 对应 pool_groups.name。
+FUNC_CARDS = [
+    {
+        'id': 'sw_func_p1',
+        'title': '小作文 · 第一段（开头）',
+        'subtitle': '问候 + 背景 + 写信目的',
+        'skeleton': {
+            'en': 'I hope this message finds you well. I am writing to {{purpose}} about {{topic}}.',
+            'cn': '展信好。我写信是想就{{topic}}{{purpose}}。',
+        },
+        'pool_groups': [
+            {'name': '万能开场', 'desc': '任何信都能接，先背这 3 句'},
+            {'name': '按题型开场', 'desc': '看题目要求挑一条，别混用'},
+        ],
+        'pool': [
+            {'en': 'I hope this message finds you well!', 'cn': '展信好！', 'tag': '问候', 'cat': '万能开场', 'freq': 3},
+            {'en': 'I am writing to share a few practical suggestions on {{topic}}.', 'cn': '我写信想就{{topic}}分享几条实用建议。', 'tag': '来意', 'cat': '万能开场', 'freq': 3},
+            {'en': 'I would be glad to share some details about {{topic}}.', 'cn': '我很乐意分享关于{{topic}}的一些细节。', 'tag': '介绍', 'cat': '万能开场', 'freq': 2},
+            {'en': 'I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I am writing to share a few practical suggestions.', 'cn': '很高兴得知你计划{{task}}。为了帮你{{goal}}，我写信分享几条实用建议。', 'tag': '建议信', 'cat': '按题型开场', 'freq': 3},
+            {'en': 'I recently came across an announcement inviting suggestions on how to {{topic}}. I am therefore writing to offer several practical recommendations.', 'cn': '我最近看到一则征集关于如何{{topic}}的建议的通知。因此我写信提出几点切实可行的建议。', 'tag': '给机构建议', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'Delighted to learn of your interest in {{topic}}. I would be happy to share some further details with you.', 'cn': '很高兴得知你对{{topic}}感兴趣。我很乐意与你分享更多细节。', 'tag': '介绍', 'cat': '按题型开场', 'freq': 3},
+            {'en': 'Our university is going to hold {{activity}}, and I would like to invite you to participate.', 'cn': '我们大学将举办{{activity}}，我想邀请你来参加。', 'tag': '通知邀请', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'Thank you for inviting me to {{task}}. I would be delighted to accept.', 'cn': '感谢你邀请我{{task}}。我很乐意接受。', 'tag': '接受邀请', 'cat': '按题型开场', 'freq': 2},
+        ],
+    },
+    {
+        'id': 'sw_func_p2',
+        'title': '小作文 · 第二段（主体）',
+        'subtitle': '分点建议 / 介绍 / 解释 / 询问',
+        'skeleton': {
+            'en': 'To start with, {{point1}}. More importantly, {{point2}}.',
+            'cn': '首先，{{point1}}。更重要的是，{{point2}}。',
+        },
+        'pool_groups': [
+            {'name': '建议·三步法', 'desc': '做起来 → 做好 → 做稳，建议信主力'},
+            {'name': '介绍·说明', 'desc': '活动 / 作品 / 传统 / 趋势'},
+            {'name': '通知·安排', 'desc': '时间地点 / 亮点 / 要求'},
+            {'name': '原因·解释', 'desc': '推荐理由 / 取消原因'},
+            {'name': '询问·反馈', 'desc': '英语二极常考'},
+            {'name': '道歉·感谢', 'desc': '态度要实在，别空喊'},
+        ],
+        'pool': [
+            {'en': 'Before {{action}}, it is worth {{prep}}, so that {{result}}.', 'cn': '在{{action}}之前，先{{prep}}是值得的，这样你就能{{result}}。', 'tag': '前置准备', 'cat': '建议·三步法', 'freq': 3},
+            {'en': 'First, {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.', 'cn': '首先，{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。', 'tag': '重要性→建议', 'cat': '建议·三步法', 'freq': 3},
+            {'en': 'To {{goal}}, you can {{task}}. This way, you can {{result}}.', 'cn': '为了{{goal}}，你可以{{task}}。这样你就能{{result}}。', 'tag': '做法→效果', 'cat': '建议·三步法', 'freq': 3},
+            {'en': 'If you intend to {{goal}}, it is advisable to {{task}}. For example, you can {{action}}.', 'cn': '如果你想{{goal}}，建议{{task}}。比如你可以{{action}}。', 'tag': '进阶做法', 'cat': '建议·三步法', 'freq': 2},
+            {'en': 'Finally, try to {{task}} if possible. By doing so, you will be able to {{benefit}}.', 'cn': '最后，如果可能的话尽量{{task}}。这样你就能{{benefit}}。', 'tag': '补充提醒', 'cat': '建议·三步法', 'freq': 2},
+            {'en': 'Finally, remember to {{task}}, as {{reason}}. Otherwise, {{bad_result}}.', 'cn': '最后，记得{{task}}，因为{{reason}}。否则{{bad_result}}。', 'tag': '避坑提醒', 'cat': '建议·三步法', 'freq': 2},
+            {'en': 'We should get into the good habit of {{task}}.', 'cn': '我们应该养成{{task}}的好习惯。', 'tag': '习惯', 'cat': '建议·三步法', 'freq': 2},
+            {'en': 'Themed "{{theme}}", the event will feature {{feature}}.', 'cn': '活动以"{{theme}}"为主题，将重点展示{{feature}}。', 'tag': '主题特点', 'cat': '介绍·说明', 'freq': 3},
+            {'en': 'It features {{feature1}}, {{feature2}} and {{feature3}}.', 'cn': '它的特色是{{feature1}}、{{feature2}}和{{feature3}}。', 'tag': '特色', 'cat': '介绍·说明', 'freq': 2},
+            {'en': 'These customs reflect the value people place on {{value1}}, {{value2}} and {{value3}}.', 'cn': '这些习俗反映了人们对{{value1}}、{{value2}}和{{value3}}的重视。', 'tag': '价值', 'cat': '介绍·说明', 'freq': 3},
+            {'en': '{{topic}} is widely used in China and has become an important part of daily life.', 'cn': '{{topic}}在中国被广泛使用，已成为日常生活的重要组成部分。', 'tag': '现状', 'cat': '介绍·说明', 'freq': 2},
+            {'en': 'Its popularity reflects the value people place on {{value}}.', 'cn': '它的普及反映了人们对{{value}}的重视。', 'tag': '意义', 'cat': '介绍·说明', 'freq': 2},
+            {'en': 'Scheduled for {{time}}, the event will run from {{time1}} to {{time2}}.', 'cn': '活动定于{{time}}举行，时间为{{time1}}至{{time2}}。', 'tag': '时间地点', 'cat': '通知·安排', 'freq': 3},
+            {'en': 'Several teachers will serve as judges and offer professional feedback.', 'cn': '几位老师将担任评委并提供专业点评。', 'tag': '亮点', 'cat': '通知·安排', 'freq': 2},
+            {'en': 'Preference will be given to students who are proficient in English and available throughout the camp.', 'cn': '英语熟练且能全程参与的同学将优先考虑。', 'tag': '要求', 'cat': '通知·安排', 'freq': 2},
+            {'en': 'Here is the relevant information:', 'cn': '以下是相关信息：', 'tag': '信息导入', 'cat': '通知·安排', 'freq': 2},
+            {'en': 'There are probably several reasons for this change in {{topic}}.', 'cn': '{{topic}}出现这一变化可能有几个原因。', 'tag': '原因', 'cat': '原因·解释', 'freq': 3},
+            {'en': 'Perhaps the main reason is {{reason}}.', 'cn': '也许主要原因是{{reason}}。', 'tag': '主因', 'cat': '原因·解释', 'freq': 3},
+            {'en': 'The reasons why I highly recommend it are as follows.', 'cn': '我强烈推荐它的原因如下。', 'tag': '推荐理由', 'cat': '原因·解释', 'freq': 2},
+            {'en': "Equally importantly, it is closely related to {{audience}}'s daily life.", 'cn': '同样重要的是，它与{{audience}}的日常生活密切相关。', 'tag': '次因', 'cat': '原因·解释', 'freq': 2},
+            {'en': 'Could you tell me more about {{topic}}? I would like to {{purpose}}.', 'cn': '你能多告诉我一些关于{{topic}}的事吗？我想{{purpose}}。', 'tag': '询问信息', 'cat': '询问·反馈', 'freq': 3},
+            {'en': 'Would the plan I have outlined work for you? I would be happy to make adjustments.', 'cn': '我概述的计划对你可行吗？我很乐意做出调整。', 'tag': '征求意见', 'cat': '询问·反馈', 'freq': 2},
+            {'en': 'I would also appreciate your suggestions on {{topic}}.', 'cn': '我也很感激你关于{{topic}}的建议。', 'tag': '请求建议', 'cat': '询问·反馈', 'freq': 2},
+            {'en': 'I must admit that the delay was primarily due to an oversight on my part.', 'cn': '我必须承认，延误主要是由于我的疏忽。', 'tag': '道歉', 'cat': '道歉·感谢', 'freq': 3},
+            {'en': 'I was deeply moved by the warm reception you accorded me during my stay.', 'cn': '你在我逗留期间的热情接待让我深受感动。', 'tag': '感谢', 'cat': '道歉·感谢', 'freq': 2},
+            {'en': 'Your patient guidance genuinely made me feel at home.', 'cn': '你的耐心指导真的让我感到宾至如归。', 'tag': '感谢+影响', 'cat': '道歉·感谢', 'freq': 2},
+        ],
+    },
+    {
+        'id': 'sw_func_p3',
+        'title': '小作文 · 第三段（收尾）',
+        'subtitle': '期待回复 / 客套收尾 + 落款',
+        'skeleton': {
+            'en': 'I hope you will find these suggestions useful. I look forward to your reply.',
+            'cn': '希望你觉得这些建议有用。期待你的回复。',
+        },
+        'pool_groups': [
+            {'name': '期待回复', 'desc': '按题目要求挑一条'},
+            {'name': '客套收尾', 'desc': '锦上添花，别堆两条以上'},
+        ],
+        'pool': [
+            {'en': 'I hope you will find these suggestions useful.', 'cn': '希望你觉得这些建议有用。', 'tag': '建议有用', 'cat': '期待回复', 'freq': 3},
+            {'en': 'We look forward to your participation.', 'cn': '期待你的参与。', 'tag': '期待参与', 'cat': '期待回复', 'freq': 3},
+            {'en': 'I look forward to your feedback / reply.', 'cn': '期待你的反馈/回复。', 'tag': '期待回复', 'cat': '期待回复', 'freq': 3},
+            {'en': 'Should you have any further questions, please feel free to contact me.', 'cn': '如有任何问题，请随时联系我。', 'tag': '疑问联系', 'cat': '期待回复', 'freq': 2},
+            {'en': 'I would appreciate it if you could {{expect}} by {{deadline}}.', 'cn': '如果你能在{{deadline}}前{{expect}}，我将不胜感激。', 'tag': '请求回信', 'cat': '客套收尾', 'freq': 3},
+            {'en': 'I am sure you will not only enjoy {{experience}} but also gain {{benefit}}.', 'cn': '我相信你不仅能享受{{experience}}，还能收获{{benefit}}。', 'tag': '额外收获', 'cat': '客套收尾', 'freq': 2},
+            {'en': 'I hope you find these suggestions practical and easy to follow.', 'cn': '希望你觉得这些建议实用、好操作。', 'tag': '建议实用', 'cat': '客套收尾', 'freq': 2},
+            {'en': 'I would be happy to make adjustments to better suit your needs.', 'cn': '我很乐意做出调整以更好地满足你的需求。', 'tag': '调整意愿', 'cat': '客套收尾', 'freq': 2},
+        ],
+    },
+]

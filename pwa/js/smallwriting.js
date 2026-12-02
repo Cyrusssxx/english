@@ -97,6 +97,7 @@ function swTopicSyncBtn() {
 function swTopicRerender() {
     if (!SW) return;
     swMkLoad();
+    swFuncRender();
     swDrillRender();
     swRenderSteps();
     swRenderGuide();
@@ -790,6 +791,7 @@ async function swInit() {
     swBuildKeyMap();
     swRenderLegend();
     swRenderSteps();
+    swFuncRender();
     swDrillRender();
     swDrillBind();
     swRenderStats();
@@ -811,6 +813,59 @@ async function swInit() {
     window.addEventListener('navheightchange', () => { swNavHVar(); swTocSpy(); });
 }
 
+
+/* ==================== 功能句骨架 + 弹药池（2026-12-02，照大作文 wrSectionCard 格式） ====================
+   真源 tools/small_writing_extra.py 的 FUNC_CARDS → data/small_writing.json 的 func_cards。
+   每张卡 = 一段必背骨架 + 分类弹药句池；句池默认全展开，纯展示不写 swKeyMap（不影响划词键位）。 */
+function swFuncRender() {
+    const box = document.getElementById('swFuncCards');
+    if (!box || !SW || !SW.func_cards || !SW.func_cards.length) return;
+    box.innerHTML = SW.func_cards.map(card => {
+        const pool = card.pool || [];
+        const groups = (card.pool_groups || []).filter(g => pool.some(s => s.cat === g.name));
+        const rest = pool.filter(s => !groups.some(g => g.name === s.cat));
+        let no = 0;
+        const sentItem = s => `
+            <li class="wr-sent">
+                <div class="wr-sent-en"><span class="wr-sent-no">${++no}</span>${s.freq ? `<span class="wr-freq">${'★'.repeat(s.freq)}</span>` : ''}${s.tag ? `<span class="wr-tag">${swEsc(s.tag)}</span>` : ''}<span class="wr-sent-txt">${swPh(s.en)}</span></div>
+                <div class="wr-sent-cn">${swPh(s.cn)}</div>
+            </li>`;
+        const groupHtml = g => {
+            const list = pool.filter(s => s.cat === g.name);
+            return `<div class="wr-pool-group">
+                        <div class="wr-pool-head"><span class="wr-pool-name">${swEsc(g.name)}</span>${g.desc ? `<span class="wr-pool-desc">${swEsc(g.desc)}</span>` : ''}<span class="wr-pool-n">${list.length}</span></div>
+                        <ol class="wr-sent-list">${list.map(sentItem).join('')}</ol>
+                    </div>`;
+        };
+        const poolHtml = groups.map(groupHtml).join('')
+            + (rest.length ? `<div class="wr-pool-group"><div class="wr-pool-head"><span class="wr-pool-name">其他</span><span class="wr-pool-n">${rest.length}</span></div><ol class="wr-sent-list">${rest.map(sentItem).join('')}</ol></div>` : '');
+        const sk = card.skeleton || {};
+        return `
+        <section class="wr-card sw-func-card" id="${swEsc(card.id)}">
+            <div class="wr-card-head">
+                <div class="wr-card-head-txt">
+                    <h3 class="wr-card-title">${swEsc(card.title)}</h3>
+                    ${card.subtitle ? `<div class="wr-card-sub">${swEsc(card.subtitle)}</div>` : ''}
+                    <div class="wr-badges">
+                        <span class="wr-badge wr-badge-must">⭐ 必背骨架 1 套</span>
+                        <span class="wr-badge wr-badge-ammo">⚡ 弹药 ${pool.length} 句</span>
+                    </div>
+                </div>
+            </div>
+            <div class="wr-tpl">
+                <div class="wr-tpl-bar"><span class="wr-tpl-tag">⭐ 必背骨架（背熟这段，结构就稳了）</span></div>
+                <div class="wr-en">${swPh(sk.en)}</div>
+                <div class="wr-cn">${swPh(sk.cn)}</div>
+            </div>
+            <div class="wr-sents">
+                <div class="wr-sents-title">⚡ 弹药句池（挑 1~2 句接在骨架后面，共 ${pool.length} 句${groups.length ? ` · 分 ${groups.length} 类` : ''}）
+                    <span class="wr-sents-legend"><b>★★★</b> 通用 · 跨话题都能接，优先挑；<b>★★</b> 常用；<b>★</b> 专场${groups.length ? '；<b>挑法</b> 先扫「建议·三步法」，再进题目所属那一类' : ''}</span>
+                </div>
+                ${poolHtml}
+            </div>
+        </section>`;
+    }).join('');
+}
 
 /* ==================== 24 句必背 · 集中清单（背诵主入口） ====================
    只读 tier=core/must 的句子，按「第一段 / 第二段 / 第三段」分类，段内保留细分小节。
@@ -973,6 +1028,7 @@ function swTocItems() {
     const items = [];
     const push = (lv, id, text) => { if (document.getElementById(id)) items.push({ lv: lv, id: id, text: text }); };
     push(1, 'swLetterBlock', '整信背诵');
+    (SW && SW.func_cards || []).forEach(c => push(1, c.id, c.title.replace('小作文 · ', '')));
     push(1, 'swDrillBlock', '24 句必背');
     push(1, 'swLegend', '占位符图例');
     push(1, 'swStepsTitle', '小作文怎么拼');

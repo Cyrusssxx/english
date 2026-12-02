@@ -528,6 +528,7 @@ def main():
         'teacher': EXTRA.TEACHER,
         'framework': EXTRA.FRAMEWORK,
         'linkers': EXTRA.LINKERS,
+        'func_cards': getattr(EXTRA, 'FUNC_CARDS', []),
     }
     # 中文模板修正（原 md 的中文行与英文句槽位不一致时统一在这里改，重跑不回退）
     CN_FIX = {
