@@ -94,7 +94,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   const banned = data.linkers.map(x => x.banned).join(' | ');
   const better = data.linkers.map(x => x.better).join(' ');
   if (!/First \/ To start with/.test(banned)) fail('衔接词禁用栏未点名 First / To start with');
-  if (!/One point deserves particular attention/.test(better) || !/Equally importantly/.test(better)) fail('衔接词推荐栏缺高级词 One point deserves / Equally importantly');
+  if (!/One point worth noting is that/.test(better) || !/Equally importantly/.test(better)) fail('衔接词推荐栏缺高级词 One point worth noting / Equally importantly');
   if (!/简单正确 > 华丽套话/.test(better)) fail('缺「简单正确 > 华丽套话」原则');
   else pass('衔接词口径统一：禁用 First/To start with、推荐高级词、含简单正确原则');
 

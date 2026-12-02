@@ -596,7 +596,7 @@ def main():
             if k < len(hit[0]['items']):
                 hit[0]['items'][k]['hidden'] = True
 
-    # 小作文衔接词统一（2026-12-02）：第一点 One point deserves particular attention: / 第二点 Equally importantly, / 收尾 Last but not least
+    # 小作文衔接词统一（2026-12-02）：第一点 One point worth noting is that / 第二点 Equally importantly, 或 Beyond that, / 收尾靠句子自带 By doing so 或 Otherwise
     # 英文与中文逐句联动；整信段落译文按类型单独联动。
     def _upgrade_linker(en, cn):
         for a2, b2, ca, cb in EXTRA.LINKER_SWAP:

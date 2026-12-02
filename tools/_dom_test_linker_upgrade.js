@@ -13,7 +13,11 @@ const byId = id => (data.banks || []).find(b => b.id === id);
 const mustEn = ['p2_advice_s2', 'p2_intro_s3', 'p2_notice_s2', 'p2_thanks_s2', 'p2_inquire_s2', 'p2_opinion_s2']
   .map(id => { const b = byId(id); const it = b && (b.items.find(i => i.tier === 'must' || i.tier === 'core') || b.items[0]); return it ? it.en : ''; });
 if (mustEn.some(en => /^(First|To start with|To begin with|First and foremost),/.test(en))) fail('必背第一点仍有简单衔接词');
-if (!mustEn.every(en => /^One point deserves particular attention:/.test(en))) fail('必背第一点未统一为 One point deserves particular attention:');
+if (!mustEn.every(en => /^One point worth noting is that /.test(en))) fail('必背第一点未统一为 One point worth noting is that');
+if (mustEn.some(en => /One point deserves/.test(en))) fail('必背第一点残留旧词 One point deserves');
+const adviceCn = ((data.letters || {}).advice || {}).cn_paras || [];
+if (!adviceCn.some(p => /值得注意的一点是，/.test(p))) fail('整信中文第一点未同步为「值得注意的一点是，」');
+else pass('第一点中英对齐：One point worth noting is that / 值得注意的一点是');
 const bp2 = ['p2_advice_s3', 'p2_invite_s3'].map(id => { const b = byId(id); const it = b && b.items.find(i => i.tier === 'must'); return it ? it.en : ''; });
 if (!bp2.every(en => /^Equally importantly,/.test(en))) fail('必背第二点未统一为 Equally importantly,');
 else pass('必背第一/二点衔接词全部升级为高级词');
@@ -36,15 +40,15 @@ const pools = data.func_cards.flatMap(c => c.pool || []);
 const crit = pools.find(s => /is critical for/.test(s.en));
 if (!crit) fail('功能句池 is critical 句缺失');
 else if (/^First,/.test(crit.en)) fail('功能句池 is critical 句仍是 First');
-else if (!/^One point deserves particular attention:/.test(crit.en)) fail('功能句池 is critical 句未升级');
+else if (!/^One point worth noting is that /.test(crit.en)) fail('功能句池 is critical 句未升级');
 else pass('功能句池 is critical 句升级为高级词');
 
 // 4. 说明文字口径
 const linkers = (data.linkers || []).map(x => (x.banned || '') + (x.better || '')).join(' ');
-if (!/One point deserves particular attention/.test(linkers)) fail('linkers 说明未指向高级词');
+if (!/One point worth noting is that/.test(linkers)) fail('linkers 说明未指向高级词');
 if (!/First \/ To start with/.test(linkers)) fail('linkers 未点名 First/To start with 太简单');
 const fw = (data.framework || []).map(x => (x.en || '') + (x.cn || '')).join(' ');
-if (!/One point deserves particular attention/.test(fw)) fail('framework 未指向高级词');
+if (!/One point worth noting is that/.test(fw)) fail('framework 未指向高级词');
 else pass('linkers / framework 说明文字口径一致');
 
 // 5. 骨架 5 套保留（用户上轮挑好的，不受本次升级影响）

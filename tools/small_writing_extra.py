@@ -291,12 +291,12 @@ SWAP = [
 ]
 # 同一替换的中文联动（英文前缀 → 中文旧词 → 中文新词）
 LINKER_SWAP = [
-    # 2026-12-02：用户嫌 First / To start with 太简单，句首第一点升级为高级通用词。
+    # 2026-12-02：第一点升级为 One point worth noting is that + 完整从句（用户给的句子）。
     # 长前缀在前，避免 First, 抢先命中 First and foremost,。
-    ('First and foremost, ', 'One point deserves particular attention: ', '首先，', '有一点尤其值得注意：'),
-    ('To begin with, ', 'One point deserves particular attention: ', '首先，', '有一点尤其值得注意：'),
-    ('To start with, ', 'One point deserves particular attention: ', '首先，', '有一点尤其值得注意：'),
-    ('First, ', 'One point deserves particular attention: ', '首先，', '有一点尤其值得注意：'),
+    ('First and foremost, ', 'One point worth noting is that ', '首先，', '值得注意的一点是，'),
+    ('To begin with, ', 'One point worth noting is that ', '首先，', '值得注意的一点是，'),
+    ('To start with, ', 'One point worth noting is that ', '首先，', '值得注意的一点是，'),
+    ('First, ', 'One point worth noting is that ', '首先，', '值得注意的一点是，'),
     ('In addition, ', 'Equally importantly, ', '此外，', '同样重要的是，'),
     ('More importantly, ', 'Equally importantly, ', '更重要的是，', '同样重要的是，'),
     ('Furthermore, ', 'Beyond that, ', '此外，', '除此之外，'),
@@ -307,7 +307,7 @@ LINKER_SWAP = [
 # 注意「此外」按类型分流：advice/invite 的英文是 In addition/More importantly→Equally importantly，
 # 中文对应「同样重要的是」；thanks/inquire/notice 的英文是 Furthermore→Beyond that，中文对应「除此之外」。
 # 「首先」统一升级为高级词的中文直译；「最后」沿用 Last but not least。
-_FIRST_PAIR = ('首先，', '有一点尤其值得注意：')
+_FIRST_PAIR = ('首先，', '值得注意的一点是，')
 _LAST_PAIR = ('最后，', '最后但同样重要的是，')
 LINKER_CN_PARAS = {
     'advice':   [_FIRST_PAIR, ('此外，', '同样重要的是，'), _LAST_PAIR],
@@ -333,7 +333,7 @@ ALTS = {
 }
 # 高级衔接词（信件专用；banned = 烂大街，better = 高级替换）
 LINKERS = [
-    {'banned': 'First / To start with / To begin with（太简单）', 'better': '第一点用 One point deserves particular attention:，第二点用 Equally importantly,，收尾靠 By doing so / Otherwise；材料原句因果链 so that / This way 也通用（功能句卡 5 套骨架可切）'},
+    {'banned': 'First / To start with / To begin with（太简单）', 'better': '第一点用 One point worth noting is that，第二点用 Equally importantly, / Beyond that,，收尾靠句子自带的 By doing so（正面）/ Otherwise（反面）收果；材料原句因果链 so that / This way 也通用（功能句卡 5 套骨架可切）'},
     {'banned': '换皮组只有一套，和别人撞句', 'better': '换皮组：First and foremost → Beyond that → One last point concerns ...（同难度，换着用）'},
     {'banned': 'I hope you can ...（请求太软）', 'better': 'I would appreciate it if you could ...（p3 必背句）'},
     {'banned': '一封短信堆 3 个以上连接词（显得刻意）', 'better': '要点 2~3 个，每组最多用三个衔接词；简单正确 > 华丽套话'},
@@ -346,8 +346,8 @@ FRAMEWORK = [
      'cn': '① 问候句：所有信通用；给老师/长辈换 Dear Professor / Dear Sir or Madam。'},
     {'en': 'I am writing to ...（单一型：invite you to / make a complaint about ...；结合型：introduce {{topic}} and invite you to {{join}} it）', 'trans': '我写信是为了……',
      'cn': '② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。'},
-    {'en': '要点①（该类型 s2 必背句；第一点用 One point deserves particular attention:，或 so that 自带因果）', 'trans': '有一点尤其值得注意，……',
-     'cn': '③ 主体第一点：从第二段对应类型挑第 2 句。第一点衔接词已升级为 One point deserves particular attention:，第二点用 Equally importantly,；因果链靠 so that / This way 自带逻辑，别再写 First / To start with。'},
+    {'en': '要点①（该类型 s2 必背句；第一点用 One point worth noting is that，或 so that 自带因果）', 'trans': '值得注意的一点是，……',
+     'cn': '③ 主体第一点：从第二段对应类型挑第 2 句。第一点用 One point worth noting is that，第二点用 Equally importantly, / Beyond that,；收尾靠句子自带的 By doing so（正面）/ Otherwise（反面）收果；因果链靠 so that / This way 自带逻辑，别再写 First / To start with。'},
     {'en': '要点②（单一型：本类型 s3；结合型：第二个功能的 s2；用 Equally importantly, / By doing so 接）', 'trans': '同样重要的是，……',
      'cn': '④ 主体第二点：单一型用本类型 s3；结合型用第二个功能的 s2（如介绍+邀请＝intro_s2＋invite_s2），两个功能各占一句、缺一扣分。第二段 2~4 句就够，衔接词跟着骨架走，别自己换。'},
     {'en': 'I would appreciate it if you could ... / Looking forward to your early reply.', 'trans': '如蒙……将不胜感激 / 期待您的早日回复。',
@@ -372,7 +372,7 @@ COMBINED_P1S2_PATCH = {
 #   cn_paras = 分三段的整体译文（点段末按钮展开，替代逐句翻译）。
 # 选句思路：正文 ≥100 词；通知无问候句；感谢/祝贺/介绍/观点不带 p2s1 引出（自带衔接开头）；
 # 第三段可双收尾（appreciate + thank you/look forward）；衔接节奏经 LINKER_SWAP 统一为
-# One point deserves particular attention: -> Equally importantly, -> Last but not least,。
+# 衔接节奏：One point worth noting is that -> Equally importantly, / Beyond that, -> 句子自带 By doing so / Otherwise 收果。
 LETTERS = {
     'advice': {
         'rows': [
@@ -957,8 +957,8 @@ FUNC_CARDS = [
                      'prep': {'en': 'learning about different cities in China', 'cn': '了解中国不同城市'},
                      'result': {'en': 'you can decide where you would like to work', 'cn': '决定想去哪里工作'}},
              'tag': '前置准备', 'cat': '建议·三步法', 'freq': 3},
-            {'en': 'One point deserves particular attention: {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.',
-             'cn': '有一点尤其值得注意：{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。',
+            {'en': 'One point worth noting is that {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.',
+             'cn': '值得注意的一点是，{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。',
              'def': {'noun': {'en': 'adequate nutrition', 'cn': '充足的营养'},
                      'audience': {'en': 'students', 'cn': '学生'},
                      'goal': {'en': 'maintain good health', 'cn': '保持健康'},
