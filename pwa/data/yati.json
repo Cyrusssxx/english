@@ -2642,10 +2642,10 @@
       },
       {
        "k": "p",
-       "v": "I am delighted to accept this invitation and write to share my plan. My talk will focus on traditional Chinese tea culture and its social meaning. I will begin with a short introduction to the main kinds of tea. Then I will explain how tea is served to guests in daily life. A brief demonstration of making tea will be included at the end. The whole talk will last about twenty minutes, with time for questions.",
+       "v": "I am delighted to accept this invitation and am writing to share my plan. My talk will focus on traditional Chinese tea culture and its social meaning. I will begin with a short introduction to the main kinds of tea. Then I will explain how tea is served to guests in daily life. A brief demonstration of making tea will be included at the end. The whole talk will last about twenty minutes, with time for questions.",
        "sents": [
         {
-         "en": "I am delighted to accept this invitation and write to share my plan.",
+         "en": "I am delighted to accept this invitation and am writing to share my plan.",
          "cn": "我很高兴接受这个邀请，写信说明我的安排。",
          "swap": {
           "tag": "接受邀请",
@@ -2733,7 +2733,7 @@
        ]
       }
      ],
-     "words": 119
+     "words": 120
     },
     {
      "no": 22,
@@ -3016,97 +3016,93 @@
       },
       {
        "k": "p",
-       "v": "I am writing to share our plan for a class hiking trip and ask for your opinion.",
+       "v": "Thank you for sharing the plan for our class hiking trip. I am glad to join and would like to share my thoughts.",
        "sents": [
         {
-         "en": "I am writing to share our plan for a class hiking trip and ask for your opinion.",
-         "cn": "我写信是想分享我们班级徒步的计划，并征求你的意见。",
+         "en": "Thank you for sharing the plan for our class hiking trip.",
+         "cn": "谢谢你分享我们班级徒步的计划。",
          "swap": {
-          "tag": "点明来意",
+          "tag": "回应计划",
           "tips": "",
           "alts": [
            {
-            "en": "I am writing to tell you about our class hiking trip and hear what you think.",
-            "cn": "我写信是想告诉你我们班级徒步的计划，听听你的想法。"
+            "en": "Thank you for telling me about our class hiking trip.",
+            "cn": "谢谢你告诉我我们班级徒步的计划。"
            },
            {
-            "en": "This email is to share our plan for a class hike and ask for your suggestions.",
-            "cn": "这封邮件是想分享我们班级徒步的计划，并征求你的建议。"
+            "en": "Thanks for the email about our class hiking trip.",
+            "cn": "谢谢你关于班级徒步的邮件。"
            }
           ]
          }
+        },
+        {
+         "en": "I am glad to join and would like to share my thoughts.",
+         "cn": "我很乐意参加，也想说说我的想法。"
         }
        ]
       },
       {
        "k": "p",
-       "v": "One point worth noting is that we are thinking of going to the city park on the first Saturday of next month. The walk will start at nine in the morning and finish before noon. A short picnic will follow, and everyone can bring a favorite dish. We also plan to invite two international students to join us. Since the park is close to the campus, no bus needs to be arranged. Would this time and place be convenient for you?",
+       "v": "One point worth noting is that the time and place work well for me. The city park is easy to reach from campus, and nine in the morning suits me fine. Equally importantly, a short picnic afterwards sounds enjoyable, and I will bring a favorite dish. As for suggestions, we should bring water and wear comfortable shoes, since the walk may take a couple of hours. We could also meet at the park gate so that nobody gets lost.",
        "sents": [
         {
-         "en": "One point worth noting is that we are thinking of going to the city park on the first Saturday of next month.",
-         "cn": "值得注意的一点是，我们考虑下个月第一个周六去城市公园。"
-        },
-        {
-         "en": "The walk will start at nine in the morning and finish before noon.",
-         "cn": "徒步从早上九点开始，中午前结束。"
-        },
-        {
-         "en": "A short picnic will follow, and everyone can bring a favorite dish.",
-         "cn": "之后会有一次简短的野餐，大家可以带一道拿手菜。"
-        },
-        {
-         "en": "We also plan to invite two international students to join us.",
-         "cn": "我们还打算邀请两位国际学生一起参加。"
-        },
-        {
-         "en": "Since the park is close to the campus, no bus needs to be arranged.",
-         "cn": "由于公园离校园很近，不需要安排公交车。"
-        },
-        {
-         "en": "Would this time and place be convenient for you?",
-         "cn": "这个时间和地点对你方便吗？",
+         "en": "One point worth noting is that the time and place work well for me.",
+         "cn": "值得注意的一点是，这个时间和地点对我很合适。",
          "swap": {
-          "tag": "征求意见",
+          "tag": "回答是否方便",
           "tips": "",
           "alts": [
            {
-            "en": "Does this time and place work for you?",
-            "cn": "这个时间和地点对你合适吗？"
+            "en": "The time and place are both fine for me.",
+            "cn": "时间和地点对我都很合适。"
            },
            {
-            "en": "Would you be able to come at this time and place?",
-            "cn": "这个时间和地点你能来吗？"
+            "en": "I am free then, and the city park is easy to reach.",
+            "cn": "那天我有空，城市公园也容易到达。"
            }
           ]
          }
+        },
+        {
+         "en": "The city park is easy to reach from campus, and nine in the morning suits me fine.",
+         "cn": "城市公园从校园很容易到达，早上九点对我也合适。"
+        },
+        {
+         "en": "Equally importantly, a short picnic afterwards sounds enjoyable, and I will bring a favorite dish.",
+         "cn": "同样重要的是，之后简短的野餐听起来很愉快，我会带一道拿手菜。"
+        },
+        {
+         "en": "As for suggestions, we should bring water and wear comfortable shoes, since the walk may take a couple of hours.",
+         "cn": "至于建议，我们应该带水、穿舒适的鞋子，因为徒步可能要花几个小时。",
+         "swap": {
+          "tag": "给出建议",
+          "tips": "",
+          "alts": [
+           {
+            "en": "My suggestion is to bring water and wear comfortable shoes.",
+            "cn": "我的建议是带水、穿舒服的鞋。"
+           },
+           {
+            "en": "It would help to bring water and wear comfortable shoes.",
+            "cn": "带水、穿舒服的鞋会有帮助。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "We could also meet at the park gate so that nobody gets lost.",
+         "cn": "我们还可以在公园门口集合，这样就不会有人迷路。"
         }
        ]
       },
       {
        "k": "p",
-       "v": "I would appreciate it if you could share your suggestions on the route. Please let me know what you think at your convenience.",
+       "v": "Finally, I am looking forward to the trip and a pleasant day with the class.",
        "sents": [
         {
-         "en": "I would appreciate it if you could share your suggestions on the route.",
-         "cn": "如蒙分享你对路线的建议，我将不胜感激。",
-         "swap": {
-          "tag": "收尾邀请建议",
-          "tips": "",
-          "alts": [
-           {
-            "en": "I would be glad to hear any suggestions you have about the route.",
-            "cn": "我很乐意听听你对路线的任何建议。"
-           },
-           {
-            "en": "Any advice you have on the route would be very helpful.",
-            "cn": "你对路线的任何建议都会很有帮助。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "Please let me know what you think at your convenience.",
-         "cn": "请在方便时告诉我你的想法。"
+         "en": "Finally, I am looking forward to the trip and a pleasant day with the class.",
+         "cn": "最后，我期待这次徒步，也期待和全班共度愉快的一天。"
         }
        ]
       },
@@ -3131,7 +3127,7 @@
        ]
       }
      ],
-     "words": 127
+     "words": 123
     },
     {
      "no": 24,
