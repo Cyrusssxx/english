@@ -6210,3 +6210,9 @@ html.dark .sw-w:hover, html.dark .sw-w.on { background: rgba(45, 212, 191, .2); 
 
 /* 默认填词高亮：去掉加粗，只留底色 + 虚线（用户 2026-12-02 要求） */
 .sw-fill-ph.is-default { font-weight: 400; }
+
+/* 第二段衔接词可替换（2026-12-05）：短语级虚线，比整句替换淡一档，别抢逐词点译的视觉 */
+.sw-linker { text-decoration: underline dotted rgba(124,58,237,.42); text-underline-offset: 4px; text-decoration-thickness: 1.5px; border-radius: 2px; transition: background .15s ease; }
+.sw-linker:hover, .sw-linker.active { background: rgba(124,58,237,.08); text-decoration-color: #7c3aed; }
+html.dark .sw-linker { text-decoration-color: rgba(167,139,250,.5); }
+html.dark .sw-linker:hover, html.dark .sw-linker.active { background: rgba(167,139,250,.12); text-decoration-color: #c4b5fd; }

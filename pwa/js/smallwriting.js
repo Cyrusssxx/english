@@ -102,12 +102,63 @@ function swCtxWords(str) {
     out.push(swEsc(str.slice(last)));
     return out.join('');
 }
-/** 英文富文本：占位符 → .kw 词组 → 普通词 .sw-w → 点句翻译。中文句不用它。 */
-function swRichSeg(seg) {
+/* 第二段衔接词可替换（2026-12-05）：默认口径不动，悬停/点击看同档换法。
+   短语级而非整句：正文仍是原来的衔接词，气泡只列候选衔接词 + 中文直译，
+   替换时连同后半句一起念即可；点单个词仍是查译（swWBind 捕获阶段优先）。 */
+const SW_LINKER_ALTS = {
+    'One point worth noting is that': { tag: '第一点 · 换说法', tips: '默认保留；下面同档，直接接原句后半段', alts: [
+        { en: 'It is worth noting that', cn: '值得注意的是，……（It 形式主语，最稳）' },
+        { en: 'Notably,', cn: '值得注意的是，……（1 词，最短）' },
+        { en: 'In particular,', cn: '具体而言，……（2 词，好写）' },
+        { en: 'First and foremost,', cn: '首先也是最重要的，……（和 Finally 呼应）' },
+        { en: 'Above all,', cn: '最重要的是，……（2 词，短且有分量）' }
+    ] },
+    'Equally importantly,': { tag: '第二点 · 换说法', tips: '递进衔接；和 Beyond that 同档', alts: [
+        { en: 'Beyond that,', cn: '除此之外，……' },
+        { en: 'In particular,', cn: '具体而言，……' },
+        { en: 'What is more,', cn: '而且，……' },
+        { en: 'Moreover,', cn: '此外，……' }
+    ] },
+    'Beyond that,': { tag: '第二点 · 换说法', tips: '递进衔接；和 Equally importantly 同档', alts: [
+        { en: 'Equally importantly,', cn: '同样重要的是，……' },
+        { en: 'In particular,', cn: '具体而言，……' },
+        { en: 'Moreover,', cn: '此外，……' }
+    ] },
+    'In particular,': { tag: '细化 · 换说法', tips: '细化衔接，换着用避免撞句', alts: [
+        { en: 'Equally importantly,', cn: '同样重要的是，……' },
+        { en: 'Beyond that,', cn: '除此之外，……' },
+        { en: 'More specifically,', cn: '更具体地说，……' }
+    ] },
+    'Finally,': { tag: '收尾 · 换说法', tips: '最后一点；别和前面衔接词重复', alts: [
+        { en: 'In the end,', cn: '最后，……' },
+        { en: 'Above all,', cn: '最重要的是，……' },
+        { en: 'To conclude,', cn: '总之，……' }
+    ] }
+};
+const SW_LINKER_KEYS = Object.keys(SW_LINKER_ALTS).sort((a, b) => b.length - a.length);
+const SW_LINKER_RE = new RegExp('(' + SW_LINKER_KEYS.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
+/** 衔接词短语本体：不走词组卡，只拆逐词点译，避免 hover 时词组卡抢气泡 */
+function swLinkerWordHtml(k) { return swCtxWords(k); }
+
+/** 英文富文本：占位符 → 衔接词可替换 → .kw 词组 → 普通词 .sw-w → 点句翻译。中文句不用它。 */
+function swRichSegBase(seg) {
     if (typeof kwMarkText === 'function' && typeof KW_BY_KEY !== 'undefined' && KW_BY_KEY && KW_BY_KEY.size) {
         return kwMarkText(seg, swCtxWords);
     }
     return swCtxWords(seg);
+}
+function swRichSeg(seg) {
+    SW_LINKER_RE.lastIndex = 0;
+    let out = '', last = 0, m;
+    while ((m = SW_LINKER_RE.exec(seg)) !== null) {
+        const k = m[1], cfg = SW_LINKER_ALTS[k];
+        if (!cfg) continue;
+        out += swRichSegBase(seg.slice(last, m.index));
+        const data = swEsc(JSON.stringify({ tag: cfg.tag, tips: cfg.tips, orig: k, alts: cfg.alts }));
+        out += '<span class="wr-swap sw-linker" data-swap="' + data + '">' + swLinkerWordHtml(k) + '</span>';
+        last = m.index + k.length;
+    }
+    return out + swRichSegBase(seg.slice(last));
 }
 function swRichPh(s, defs) {
     const str = String(s == null ? '' : s);
