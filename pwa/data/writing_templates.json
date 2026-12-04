@@ -637,7 +637,7 @@
      "tag": "同向不同速"
     },
     {
-     "en": "The gap between the two widened over the period.",
+     "en": "The gap between the two widened during this period.",
      "cn": "两者的差距在这一时期拉大了。",
      "freq": 3,
      "tag": "差距"
@@ -661,7 +661,7 @@
      "tag": "反差"
     },
     {
-     "en": "The figure more than doubled over the period.",
+     "en": "The figure more than doubled during this period.",
      "cn": "这一数字在该时期翻了一倍多。",
      "freq": 2,
      "tag": "倍数"
@@ -1175,7 +1175,7 @@
     {
      "label": "④ 双图 · 两张图表并列",
      "years": "NO14 平均寿命 + 老龄化（折线 + 饼图）",
-     "en": "The two charts above clearly illustrate the changes in {{topic1}} and {{topic2}} respectively from {{time1}} to {{time2}}. During this period, {{topic1}} climbed steadily from {{num1}} to {{num2}}, while the share of {{topic2}} rose to {{percent1}}.",
+     "en": "The two charts above clearly illustrate the changes in {{topic1}} and {{topic2}} respectively from {{time1}} to {{time2}}. During this period, {{topic1}} climbed steadily from {{num1}} to {{num2}}, while the proportion of {{topic2}} rose to {{percent1}}.",
      "cn": "上述两张图分别清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic1}} 与 {{topic2}} 的变化。在此期间，{{topic1}} 从 {{num1}} 稳步升至 {{num2}}，而 {{topic2}} 的比重升至 {{percent1}}。",
      "struct": [
       [
@@ -1226,7 +1226,7 @@
         "trans"
        ],
        [
-        "the share of {{topic2}}",
+        "the proportion of {{topic2}}",
         "t"
        ],
        [
@@ -1246,7 +1246,7 @@
      "alts": {
       "climbed steadily": "rose steadily / kept rising"
      },
-     "demo": "The two charts above clearly illustrate the changes in average life expectancy and the share of the elderly population in China from 2010 to 2023. During this period, average life expectancy climbed steadily from 74.8 to 78.6, while the share of the population aged 65 and over rose to 15.4%.",
+     "demo": "The two charts above clearly illustrate the changes in average life expectancy and the proportion of the elderly population in China from 2010 to 2023. During this period, average life expectancy climbed steadily from 74.8 to 78.6, while the proportion of the population aged 65 and over rose to 15.4%.",
      "sents_alt": [
       {
        "idx": 0,
@@ -1774,7 +1774,7 @@
      "scope": "留学跨境"
     },
     {
-     "en": "Falling birth rates have gradually reduced the share of younger people in the population.",
+     "en": "Falling birth rates have gradually reduced the proportion of younger people in the population.",
      "cn": "出生率下降，逐渐压低了年轻人口在总人口中的比重。",
      "freq": 3,
      "tag": "人口转型",

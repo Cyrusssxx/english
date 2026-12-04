@@ -216,7 +216,7 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates how residents deal with unused items at home. Selling them online ranks first at 38%, followed by giving them to others at 27%. About 22% simply store the items, while the remaining 13% throw them away.",
+       "v": "The bar chart above clearly illustrates how residents deal with unused items at home. Selling them online ranks first at 38%, followed by giving them to others at 27%. Approximately 22% simply store the items, while the remaining 13% throw them away.",
        "sents": [
         {
          "en": "The bar chart above clearly illustrates how residents deal with unused items at home.",
@@ -227,7 +227,7 @@
          "cn": "网上转卖以38%位居首位，其次是送给他人，占27%。"
         },
         {
-         "en": "About 22% simply store the items, while the remaining 13% throw them away.",
+         "en": "Approximately 22% simply store the items, while the remaining 13% throw them away.",
          "cn": "约22%只是把物品存放起来，其余13%则直接丢弃。"
         }
        ]
@@ -402,7 +402,7 @@
      "notes": [
       {
        "zh": "2013—2025 年某市居民经常参加体育锻炼的比例（20%/21%/22%/23%/30%/39%/49%）",
-       "en": "the share of residents who take regular physical exercise in a city, 2013-2025"
+       "en": "the proportion of residents who take regular physical exercise in a city, 2013-2025"
       },
       {
        "zh": "注：经常锻炼指每周锻炼三次及以上；均为模拟数据",
@@ -413,10 +413,10 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates the changes in the share of residents taking regular exercise from 2013 to 2025. During this period, the figure rose steadily from 20% to 49%, without any noticeable fall. The increase became especially marked after 2019, when the rate climbed from 23% to 39% within four years.",
+       "v": "The bar chart above clearly illustrates the changes in the proportion of residents taking regular exercise from 2013 to 2025. During this period, the figure rose steadily from 20% to 49%, without any noticeable fall. The increase accelerated significantly after 2019, when the rate climbed from 23% to 39% within four years.",
        "sents": [
         {
-         "en": "The bar chart above clearly illustrates the changes in the share of residents taking regular exercise from 2013 to 2025.",
+         "en": "The bar chart above clearly illustrates the changes in the proportion of residents taking regular exercise from 2013 to 2025.",
          "cn": "上面的柱状图清晰展示了 2013 年至 2025 年间经常参加体育锻炼的居民比例的变化。"
         },
         {
@@ -424,14 +424,14 @@
          "cn": "在此期间，该比例从 20% 稳步升至 49%，没有明显回落。"
         },
         {
-         "en": "The increase became especially marked after 2019, when the rate climbed from 23% to 39% within four years.",
-         "cn": "2019 年之后增幅尤其显著，短短四年间从 23% 攀升至 39%。"
+         "en": "The increase accelerated significantly after 2019, when the rate climbed from 23% to 39% within four years.",
+         "cn": "2019 年之后增幅明显加快，短短四年间从 23% 攀升至 39%。"
         }
        ]
       },
       {
        "k": "p",
-       "v": "This phenomenon can be attributed to a combination of factors. Primary among these is that public sports facilities are far more accessible now. This makes it easier for ordinary residents to work out near home. Equally important, growing health awareness has changed how people spend their spare time. Exercise is now seen as part of daily life rather than an extra task. A further driver is that local authorities have promoted fitness programmes and community events. These efforts give residents both the chance and the motivation to take part.",
+       "v": "This phenomenon can be attributed to a combination of factors. Primary among these is that public sports facilities are far more accessible now. This makes it more convenient for ordinary residents to work out near home. Equally important, growing health awareness has changed how people spend their leisure time. Exercise is now seen as part of daily life rather than an extra task. A further driver is that local authorities have promoted fitness programmes and community events. These efforts give residents both the chance and the motivation to take part.",
        "sents": [
         {
          "en": "This phenomenon can be attributed to a combination of factors.",
@@ -442,12 +442,12 @@
          "cn": "其中首要的一点是，如今公共体育设施更容易到达。"
         },
         {
-         "en": "This makes it easier for ordinary residents to work out near home.",
+         "en": "This makes it more convenient for ordinary residents to work out near home.",
          "cn": "普通居民在住处附近锻炼因而更为方便。"
         },
         {
-         "en": "Equally important, growing health awareness has changed how people spend their spare time.",
-         "cn": "同样重要的是，健康意识的提高改变了人们度过业余时间的方式。"
+         "en": "Equally important, growing health awareness has changed how people spend their leisure time.",
+         "cn": "同样重要的是，健康意识的提高改变了人们度过闲暇时间的方式。"
         },
         {
          "en": "Exercise is now seen as part of daily life rather than an extra task.",
@@ -465,15 +465,25 @@
       },
       {
        "k": "p",
-       "v": "On balance, the rising participation in regular exercise is a welcome sign of a healthier way of life. To make the most of this trend, communities should improve facilities and guide beginners. With such support in place, more people can turn exercise into a lasting habit.",
+       "v": "On balance, the growing popularity of regular exercise is a welcome sign that generally indicates a shift towards a healthier lifestyle. To sustain this positive trend, communities should improve facilities and guide beginners. With such support in place, more people can turn exercise into a lasting habit.",
        "sents": [
         {
-         "en": "On balance, the rising participation in regular exercise is a welcome sign of a healthier way of life.",
-         "cn": "总的来说，经常锻炼的人数上升是生活方式更健康的可喜信号。"
+         "en": "On balance, the growing popularity of regular exercise is a welcome sign that generally indicates a shift towards a healthier lifestyle.",
+         "cn": "总的来说，经常锻炼的日益普及是可喜的信号，大体反映出生活方式正转向更健康的方向。"
         },
         {
-         "en": "To make the most of this trend, communities should improve facilities and guide beginners.",
-         "cn": "要延续这一趋势，社区应改善设施并指导初学者。"
+         "en": "To sustain this positive trend, communities should improve facilities and guide beginners.",
+         "cn": "为了保持这一积极趋势，社区应改善设施并指导初学者。",
+         "swap": {
+          "tag": "第三段·维持趋势",
+          "tips": "默认用 sustain 强调持续；备选 further promote 强调进一步推动，后半句都落到社区设施与指导",
+          "alts": [
+           {
+            "en": "To further promote this healthy trend, communities should improve facilities and guide beginners.",
+            "cn": "为了进一步推动这一健康趋势，社区应改善设施并指导初学者。"
+           }
+          ]
+         }
         },
         {
          "en": "With such support in place, more people can turn exercise into a lasting habit.",
@@ -482,7 +492,7 @@
        ]
       }
      ],
-     "words": 181
+     "words": 182
     },
     {
      "no": 10,
@@ -493,14 +503,14 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates the changes in the number of convenience stores in China from 2015 to 2023. During this period, the total rose from roughly 90,000 to approximately 320,000. Growth was relatively modest up to 2019, while the years thereafter brought a sharp acceleration, indicating the expansion of this retail sector.",
+       "v": "The bar chart above clearly illustrates the changes in the number of convenience stores in China from 2015 to 2023. During this period, the total rose from approximately 90,000 to 320,000. Growth was relatively modest up to 2019, while the years thereafter brought a sharp acceleration, indicating the expansion of this retail sector.",
        "sents": [
         {
          "en": "The bar chart above clearly illustrates the changes in the number of convenience stores in China from 2015 to 2023.",
          "cn": "该柱状图清晰地展示了2015年至2023年中国便利店门店数量的变化。"
         },
         {
-         "en": "During this period, the total rose from roughly 90,000 to approximately 320,000.",
+         "en": "During this period, the total rose from approximately 90,000 to 320,000.",
          "cn": "在此期间，总数从约9万家增长到约32万家。"
         },
         {
@@ -688,7 +698,7 @@
        ]
       }
      ],
-     "words": 189
+     "words": 188
     },
     {
      "no": 6,
@@ -3800,7 +3810,7 @@
      "notes": [
       {
        "zh": "2021~2025 年某市公共场所设置无障碍通道的比例",
-       "en": "the share of public places with barrier-free passages in a city, 2021–2025"
+       "en": "the proportion of public places with barrier-free passages in a city, 2021–2025"
       },
       {
        "zh": "注：无障碍通道指坡道、升降设施等便于行动不便者进出的通道",
@@ -4089,7 +4099,7 @@
             "cn": "然而，数据显示多数居民仍未接受培训，这项工作远未完成。"
            },
            {
-            "en": "However, the figures show that the share of trained residents remains modest, and the gap is unlikely to close by itself.",
+            "en": "However, the figures show that the proportion of trained residents remains modest, and the gap is unlikely to close by itself.",
             "cn": "然而，数据显示受训居民的比例仍然不高，而这一差距不太可能自行弥合。"
            }
           ]

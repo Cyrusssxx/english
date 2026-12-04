@@ -504,7 +504,7 @@ SWAPS = {
          'alts': [
              {'en': 'However, the figures show that most residents are still untrained, which leaves the work far from finished.',
               'cn': '然而，数据显示多数居民仍未接受培训，这项工作远未完成。'},
-             {'en': 'However, the figures show that the share of trained residents remains modest, and the gap is unlikely to close by itself.',
+             {'en': 'However, the figures show that the proportion of trained residents remains modest, and the gap is unlikely to close by itself.',
               'cn': '然而，数据显示受训居民的比例仍然不高，而这一差距不太可能自行弥合。'},
          ]},
         {'match': 'On balance, the spread of first-aid training is a welcome gain',
@@ -998,6 +998,17 @@ SWAPS = {
               'cn': '会议在就下月复查进展达成一致后结束。'},
              {'en': 'It was agreed at the end of the meeting to check progress the following month.',
               'cn': '会议结束时商定，下个月检查落实情况。'},
+         ]},
+    ],
+
+    31: [
+        # 2026-12-04 用户定：趋势句默认「To sustain this positive trend,」，悬浮备选「To further promote this healthy trend,」
+        {'match': "To sustain this positive trend, communities should improve facilities",
+         'tag': "第三段·维持趋势",
+         'tips': "默认用 sustain 强调持续；备选 further promote 强调进一步推动，后半句都落到社区设施与指导",
+         'alts': [
+             {'en': "To further promote this healthy trend, communities should improve facilities and guide beginners.",
+              'cn': "为了进一步推动这一健康趋势，社区应改善设施并指导初学者。"},
          ]},
     ],
 

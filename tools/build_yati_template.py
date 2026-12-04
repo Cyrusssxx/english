@@ -85,6 +85,16 @@ if isinstance(Y.get('meta'), dict):
     Y['meta']['title'] = '作文押题 %d 篇' % len(_item_by_no)
     Y['meta']['desc'] = '押题精选 %d 道原题 + 配套范文' % len(_item_by_no)
 
+# 题面英文（notes[].en / item.en）沿用 yati.json 的呈现字段，没法在 orig 源里改；
+# 同义词统一在这里做一次，保证重跑生成器后仍是「the proportion of」（2026-12-04）。
+for _g in Y['groups']:
+    for _it in _g.get('items') or []:
+        for _n in _it.get('notes') or []:
+            if 'en' in _n:
+                _n['en'] = _n['en'].replace('the share of', 'the proportion of')
+        if 'en' in _it:
+            _it['en'] = _it['en'].replace('the share of', 'the proportion of')
+
 # ── 先对齐断言：骨架 / 译文 / 现有条目三方一致 ──────────────
 cur = {it['no']: it for g in Y['groups'] for it in g['items']}
 if set(cur) != {int(n) for n in ORIG} or set(cur) != set(CN):

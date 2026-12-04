@@ -63,6 +63,8 @@ function checkData(d, label, hasPh) {
     const D1 = W1.document;
     const Y = JSON.parse(YJ);
     const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32, 39, 40, 41, 42]);
+    // 2026-12-04 用户定：NO31 只给第三段趋势句挂 1 条悬浮替换，不套「整段全挂」
+    const PARTIAL_NOS = new Set([31]);
     const byNo = {};
     Y.groups.forEach(g => g.items.forEach(it => { byNo[it.no] = it; }));
 
@@ -80,7 +82,7 @@ function checkData(d, label, hasPh) {
     // 替换总数按真源动态核对：老图表 10 篇 55 + 小作文 8 篇 24 + 新押 4 篇 16 = 95？实际以构建输出为准，只校验无异常即可
     if (swSents < 100) fail(`可替换句异常偏少 ${swSents} 条`);
     else pass(`可替换句 ${swSents} 条 / 替换句 ${swAlts} 条，覆盖 ${nos.length} 篇`);
-    const wantNos = [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 19, 20, 21, 22, 23, 24, 25, 26, 34, 35, 36, 37, 38, 39, 40, 41, 42];
+    const wantNos = [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 19, 20, 21, 22, 23, 24, 25, 26, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42];
     if (nos.slice().sort((a, b) => a - b).join(',') !== wantNos.join(',')) fail('覆盖篇号不符: ' + nos.join(','));
     else pass('覆盖篇号 = 图表 10 篇 + 新押 5 篇 + 小作文 12 篇');
 
@@ -95,6 +97,10 @@ function checkData(d, label, hasPh) {
         const inFirst = (firstP.sents || []).filter(s => s.swap).length;
         const total = (it.blocks || []).reduce((a, b) => a + (b.sents || []).filter(s => s.swap).length, 0);
         if (!total) return;                      // 图画/名言类没挂替换，跳过
+        if (PARTIAL_NOS.has(it.no)) {
+            if (inFirst !== 0 || inLast !== 1) bigBad.push(`NO${it.no}(首${inFirst}/三${inLast}，应 0/1)`);
+            return;
+        }
         // 2026-12-01 用户定：所有图表大作文统一 NO6/7/8 做法——
         // 第一段数据句 0 挂；第二段引入句不挂、其余理由句（含段末总结）全挂；第三段整段全挂。
         const lastTotal = (lastP.sents || []).length;
@@ -107,7 +113,7 @@ function checkData(d, label, hasPh) {
             bigBad.push(`NO${it.no}(首${inFirst}/二${inSecond}/${secondTotal}/三${inLast}/${lastTotal}/总${total})`);
     });
     if (bigBad.length) fail('大作文替换句分布不对（首段 0 / 第二段除引入句全挂 / 第三段整段全挂）: ' + bigBad.join(' '));
-    else pass('所有图表大作文：首段 0 句、第二段除引入句全挂、第三段整段全挂');
+    else pass('所有图表大作文：首段 0 句、第二段除引入句全挂、第三段整段全挂（NO31 例外：仅趋势句）');
     const smallBad = Object.keys(perNo).filter(k => !perNo[k].big && perNo[k].n !== 3);
     if (smallBad.length) fail('小作文每篇应为 3 句，异常: ' + smallBad.join(','));
     else pass('小作文 8 篇各 3 句（寒暄 / 来意 / 结尾或过渡）');

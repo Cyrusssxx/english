@@ -195,15 +195,15 @@ DYN_SKELS_EXTRA = [
               'to 0.7 million over the same period.')},
     {'label': '④ 双图 · 两张图表并列',
      'years': 'NO14 平均寿命 + 老龄化（折线 + 饼图）',
-     'en': DBL_TWO['en'] + ' ' + 'During this period, {{topic1}} climbed steadily from {{num1}} to {{num2}}, while the share of {{topic2}} rose to {{percent1}}.',
+     'en': DBL_TWO['en'] + ' ' + 'During this period, {{topic1}} climbed steadily from {{num1}} to {{num2}}, while the proportion of {{topic2}} rose to {{percent1}}.',
      'cn': DBL_TWO['cn'] + '在此期间，{{topic1}} 从 {{num1}} 稳步升至 {{num2}}，而 {{topic2}} 的比重升至 {{percent1}}。',
      'struct': [DBL_TWO['struct'],
                 [S('During this period', 'trans'), S(', {{topic1}}', 't'), S(' climbed steadily', 'p'), S(' from {{num1}} to {{num2}}', 'o'),
-                 S(', while ', 'trans'), S('the share of {{topic2}}', 't'), S(' rose', 'p'), S(' to {{percent1}}', 'o'), S('.', '')]],
+                 S(', while ', 'trans'), S('the proportion of {{topic2}}', 't'), S(' rose', 'p'), S(' to {{percent1}}', 'o'), S('.', '')]],
      'alts': {'climbed steadily': 'rose steadily / kept rising'},
-     'demo': ('The two charts above clearly illustrate the changes in average life expectancy and the share of the elderly '
+     'demo': ('The two charts above clearly illustrate the changes in average life expectancy and the proportion of the elderly '
               'population in China from 2010 to 2023. During this period, average life expectancy climbed steadily from 74.8 to 78.6, '
-              'while the share of the population aged 65 and over rose to 15.4%.')},
+              'while the proportion of the population aged 65 and over rose to 15.4%.')},
 ]
 
 # ══════════ 二、第二段：1 句引入 + 机制句池 ══════════
@@ -340,7 +340,7 @@ MECH = [
     # ── 2026-11-20 第四批：可套用性审查补的 6 个空白角度 ──
     # 逐句核对 NO6-15 第二段 31 条机制后，发现这 6 个角度原池完全没有
     # （出生率 / 亲情 / 声誉 / 促销 / 线下即时 / 硬件设施）。仍追加末尾，老句下标与 f:tag 不动。
-    (3, '人口转型', 'Falling birth rates have gradually reduced the share of younger people in the population.',
+    (3, '人口转型', 'Falling birth rates have gradually reduced the proportion of younger people in the population.',
      '出生率下降，逐渐压低了年轻人口在总人口中的比重。'),                  # NO14 二段③
     (3, '亲情', 'Many people now value living close to their families more than a higher salary elsewhere.',
      '如今许多人更看重离家人近，而不是在别处拿更高薪水。'),              # NO13 二段④
@@ -937,11 +937,11 @@ def main():
     s['en_struct'] = DYN[1]['struct']
     s['sentences'] = [
         {'en': 'The two moved in the same direction, but not at the same pace.', 'cn': '两者方向一致，但速度不同。', 'freq': 3, 'tag': '同向不同速'},
-        {'en': 'The gap between the two widened over the period.', 'cn': '两者的差距在这一时期拉大了。', 'freq': 3, 'tag': '差距'},
+        {'en': 'The gap between the two widened during this period.', 'cn': '两者的差距在这一时期拉大了。', 'freq': 3, 'tag': '差距'},
         {'en': 'The first half of the period saw a steady rise, while the last few years brought a sharp acceleration.', 'cn': '前半段稳步上升，最后几年明显加速。', 'freq': 3, 'tag': '分段·先稳后急'},
         {'en': 'In the later years, {{item1}} climbed sharply while {{item2}} stayed almost flat.', 'cn': '后几年 {{item1}} 急剧上升，而 {{item2}} 几乎原地不动。', 'freq': 3, 'tag': '分段·后段分化'},
         {'en': 'The two moved in opposite directions.', 'cn': '两者朝相反的方向变化。', 'freq': 3, 'tag': '反差'},
-        {'en': 'The figure more than doubled over the period.', 'cn': '这一数字在该时期翻了一倍多。', 'freq': 2, 'tag': '倍数'},
+        {'en': 'The figure more than doubled during this period.', 'cn': '这一数字在该时期翻了一倍多。', 'freq': 2, 'tag': '倍数'},
         # ↓ 2026-11-22 动态骨架 7→4：被砍走势的独有整句下沉到句池（append 末尾，老引用零位移）
         {'en': '{{item1}} rose sharply from {{num1}} to {{num2}}, whereas the figure for {{item2}} fell from {{num3}} to {{num4}}.',
          'cn': '{{item1}} 从 {{num1}} 急剧升至 {{num2}}，而 {{item2}} 则从 {{num3}} 降至 {{num4}}。', 'freq': 4, 'tag': '一升一降'},
