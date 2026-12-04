@@ -70,8 +70,23 @@ function wait(ms) { return new Promise(r => setTimeout(r, ms)); }
   // 4b. 押题话题分块渲染：5 块题材 + 高频词 chips + 26 题行不丢 + 紧跟主题词组
   const t26 = d.getElementById('rcG_topics26');
   const t26secs = [...d.querySelectorAll('.rc-wg')].map(s => s.id);
-  if (t26secs[1] !== 'rcG_topics26') fail('topics26 未紧跟主题词组: ' + t26secs.slice(0, 3));
+  const topicPos = t26secs.indexOf('rcG_topic');
+  if (topicPos < 0 || t26secs[topicPos + 1] !== 'rcG_topics26') fail('topics26 未紧跟主题词组: ' + t26secs.slice(0, 4));
   else pass('topics26 紧跟主题词组');
+  // 6b. 新增高频短语组置顶 + 两块渲染，18 条不丢
+  const p2 = d.getElementById('rcG_phrase2');
+  const p2blocks = p2 ? [...p2.querySelectorAll('.rc-hw-block')] : [];
+  if (t26secs[0] !== 'rcG_phrase2') fail('高频短语组未置顶: ' + t26secs.slice(0, 3));
+  else pass('高频短语组置顶');
+  if (p2blocks.length !== 2) fail('高频短语分块数 ' + p2blocks.length + ' != 2');
+  else pass('高频短语分 2 块');
+  const p2rows = p2 ? p2.querySelectorAll('.rcw-row').length : 0;
+  const p2Data = parsed.groups.find(g => g.id === 'phrase2');
+  if (p2rows !== (p2Data ? p2Data.items.length : -1)) fail('高频短语行 ' + p2rows + ' != ' + (p2Data ? p2Data.items.length : -1));
+  else pass('高频短语 ' + p2rows + ' 条全渲染');
+  const p2empty = p2blocks.find(b => !b.querySelectorAll('.rcw-row').length);
+  if (p2empty) fail('高频短语存在空块');
+  else pass('高频短语无空块');
   const blocks = t26 ? [...t26.querySelectorAll('.rc-hw-block')] : [];
   if (blocks.length !== 5) fail('押题分块数 ' + blocks.length + ' != 5');
   else pass('押题话题分 5 块');

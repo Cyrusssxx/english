@@ -24,6 +24,38 @@ def I(en, cn, tag=None, sub=None):
 
 groups = []
 
+# 0. 高频短语速记（2026-12-05 用户追加，置顶）
+# 两块：动作短语（动宾，可直接落笔写建议/做法）+ 话题短语（名词搭配，点题定位）。
+# 都从押题范文/模板高频表达里挑，作为 topic（名词主题词）与 phrase（论证套话）之间的过渡层。
+groups.append({
+    'id': 'phrase2', 'name': '高频短语 · 动作 + 话题', 'icon': '⚡',
+    'desc': '写作里反复用到的短搭配：动作短语直接写进建议/做法，话题短语用来点题定位。都是 4~6 词、不带主语，套进模板即可。',
+    'blocks': [
+        {'name': '动作短语 · 直接落笔', 'words': []},
+        {'name': '话题短语 · 点题定位', 'words': []},
+    ],
+    'items': [
+        I('introduce local customs', '介绍当地习俗', sub='动作短语 · 直接落笔'),
+        I('take part in a cultural workshop', '参加文化工作坊', sub='动作短语 · 直接落笔'),
+        I('review feedback after each task', '每次任务后复盘反馈', sub='动作短语 · 直接落笔'),
+        I('set a realistic study schedule', '制定可行的学习安排', sub='动作短语 · 直接落笔'),
+        I('join a local walking group', '参加当地步行小组', sub='动作短语 · 直接落笔'),
+        I('check the source of online information', '核查网络信息来源', sub='动作短语 · 直接落笔'),
+        I('compare suggestions from different sources', '比较不同来源的建议', sub='动作短语 · 直接落笔'),
+        I('guide visitors around the venue', '引导访客参观场地', sub='动作短语 · 直接落笔'),
+        I('coordinate tasks with other volunteers', '与其他志愿者协调任务', sub='动作短语 · 直接落笔'),
+        I('cultural exchange', '文化交流', sub='话题短语 · 点题定位'),
+        I('traditional craftsmanship', '传统手工艺', sub='话题短语 · 点题定位'),
+        I('independent learning', '自主学习', sub='话题短语 · 点题定位'),
+        I('regular physical activity', '规律的身体活动', sub='话题短语 · 点题定位'),
+        I('waste reduction', '减少废弃物', sub='话题短语 · 点题定位'),
+        I('resource conservation', '资源节约', sub='话题短语 · 点题定位'),
+        I('digital literacy', '数字素养', sub='话题短语 · 点题定位'),
+        I('community volunteering', '社区志愿服务', sub='话题短语 · 点题定位'),
+        I('team coordination', '团队协调', sub='话题短语 · 点题定位'),
+    ],
+})
+
 # 1. 押题主题词（按押题 md 五方向 + 历年真题热点）
 groups.append({
     'id': 'topic', 'name': '主题词 · 押题高频', 'icon': '🎯',
@@ -503,7 +535,7 @@ for _g in groups:
 data = {
     'meta': {
         'title': '写作词库速查',
-        'desc': '把大小作文模板、范文和押题里的高频词整理成一张速查表：主题词、加分短语、图表词、连接词、书信词、人名地名。英文可点查词。',
+        'desc': '把大小作文模板、范文和押题里的高频词整理成一张速查表：高频短语、主题词、押题话题、加分短语、图表词、连接词、书信词、人名地名。英文可点查词。',
     },
     'groups': groups,
 }
