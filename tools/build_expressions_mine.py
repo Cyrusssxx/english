@@ -5,7 +5,8 @@
 真源：pwa/data/writing_templates.json（大作文句池）、small_writing.json（小作文 banks）、
 yati.json（押题逐句范文）；writing_apply.json 只用来给带 {{占位符}} 的模板句找一句
 真题里填好的实例作为 example。输出按目标主题 id 分组，由 tools/fetch_expressions.py
-并入对应主题（不单开「我的句子」分类），role 字段保留来源标签。
+并入对应主题（不单开「我的句子」分类），role 字段保留来源标签，source 写来源 id
+（big_tpl / small_tpl / yati），供词句练习页按来源筛选。
 
 不手改生成文件；重跑本脚本即可刷新。
 """
@@ -128,7 +129,7 @@ def big_topic(example_map):
             role = BIG_LABEL[sid] + (" · " + tag if tag else "")
             items.append({
                 "en": en, "zh": cn, "example": example_map.get(en, ""),
-                "role": "大作文模板 · " + role, "freq": x.get("freq") or 0,
+                "role": "大作文模板 · " + role, "source": "big_tpl", "freq": x.get("freq") or 0,
             })
     return {"id": "m1", "title": "我的模板句 · 大作文", "sortOrder": 101, "entries": items}
 
@@ -153,7 +154,7 @@ def small_topic():
                 role += " · " + tag
             items.append({
                 "en": en, "zh": cn, "example": (ex[0].get("en") or "") if ex else "",
-                "role": "小作文模板 · " + role, "freq": x.get("freq") or 0,
+                "role": "小作文模板 · " + role, "source": "small_tpl", "freq": x.get("freq") or 0,
             })
     return {"id": "m2", "title": "我的模板句 · 小作文", "sortOrder": 102, "entries": items}
 
@@ -181,7 +182,7 @@ def yati_topic():
                     taken += 1
                     items.append({
                         "en": en, "zh": cn, "example": "",
-                        "role": "押题范文 · NO%s 第%d段" % (no, bi + 1),
+                        "role": "押题范文 · NO%s 第%d段" % (no, bi + 1), "source": "yati",
                     })
     return {"id": "m3", "title": "我的范文句 · 押题", "sortOrder": 103, "entries": items}
 
@@ -195,7 +196,7 @@ def main():
     groups = {}
     for e in items:
         e.pop("freq", None)          # 内部排序字段不写进生成文件
-        if not all(k in e for k in ("en", "zh", "example", "role")):
+        if not all(k in e for k in ("en", "zh", "example", "role", "source")):
             sys.exit("字段不全: %r" % e)
         tid = topic_of(e)
         if tid not in VALID_TOPICS:

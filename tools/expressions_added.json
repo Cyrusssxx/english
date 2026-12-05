@@ -1,0 +1,88 @@
+{
+  "note": "截图摘抄的功能句；后续手动新增统一放这里，由 fetch_expressions.py / patch_expressions_added.py 并入静态数据。source=added 固定，前端按来源 id 筛选。",
+  "topics": [
+    {
+      "id": "2",
+      "entries": [
+        {
+          "en": "By {{行为}}, college students can enlarge their scope of knowledge, broaden their horizons, enrich their spare time, cultivate their critical thinking, develop their capacity to analyze problems independently, improve their comprehensive abilities, and have access to the practical skills needed for finding a decent job.",
+          "zh": "通过这一行为，大学生可以拓宽知识面、开阔视野、丰富课余生活、培养批判性思维、培养独立分析问题的能力、增强综合能力，并获得找到一份体面工作所需的实用技能。",
+          "example": "",
+          "role": "功能句 · 好处1【学习能力】",
+          "source": "added"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "entries": [
+        {
+          "en": "By taking part in internships, vocational training and project-based courses, students can greatly enhance their employability. Such experiences develop practical workplace skills, such as communication, problem-solving and teamwork, that employers highly value.",
+          "zh": "通过参与实习、职业培训和项目式课程，学生可以大大增强他们的就业竞争力。这些经历能培养沟通、解决问题和团队协作等实用的职场技能，而这些正是雇主极为看重的。",
+          "example": "",
+          "role": "功能句 · 好处2【职场能力】",
+          "source": "added"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "entries": [
+        {
+          "en": "This practice contributes to mental well-being by relieving academic pressure, improving mood, enhancing resilience and increasing overall life satisfaction.",
+          "zh": "这种行为有助于心理健康，具体体现在缓解学业压力、改善情绪、增强心理韧性，以及提升整体生活满意度。",
+          "example": "",
+          "role": "功能句 · 好处3【身心健康】",
+          "source": "added"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "entries": [
+        {
+          "en": "Universities should offer more courses related to {{主题名词}} and organize diverse activities, such as {{例子1}}, {{例子2}} and {{例子3}}, which can help students gain a clearer and deeper understanding of it.",
+          "zh": "高校应开设更多与{{主题名词}}相关课程，开展多样化活动，{{例子1}}、{{例子2}}、{{例子3}}，帮助学生对此形成更加清晰深刻的认识。",
+          "example": "",
+          "role": "功能句 · 建议1【课程活动】",
+          "source": "added"
+        },
+        {
+          "en": "Universities can invite experts, teachers or outstanding students to share their experience and provide useful guidance on {{主题名词}}.",
+          "zh": "高校可邀请专家、教师或优秀学子分享经验，并围绕相关{{主题名词}}提供实用指导。",
+          "example": "",
+          "role": "功能句 · 建议2【经验指导】",
+          "source": "added"
+        },
+        {
+          "en": "Students should be encouraged to take practical action in daily study and life, such as {{例子1}}, {{例子2}} and {{例子3}}.",
+          "zh": "应鼓励学生在日常学习和生活中付诸实践，{{例子1}}、{{例子2}}和{{例子3}}。",
+          "example": "",
+          "role": "功能句 · 建议3【鼓励实践】",
+          "source": "added"
+        },
+        {
+          "en": "Universities can strengthen publicity and create a positive campus atmosphere, helping more students realize the importance and value of {{主题名词}}.",
+          "zh": "高校可加强宣传、营造良好校园氛围，让更多学生认识到{{主题名词}}的重要性与价值。",
+          "example": "",
+          "role": "功能句 · 建议4【宣传氛围】",
+          "source": "added"
+        },
+        {
+          "en": "Universities could cooperate with clubs and departments to improve related facilities, build useful platforms and provide more practical opportunities, including {{例子1}}, {{例子2}} and {{例子3}}.",
+          "zh": "高校可联合社团与院系完善相关设施、搭建实用平台并提供更多实践机会，包括{{例子1}}、{{例子2}}和{{例子3}}。",
+          "example": "",
+          "role": "功能句 · 建议5【平台资源】",
+          "source": "added"
+        },
+        {
+          "en": "Universities should collect students' opinions through online surveys or suggestion boxes, so that plans and activities can truly reflect their needs.",
+          "zh": "学校可通过线上问卷、意见箱收集学生想法，让相关方案与活动切实贴合学生需求。",
+          "example": "",
+          "role": "功能句 · 建议6【反馈需求】",
+          "source": "added"
+        }
+      ]
+    }
+  ]
+}

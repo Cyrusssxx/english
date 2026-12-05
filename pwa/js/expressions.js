@@ -4,6 +4,13 @@
 
     const FAV_KEY = 'ex_fav_v1';
     const DRAFT_PREFIX = 'ex_pr_v1:';
+    const SOURCES = [
+        { id: 'site', label: '原站词句' },
+        { id: 'big_tpl', label: '大作文模板' },
+        { id: 'small_tpl', label: '小作文模板' },
+        { id: 'yati', label: '押题范文' },
+        { id: 'added', label: '后续新增' },
+    ];
     let EX = null;
     let favs = new Set();
     let prList = [];
@@ -36,6 +43,16 @@
         return (EX.topics || []).find(t => t.id === String(id));
     }
 
+    function sourceOf(e) {
+        if (e.source) return e.source;
+        const r = String(e.role || '');
+        if (r.indexOf('大作文模板') === 0) return 'big_tpl';
+        if (r.indexOf('小作文模板') === 0) return 'small_tpl';
+        if (r.indexOf('押题范文') === 0) return 'yati';
+        if (r.indexOf('功能句') === 0) return 'added';
+        return 'site';
+    }
+
     function fillSelect(sel, list, allLabel) {
         if (!sel) return;
         sel.innerHTML = '<option value="">' + esc(allLabel) + '</option>' + list.map(x =>
@@ -47,14 +64,16 @@
         const list = $('exList');
         if (!list || !EX) return;
         const topic = $('exTopic').value;
+        const source = $('exSource') ? $('exSource').value : '';
         const q = $('exSearch').value.trim().toLowerCase();
         const onlyFav = $('exFavOnly').checked;
         const rows = [];
         (EX.topics || []).forEach(t => {
             if (topic && t.id !== topic) return;
             t.entries.forEach(e => {
+                if (source && sourceOf(e) !== source) return;
                 if (onlyFav && !favs.has(favKey(e))) return;
-                const hay = [e.en, e.zh, e.example || '', e.role].join(' ').toLowerCase();
+                const hay = [e.en, e.zh, e.example || '', e.exampleZh || '', e.role].join(' ').toLowerCase();
                 if (q && hay.indexOf(q) < 0) return;
                 rows.push({ t: t, e: e });
             });
@@ -64,11 +83,13 @@
             const key = favKey(e);
             const star = favs.has(key) ? '★' : '☆';
             const eg = String(e.example || '').trim();
-            return '<li class="ex-item" data-en="' + esc(e.en) + '" data-fav="' + esc(key) + '">' +
+            const egZh = String(e.exampleZh || '').trim();
+            return '<li class="ex-item" data-en="' + esc(e.en) + '" data-source="' + esc(sourceOf(e)) + '" data-fav="' + esc(key) + '">' +
                 '<div class="ex-main"><div class="ex-en"><b>' + esc(e.en) + '</b>' +
                 '<span class="ex-role">' + esc(e.role) + '</span></div>' +
                 '<div class="ex-zh">' + esc(e.zh) + '</div></div>' +
-                '<p class="ex-eg" lang="en">' + esc(eg) + '</p>' +
+                '<div class="ex-eg-wrap"><p class="ex-eg" lang="en">' + esc(eg) + '</p>' +
+                (egZh ? '<p class="ex-eg-zh">' + esc(egZh) + '</p>' : '') + '</div>' +
                 '<div class="ex-acts">' +
                 '<button type="button" class="ex-icon" data-act="copy" title="复制 ' + esc(e.en) + '">⧉</button>' +
                 '<button type="button" class="ex-icon' + (favs.has(key) ? ' on' : '') + '" data-act="fav" title="收藏">' + star + '</button>' +
@@ -197,13 +218,14 @@
         document.addEventListener('input', e => {
             if (e.target && e.target.id === 'prAnswer') prSaveDraft();
         });
-        ['exTopic', 'exSearch', 'exFavOnly'].forEach(id => {
+        ['exTopic', 'exSource', 'exSearch', 'exFavOnly'].forEach(id => {
             const el = $(id);
             if (!el) return;
             el.addEventListener(id === 'exSearch' ? 'input' : 'change', exRenderLibrary);
         });
         $('exClear').addEventListener('click', () => {
             $('exTopic').value = '';
+            $('exSource').value = '';
             $('exSearch').value = '';
             $('exFavOnly').checked = false;
             exRenderLibrary();
@@ -225,11 +247,17 @@
         }
         favs = new Set(loadArr(FAV_KEY));
         const m = EX.meta || {};
+        const allEntries = (EX.topics || []).reduce((a, t) => a.concat(t.entries || []), []);
         if ($('exSubtitle')) {
             $('exSubtitle').textContent = (m.topics || EX.topics.length) + ' 个主题 · ' +
                 (m.entries || 0) + ' 条词句' + (m.customEntries ? '（含自有 ' + m.customEntries + '）' : '') +
+                (m.addedEntries ? '（新增 ' + m.addedEntries + '）' : '') +
                 ' · ' + (m.exercises || 0) + ' 道仿写题，全部离线可用';
         }
+        fillSelect($('exSource'), SOURCES.map(s => ({
+            value: s.id,
+            label: s.label + '（' + allEntries.filter(e => sourceOf(e) === s.id).length + '）',
+        })), '全部来源');
         fillSelect($('exTopic'), EX.topics.map(t => ({ value: t.id, label: t.title })), '全部主题');
         fillSelect($('prTopic'), EX.topics.map(t => ({ value: t.id, label: t.title })), '全部主题');
         fillSelect($('prLevel'), [...new Set(EX.exercises.map(x => x.level))].map(x => ({ value: x, label: x })), '全部类型');

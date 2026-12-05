@@ -6290,3 +6290,12 @@ html.dark .ex-icon.on { color: #fbbf24; }
     .ex-acts { grid-column: 2; grid-row: 1 / 3; }
     .ex-pr-topic { margin-left: 0; }
 }
+/* 固定搭配 + 整句 + 小字译文 */
+.ex-eg-wrap { min-width: 0; }
+.ex-eg { margin: 0; }
+.ex-eg-zh { margin: 3px 0 0; font-family: var(--font-ui); font-size: .74rem; color: var(--text-light); line-height: 1.55; }
+@media (max-width: 640px) {
+    .ex-eg-wrap { grid-column: 1 / 2; grid-row: 2; }
+    .ex-eg { grid-column: auto; grid-row: auto; }
+    .ex-acts { grid-column: 2; grid-row: 1 / 4; }
+}
