@@ -2,7 +2,7 @@
  * 预缓存全部页面/样式/脚本/题库/图标，安装后完全离线可用。
  * 升级题库或代码后：CACHE_VER 会随资源内容自动变化，客户端自动换新缓存。
  */
-const CACHE_VER = 'en2-26b93c82';
+const CACHE_VER = 'en2-16973df7';
 
 const PRECACHE = [
     'index.html',
@@ -18,6 +18,7 @@ const PRECACHE = [
     'stats.html',
     'writing.html',
     'smallwriting.html',
+    'expressions.html',
     'recite.html',
     'yati.html',
     'js/mindmap.js',
@@ -43,6 +44,7 @@ const PRECACHE = [
     'js/article.js',
     'js/common.js',
     'js/dict.js',
+    'js/expressions.js',
     'js/kwpop.js',
     'js/recite.js',
     'js/storage.js',
@@ -99,6 +101,7 @@ const PRECACHE = [
     'data/en1/2025.json',
     'data/en1_index.json',
     'data/en1_newtype_map.json',
+    'data/expressions.json',
     'data/freq.json',
     'data/golden_sentences.json',
     'data/hardwords.json',

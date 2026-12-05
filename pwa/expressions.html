@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>词句练习 - 英语真题精翻</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0d9488">
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <script>if (localStorage.getItem('darkMode') === '1') document.documentElement.classList.add('dark');</script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">英二精翻</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">真题文章</a>
+                <a href="study.html" class="nav-link">背单词</a>
+                <a href="en1.html" class="nav-link">英语一阅读</a>
+                <a href="mindmap.html" class="nav-link">方法导图</a>
+                <a href="nearmap.html" class="nav-link">近义词·短语</a>
+                <a href="wordnotes.html" class="nav-link">熟词僻义</a>
+                <a href="writing.html" class="nav-link">大作文</a>
+                <a href="smallwriting.html" class="nav-link">小作文</a>
+                <a href="yati.html" class="nav-link">押题</a>
+                <a href="expressions.html" class="nav-link active">词句练习</a>
+                <a href="recite.html" class="nav-link">写作词库</a>
+                <a href="stats.html" class="nav-link">统计</a>
+            </div>
+            <div class="nav-tools">
+                <span class="nav-timer" id="navTimer" title="页面停留计时">⏱ 00:00:00</span>
+                <button class="nav-timer-btn" id="timerPause" onclick="togglePauseTimer()" title="暂停/继续计时">⏸</button>
+                <button class="nav-timer-btn" onclick="resetTimer()" title="重置计时">↺</button>
+                <button class="nav-switch" id="darkSwitch" onclick="toggleDark()" title="夜间模式：深色主题护眼">
+                    夜间 <span class="switch-state" id="darkState">关</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container ex-page">
+        <div class="hero">
+            <h1>词句练习</h1>
+            <p class="subtitle">11 个主题 · 117 条词句 · 33 道仿写题，全部离线可用</p>
+        </div>
+
+        <div class="ex-tabs" role="tablist">
+            <button type="button" class="ex-tab active" data-tab="library" role="tab" aria-selected="true">主题词库</button>
+            <button type="button" class="ex-tab" data-tab="practice" role="tab" aria-selected="false">句子仿写</button>
+        </div>
+
+        <section id="exLibrary" class="ex-panel" aria-label="主题词库">
+            <div class="ex-filters">
+                <select id="exTopic" aria-label="选择主题"><option value="">全部主题</option></select>
+                <input type="search" id="exSearch" placeholder="搜索英文、中文或例句" aria-label="搜索词句">
+                <label class="ex-fav-label"><input type="checkbox" id="exFavOnly">只看收藏</label>
+                <button type="button" class="ex-btn" id="exClear">清除搜索</button>
+            </div>
+            <p class="ex-count" id="exCount"></p>
+            <ul class="ex-list" id="exList"></ul>
+        </section>
+
+        <section id="exPractice" class="ex-panel" aria-label="句子仿写" hidden>
+            <div class="ex-filters">
+                <select id="prTopic" aria-label="选择仿写主题"><option value="">全部主题</option></select>
+                <select id="prLevel" aria-label="选择练习类型"><option value="">全部类型</option></select>
+            </div>
+            <p class="ex-count" id="prCount"></p>
+            <div id="prCard"></div>
+            <div class="ex-pr-nav">
+                <button type="button" class="ex-btn" id="prPrev">上一题</button>
+                <span id="prPos"></span>
+                <button type="button" class="ex-btn primary" id="prNext">练下一条</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/expressions.js"></script>
+</body>
+</html>
