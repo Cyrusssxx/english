@@ -167,7 +167,9 @@ PRUNE = {
 # 备考优先级（2026-11-11）：建议 / 邀请 / 通知前置，其余保持原相对顺序。
 # 注意：第 11 类 minutes（会议纪要）是手工写进 small_writing.json 的，本生成器不含它；
 #       重跑生成器会静默丢 minutes，因此改顺序必须同时定点改 JSON 的 types 数组。
-TYPE_ORDER = ['advice', 'invite', 'notice', 'thanks', 'congrats', 'apology', 'complaint', 'intro', 'inquire', 'opinion']
+# 展示顺序按 2027 讲义押题优先级重排（2026-12-05）：介绍 → 建议 → 通知 → 邀请 → 询问 → 回复 → 低频四类。
+# 推荐信不单列类型，挂在 intro 的场景变体 intro:recommend 下。
+TYPE_ORDER = ['intro', 'advice', 'notice', 'invite', 'inquire', 'opinion', 'thanks', 'congrats', 'apology', 'complaint']
 
 EXTRA_TOKENS_CN = {
     'product': '有问题的商品 / 服务',

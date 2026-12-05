@@ -1319,6 +1319,18 @@
  ],
  "types": [
   {
+   "id": "intro",
+   "name": "介绍信",
+   "banks": [
+    "p1s1",
+    "p2s1",
+    "p2_intro_s2",
+    "p2_intro_s3",
+    "p2_intro_s4",
+    "p3"
+   ]
+  },
+  {
    "id": "advice",
    "name": "建议信",
    "banks": [
@@ -1327,6 +1339,18 @@
     "p2_advice_s2",
     "p2_advice_s3",
     "p2_advice_s4",
+    "p3"
+   ]
+  },
+  {
+   "id": "notice",
+   "name": "通知",
+   "banks": [
+    "p1s1",
+    "p2s1",
+    "p2_notice_s2",
+    "p2_notice_s3",
+    "p2_notice_s4",
     "p3"
    ]
   },
@@ -1343,14 +1367,24 @@
    ]
   },
   {
-   "id": "notice",
-   "name": "通知",
+   "id": "inquire",
+   "name": "询问 · 征求意见",
    "banks": [
     "p1s1",
     "p2s1",
-    "p2_notice_s2",
-    "p2_notice_s3",
-    "p2_notice_s4",
+    "p2_inquire_s2",
+    "p2_inquire_s3",
+    "p3"
+   ]
+  },
+  {
+   "id": "opinion",
+   "name": "观点分享（回复邮件）",
+   "banks": [
+    "p1s1",
+    "p2s1",
+    "p2_opinion_s2",
+    "p2_opinion_s3",
     "p3"
    ]
   },
@@ -1396,40 +1430,6 @@
     "p2s1",
     "p2_complaint_s2",
     "p2_complaint_s3",
-    "p3"
-   ]
-  },
-  {
-   "id": "intro",
-   "name": "介绍信",
-   "banks": [
-    "p1s1",
-    "p2s1",
-    "p2_intro_s2",
-    "p2_intro_s3",
-    "p2_intro_s4",
-    "p3"
-   ]
-  },
-  {
-   "id": "inquire",
-   "name": "询问 · 征求意见",
-   "banks": [
-    "p1s1",
-    "p2s1",
-    "p2_inquire_s2",
-    "p2_inquire_s3",
-    "p3"
-   ]
-  },
-  {
-   "id": "opinion",
-   "name": "观点分享（回复邮件）",
-   "banks": [
-    "p1s1",
-    "p2s1",
-    "p2_opinion_s2",
-    "p2_opinion_s3",
     "p3"
    ]
   }

@@ -105,6 +105,17 @@ function swCtxWords(str) {
 /* 第二段衔接词可替换（2026-12-05）：默认口径不动，悬停/点击看同档换法。
    短语级而非整句：正文仍是原来的衔接词，气泡只列候选衔接词 + 中文直译，
    替换时连同后半句一起念即可；点单个词仍是查译（swWBind 捕获阶段优先）。 */
+/* 讲义三处候选（2026-12-05，27 强化讲义 p7–p22）：默认正文不动，悬停看讲义原句。 */
+const SW_HANDOUT_IDENTITY = [
+    { en: "I, as the chairman of the Students' Union, am planning to...", cn: '作为学生会主席，我打算……（讲义·主席身份）' },
+    { en: "On behalf of the Students' Union, I am writing to...", cn: '我代表学生会写信……（讲义·代表身份）' },
+    { en: "I, on behalf of the Students' Union, am writing for the purpose of...", cn: '我代表学生会写信目的是……（讲义·正式版）' }
+];
+const SW_HANDOUT_THREE = [
+    { en: 'In the first place, ... What is more, ... Finally, ...', cn: '讲义原版三点框架（简单衔接词，仅作参考）' },
+    { en: 'One point worth noting is that ... Equally importantly, ... Finally, ...', cn: '用你库里高级衔接词重写的三点框架（推荐）' }
+];
+
 const SW_LINKER_ALTS = {
     'One point worth noting is that': { tag: '第一点 · 换说法', tips: '默认保留；下面同档，直接接原句后半段', alts: [
         { en: 'It is worth noting that', cn: '值得注意的是，……（It 形式主语，最稳）' },
@@ -133,7 +144,22 @@ const SW_LINKER_ALTS = {
         { en: 'In the end,', cn: '最后，……' },
         { en: 'Above all,', cn: '最重要的是，……' },
         { en: 'To conclude,', cn: '总之，……' }
-    ] }
+    ] },
+    /* 讲义缺口（2026-12-05）：27 强化讲义 p7–p22 的三类写法，默认正文不动，悬停看讲义原句。
+       锚点必须落在不含 {{}} 的片段里——swRichPh 先把占位符切成芯片，含槽位的整句匹配不到。 */
+    'Feel free to contact me if you have any further questions.': { tag: '联系方式 · 讲义写法', tips: '讲义给的 3 种具体写法；按题目要求挑一个，电话/邮箱自己换', alts: [
+        { en: 'If you are interested in this activity, please contact us no later than this Friday.', cn: '若想参加本次活动，请在本周五前联系我们。（讲义·截止时间）' },
+        { en: 'Please call 12345 or send your application to 123@qq.com.', cn: '请致电 12345，或将申请材料发至 123@qq.com。（讲义·电话+邮箱）' },
+        { en: 'Please contact me via 12345@sina.com when you have made your decision.', cn: '决定后请通过 12345@sina.com 联系我。（讲义范文·邮箱）' }
+    ] },
+    'In this letter, I would like to introduce': { tag: '身份 / 来意 · 讲义写法', tips: '讲义给的学生会身份开头；替换整个来意句，后面接具体事项', alts: SW_HANDOUT_IDENTITY },
+    'It gives me great pleasure to invite you': { tag: '身份 / 来意 · 讲义写法', tips: '讲义给的学生会身份开头；替换整个来意句，后面接具体事项', alts: SW_HANDOUT_IDENTITY },
+    'In order to further promote': { tag: '身份 / 来意 · 讲义写法', tips: '讲义给的学生会身份开头；替换整个来意句，后面接具体事项', alts: SW_HANDOUT_IDENTITY },
+    'I am writing to share with you': { tag: '身份 / 来意 · 讲义写法', tips: '讲义给的学生会身份开头；替换整个来意句，后面接具体事项', alts: SW_HANDOUT_IDENTITY },
+    'I would like to offer': { tag: '身份 / 来意 · 讲义写法', tips: '讲义给的学生会身份开头；替换整个来意句，后面接具体事项', alts: SW_HANDOUT_IDENTITY },
+    'I am writing to express': { tag: '身份 / 来意 · 讲义写法', tips: '讲义给的学生会身份开头；替换整个来意句，后面接具体事项', alts: SW_HANDOUT_IDENTITY },
+    'are as follows': { tag: '第二段 · 讲义三点要求', tips: '讲义要求第二段写满 3 点；默认 2 点够用，想冲高分照此补第 3 点', alts: SW_HANDOUT_THREE },
+    'warrant your attention': { tag: '第二段 · 讲义三点要求', tips: '讲义要求第二段写满 3 点；默认 2 点够用，想冲高分照此补第 3 点', alts: SW_HANDOUT_THREE }
 };
 const SW_LINKER_KEYS = Object.keys(SW_LINKER_ALTS).sort((a, b) => b.length - a.length);
 const SW_LINKER_RE = new RegExp('(' + SW_LINKER_KEYS.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
@@ -740,7 +766,7 @@ function swSyncOpenBtn() {
    一次拼一封完整信（称呼/标题 → P1 问候+来意 → P2 引出+本类句 → P3 收尾 → 落款），
    点句子切换当前句（展开该句译文/示例），← → 键翻句；译文默认遮住方便自背。 */
 const SW_TYPE_KEY = 'sw_type_v1';
-let swType = 'advice';            // 当前信件类型 id
+let swType = 'intro';             // 当前信件类型 id（默认＝types 首项，2027 讲义优先级：介绍开头）
 let swVariant = '';               // 当前类型的场景范文 id（'' = 通用范文）
 let swAllCn = false;              // 「显示全部译文」开关
 let swLetterCache = [];           // 当前信的行结构（复制整封用）
@@ -994,7 +1020,7 @@ function swVariantTabs() {
 }
 
 function swLetterInit() {
-    try { swType = localStorage.getItem(SW_TYPE_KEY) || 'advice'; } catch (e) { swType = 'advice'; }
+    try { swType = localStorage.getItem(SW_TYPE_KEY) || 'intro'; } catch (e) { swType = 'intro'; }
     if (!(SW.types || []).some(t => t.id === swType)) swType = ((SW.types || [])[0] || {}).id || 'advice';
     swLetterTabs();
     swVariantTabs();
