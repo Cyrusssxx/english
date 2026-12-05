@@ -1,136 +1,329 @@
 {
   "topics": [
     {
-      "id": "m1",
-      "title": "我的模板句 · 大作文",
-      "sortOrder": 101,
+      "id": "1",
       "entries": [
         {
-          "en": "Taken together, the three largest items make up {{percent total}}.",
-          "zh": "前三项加起来占 {{percent total}}。",
-          "example": "Taken together, the three largest items make up 80%.",
-          "role": "大作文模板 · 开头 · 静态图 · 合计"
-        },
-        {
-          "en": "The figure varies sharply from group to group: it stands at {{percent1}} for {{item1}}, but falls to just {{percent3}} for {{item3}}.",
-          "zh": "组与组之间差别悬殊：{{item1}} 高达 {{percent1}}，而 {{item3}} 只有 {{percent3}}。",
-          "example": "The figure varies sharply from group to group: it stands at 64% for the 41-to-50 age group, but falls to just 10% for the group over 50.",
-          "role": "大作文模板 · 开头 · 静态图 · 交叉表·组间对比"
-        },
-        {
-          "en": "The pattern is clear: a few items dominate the rest.",
-          "zh": "整体格局清晰：少数几项占据了主导地位。",
+          "en": "Short videos and self-media have opened a far easier route into {{topic}} for young people.",
+          "zh": "短视频和自媒体，为年轻人了解 {{topic}} 打开了一条便捷得多的路径。",
           "example": "",
-          "role": "大作文模板 · 开头 · 静态图 · 集中度"
+          "role": "大作文模板 · 第二段 · 原因 · 文化新媒介"
         },
         {
-          "en": "The gap between the largest and the smallest is wide.",
-          "zh": "最大项与最小项之间差距很大。",
+          "en": "They can apply what they learned abroad while benefiting from local knowledge.",
+          "zh": "他们能运用在海外所学，同时受益于本地经验。",
           "example": "",
-          "role": "大作文模板 · 开头 · 静态图 · 差距"
+          "role": "大作文模板 · 第二段 · 原因 · 互补优势"
         },
         {
-          "en": "{{item1}} rose sharply from {{num1}} to {{num2}}, whereas the figure for {{item2}} fell from {{num3}} to {{num4}}.",
-          "zh": "{{item1}} 从 {{num1}} 急剧升至 {{num2}}，而 {{item2}} 则从 {{num3}} 降至 {{num4}}。",
+          "en": "Old traditions survive only when people find new ways to pass them on.",
+          "zh": "只有当人们找到新的方式来传承旧传统时，它们才能得以延续。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 一升一降"
+          "role": "大作文模板 · 第二段 · 原因 · 文化传承"
         },
         {
-          "en": "The two moved in the same direction, but not at the same pace.",
-          "zh": "两者方向一致，但速度不同。",
+          "en": "Media should report on {{topic}} honestly, without exaggerating its benefits or its risks.",
+          "zh": "媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 同向不同速"
+          "role": "大作文模板 · 第三段 · 正向 · 媒体"
         },
         {
-          "en": "The gap between the two widened during this period.",
-          "zh": "两者的差距在这一时期拉大了。",
+          "en": "Documentaries and short videos can show how {{topic}} works in real life.",
+          "zh": "纪录片和短视频可以展示 {{topic}} 在现实生活中的运作方式。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 差距"
+          "role": "大作文模板 · 第三段 · 正向 · 媒体·展示"
         },
         {
-          "en": "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration.",
-          "zh": "前半段稳步上升，最后几年明显加速。",
+          "en": "Media should report the real risks rather than treat them as scare stories.",
+          "zh": "媒体应报道真实风险，而不是把它当成吓人的故事。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 分段·先稳后急"
+          "role": "大作文模板 · 第三段 · 负向 · 媒体"
         },
         {
-          "en": "In the later years, {{item1}} climbed sharply while {{item2}} stayed almost flat.",
-          "zh": "后几年 {{item1}} 急剧上升，而 {{item2}} 几乎原地不动。",
+          "en": "I was delighted to receive your email about the speech contest.",
+          "zh": "很高兴收到你关于演讲比赛的邮件。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 分段·后段分化"
+          "role": "押题范文 · NO20 第2段"
         },
         {
-          "en": "The two moved in opposite directions.",
-          "zh": "两者朝相反的方向变化。",
+          "en": "Equally importantly, you could explain how serving tea expresses hospitality and share a personal experience.",
+          "zh": "同样重要的是，你可以讲讲奉茶如何表达待客之道，并分享一段个人经历。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 反差"
+          "role": "押题范文 · NO20 第3段"
         },
         {
-          "en": "{{item2}} fluctuated, peaking at {{num3}} in {{time4}}.",
-          "zh": "{{item2}} 有波动，在 {{time4}} 达到 {{num3}} 的峰值。",
+          "en": "Without your generous help, I would not have had such a wonderful experience.",
+          "zh": "若没有您的慷慨相助，我不可能有如此美好的经历。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 波动峰值"
+          "role": "押题范文 · NO23 第3段"
         },
         {
-          "en": "{{item1}} outsold {{item2}} in {{time5}}, but the latter regained the lead in {{time6}}.",
-          "zh": "{{item1}} 在 {{time5}} 反超 {{item2}}，但后者在 {{time6}} 重新领先。",
+          "en": "Equally importantly, I learned a great deal from our discussions about different cultures.",
+          "zh": "同样重要的是，我还从我们关于不同文化的讨论中学到很多。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 反超回落"
+          "role": "押题范文 · NO23 第3段"
         },
         {
-          "en": "From {{time1}} to {{time3}}, it rose steadily from {{num1}} to {{num3}}, and then climbed sharply to {{num2}}.",
-          "zh": "{{time1}} 到 {{time3}} 期间它从 {{num1}} 稳步升至 {{num3}}，随后急剧攀升至 {{num2}}。",
+          "en": "Thank you for inviting me to give a talk at the international culture festival.",
+          "zh": "感谢您邀请我在国际文化节上做一次演讲。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 先稳后急"
+          "role": "押题范文 · NO41 第2段"
         },
         {
-          "en": "The figure more than doubled during this period.",
-          "zh": "这一数字在该时期翻了一倍多。",
+          "en": "I am delighted to accept this invitation and am writing to share my plan.",
+          "zh": "我很高兴接受这个邀请，写信说明我的安排。",
           "example": "",
-          "role": "大作文模板 · 开头 · 动态图 · 倍数"
+          "role": "押题范文 · NO41 第3段"
         },
         {
-          "en": "As household incomes have grown, {{topic}} has moved from a luxury to an everyday necessity.",
-          "zh": "随着家庭收入提高，{{topic}} 已从奢侈品变成日常必需。",
+          "en": "Primary among these is that digital platforms have made cultural resources much easier to reach.",
+          "zh": "其中首要的一点是，数字平台使文化资源更容易获取。",
           "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 收入"
+          "role": "押题范文 · NO27 第2段"
         },
         {
-          "en": "Online platforms and mobile payment have made {{topic}} quicker and easier to arrange.",
-          "zh": "线上平台和移动支付使 {{topic}} 变得更快、更方便。",
+          "en": "Equally important, changing lifestyles have made short and flexible learning more attractive.",
+          "zh": "同样重要的是，生活方式的改变使简短灵活的学习更有吸引力。",
           "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 便利"
+          "role": "押题范文 · NO27 第2段"
         },
         {
-          "en": "People now judge {{topic}} by what it does for them rather than by what others think.",
-          "zh": "如今，人们评判 {{topic}} 的标准是它能为自己带来什么，而非他人的看法。",
+          "en": "There is no doubt that traditional arts are valuable resources for cultural development.",
+          "zh": "毫无疑问，传统艺术是文化发展的宝贵资源。",
           "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 观念"
+          "role": "押题范文 · NO16 第2段"
         },
         {
-          "en": "The figure for {{item1}} climbed from {{num1}} to {{num2}}, which matches the overall trend.",
-          "zh": "{{item1}} 从 {{num1}} 升到 {{num2}}，与整体趋势一致。",
+          "en": "For one thing, they embody the knowledge, creativity and experience of earlier generations.",
+          "zh": "一方面，它们凝聚着前人的知识、创造力与经验。",
           "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 数据回扣"
-        },
-        {
-          "en": "Advances in technology have made {{topic}} part of daily life rather than a privilege.",
-          "zh": "科技的进步让 {{topic}} 从少数人的特权变成日常生活的一部分。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 科技普及"
-        },
-        {
-          "en": "AI-powered tutoring gives students instant feedback that a single teacher can hardly provide.",
-          "zh": "人工智能辅导能给学生即时反馈，这是单个老师很难做到的。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · AI 教育"
-        },
+          "role": "押题范文 · NO16 第2段"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "entries": [
         {
           "en": "Shared online courses have begun to narrow the gap between urban and rural classrooms.",
           "zh": "共享网课已经开始缩小城乡课堂之间的差距。",
           "example": "",
           "role": "大作文模板 · 第二段 · 原因 · 教育公平"
         },
+        {
+          "en": "Courses open to communities and workplaces encourage more people to take part.",
+          "zh": "向社区和职场开放的课程，鼓励更多人参与。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 门槛降低"
+        },
+        {
+          "en": "Schools now treat {{topic}} as part of the routine rather than an optional extra.",
+          "zh": "学校现在将 {{topic}} 视为常规活动的一部分，而非可选的附加内容。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 学校"
+        },
+        {
+          "en": "Longer years in education have raised demand for {{topic}}.",
+          "zh": "受教育年限延长，推高了对 {{topic}} 的需求。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 教育扩张"
+        },
+        {
+          "en": "Schools can build {{topic}} into daily routines instead of treating it as an extra.",
+          "zh": "学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 学校"
+        },
+        {
+          "en": "Schools and families should warn young people before the habit takes hold.",
+          "zh": "学校和家庭应在坏习惯形成之前提醒年轻人。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 负向 · 学校/家庭"
+        },
+        {
+          "en": "Classes on {{topic}} can help students tell safe use from misuse.",
+          "zh": "关于 {{topic}} 的课程能帮学生分清正常使用和滥用。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 负向 · 学校·课程"
+        },
+        {
+          "en": "Primary among these is that coursework and exams still take up most of a student's attention.",
+          "zh": "其中首要的一点是，课程和考试仍然占据学生大部分注意力。",
+          "example": "",
+          "role": "押题范文 · NO35 第2段"
+        },
+        {
+          "en": "Social activities help students build friendships and learn to work with others.",
+          "zh": "社交活动帮助学生建立友谊，学会与他人合作。",
+          "example": "",
+          "role": "押题范文 · NO35 第2段"
+        },
+        {
+          "en": "Make a simple daily plan and put the hardest task first.",
+          "zh": "制定一个简单的每日计划，把最难的任务放在最前面。",
+          "example": "",
+          "role": "押题范文 · NO32 第3段"
+        },
+        {
+          "en": "This stops assignments from piling up until late at night.",
+          "zh": "这样作业就不会堆积到深夜。",
+          "example": "",
+          "role": "押题范文 · NO32 第3段"
+        },
+        {
+          "en": "Students discuss a chosen topic in small groups for about an hour.",
+          "zh": "学生们分成小组讨论一个选定话题，大约一小时。",
+          "example": "",
+          "role": "押题范文 · NO39 第3段"
+        },
+        {
+          "en": "This term we focus on everyday topics such as travel, food and campus life.",
+          "zh": "这学期我们聚焦日常话题，比如旅行、食物和校园生活。",
+          "example": "",
+          "role": "押题范文 · NO39 第3段"
+        },
+        {
+          "en": "Each new student is paired with a senior student who offers advice on courses and campus life.",
+          "zh": "每位新生会与一名高年级学生结对，由后者就课程和校园生活提供建议。",
+          "example": "",
+          "role": "押题范文 · NO19 第3段"
+        },
+        {
+          "en": "Equally importantly, weekly meetings provide opportunities to discuss study methods and share experiences.",
+          "zh": "同样重要的是，每周的会面为讨论学习方法和分享经验提供机会。",
+          "example": "",
+          "role": "押题范文 · NO19 第3段"
+        },
+        {
+          "en": "Primary among these is that changes in social needs and lifestyles have shaped what readers expect.",
+          "zh": "其中首要的一点是，社会需求和生活方式的改变塑造了读者的期待。",
+          "example": "",
+          "role": "押题范文 · NO30 第2段"
+        },
+        {
+          "en": "Equally important, younger readers tend to value convenience, whereas older readers appreciate the familiarity of paper books.",
+          "zh": "同样重要的是，年轻读者更看重便利，而年长读者更欣赏纸质书的熟悉感。",
+          "example": "",
+          "role": "押题范文 · NO30 第2段"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "entries": [
+        {
+          "en": "Growing concern about health has turned {{topic}} into a routine rather than an occasional choice.",
+          "zh": "健康意识的增强，使 {{topic}} 从偶尔的选择变成日常习惯。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 健康意识"
+        },
+        {
+          "en": "Sitting all day has turned {{topic}} from a hobby into a practical need.",
+          "zh": "长期久坐使 {{topic}} 从爱好变成了切实的需求。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 久坐"
+        },
+        {
+          "en": "Daily life has become more rushed, and {{topic}} is one of the few things people still fit in.",
+          "zh": "生活节奏不断加快，{{topic}} 成了人们为数不多还愿意抽出时间去做的事。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 生活节奏"
+        },
+        {
+          "en": "Small habits matter: a little {{topic}} every day adds up over a year.",
+          "zh": "小习惯很重要：每天一点 {{topic}}，日积月累一年下来就不一样。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 个人·习惯"
+        },
+        {
+          "en": "A stable routine at home leaves less room for the problem to grow.",
+          "zh": "家中规律的生活作息，会让问题更难滋生。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 负向 · 家庭·作息"
+        },
+        {
+          "en": "Keeping a simple record of daily use is often enough to spot the problem early.",
+          "zh": "简单记录一下每天的使用情况，往往就能及早发现问题。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 负向 · 个人·记录"
+        },
+        {
+          "en": "Primary among these is that public sports facilities are far more accessible now.",
+          "zh": "其中首要的一点是，如今公共体育设施更容易到达。",
+          "example": "",
+          "role": "押题范文 · NO31 第2段"
+        },
+        {
+          "en": "This makes it more convenient for ordinary residents to work out near home.",
+          "zh": "普通居民在住处附近锻炼因而更为方便。",
+          "example": "",
+          "role": "押题范文 · NO31 第2段"
+        },
+        {
+          "en": "Primary among these is that exercise offers a healthy outlet for pent-up pressure.",
+          "zh": "其中首要的一点是，运动为积压的压力提供了健康的出口。",
+          "example": "",
+          "role": "押题范文 · NO37 第2段"
+        },
+        {
+          "en": "It needs little equipment and can fit into a busy schedule.",
+          "zh": "它几乎不需要器材，也能安排进繁忙的日程。",
+          "example": "",
+          "role": "押题范文 · NO37 第2段"
+        },
+        {
+          "en": "Primary among these is the growing recognition that timely assistance can make a difference in an emergency.",
+          "zh": "其中首要的一点是，人们越来越认识到及时救助在紧急情况下能起到关键作用。",
+          "example": "",
+          "role": "押题范文 · NO12 第2段"
+        },
+        {
+          "en": "Equally important, accessible courses offered by communities and workplaces may encourage more residents to participate.",
+          "zh": "同样重要的是，社区和工作单位提供的易参加课程可能鼓励更多居民参与。",
+          "example": "",
+          "role": "押题范文 · NO12 第2段"
+        },
+        {
+          "en": "The value of regular exercise can be seen in both personal and social life.",
+          "zh": "规律锻炼的价值可以在个人生活与社会生活中体现。",
+          "example": "",
+          "role": "押题范文 · NO38 第2段"
+        },
+        {
+          "en": "For individuals, it helps them improve physical fitness and relieve stress, which is important for their long-term development.",
+          "zh": "对个人而言，它有助于改善体质、缓解压力，这对长期发展很重要。",
+          "example": "",
+          "role": "押题范文 · NO38 第2段"
+        },
+        {
+          "en": "Primary among these is that better living conditions and healthcare have enabled people to live longer.",
+          "zh": "其中首要的一点是，更好的生活条件和医疗条件让人们活得更久。",
+          "example": "",
+          "role": "押题范文 · NO14 第2段"
+        },
+        {
+          "en": "Equally important, lower birth rates can gradually reduce the relative size of younger generations.",
+          "zh": "同样重要的是，较低的出生率会逐渐缩小年轻一代的相对规模。",
+          "example": "",
+          "role": "押题范文 · NO14 第2段"
+        },
+        {
+          "en": "First and foremost, demanding schedules and intense competition may leave people with little time to rest.",
+          "zh": "首先，紧张的日程和激烈的竞争让人们几乎没有时间休息。",
+          "example": "",
+          "role": "押题范文 · NO3 第2段"
+        },
+        {
+          "en": "Furthermore, some people set unrealistic expectations for themselves and regard every setback as a personal failure.",
+          "zh": "此外，有些人对自己设定不切实际的期望，把每一次挫折都当成个人失败。",
+          "example": "",
+          "role": "押题范文 · NO3 第2段"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "entries": [
         {
           "en": "Rising environmental awareness has turned {{topic}} into a mark of responsible living.",
           "zh": "环保意识的提升，使 {{topic}} 成为负责任生活的标志。",
@@ -144,22 +337,93 @@
           "role": "大作文模板 · 第二段 · 原因 · 绿色出行"
         },
         {
-          "en": "Short videos and self-media have opened a far easier route into {{topic}} for young people.",
-          "zh": "短视频和自媒体，为年轻人了解 {{topic}} 打开了一条便捷得多的路径。",
+          "en": "This phenomenon can be attributed to a combination of factors.",
+          "zh": "这一现象可归因于多种因素的综合作用。",
           "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 文化新媒介"
+          "role": "押题范文 · NO36 第2段"
         },
         {
-          "en": "Some providers put immediate profit first, which leaves quality and safety poorly managed.",
-          "zh": "一些商家把眼前利润放在首位，导致质量与安全疏于管理。",
+          "en": "Primary among these is that waste sorting rules have become part of daily community life.",
+          "zh": "其中首要的一点是，垃圾分类规定已成为社区日常生活的一部分。",
           "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 逐利"
+          "role": "押题范文 · NO36 第2段"
         },
         {
-          "en": "Rules have not kept pace with how quickly {{topic}} has spread.",
-          "zh": "规则的更新速度，赶不上 {{topic}} 扩散的速度。",
+          "en": "Primary among these is that online platforms make selling second-hand goods quick and safe.",
+          "zh": "其中首要的一点是，网络平台让二手物品交易变得快捷又安全。",
           "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 规则滞后"
+          "role": "押题范文 · NO34 第2段"
+        },
+        {
+          "en": "Buyers and sellers can now reach each other without a local market.",
+          "zh": "买卖双方如今无需本地市场就能联系到彼此。",
+          "example": "",
+          "role": "押题范文 · NO34 第2段"
+        },
+        {
+          "en": "Primary among these is that improvements in batteries and charging facilities have made new energy vehicles more attractive to buyers.",
+          "zh": "其中首要的一点是，电池和充电设施的改善使新能源汽车对消费者更有吸引力。",
+          "example": "",
+          "role": "押题范文 · NO7 第2段"
+        },
+        {
+          "en": "Equally important, lower running costs may encourage consumers to consider these models.",
+          "zh": "同样重要的是，更低的使用成本可能促使消费者考虑这些车型。",
+          "example": "",
+          "role": "押题范文 · NO7 第2段"
+        },
+        {
+          "en": "The meeting aimed to discuss food waste in daily life and find practical solutions.",
+          "zh": "会议旨在讨论日常生活中的食物浪费问题，并寻找切实可行的解决办法。",
+          "example": "",
+          "role": "押题范文 · NO26 第7段"
+        },
+        {
+          "en": "Everyone agreed that smaller portions should be served in the canteen.",
+          "zh": "大家一致认为食堂应提供更小份的餐食。",
+          "example": "",
+          "role": "押题范文 · NO26 第7段"
+        },
+        {
+          "en": "For one thing, some businesses use elaborate packages to make ordinary products appear more valuable.",
+          "zh": "一方面，一些商家用华丽的包装让普通商品显得更有价值。",
+          "example": "",
+          "role": "押题范文 · NO4 第2段"
+        },
+        {
+          "en": "For another, some consumers associate attractive wrapping with quality or respect for the recipient.",
+          "zh": "另一方面，一些消费者把漂亮的包装与品质或对收礼人的尊重联系在一起。",
+          "example": "",
+          "role": "押题范文 · NO4 第2段"
+        },
+        {
+          "en": "First and foremost, a rapid increase in visitor numbers can place pressure on natural resources and waste disposal facilities.",
+          "zh": "首先，游客数量的快速增长会给自然资源和垃圾处理设施带来压力。",
+          "example": "",
+          "role": "押题范文 · NO18 第2段"
+        },
+        {
+          "en": "Furthermore, some operators focus on immediate income while giving insufficient attention to environmental protection.",
+          "zh": "此外，一些经营者只顾眼前收入，对环境保护关注不足。",
+          "example": "",
+          "role": "押题范文 · NO18 第2段"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "entries": [
+        {
+          "en": "Advances in technology have made {{topic}} part of daily life rather than a privilege.",
+          "zh": "科技的进步让 {{topic}} 从少数人的特权变成日常生活的一部分。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 科技普及"
+        },
+        {
+          "en": "AI-powered tutoring gives students instant feedback that a single teacher can hardly provide.",
+          "zh": "人工智能辅导能给学生即时反馈，这是单个老师很难做到的。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · AI 教育"
         },
         {
           "en": "Technology has steadily lowered the cost of what once required far more time and money.",
@@ -168,214 +432,10 @@
           "role": "大作文模板 · 第二段 · 原因 · 技术降本"
         },
         {
-          "en": "Suppliers have noticed the demand and moved quickly to meet it.",
-          "zh": "供给方察觉到了需求，并迅速作出回应。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 供给响应"
-        },
-        {
-          "en": "Different groups have piled their needs on top of one another, and supply has struggled to keep pace.",
-          "zh": "不同群体的需求层层叠加，供给已经难以跟上。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 需求叠加"
-        },
-        {
-          "en": "Not only has this shift changed how people spend their time, but it has also reshaped what they expect from daily life.",
-          "zh": "这一变化不仅改变了人们支配时间的方式，也重塑了他们对日常生活的期待。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 递进"
-        },
-        {
-          "en": "We cannot ignore the fact that it also brings problems that were less visible before.",
-          "zh": "我们不能忽视，它同时也带来了此前不那么明显的问题。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 转折"
-        },
-        {
-          "en": "Without proper guidance, people may follow the trend without understanding its costs.",
-          "zh": "若缺乏恰当引导，人们可能盲目跟风，却不了解其中的代价。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 条件"
-        },
-        {
-          "en": "Fiercer competition has made {{topic}} a way for people to keep their edge.",
-          "zh": "竞争加剧，使 {{topic}} 成为人们保持优势的一种方式。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 竞争"
-        },
-        {
-          "en": "Seeing friends and colleagues take up {{topic}} makes others far more willing to follow.",
-          "zh": "看到朋友和同事开始 {{topic}}，其他人也更愿意跟随。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 示范效应"
-        },
-        {
-          "en": "Supportive policies have removed much of the risk from choosing {{topic}}.",
-          "zh": "支持性政策消除了选择 {{topic}} 的大部分风险。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 政策支持"
-        },
-        {
           "en": "Information about {{topic}} now spreads faster than anyone can verify it.",
           "zh": "关于 {{topic}} 的信息传播速度，已经快过任何人核实的速度。",
           "example": "",
           "role": "大作文模板 · 第二段 · 原因 · 信息传播"
-        },
-        {
-          "en": "Growing concern about health has turned {{topic}} into a routine rather than an occasional choice.",
-          "zh": "健康意识的增强，使 {{topic}} 从偶尔的选择变成日常习惯。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 健康意识"
-        },
-        {
-          "en": "Changing job requirements push employees to update their knowledge and practical skills.",
-          "zh": "岗位要求不断变化，促使员工更新知识和实用技能。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 技能更新"
-        },
-        {
-          "en": "Lower running costs may encourage consumers to consider {{topic}}.",
-          "zh": "更低的使用成本，可能促使消费者考虑 {{topic}}。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 使用成本"
-        },
-        {
-          "en": "The lasting appeal of familiar ways keeps some people from switching.",
-          "zh": "熟悉做法经久不衰的吸引力，让一些人迟迟不愿改变。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 路径依赖"
-        },
-        {
-          "en": "Different options serve different needs, so there is something for almost everyone.",
-          "zh": "不同的选择满足不同需求，几乎人人都能找到合适的一种。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 供给多样"
-        },
-        {
-          "en": "Longer opening hours make {{topic}} easier to fit into a busy day.",
-          "zh": "更长的营业时间，让 {{topic}} 更容易塞进忙碌的一天。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 时间灵活"
-        },
-        {
-          "en": "Improvements in distribution and management help businesses operate more efficiently.",
-          "zh": "配送与管理的改善，帮助企业更高效地运转。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 运营效率"
-        },
-        {
-          "en": "Equal participation requires accessible facilities.",
-          "zh": "平等参与需要无障碍的设施。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 公平权利"
-        },
-        {
-          "en": "These facilities not only help the intended users but also benefit older people and others with limited mobility.",
-          "zh": "这些设施不仅帮助目标使用者，也惠及老年人和行动不便的人。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 溢出效应"
-        },
-        {
-          "en": "Timely assistance can make a difference in an emergency.",
-          "zh": "及时的帮助在紧急情况下能起决定作用。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 时效紧迫"
-        },
-        {
-          "en": "Courses open to communities and workplaces encourage more people to take part.",
-          "zh": "向社区和职场开放的课程，鼓励更多人参与。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 门槛降低"
-        },
-        {
-          "en": "Developments in research, technology and business provide attractive opportunities.",
-          "zh": "研究、技术和商业的发展提供了有吸引力的机会。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 机会供给"
-        },
-        {
-          "en": "They can apply what they learned abroad while benefiting from local knowledge.",
-          "zh": "他们能运用在海外所学，同时受益于本地经验。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 互补优势"
-        },
-        {
-          "en": "Falling birth rates have gradually reduced the proportion of younger people in the population.",
-          "zh": "出生率下降，逐渐压低了年轻人口在总人口中的比重。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 人口转型"
-        },
-        {
-          "en": "Many people now value living close to their families more than a higher salary elsewhere.",
-          "zh": "如今许多人更看重离家人近，而不是在别处拿更高薪水。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 亲情"
-        },
-        {
-          "en": "A well-known employer signals training and recognition that smaller firms can hardly match.",
-          "zh": "知名企业意味着培训与认可，这是小公司难以提供的。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 名企声誉"
-        },
-        {
-          "en": "Discounts and promotional offers lower the barrier for first-time buyers.",
-          "zh": "折扣与促销活动，降低了首次购买者的门槛。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 促销"
-        },
-        {
-          "en": "Physical stores still offer immediate access that online delivery cannot match.",
-          "zh": "实体店仍能提供线上配送无法比拟的即时可得。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 线下即时"
-        },
-        {
-          "en": "Better facilities, from charging points to step-free access, have removed practical obstacles.",
-          "zh": "从充电桩到无障碍通道，设施改善消除了实际障碍。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 硬件设施"
-        },
-        {
-          "en": "Public spending on infrastructure has made {{topic}} far more widely available.",
-          "zh": "基础设施方面的公共支出使 {{topic}} 更加普及。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 公共投入"
-        },
-        {
-          "en": "Cities have absorbed millions of new residents, and demand for {{topic}} has grown with them.",
-          "zh": "随着城市吸纳了大量新居民，{{topic}} 的需求也随之增长。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 城市化"
-        },
-        {
-          "en": "Sitting all day has turned {{topic}} from a hobby into a practical need.",
-          "zh": "长期久坐使 {{topic}} 从爱好变成了切实的需求。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 久坐"
-        },
-        {
-          "en": "Longer working hours have made people value the little free time they have.",
-          "zh": "工作时间变长，人们更看重仅有的空闲时间。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 职场时间"
-        },
-        {
-          "en": "Schools now treat {{topic}} as part of the routine rather than an optional extra.",
-          "zh": "学校现在将 {{topic}} 视为常规活动的一部分，而非可选的附加内容。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 学校"
-        },
-        {
-          "en": "Old traditions survive only when people find new ways to pass them on.",
-          "zh": "只有当人们找到新的方式来传承旧传统时，它们才能得以延续。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 文化传承"
-        },
-        {
-          "en": "Longer life expectancy has changed how families plan for their later years.",
-          "zh": "寿命的延长改变了家庭对晚年的规划。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 人口结构"
         },
         {
           "en": "Domestic producers have narrowed the quality gap, so buyers no longer pay a premium for foreign brands.",
@@ -384,82 +444,10 @@
           "role": "大作文模板 · 第二段 · 原因 · 国产替代"
         },
         {
-          "en": "Young people change jobs far more often than their parents did, so loyalty works differently.",
-          "zh": "如今的年轻人比父辈换工作频繁得多，「忠诚」的意义也随之改变。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 职场流动"
-        },
-        {
-          "en": "Smaller households have changed what families expect from {{topic}}.",
-          "zh": "家庭规模变小，改变了家庭对 {{topic}} 的期待。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 家庭结构"
-        },
-        {
-          "en": "Longer years in education have raised demand for {{topic}}.",
-          "zh": "受教育年限延长，推高了对 {{topic}} 的需求。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 教育扩张"
-        },
-        {
-          "en": "Careful marketing has made {{topic}} look like a natural part of modern life.",
-          "zh": "精心设计的营销，使 {{topic}} 看起来像现代生活理所当然的一部分。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 营销"
-        },
-        {
           "en": "Consumers often cannot tell good {{topic}} from bad until it is too late.",
           "zh": "消费者往往直到为时已晚，才分得清 {{topic}} 的好坏。",
           "example": "",
           "role": "大作文模板 · 第二段 · 原因 · 信息不对称"
-        },
-        {
-          "en": "The fear of missing out pushes people into {{topic}} before they have thought it through.",
-          "zh": "害怕错过的焦虑，促使人们还没想清楚就投入 {{topic}}。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 从众焦虑"
-        },
-        {
-          "en": "Short-term thinking leads people to ignore what {{topic}} costs in the long run.",
-          "zh": "短期思维让人们忽视 {{topic}} 长期要付出的代价。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 短期行为"
-        },
-        {
-          "en": "Employers now look for experience as much as for grades.",
-          "zh": "如今用人单位既看重成绩，也看重经验。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 就业门槛"
-        },
-        {
-          "en": "Daily life has become more rushed, and {{topic}} is one of the few things people still fit in.",
-          "zh": "生活节奏不断加快，{{topic}} 成了人们为数不多还愿意抽出时间去做的事。",
-          "example": "",
-          "role": "大作文模板 · 第二段 · 原因 · 生活节奏"
-        },
-        {
-          "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
-          "zh": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 观念"
-        },
-        {
-          "en": "Government can fund public facilities so that {{topic}} is not limited to those who can pay.",
-          "zh": "政府可以为公共设施提供资金，使 {{topic}} 不再局限于那些有支付能力的人。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 政府"
-        },
-        {
-          "en": "Schools can build {{topic}} into daily routines instead of treating it as an extra.",
-          "zh": "学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 学校"
-        },
-        {
-          "en": "Families matter most: children copy what adults do far more than what they are told.",
-          "zh": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 家庭"
         },
         {
           "en": "Companies can make {{topic}} cheaper and easier to use, so that it reaches more people.",
@@ -468,94 +456,10 @@
           "role": "大作文模板 · 第三段 · 正向 · 企业/平台"
         },
         {
-          "en": "Media should report on {{topic}} honestly, without exaggerating its benefits or its risks.",
-          "zh": "媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 媒体"
-        },
-        {
-          "en": "Individuals should choose what fits their own situation rather than follow the crowd.",
-          "zh": "个人应按自身情况选择，而不是随大流。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 个人"
-        },
-        {
-          "en": "We should bear in mind that what is at stake goes far beyond the figures themselves.",
-          "zh": "我们应当记住，真正关键的远不止这些数字本身。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 立场·中性"
-        },
-        {
-          "en": "In this way, it can become a lasting source of benefit rather than a passing fashion.",
-          "zh": "这样，它才能成为长久的益处来源，而非一时的风潮。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 收尾·回扣"
-        },
-        {
-          "en": "Only through the joint efforts of individuals and institutions can this potential be fully realized.",
-          "zh": "只有个人与机构共同努力，这一潜力才能充分实现。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 收尾·联合"
-        },
-        {
-          "en": "If these measures are implemented, a balance between development and protection will be within reach.",
-          "zh": "若这些措施得以落实，发展与保护之间的平衡便指日可待。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 收尾·条件"
-        },
-        {
-          "en": "We should bear in mind that {{topic}} is of great importance to long-term development.",
-          "zh": "我们应当记住，{{topic}} 对长远发展至关重要。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 立场·重要性"
-        },
-        {
-          "en": "Authorities can set the rules, but only providers and users can make them work in practice.",
-          "zh": "政府可以制定规则，但只有供给方与使用者才能让规则真正落地。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 分工·协同"
-        },
-        {
-          "en": "Clear rules and steady funding matter more than one-off campaigns.",
-          "zh": "明确的规则和持续投入，比一次性活动更重要。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 政府·长效"
-        },
-        {
           "en": "Platforms should design simple, honest services instead of ones that hold users’ attention for as long as possible.",
           "zh": "平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。",
           "example": "",
           "role": "大作文模板 · 第三段 · 正向 · 平台·设计"
-        },
-        {
-          "en": "Documentaries and short videos can show how {{topic}} works in real life.",
-          "zh": "纪录片和短视频可以展示 {{topic}} 在现实生活中的运作方式。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 媒体·展示"
-        },
-        {
-          "en": "Small habits matter: a little {{topic}} every day adds up over a year.",
-          "zh": "小习惯很重要：每天一点 {{topic}}，日积月累一年下来就不一样。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 正向 · 个人·习惯"
-        },
-        {
-          "en": "Authorities should set clear limits and make sure they are actually enforced.",
-          "zh": "政府应设定明确的上限，并确保真正执行。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 负向 · 政府"
-        },
-        {
-          "en": "Schools and families should warn young people before the habit takes hold.",
-          "zh": "学校和家庭应在坏习惯形成之前提醒年轻人。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 负向 · 学校/家庭"
-        },
-        {
-          "en": "Parents who ignore their own habits cannot expect children to do better.",
-          "zh": "父母若放任自己的坏习惯，就别指望孩子能做得更好。",
-          "example": "",
-          "role": "大作文模板 · 第三段 · 负向 · 家庭"
         },
         {
           "en": "Platforms should label or restrict content that encourages misuse.",
@@ -564,16 +468,211 @@
           "role": "大作文模板 · 第三段 · 负向 · 企业/平台"
         },
         {
-          "en": "Media should report the real risks rather than treat them as scare stories.",
-          "zh": "媒体应报道真实风险，而不是把它当成吓人的故事。",
+          "en": "Knowing that you are looking for AI learning tools, I am writing to recommend ChatGPT to you.",
+          "zh": "得知你在寻找人工智能学习工具，我写信向你推荐ChatGPT。",
           "example": "",
-          "role": "大作文模板 · 第三段 · 负向 · 媒体"
+          "role": "押题范文 · NO21 第2段"
+        },
+        {
+          "en": "Equally importantly, you can ask it to explain difficult concepts, generate practice questions or give feedback on your English writing.",
+          "zh": "同样重要的是，你可以让它解释难懂的概念、生成练习题，或给你的英语写作提供反馈。",
+          "example": "",
+          "role": "押题范文 · NO21 第3段"
+        },
+        {
+          "en": "The materials reflect a controversial phenomenon: the use of AI in education.",
+          "zh": "这些材料反映了一个有争议的现象：人工智能在教育中的使用。",
+          "example": "",
+          "role": "押题范文 · NO29 第2段"
+        },
+        {
+          "en": "Some praise its convenience, while others worry about its drawbacks.",
+          "zh": "有人称赞它的便利，也有人担心它的弊端。",
+          "example": "",
+          "role": "押题范文 · NO29 第2段"
+        },
+        {
+          "en": "There is no doubt that artificial intelligence can make learning more efficient.",
+          "zh": "毫无疑问，人工智能能让学习更高效。",
+          "example": "",
+          "role": "押题范文 · NO1 第2段"
+        },
+        {
+          "en": "Not only does it provide quick explanations, but it also enables students to explore unfamiliar subjects.",
+          "zh": "它不仅能快速给出解释，还能让学生探索陌生的领域。",
+          "example": "",
+          "role": "押题范文 · NO1 第2段"
+        },
+        {
+          "en": "First and foremost, information can spread rapidly online before anyone has checked its accuracy.",
+          "zh": "首先，信息往往在无人核实其准确性之前就在网上传播开来。",
+          "example": "",
+          "role": "押题范文 · NO5 第2段"
+        },
+        {
+          "en": "Furthermore, some content creators exaggerate facts or invent stories to attract attention.",
+          "zh": "此外，一些内容创作者夸大事实或编造故事以吸引眼球。",
+          "example": "",
+          "role": "押题范文 · NO5 第2段"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "entries": [
+        {
+          "en": "As a university student majoring in English, I am writing to apply for a volunteer position at the Center for Cultural Interchange.",
+          "zh": "作为一名英语专业的大学生，我写信申请文化交流中心的志愿者岗位。",
+          "example": "",
+          "role": "押题范文 · NO24 第2段"
+        },
+        {
+          "en": "My good command of English allows me to communicate effectively with international visitors.",
+          "zh": "我良好的英语水平使我能与国际来访者有效沟通。",
+          "example": "",
+          "role": "押题范文 · NO24 第3段"
+        },
+        {
+          "en": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
+          "zh": "我们很高兴宣布，文化与旅游协会正在招募学生志愿者。",
+          "example": "",
+          "role": "押题范文 · NO25 第3段"
+        },
+        {
+          "en": "Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist with campus exhibitions.",
+          "zh": "除此之外，入选的志愿者将引导游客、介绍文化景点，并协助校园展览。",
+          "example": "",
+          "role": "押题范文 · NO25 第4段"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "entries": [
+        {
+          "en": "People now judge {{topic}} by what it does for them rather than by what others think.",
+          "zh": "如今，人们评判 {{topic}} 的标准是它能为自己带来什么，而非他人的看法。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 观念"
+        },
+        {
+          "en": "Seeing friends and colleagues take up {{topic}} makes others far more willing to follow.",
+          "zh": "看到朋友和同事开始 {{topic}}，其他人也更愿意跟随。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 示范效应"
+        },
+        {
+          "en": "Many people now value living close to their families more than a higher salary elsewhere.",
+          "zh": "如今许多人更看重离家人近，而不是在别处拿更高薪水。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 亲情"
+        },
+        {
+          "en": "Smaller households have changed what families expect from {{topic}}.",
+          "zh": "家庭规模变小，改变了家庭对 {{topic}} 的期待。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 家庭结构"
+        },
+        {
+          "en": "The fear of missing out pushes people into {{topic}} before they have thought it through.",
+          "zh": "害怕错过的焦虑，促使人们还没想清楚就投入 {{topic}}。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 从众焦虑"
+        },
+        {
+          "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
+          "zh": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 观念"
+        },
+        {
+          "en": "Families matter most: children copy what adults do far more than what they are told.",
+          "zh": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 家庭"
+        },
+        {
+          "en": "Individuals should choose what fits their own situation rather than follow the crowd.",
+          "zh": "个人应按自身情况选择，而不是随大流。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 个人"
+        },
+        {
+          "en": "Parents who ignore their own habits cannot expect children to do better.",
+          "zh": "父母若放任自己的坏习惯，就别指望孩子能做得更好。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 负向 · 家庭"
         },
         {
           "en": "Individuals need to watch their own habits instead of assuming they are safe.",
           "zh": "个人需要留意自己的习惯，而不是想当然认为没问题。",
           "example": "",
           "role": "大作文模板 · 第三段 · 负向 · 个人"
+        },
+        {
+          "en": "What is clearly conveyed in the picture is that family relationships require attention and communication.",
+          "zh": "这幅图清楚传达的信息是，家庭关系需要关注和交流。",
+          "example": "",
+          "role": "押题范文 · NO2 第2段"
+        },
+        {
+          "en": "For one thing, children need opportunities to share their experiences and feelings with their parents.",
+          "zh": "一方面，孩子需要机会与父母分享自己的经历和感受。",
+          "example": "",
+          "role": "押题范文 · NO2 第2段"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "entries": [
+        {
+          "en": "Fiercer competition has made {{topic}} a way for people to keep their edge.",
+          "zh": "竞争加剧，使 {{topic}} 成为人们保持优势的一种方式。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 竞争"
+        },
+        {
+          "en": "Changing job requirements push employees to update their knowledge and practical skills.",
+          "zh": "岗位要求不断变化，促使员工更新知识和实用技能。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 技能更新"
+        },
+        {
+          "en": "Improvements in distribution and management help businesses operate more efficiently.",
+          "zh": "配送与管理的改善，帮助企业更高效地运转。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 运营效率"
+        },
+        {
+          "en": "Developments in research, technology and business provide attractive opportunities.",
+          "zh": "研究、技术和商业的发展提供了有吸引力的机会。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 机会供给"
+        },
+        {
+          "en": "A well-known employer signals training and recognition that smaller firms can hardly match.",
+          "zh": "知名企业意味着培训与认可，这是小公司难以提供的。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 名企声誉"
+        },
+        {
+          "en": "Longer working hours have made people value the little free time they have.",
+          "zh": "工作时间变长，人们更看重仅有的空闲时间。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 职场时间"
+        },
+        {
+          "en": "Young people change jobs far more often than their parents did, so loyalty works differently.",
+          "zh": "如今的年轻人比父辈换工作频繁得多，「忠诚」的意义也随之改变。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 职场流动"
+        },
+        {
+          "en": "Employers now look for experience as much as for grades.",
+          "zh": "如今用人单位既看重成绩，也看重经验。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 就业门槛"
         },
         {
           "en": "Employers should find out why experienced staff are the least satisfied, not just look at the overall figure.",
@@ -588,29 +687,57 @@
           "role": "大作文模板 · 第三段 · 负向 · 企业·管理"
         },
         {
-          "en": "Classes on {{topic}} can help students tell safe use from misuse.",
-          "zh": "关于 {{topic}} 的课程能帮学生分清正常使用和滥用。",
+          "en": "Primary among these is that changing job requirements encourage employees to update their knowledge and practical skills.",
+          "zh": "其中首要的一点是，不断变化的工作要求促使员工更新知识和实践技能。",
           "example": "",
-          "role": "大作文模板 · 第三段 · 负向 · 学校·课程"
+          "role": "押题范文 · NO6 第2段"
         },
         {
-          "en": "A stable routine at home leaves less room for the problem to grow.",
-          "zh": "家中规律的生活作息，会让问题更难滋生。",
+          "en": "Equally important, learning about new fields may create opportunities for career development.",
+          "zh": "同样重要的是，学习新领域可能带来职业发展的机会。",
           "example": "",
-          "role": "大作文模板 · 第三段 · 负向 · 家庭·作息"
+          "role": "押题范文 · NO6 第2段"
         },
         {
-          "en": "Keeping a simple record of daily use is often enough to spot the problem early.",
-          "zh": "简单记录一下每天的使用情况，往往就能及早发现问题。",
+          "en": "Equally important, pay matters because young employees must meet their daily expenses and gradually achieve financial independence.",
+          "zh": "同样重要的是，薪酬很重要，因为年轻员工必须满足日常开支并逐步实现经济独立。",
           "example": "",
-          "role": "大作文模板 · 第三段 · 负向 · 个人·记录"
+          "role": "押题范文 · NO9 第2段"
+        },
+        {
+          "en": "Another important factor is the valuable experience and recognition offered by a well-known company.",
+          "zh": "另一个重要因素是知名公司提供的宝贵经验和认可。",
+          "example": "",
+          "role": "押题范文 · NO9 第2段"
+        },
+        {
+          "en": "Primary among these is that developments in research, technology and business provide attractive career opportunities in China.",
+          "zh": "其中首要的一点是，科研、技术和商业的发展在中国提供了有吸引力的职业机会。",
+          "example": "",
+          "role": "押题范文 · NO13 第2段"
+        },
+        {
+          "en": "Equally important, returning students can apply what they have learned abroad while benefiting from their familiarity with the local language and culture.",
+          "zh": "同样重要的是，回国人员既能运用海外所学，又能受益于对本地语言和文化的熟悉。",
+          "example": "",
+          "role": "押题范文 · NO13 第2段"
+        },
+        {
+          "en": "For one thing, employment prospects matter because higher education should help students prepare for their future working lives.",
+          "zh": "一方面，就业前景很重要，因为高等教育应帮助学生为未来的职业生涯做好准备。",
+          "example": "",
+          "role": "押题范文 · NO17 第2段"
+        },
+        {
+          "en": "For another, genuine interest can encourage sustained effort, especially when learning becomes difficult.",
+          "zh": "另一方面，真正的兴趣能激励持续努力，尤其是在学习变得困难的时候。",
+          "example": "",
+          "role": "押题范文 · NO17 第2段"
         }
       ]
     },
     {
-      "id": "m2",
-      "title": "我的模板句 · 小作文",
-      "sortOrder": 102,
+      "id": "9",
       "entries": [
         {
           "en": "I hope this message finds you well.",
@@ -995,217 +1122,6 @@
           "zh": "此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
           "example": "",
           "role": "小作文模板 · 第二段 · 观点类 第三句（为什么这样看） · 理由 / 深化"
-        }
-      ]
-    },
-    {
-      "id": "m3",
-      "title": "我的范文句 · 押题",
-      "sortOrder": 103,
-      "entries": [
-        {
-          "en": "This phenomenon can be attributed to a combination of factors.",
-          "zh": "这一现象可归因于多种因素的综合作用。",
-          "example": "",
-          "role": "押题范文 · NO36 第2段"
-        },
-        {
-          "en": "Primary among these is that waste sorting rules have become part of daily community life.",
-          "zh": "其中首要的一点是，垃圾分类规定已成为社区日常生活的一部分。",
-          "example": "",
-          "role": "押题范文 · NO36 第2段"
-        },
-        {
-          "en": "Primary among these is that online platforms make selling second-hand goods quick and safe.",
-          "zh": "其中首要的一点是，网络平台让二手物品交易变得快捷又安全。",
-          "example": "",
-          "role": "押题范文 · NO34 第2段"
-        },
-        {
-          "en": "Buyers and sellers can now reach each other without a local market.",
-          "zh": "买卖双方如今无需本地市场就能联系到彼此。",
-          "example": "",
-          "role": "押题范文 · NO34 第2段"
-        },
-        {
-          "en": "Primary among these is that public sports facilities are far more accessible now.",
-          "zh": "其中首要的一点是，如今公共体育设施更容易到达。",
-          "example": "",
-          "role": "押题范文 · NO31 第2段"
-        },
-        {
-          "en": "This makes it more convenient for ordinary residents to work out near home.",
-          "zh": "普通居民在住处附近锻炼因而更为方便。",
-          "example": "",
-          "role": "押题范文 · NO31 第2段"
-        },
-        {
-          "en": "Primary among these is that busy urban lifestyles have created demand for nearby shops where people can purchase daily necessities quickly.",
-          "zh": "其中首要的一点是，忙碌的城市生活使人们需要附近能快速买到日用品的店铺。",
-          "example": "",
-          "role": "押题范文 · NO10 第2段"
-        },
-        {
-          "en": "Equally important, longer opening hours and a convenient range of products make these stores attractive to consumers.",
-          "zh": "同样重要的是，营业时间更长、商品种类便利，使这些店对消费者有吸引力。",
-          "example": "",
-          "role": "押题范文 · NO10 第2段"
-        },
-        {
-          "en": "Primary among these is that changing job requirements encourage employees to update their knowledge and practical skills.",
-          "zh": "其中首要的一点是，不断变化的工作要求促使员工更新知识和实践技能。",
-          "example": "",
-          "role": "押题范文 · NO6 第2段"
-        },
-        {
-          "en": "Equally important, learning about new fields may create opportunities for career development.",
-          "zh": "同样重要的是，学习新领域可能带来职业发展的机会。",
-          "example": "",
-          "role": "押题范文 · NO6 第2段"
-        },
-        {
-          "en": "Primary among these is that mobile applications have made it easier to arrange a ride or locate a bicycle.",
-          "zh": "其中首要的一点是，手机应用让叫车或找单车变得更方便。",
-          "example": "",
-          "role": "押题范文 · NO8 第2段"
-        },
-        {
-          "en": "Equally important, shared bicycles offer a convenient option for short journeys, while ride-hailing services can meet more flexible travel needs.",
-          "zh": "同样重要的是，共享单车为短途出行提供了便利选择，网约车则能满足更灵活的出行需求。",
-          "example": "",
-          "role": "押题范文 · NO8 第2段"
-        },
-        {
-          "en": "Primary among these is that exercise offers a healthy outlet for pent-up pressure.",
-          "zh": "其中首要的一点是，运动为积压的压力提供了健康的出口。",
-          "example": "",
-          "role": "押题范文 · NO37 第2段"
-        },
-        {
-          "en": "It needs little equipment and can fit into a busy schedule.",
-          "zh": "它几乎不需要器材，也能安排进繁忙的日程。",
-          "example": "",
-          "role": "押题范文 · NO37 第2段"
-        },
-        {
-          "en": "Primary among these is that coursework and exams still take up most of a student's attention.",
-          "zh": "其中首要的一点是，课程和考试仍然占据学生大部分注意力。",
-          "example": "",
-          "role": "押题范文 · NO35 第2段"
-        },
-        {
-          "en": "Social activities help students build friendships and learn to work with others.",
-          "zh": "社交活动帮助学生建立友谊，学会与他人合作。",
-          "example": "",
-          "role": "押题范文 · NO35 第2段"
-        },
-        {
-          "en": "Primary among these is that improvements in batteries and charging facilities have made new energy vehicles more attractive to buyers.",
-          "zh": "其中首要的一点是，电池和充电设施的改善使新能源汽车对消费者更有吸引力。",
-          "example": "",
-          "role": "押题范文 · NO7 第2段"
-        },
-        {
-          "en": "Equally important, lower running costs may encourage consumers to consider these models.",
-          "zh": "同样重要的是，更低的使用成本可能促使消费者考虑这些车型。",
-          "example": "",
-          "role": "押题范文 · NO7 第2段"
-        },
-        {
-          "en": "Equally important, pay matters because young employees must meet their daily expenses and gradually achieve financial independence.",
-          "zh": "同样重要的是，薪酬很重要，因为年轻员工必须满足日常开支并逐步实现经济独立。",
-          "example": "",
-          "role": "押题范文 · NO9 第2段"
-        },
-        {
-          "en": "Another important factor is the valuable experience and recognition offered by a well-known company.",
-          "zh": "另一个重要因素是知名公司提供的宝贵经验和认可。",
-          "example": "",
-          "role": "押题范文 · NO9 第2段"
-        },
-        {
-          "en": "Make a simple daily plan and put the hardest task first.",
-          "zh": "制定一个简单的每日计划，把最难的任务放在最前面。",
-          "example": "",
-          "role": "押题范文 · NO32 第3段"
-        },
-        {
-          "en": "This stops assignments from piling up until late at night.",
-          "zh": "这样作业就不会堆积到深夜。",
-          "example": "",
-          "role": "押题范文 · NO32 第3段"
-        },
-        {
-          "en": "I was delighted to receive your email about the speech contest.",
-          "zh": "很高兴收到你关于演讲比赛的邮件。",
-          "example": "",
-          "role": "押题范文 · NO20 第2段"
-        },
-        {
-          "en": "Equally importantly, you could explain how serving tea expresses hospitality and share a personal experience.",
-          "zh": "同样重要的是，你可以讲讲奉茶如何表达待客之道，并分享一段个人经历。",
-          "example": "",
-          "role": "押题范文 · NO20 第3段"
-        },
-        {
-          "en": "Knowing that you are looking for AI learning tools, I am writing to recommend ChatGPT to you.",
-          "zh": "得知你在寻找人工智能学习工具，我写信向你推荐ChatGPT。",
-          "example": "",
-          "role": "押题范文 · NO21 第2段"
-        },
-        {
-          "en": "Equally importantly, you can ask it to explain difficult concepts, generate practice questions or give feedback on your English writing.",
-          "zh": "同样重要的是，你可以让它解释难懂的概念、生成练习题，或给你的英语写作提供反馈。",
-          "example": "",
-          "role": "押题范文 · NO21 第3段"
-        },
-        {
-          "en": "Students discuss a chosen topic in small groups for about an hour.",
-          "zh": "学生们分成小组讨论一个选定话题，大约一小时。",
-          "example": "",
-          "role": "押题范文 · NO39 第3段"
-        },
-        {
-          "en": "This term we focus on everyday topics such as travel, food and campus life.",
-          "zh": "这学期我们聚焦日常话题，比如旅行、食物和校园生活。",
-          "example": "",
-          "role": "押题范文 · NO39 第3段"
-        },
-        {
-          "en": "Each new student is paired with a senior student who offers advice on courses and campus life.",
-          "zh": "每位新生会与一名高年级学生结对，由后者就课程和校园生活提供建议。",
-          "example": "",
-          "role": "押题范文 · NO19 第3段"
-        },
-        {
-          "en": "Equally importantly, weekly meetings provide opportunities to discuss study methods and share experiences.",
-          "zh": "同样重要的是，每周的会面为讨论学习方法和分享经验提供机会。",
-          "example": "",
-          "role": "押题范文 · NO19 第3段"
-        },
-        {
-          "en": "Without your generous help, I would not have had such a wonderful experience.",
-          "zh": "若没有您的慷慨相助，我不可能有如此美好的经历。",
-          "example": "",
-          "role": "押题范文 · NO23 第3段"
-        },
-        {
-          "en": "Equally importantly, I learned a great deal from our discussions about different cultures.",
-          "zh": "同样重要的是，我还从我们关于不同文化的讨论中学到很多。",
-          "example": "",
-          "role": "押题范文 · NO23 第3段"
-        },
-        {
-          "en": "Thank you for inviting me to give a talk at the international culture festival.",
-          "zh": "感谢您邀请我在国际文化节上做一次演讲。",
-          "example": "",
-          "role": "押题范文 · NO41 第2段"
-        },
-        {
-          "en": "I am delighted to accept this invitation and am writing to share my plan.",
-          "zh": "我很高兴接受这个邀请，写信说明我的安排。",
-          "example": "",
-          "role": "押题范文 · NO41 第3段"
         },
         {
           "en": "I have just learned that I have a compulsory examination that morning.",
@@ -1242,78 +1158,340 @@
           "zh": "我很乐意参加，也想说说我的想法。",
           "example": "",
           "role": "押题范文 · NO42 第2段"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "entries": [
+        {
+          "en": "Taken together, the three largest items make up {{percent total}}.",
+          "zh": "前三项加起来占 {{percent total}}。",
+          "example": "Taken together, the three largest items make up 80%.",
+          "role": "大作文模板 · 开头 · 静态图 · 合计"
         },
         {
-          "en": "As a university student majoring in English, I am writing to apply for a volunteer position at the Center for Cultural Interchange.",
-          "zh": "作为一名英语专业的大学生，我写信申请文化交流中心的志愿者岗位。",
-          "example": "",
-          "role": "押题范文 · NO24 第2段"
+          "en": "The figure varies sharply from group to group: it stands at {{percent1}} for {{item1}}, but falls to just {{percent3}} for {{item3}}.",
+          "zh": "组与组之间差别悬殊：{{item1}} 高达 {{percent1}}，而 {{item3}} 只有 {{percent3}}。",
+          "example": "The figure varies sharply from group to group: it stands at 64% for the 41-to-50 age group, but falls to just 10% for the group over 50.",
+          "role": "大作文模板 · 开头 · 静态图 · 交叉表·组间对比"
         },
         {
-          "en": "My good command of English allows me to communicate effectively with international visitors.",
-          "zh": "我良好的英语水平使我能与国际来访者有效沟通。",
+          "en": "The pattern is clear: a few items dominate the rest.",
+          "zh": "整体格局清晰：少数几项占据了主导地位。",
           "example": "",
-          "role": "押题范文 · NO24 第3段"
+          "role": "大作文模板 · 开头 · 静态图 · 集中度"
         },
         {
-          "en": "The meeting aimed to discuss food waste in daily life and find practical solutions.",
-          "zh": "会议旨在讨论日常生活中的食物浪费问题，并寻找切实可行的解决办法。",
+          "en": "The gap between the largest and the smallest is wide.",
+          "zh": "最大项与最小项之间差距很大。",
           "example": "",
-          "role": "押题范文 · NO26 第7段"
+          "role": "大作文模板 · 开头 · 静态图 · 差距"
         },
         {
-          "en": "Everyone agreed that smaller portions should be served in the canteen.",
-          "zh": "大家一致认为食堂应提供更小份的餐食。",
+          "en": "{{item1}} rose sharply from {{num1}} to {{num2}}, whereas the figure for {{item2}} fell from {{num3}} to {{num4}}.",
+          "zh": "{{item1}} 从 {{num1}} 急剧升至 {{num2}}，而 {{item2}} 则从 {{num3}} 降至 {{num4}}。",
           "example": "",
-          "role": "押题范文 · NO26 第7段"
+          "role": "大作文模板 · 开头 · 动态图 · 一升一降"
         },
         {
-          "en": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
-          "zh": "我们很高兴宣布，文化与旅游协会正在招募学生志愿者。",
+          "en": "The two moved in the same direction, but not at the same pace.",
+          "zh": "两者方向一致，但速度不同。",
           "example": "",
-          "role": "押题范文 · NO25 第3段"
+          "role": "大作文模板 · 开头 · 动态图 · 同向不同速"
         },
         {
-          "en": "Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist with campus exhibitions.",
-          "zh": "除此之外，入选的志愿者将引导游客、介绍文化景点，并协助校园展览。",
+          "en": "The gap between the two widened during this period.",
+          "zh": "两者的差距在这一时期拉大了。",
           "example": "",
-          "role": "押题范文 · NO25 第4段"
+          "role": "大作文模板 · 开头 · 动态图 · 差距"
         },
         {
-          "en": "The materials reflect a controversial phenomenon: the use of AI in education.",
-          "zh": "这些材料反映了一个有争议的现象：人工智能在教育中的使用。",
+          "en": "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration.",
+          "zh": "前半段稳步上升，最后几年明显加速。",
           "example": "",
-          "role": "押题范文 · NO29 第2段"
+          "role": "大作文模板 · 开头 · 动态图 · 分段·先稳后急"
         },
         {
-          "en": "Some praise its convenience, while others worry about its drawbacks.",
-          "zh": "有人称赞它的便利，也有人担心它的弊端。",
+          "en": "In the later years, {{item1}} climbed sharply while {{item2}} stayed almost flat.",
+          "zh": "后几年 {{item1}} 急剧上升，而 {{item2}} 几乎原地不动。",
           "example": "",
-          "role": "押题范文 · NO29 第2段"
+          "role": "大作文模板 · 开头 · 动态图 · 分段·后段分化"
         },
         {
-          "en": "Primary among these is that digital platforms have made cultural resources much easier to reach.",
-          "zh": "其中首要的一点是，数字平台使文化资源更容易获取。",
+          "en": "The two moved in opposite directions.",
+          "zh": "两者朝相反的方向变化。",
           "example": "",
-          "role": "押题范文 · NO27 第2段"
+          "role": "大作文模板 · 开头 · 动态图 · 反差"
         },
         {
-          "en": "Equally important, changing lifestyles have made short and flexible learning more attractive.",
-          "zh": "同样重要的是，生活方式的改变使简短灵活的学习更有吸引力。",
+          "en": "{{item2}} fluctuated, peaking at {{num3}} in {{time4}}.",
+          "zh": "{{item2}} 有波动，在 {{time4}} 达到 {{num3}} 的峰值。",
           "example": "",
-          "role": "押题范文 · NO27 第2段"
+          "role": "大作文模板 · 开头 · 动态图 · 波动峰值"
         },
         {
-          "en": "Primary among these is that changes in social needs and lifestyles have shaped what readers expect.",
-          "zh": "其中首要的一点是，社会需求和生活方式的改变塑造了读者的期待。",
+          "en": "{{item1}} outsold {{item2}} in {{time5}}, but the latter regained the lead in {{time6}}.",
+          "zh": "{{item1}} 在 {{time5}} 反超 {{item2}}，但后者在 {{time6}} 重新领先。",
           "example": "",
-          "role": "押题范文 · NO30 第2段"
+          "role": "大作文模板 · 开头 · 动态图 · 反超回落"
         },
         {
-          "en": "Equally important, younger readers tend to value convenience, whereas older readers appreciate the familiarity of paper books.",
-          "zh": "同样重要的是，年轻读者更看重便利，而年长读者更欣赏纸质书的熟悉感。",
+          "en": "From {{time1}} to {{time3}}, it rose steadily from {{num1}} to {{num3}}, and then climbed sharply to {{num2}}.",
+          "zh": "{{time1}} 到 {{time3}} 期间它从 {{num1}} 稳步升至 {{num3}}，随后急剧攀升至 {{num2}}。",
           "example": "",
-          "role": "押题范文 · NO30 第2段"
+          "role": "大作文模板 · 开头 · 动态图 · 先稳后急"
+        },
+        {
+          "en": "The figure more than doubled during this period.",
+          "zh": "这一数字在该时期翻了一倍多。",
+          "example": "",
+          "role": "大作文模板 · 开头 · 动态图 · 倍数"
+        },
+        {
+          "en": "The figure for {{item1}} climbed from {{num1}} to {{num2}}, which matches the overall trend.",
+          "zh": "{{item1}} 从 {{num1}} 升到 {{num2}}，与整体趋势一致。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 数据回扣"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "entries": [
+        {
+          "en": "As household incomes have grown, {{topic}} has moved from a luxury to an everyday necessity.",
+          "zh": "随着家庭收入提高，{{topic}} 已从奢侈品变成日常必需。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 收入"
+        },
+        {
+          "en": "Online platforms and mobile payment have made {{topic}} quicker and easier to arrange.",
+          "zh": "线上平台和移动支付使 {{topic}} 变得更快、更方便。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 便利"
+        },
+        {
+          "en": "Some providers put immediate profit first, which leaves quality and safety poorly managed.",
+          "zh": "一些商家把眼前利润放在首位，导致质量与安全疏于管理。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 逐利"
+        },
+        {
+          "en": "Rules have not kept pace with how quickly {{topic}} has spread.",
+          "zh": "规则的更新速度，赶不上 {{topic}} 扩散的速度。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 规则滞后"
+        },
+        {
+          "en": "Suppliers have noticed the demand and moved quickly to meet it.",
+          "zh": "供给方察觉到了需求，并迅速作出回应。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 供给响应"
+        },
+        {
+          "en": "Different groups have piled their needs on top of one another, and supply has struggled to keep pace.",
+          "zh": "不同群体的需求层层叠加，供给已经难以跟上。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 需求叠加"
+        },
+        {
+          "en": "Not only has this shift changed how people spend their time, but it has also reshaped what they expect from daily life.",
+          "zh": "这一变化不仅改变了人们支配时间的方式，也重塑了他们对日常生活的期待。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 递进"
+        },
+        {
+          "en": "We cannot ignore the fact that it also brings problems that were less visible before.",
+          "zh": "我们不能忽视，它同时也带来了此前不那么明显的问题。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 转折"
+        },
+        {
+          "en": "Without proper guidance, people may follow the trend without understanding its costs.",
+          "zh": "若缺乏恰当引导，人们可能盲目跟风，却不了解其中的代价。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 条件"
+        },
+        {
+          "en": "Supportive policies have removed much of the risk from choosing {{topic}}.",
+          "zh": "支持性政策消除了选择 {{topic}} 的大部分风险。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 政策支持"
+        },
+        {
+          "en": "Lower running costs may encourage consumers to consider {{topic}}.",
+          "zh": "更低的使用成本，可能促使消费者考虑 {{topic}}。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 使用成本"
+        },
+        {
+          "en": "The lasting appeal of familiar ways keeps some people from switching.",
+          "zh": "熟悉做法经久不衰的吸引力，让一些人迟迟不愿改变。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 路径依赖"
+        },
+        {
+          "en": "Different options serve different needs, so there is something for almost everyone.",
+          "zh": "不同的选择满足不同需求，几乎人人都能找到合适的一种。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 供给多样"
+        },
+        {
+          "en": "Longer opening hours make {{topic}} easier to fit into a busy day.",
+          "zh": "更长的营业时间，让 {{topic}} 更容易塞进忙碌的一天。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 时间灵活"
+        },
+        {
+          "en": "Equal participation requires accessible facilities.",
+          "zh": "平等参与需要无障碍的设施。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 公平权利"
+        },
+        {
+          "en": "These facilities not only help the intended users but also benefit older people and others with limited mobility.",
+          "zh": "这些设施不仅帮助目标使用者，也惠及老年人和行动不便的人。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 溢出效应"
+        },
+        {
+          "en": "Timely assistance can make a difference in an emergency.",
+          "zh": "及时的帮助在紧急情况下能起决定作用。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 时效紧迫"
+        },
+        {
+          "en": "Falling birth rates have gradually reduced the proportion of younger people in the population.",
+          "zh": "出生率下降，逐渐压低了年轻人口在总人口中的比重。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 人口转型"
+        },
+        {
+          "en": "Discounts and promotional offers lower the barrier for first-time buyers.",
+          "zh": "折扣与促销活动，降低了首次购买者的门槛。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 促销"
+        },
+        {
+          "en": "Physical stores still offer immediate access that online delivery cannot match.",
+          "zh": "实体店仍能提供线上配送无法比拟的即时可得。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 线下即时"
+        },
+        {
+          "en": "Better facilities, from charging points to step-free access, have removed practical obstacles.",
+          "zh": "从充电桩到无障碍通道，设施改善消除了实际障碍。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 硬件设施"
+        },
+        {
+          "en": "Public spending on infrastructure has made {{topic}} far more widely available.",
+          "zh": "基础设施方面的公共支出使 {{topic}} 更加普及。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 公共投入"
+        },
+        {
+          "en": "Cities have absorbed millions of new residents, and demand for {{topic}} has grown with them.",
+          "zh": "随着城市吸纳了大量新居民，{{topic}} 的需求也随之增长。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 城市化"
+        },
+        {
+          "en": "Longer life expectancy has changed how families plan for their later years.",
+          "zh": "寿命的延长改变了家庭对晚年的规划。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 人口结构"
+        },
+        {
+          "en": "Careful marketing has made {{topic}} look like a natural part of modern life.",
+          "zh": "精心设计的营销，使 {{topic}} 看起来像现代生活理所当然的一部分。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 营销"
+        },
+        {
+          "en": "Short-term thinking leads people to ignore what {{topic}} costs in the long run.",
+          "zh": "短期思维让人们忽视 {{topic}} 长期要付出的代价。",
+          "example": "",
+          "role": "大作文模板 · 第二段 · 原因 · 短期行为"
+        },
+        {
+          "en": "Government can fund public facilities so that {{topic}} is not limited to those who can pay.",
+          "zh": "政府可以为公共设施提供资金，使 {{topic}} 不再局限于那些有支付能力的人。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 政府"
+        },
+        {
+          "en": "We should bear in mind that what is at stake goes far beyond the figures themselves.",
+          "zh": "我们应当记住，真正关键的远不止这些数字本身。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 立场·中性"
+        },
+        {
+          "en": "In this way, it can become a lasting source of benefit rather than a passing fashion.",
+          "zh": "这样，它才能成为长久的益处来源，而非一时的风潮。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 收尾·回扣"
+        },
+        {
+          "en": "Only through the joint efforts of individuals and institutions can this potential be fully realized.",
+          "zh": "只有个人与机构共同努力，这一潜力才能充分实现。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 收尾·联合"
+        },
+        {
+          "en": "If these measures are implemented, a balance between development and protection will be within reach.",
+          "zh": "若这些措施得以落实，发展与保护之间的平衡便指日可待。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 收尾·条件"
+        },
+        {
+          "en": "We should bear in mind that {{topic}} is of great importance to long-term development.",
+          "zh": "我们应当记住，{{topic}} 对长远发展至关重要。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 立场·重要性"
+        },
+        {
+          "en": "Authorities can set the rules, but only providers and users can make them work in practice.",
+          "zh": "政府可以制定规则，但只有供给方与使用者才能让规则真正落地。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 分工·协同"
+        },
+        {
+          "en": "Clear rules and steady funding matter more than one-off campaigns.",
+          "zh": "明确的规则和持续投入，比一次性活动更重要。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 正向 · 政府·长效"
+        },
+        {
+          "en": "Authorities should set clear limits and make sure they are actually enforced.",
+          "zh": "政府应设定明确的上限，并确保真正执行。",
+          "example": "",
+          "role": "大作文模板 · 第三段 · 负向 · 政府"
+        },
+        {
+          "en": "Primary among these is that busy urban lifestyles have created demand for nearby shops where people can purchase daily necessities quickly.",
+          "zh": "其中首要的一点是，忙碌的城市生活使人们需要附近能快速买到日用品的店铺。",
+          "example": "",
+          "role": "押题范文 · NO10 第2段"
+        },
+        {
+          "en": "Equally important, longer opening hours and a convenient range of products make these stores attractive to consumers.",
+          "zh": "同样重要的是，营业时间更长、商品种类便利，使这些店对消费者有吸引力。",
+          "example": "",
+          "role": "押题范文 · NO10 第2段"
+        },
+        {
+          "en": "Primary among these is that mobile applications have made it easier to arrange a ride or locate a bicycle.",
+          "zh": "其中首要的一点是，手机应用让叫车或找单车变得更方便。",
+          "example": "",
+          "role": "押题范文 · NO8 第2段"
+        },
+        {
+          "en": "Equally important, shared bicycles offer a convenient option for short journeys, while ride-hailing services can meet more flexible travel needs.",
+          "zh": "同样重要的是，共享单车为短途出行提供了便利选择，网约车则能满足更灵活的出行需求。",
+          "example": "",
+          "role": "押题范文 · NO8 第2段"
         },
         {
           "en": "Primary among these is the growing recognition that equal participation requires accessible facilities.",
@@ -1326,54 +1504,6 @@
           "zh": "同样重要的是，更好的规划和投入有助于消除公共空间中的物理障碍。",
           "example": "",
           "role": "押题范文 · NO11 第2段"
-        },
-        {
-          "en": "Primary among these is the growing recognition that timely assistance can make a difference in an emergency.",
-          "zh": "其中首要的一点是，人们越来越认识到及时救助在紧急情况下能起到关键作用。",
-          "example": "",
-          "role": "押题范文 · NO12 第2段"
-        },
-        {
-          "en": "Equally important, accessible courses offered by communities and workplaces may encourage more residents to participate.",
-          "zh": "同样重要的是，社区和工作单位提供的易参加课程可能鼓励更多居民参与。",
-          "example": "",
-          "role": "押题范文 · NO12 第2段"
-        },
-        {
-          "en": "Primary among these is that developments in research, technology and business provide attractive career opportunities in China.",
-          "zh": "其中首要的一点是，科研、技术和商业的发展在中国提供了有吸引力的职业机会。",
-          "example": "",
-          "role": "押题范文 · NO13 第2段"
-        },
-        {
-          "en": "Equally important, returning students can apply what they have learned abroad while benefiting from their familiarity with the local language and culture.",
-          "zh": "同样重要的是，回国人员既能运用海外所学，又能受益于对本地语言和文化的熟悉。",
-          "example": "",
-          "role": "押题范文 · NO13 第2段"
-        },
-        {
-          "en": "The value of regular exercise can be seen in both personal and social life.",
-          "zh": "规律锻炼的价值可以在个人生活与社会生活中体现。",
-          "example": "",
-          "role": "押题范文 · NO38 第2段"
-        },
-        {
-          "en": "For individuals, it helps them improve physical fitness and relieve stress, which is important for their long-term development.",
-          "zh": "对个人而言，它有助于改善体质、缓解压力，这对长期发展很重要。",
-          "example": "",
-          "role": "押题范文 · NO38 第2段"
-        },
-        {
-          "en": "Primary among these is that better living conditions and healthcare have enabled people to live longer.",
-          "zh": "其中首要的一点是，更好的生活条件和医疗条件让人们活得更久。",
-          "example": "",
-          "role": "押题范文 · NO14 第2段"
-        },
-        {
-          "en": "Equally important, lower birth rates can gradually reduce the relative size of younger generations.",
-          "zh": "同样重要的是，较低的出生率会逐渐缩小年轻一代的相对规模。",
-          "example": "",
-          "role": "押题范文 · NO14 第2段"
         },
         {
           "en": "Primary among these is that online platforms have made shopping quicker and easier, which explains why convenience ranks first.",
@@ -1398,102 +1528,6 @@
           "zh": "同样重要的是，冷链配送的改善使冷冻产品更容易送到消费者手中。",
           "example": "",
           "role": "押题范文 · NO15 第2段"
-        },
-        {
-          "en": "There is no doubt that artificial intelligence can make learning more efficient.",
-          "zh": "毫无疑问，人工智能能让学习更高效。",
-          "example": "",
-          "role": "押题范文 · NO1 第2段"
-        },
-        {
-          "en": "Not only does it provide quick explanations, but it also enables students to explore unfamiliar subjects.",
-          "zh": "它不仅能快速给出解释，还能让学生探索陌生的领域。",
-          "example": "",
-          "role": "押题范文 · NO1 第2段"
-        },
-        {
-          "en": "What is clearly conveyed in the picture is that family relationships require attention and communication.",
-          "zh": "这幅图清楚传达的信息是，家庭关系需要关注和交流。",
-          "example": "",
-          "role": "押题范文 · NO2 第2段"
-        },
-        {
-          "en": "For one thing, children need opportunities to share their experiences and feelings with their parents.",
-          "zh": "一方面，孩子需要机会与父母分享自己的经历和感受。",
-          "example": "",
-          "role": "押题范文 · NO2 第2段"
-        },
-        {
-          "en": "First and foremost, demanding schedules and intense competition may leave people with little time to rest.",
-          "zh": "首先，紧张的日程和激烈的竞争让人们几乎没有时间休息。",
-          "example": "",
-          "role": "押题范文 · NO3 第2段"
-        },
-        {
-          "en": "Furthermore, some people set unrealistic expectations for themselves and regard every setback as a personal failure.",
-          "zh": "此外，有些人对自己设定不切实际的期望，把每一次挫折都当成个人失败。",
-          "example": "",
-          "role": "押题范文 · NO3 第2段"
-        },
-        {
-          "en": "For one thing, some businesses use elaborate packages to make ordinary products appear more valuable.",
-          "zh": "一方面，一些商家用华丽的包装让普通商品显得更有价值。",
-          "example": "",
-          "role": "押题范文 · NO4 第2段"
-        },
-        {
-          "en": "For another, some consumers associate attractive wrapping with quality or respect for the recipient.",
-          "zh": "另一方面，一些消费者把漂亮的包装与品质或对收礼人的尊重联系在一起。",
-          "example": "",
-          "role": "押题范文 · NO4 第2段"
-        },
-        {
-          "en": "First and foremost, information can spread rapidly online before anyone has checked its accuracy.",
-          "zh": "首先，信息往往在无人核实其准确性之前就在网上传播开来。",
-          "example": "",
-          "role": "押题范文 · NO5 第2段"
-        },
-        {
-          "en": "Furthermore, some content creators exaggerate facts or invent stories to attract attention.",
-          "zh": "此外，一些内容创作者夸大事实或编造故事以吸引眼球。",
-          "example": "",
-          "role": "押题范文 · NO5 第2段"
-        },
-        {
-          "en": "There is no doubt that traditional arts are valuable resources for cultural development.",
-          "zh": "毫无疑问，传统艺术是文化发展的宝贵资源。",
-          "example": "",
-          "role": "押题范文 · NO16 第2段"
-        },
-        {
-          "en": "For one thing, they embody the knowledge, creativity and experience of earlier generations.",
-          "zh": "一方面，它们凝聚着前人的知识、创造力与经验。",
-          "example": "",
-          "role": "押题范文 · NO16 第2段"
-        },
-        {
-          "en": "For one thing, employment prospects matter because higher education should help students prepare for their future working lives.",
-          "zh": "一方面，就业前景很重要，因为高等教育应帮助学生为未来的职业生涯做好准备。",
-          "example": "",
-          "role": "押题范文 · NO17 第2段"
-        },
-        {
-          "en": "For another, genuine interest can encourage sustained effort, especially when learning becomes difficult.",
-          "zh": "另一方面，真正的兴趣能激励持续努力，尤其是在学习变得困难的时候。",
-          "example": "",
-          "role": "押题范文 · NO17 第2段"
-        },
-        {
-          "en": "First and foremost, a rapid increase in visitor numbers can place pressure on natural resources and waste disposal facilities.",
-          "zh": "首先，游客数量的快速增长会给自然资源和垃圾处理设施带来压力。",
-          "example": "",
-          "role": "押题范文 · NO18 第2段"
-        },
-        {
-          "en": "Furthermore, some operators focus on immediate income while giving insufficient attention to environmental protection.",
-          "zh": "此外，一些经营者只顾眼前收入，对环境保护关注不足。",
-          "example": "",
-          "role": "押题范文 · NO18 第2段"
         }
       ]
     }

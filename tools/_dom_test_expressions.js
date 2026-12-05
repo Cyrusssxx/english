@@ -35,13 +35,15 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   if (!d3) { fail('数据未加载'); done(); return; }
 
   // 1. 数据规模与结构
-  if (src.meta.topics !== 14 || src.meta.entries !== 363 || src.meta.exercises !== 33
-      || src.meta.customTopics !== 3 || src.meta.customEntries !== 246) fail('数据规模 ' + JSON.stringify(src.meta));
-  else pass('数据 14 主题 / 363 词句（自有 246）/ 33 仿写题');
-  if (!/363 条词句/.test(d.getElementById('exSubtitle').textContent)) fail('页头统计未随数据更新');
+  if (src.meta.topics !== 11 || src.meta.entries !== 363 || src.meta.exercises !== 33
+      || src.meta.customTopics !== undefined || src.meta.customEntries !== 246) fail('数据规模 ' + JSON.stringify(src.meta));
+  else pass('数据 11 主题 / 363 词句（已归类 246）/ 33 仿写题');
+  if (!/11 个主题 · 363 条词句（含自有 246）/.test(d.getElementById('exSubtitle').textContent)) fail('页头统计未随数据更新: ' + d.getElementById('exSubtitle').textContent);
   else pass('页头统计由数据驱动');
-  if (d.querySelectorAll('#exTopic option').length !== 15 || d.querySelectorAll('#prLevel option').length !== 4) fail('下拉选项数异常');
-  else pass('主题下拉 15 项 / 类型下拉 4 项');
+  if (d.querySelectorAll('#exTopic option').length !== 12 || d.querySelectorAll('#prLevel option').length !== 4) fail('下拉选项数异常');
+  else pass('主题下拉 12 项 / 类型下拉 4 项');
+  if ([...d.querySelectorAll('#exTopic option')].some(o => /^m[123]$/.test(o.value))) fail('仍存在单独的自有主题');
+  else pass('自有句未单开分类');
 
   // 2. 词句渲染与筛选
   let rows = d.querySelectorAll('#exList .ex-item');
@@ -54,13 +56,18 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   d.getElementById('exTopic').value = '3';
   d.getElementById('exTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
   rows = d.querySelectorAll('#exList .ex-item');
-  if (rows.length !== 9) fail('主题 3 筛出 ' + rows.length + ' 条（应 9）'); else pass('主题筛选：健康生活 9 条');
+  if (rows.length !== 27) fail('主题 3 筛出 ' + rows.length + ' 条（应 27）'); else pass('主题筛选：健康生活 27 条（含归类自有句）');
   d.getElementById('exClear').dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
-  d.getElementById('exTopic').value = 'm3';
+  d.getElementById('exTopic').value = '10';
   d.getElementById('exTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
-  if (d.querySelectorAll('#exList .ex-item').length !== 82) fail('押题范文句筛选数异常');
-  else pass('押题范文句筛选：82 条');
+  const t10 = [...d.querySelectorAll('#exList .ex-item')];
+  if (t10.length !== 27 || !t10.some(li => /大作文模板/.test(li.textContent))) fail('图表主题归类异常: ' + t10.length);
+  else pass('图表主题 27 条（含大作文模板句）');
   d.getElementById('exClear').dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
+  // 自有句必须落在全部 11 个主题，不能只堆在某一类
+  const perTopic = src.topics.map(t => t.entries.filter(e => /^(大作文模板|小作文模板|押题范文)/.test(e.role)).length);
+  if (perTopic.some(n => !n)) fail('有主题未分到自有句: ' + perTopic.join(','));
+  else pass('自有句覆盖全部 11 主题: ' + perTopic.join('/'));
   d.getElementById('exSearch').value = 'sleep';
   d.getElementById('exSearch').dispatchEvent(new win.Event('input', { bubbles: true }));
   rows = d.querySelectorAll('#exList .ex-item');
