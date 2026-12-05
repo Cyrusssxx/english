@@ -54,7 +54,7 @@
             if (topic && t.id !== topic) return;
             t.entries.forEach(e => {
                 if (onlyFav && !favs.has(favKey(e))) return;
-                const hay = [e.en, e.zh, e.example, e.role].join(' ').toLowerCase();
+                const hay = [e.en, e.zh, e.example || '', e.role].join(' ').toLowerCase();
                 if (q && hay.indexOf(q) < 0) return;
                 rows.push({ t: t, e: e });
             });
@@ -63,11 +63,12 @@
         list.innerHTML = rows.map(({ t, e }) => {
             const key = favKey(e);
             const star = favs.has(key) ? '★' : '☆';
+            const eg = String(e.example || '').trim();
             return '<li class="ex-item" data-en="' + esc(e.en) + '" data-fav="' + esc(key) + '">' +
                 '<div class="ex-main"><div class="ex-en"><b>' + esc(e.en) + '</b>' +
                 '<span class="ex-role">' + esc(e.role) + '</span></div>' +
                 '<div class="ex-zh">' + esc(e.zh) + '</div></div>' +
-                '<p class="ex-eg" lang="en">' + esc(e.example) + '</p>' +
+                '<p class="ex-eg" lang="en">' + esc(eg) + '</p>' +
                 '<div class="ex-acts">' +
                 '<button type="button" class="ex-icon" data-act="copy" title="复制 ' + esc(e.en) + '">⧉</button>' +
                 '<button type="button" class="ex-icon' + (favs.has(key) ? ' on' : '') + '" data-act="fav" title="收藏">' + star + '</button>' +
@@ -223,6 +224,12 @@
             return;
         }
         favs = new Set(loadArr(FAV_KEY));
+        const m = EX.meta || {};
+        if ($('exSubtitle')) {
+            $('exSubtitle').textContent = (m.topics || EX.topics.length) + ' 个主题 · ' +
+                (m.entries || 0) + ' 条词句' + (m.customEntries ? '（含自有 ' + m.customEntries + '）' : '') +
+                ' · ' + (m.exercises || 0) + ' 道仿写题，全部离线可用';
+        }
         fillSelect($('exTopic'), EX.topics.map(t => ({ value: t.id, label: t.title })), '全部主题');
         fillSelect($('prTopic'), EX.topics.map(t => ({ value: t.id, label: t.title })), '全部主题');
         fillSelect($('prLevel'), [...new Set(EX.exercises.map(x => x.level))].map(x => ({ value: x, label: x })), '全部类型');

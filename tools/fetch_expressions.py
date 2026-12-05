@@ -70,16 +70,48 @@ def normalize(raw: dict) -> dict:
     }
 
 
+def merge_mine(data: dict) -> dict:
+    """合并本地摘抄的模板句 / 范文句（tools/expressions_mine.json），按英文去重。"""
+    path = ROOT / "tools" / "expressions_mine.json"
+    if not path.is_file():
+        return data
+    mine = json.loads(path.read_text(encoding="utf-8"))
+    def key(s):
+        return " ".join(str(s or "").split()).lower()
+    seen = {key(e["en"]) for t in data["topics"] for e in t["entries"]}
+    added = 0
+    for t in mine.get("topics", []):
+        entries = []
+        for e in t.get("entries", []):
+            k = key(e.get("en"))
+            if not k or k in seen:
+                continue
+            seen.add(k)
+            entries.append({f: e.get(f, "") for f in ENTRY_KEYS})
+        if entries:
+            data["topics"].append({
+                "id": t["id"], "title": t["title"],
+                "sortOrder": int(t.get("sortOrder", 100)), "entries": entries,
+            })
+            added += len(entries)
+    data["meta"]["topics"] = len(data["topics"])
+    data["meta"]["customTopics"] = sum(1 for t in data["topics"] if t["id"].startswith("m"))
+    data["meta"]["entries"] = sum(len(t["entries"]) for t in data["topics"])
+    data["meta"]["customEntries"] = added
+    return data
+
+
 def main():
     cookie = os.environ.get("EXPRESSIONS_COOKIE", "").strip()
     if not cookie:
         sys.exit("需要环境变量 EXPRESSIONS_COOKIE（站点登录 Cookie）")
-    data = normalize(fetch(cookie))
+    data = merge_mine(normalize(fetch(cookie)))
     text = json.dumps(data, ensure_ascii=False, indent=2).replace("\n", "\r\n") + "\r\n"
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(text, encoding="utf-8", newline="")
-    print("written %s: %d topics / %d entries / %d exercises" % (
-        OUT.relative_to(ROOT), data["meta"]["topics"], data["meta"]["entries"], data["meta"]["exercises"]))
+    print("written %s: %d topics / %d entries (%d mine) / %d exercises" % (
+        OUT.relative_to(ROOT), data["meta"]["topics"], data["meta"]["entries"],
+        data["meta"].get("customEntries", 0), data["meta"]["exercises"]))
 
 
 if __name__ == "__main__":

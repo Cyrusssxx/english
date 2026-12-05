@@ -35,23 +35,36 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   if (!d3) { fail('数据未加载'); done(); return; }
 
   // 1. 数据规模与结构
-  if (src.meta.topics !== 11 || src.meta.entries !== 117 || src.meta.exercises !== 33) fail('数据规模 ' + JSON.stringify(src.meta));
-  else pass('数据 11 主题 / 117 词句 / 33 仿写题');
-  if (d.querySelectorAll('#exTopic option').length !== 12 || d.querySelectorAll('#prLevel option').length !== 4) fail('下拉选项数异常');
-  else pass('主题下拉 12 项 / 类型下拉 4 项');
+  if (src.meta.topics !== 14 || src.meta.entries !== 363 || src.meta.exercises !== 33
+      || src.meta.customTopics !== 3 || src.meta.customEntries !== 246) fail('数据规模 ' + JSON.stringify(src.meta));
+  else pass('数据 14 主题 / 363 词句（自有 246）/ 33 仿写题');
+  if (!/363 条词句/.test(d.getElementById('exSubtitle').textContent)) fail('页头统计未随数据更新');
+  else pass('页头统计由数据驱动');
+  if (d.querySelectorAll('#exTopic option').length !== 15 || d.querySelectorAll('#prLevel option').length !== 4) fail('下拉选项数异常');
+  else pass('主题下拉 15 项 / 类型下拉 4 项');
 
   // 2. 词句渲染与筛选
   let rows = d.querySelectorAll('#exList .ex-item');
-  if (rows.length !== 117) fail('词句渲染 ' + rows.length + ' 条'); else pass('词句渲染 117 条');
+  if (rows.length !== 363) fail('词句渲染 ' + rows.length + ' 条'); else pass('词句渲染 363 条');
+  // 自有主题：字段齐全、无占位符例句时留空但不报错
+  const mine = [...d.querySelectorAll('#exList .ex-item')].filter(li => /大作文模板|小作文模板|押题范文/.test(li.textContent));
+  if (mine.length !== 246) fail('自有主题渲染 ' + mine.length + ' 条（应 246）'); else pass('自有模板/范文句渲染 246 条');
+  const noEx = mine.find(li => !li.querySelector('.ex-eg').textContent.trim());
+  if (!noEx) fail('无例句条目未保留空位'); else pass('无例句条目正常渲染空位');
   d.getElementById('exTopic').value = '3';
   d.getElementById('exTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
   rows = d.querySelectorAll('#exList .ex-item');
   if (rows.length !== 9) fail('主题 3 筛出 ' + rows.length + ' 条（应 9）'); else pass('主题筛选：健康生活 9 条');
   d.getElementById('exClear').dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
+  d.getElementById('exTopic').value = 'm3';
+  d.getElementById('exTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
+  if (d.querySelectorAll('#exList .ex-item').length !== 82) fail('押题范文句筛选数异常');
+  else pass('押题范文句筛选：82 条');
+  d.getElementById('exClear').dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
   d.getElementById('exSearch').value = 'sleep';
   d.getElementById('exSearch').dispatchEvent(new win.Event('input', { bubbles: true }));
   rows = d.querySelectorAll('#exList .ex-item');
-  if (rows.length < 1 || rows.length >= 117) fail('搜索 sleep 筛出 ' + rows.length + ' 条');
+  if (rows.length < 1 || rows.length >= 363) fail('搜索 sleep 筛出 ' + rows.length + ' 条');
   else pass('搜索生效：' + rows.length + ' 条');
   d.getElementById('exClear').dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
 
