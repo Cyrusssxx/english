@@ -885,3 +885,13 @@ if (typeof window !== 'undefined') {
     window.wrCancelPopTimers = wrCancelPopTimers;
     window.WR_UPGRADES = WR_UPGRADES;
 }
+
+// 窄屏导航：12 项横向滚动时把当前页高亮项滚到可见中央（2026-12-05）
+(function () {
+    const links = document.querySelector('.nav-links');
+    const active = links && links.querySelector('.nav-link.active');
+    if (!links || !active || links.scrollWidth <= links.clientWidth) return;
+    const lr = links.getBoundingClientRect();
+    const ar = active.getBoundingClientRect();
+    links.scrollLeft += (ar.left + ar.width / 2) - (lr.left + lr.width / 2);
+})();
