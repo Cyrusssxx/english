@@ -10,6 +10,8 @@
     --bg: #f0fdfa;
     --card-bg: #ffffff;
     --card: #ffffff;          /* 历史代码里大量 var(--card)，此前未定义 → 面板背景透明，此处补齐 */
+    --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    --font-en: "Cambria", "Noto Serif SC", Georgia, "Times New Roman", serif;   /* 屏幕阅读衬线，Georgia 兜底 */
     --font-num: "Cambria", "Charter", "Times New Roman", Georgia, serif;   /* lining 数字（Georgia 默认旧式数字会掉基线） */
     --text: #333333;
     --text-light: #666666;
@@ -61,7 +63,7 @@ html.dark {
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
     background: var(--bg);
     color: var(--text);
     line-height: 1.6;
@@ -636,7 +638,7 @@ html.dark .nav-timer-btn {
 }
 
 .reserve-template {
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: var(--font-en);
     font-size: 0.95em;
 }
 
@@ -677,7 +679,7 @@ html.dark .writing-toggle {
 }
 
 .writing-sample-en {
-    font-family: "Times New Roman", Times, "Nimbus Roman", Georgia, serif;
+    font-family: var(--font-en);
     line-height: 1.76;
     word-spacing: 0.12em;
     letter-spacing: 0.01em;
@@ -753,7 +755,7 @@ html.dark .para-compact .sent.related {
 
 .sent-en {
     font-size: 1.08rem;
-    font-family: "Times New Roman", Times, "Nimbus Roman", "Source Serif 4", Georgia, serif;
+    font-family: var(--font-en);
     line-height: 1.76;
     word-spacing: 0.14em;           /* 增大单词之间的间隙，彻底解决间隙过小问题 */
     letter-spacing: 0.012em;        /* 字母微舒展，标点符号留出充裕的呼吸位置 */
@@ -950,7 +952,7 @@ html.dark .word.tgt {
     box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
     padding: 12px 14px;
     max-width: 300px;
-    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
 }
 
 .word-pop .wp-word {
@@ -1163,7 +1165,7 @@ html.dark .q-type-badge {
 }
 
 .q-stem {
-    font-family: "Times New Roman", Times, "Nimbus Roman", Georgia, serif;
+    font-family: var(--font-en);
     font-size: 1.02rem;
     line-height: 1.68;
     word-spacing: 0.12em;
@@ -1192,7 +1194,7 @@ html.dark .q-type-badge {
 }
 
 .q-opt .opt-en {
-    font-family: "Times New Roman", Times, "Nimbus Roman", Georgia, serif;
+    font-family: var(--font-en);
     font-size: 0.98rem;
     line-height: 1.62;
     word-spacing: 0.11em;
@@ -1312,7 +1314,7 @@ body.mode-read .quiz-pane {
 }
 
 .item-card .ic-en {
-    font-family: Georgia, serif;
+    font-family: var(--font-en);
     font-size: 0.98rem;
 }
 
@@ -1546,7 +1548,7 @@ html.dark .ct-tag.new {
 .fc-word {
     font-size: 2.1rem;
     font-weight: 700;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Microsoft YaHei', sans-serif;
+    font-family: var(--font-ui);
     letter-spacing: 0.01em;
     word-break: break-word;
 }
@@ -1626,7 +1628,7 @@ html.dark .mp-core {
 }
 
 .fc-example .fe-en {
-    font-family: Georgia, serif;
+    font-family: var(--font-en);
     font-size: 1rem;
 }
 
@@ -1797,7 +1799,7 @@ html.dark .fc-example .fe-en .tgt {
 .ac-title {
     color: var(--text-light);
     font-size: 0.9rem;
-    font-family: Georgia, serif;
+    font-family: var(--font-en);
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -3315,7 +3317,7 @@ body.show-quiz-cn .nt-pool-txt .opt-cn { display: block; }
 .wn-w { font-weight: 700; color: var(--primary); white-space: nowrap; width: 122px; }
 .wn-common { width: 158px; color: var(--text-light); }
 .wn-uncommon { width: 210px; color: var(--text); font-weight: 600; }
-.wn-en { color: var(--text); font-family: Georgia, "Times New Roman", serif; }
+.wn-en { color: var(--text); font-family: var(--font-en); }
 .wn-cn { color: var(--text-light); font-size: .84rem; margin-top: 3px; }
 .wn-cn.na { color: #b9a06a; font-style: italic; }
 .wn-src { color: var(--text-light); font-size: .75rem; margin-top: 3px; opacity: .8; }
@@ -3337,7 +3339,7 @@ body.show-quiz-cn .nt-pool-txt .opt-cn { display: block; }
 .ph-item:first-of-type { border-top: none; }
 .ph-w { font-weight: 700; color: var(--text); }
 .ph-m { color: var(--primary); font-size: .88rem; margin: 2px 0 4px; }
-.ph-e { color: var(--text); font-size: .85rem; font-family: Georgia, "Times New Roman", serif; }
+.ph-e { color: var(--text); font-size: .85rem; font-family: var(--font-en); }
 .ph-cn { color: var(--text-light); font-size: .82rem; margin-top: 2px; }
 .ph-src { color: var(--text-light); font-size: .74rem; margin-top: 3px; opacity: .8; }
 
@@ -3531,7 +3533,7 @@ body.show-quiz-cn .nt-pool-txt .opt-cn { display: block; }
     transition: border-color .15s, color .15s;
 }
 .wr-copy:hover { border-color: var(--primary); color: var(--primary); }
-.wr-en { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; line-height: 1.95; color: var(--text); }
+.wr-en { font-family: var(--font-en); font-size: 1.15rem; line-height: 1.95; color: var(--text); }
 .wr-cn { font-size: 1.02rem; line-height: 1.9; color: var(--text-light); margin-top: 9px; padding-top: 9px; border-top: 1px dashed var(--border); }
 
 /* 占位符高亮 */
@@ -3546,7 +3548,7 @@ body.show-quiz-cn .nt-pool-txt .opt-cn { display: block; }
 .wr-sents-title { font-size: .84rem; font-weight: 700; color: var(--text); margin-bottom: 8px; }
 .wr-sent-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
 .wr-sent { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; }
-.wr-sent-en { font-family: Georgia, "Times New Roman", serif; font-size: 1.08rem; line-height: 1.8; color: var(--text); display: flex; flex-wrap: wrap; gap: 8px; }
+.wr-sent-en { font-family: var(--font-en); font-size: 1.08rem; line-height: 1.8; color: var(--text); display: flex; flex-wrap: wrap; gap: 8px; }
 .wr-sent-no {
     flex: 0 0 auto; width: 17px; height: 17px; border-radius: 4px; margin-top: 2px;
     background: var(--primary-soft); color: var(--primary-dark);
@@ -3583,7 +3585,7 @@ body.show-quiz-cn .nt-pool-txt .opt-cn { display: block; }
 .wr-apply-head .rs-label { margin-bottom: 0; }
 .ap-note { color: var(--text-light); font-size: .78rem; margin: 6px 0 10px; }
 .apply-en {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-en);
     font-size: 1.15rem; line-height: 1.9; color: var(--text);
     white-space: pre-line;
 }
@@ -3605,7 +3607,7 @@ body.show-quiz-cn .nt-pool-txt .opt-cn { display: block; }
     background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
     padding: 7px 11px;
 }
-.ap-phrase-en { font-family: Georgia, "Times New Roman", serif; font-size: .88rem; color: var(--text); font-weight: 600; }
+.ap-phrase-en { font-family: var(--font-en); font-size: .88rem; color: var(--text); font-weight: 600; }
 .ap-phrase-cn { font-size: .8rem; color: var(--text-light); }
 .dark .writing-apply { border-left-color: var(--primary); }
 
@@ -3847,19 +3849,19 @@ mark.ap-own {
     font-size: .81rem; line-height: 1.7; padding: 2px 0;
 }
 .ap-slot-name {
-    flex: 0 0 auto; font-family: Georgia, "Times New Roman", serif; font-size: .74rem;
+    flex: 0 0 auto; font-family: var(--font-en); font-size: .74rem;
     color: #1a5fb4; background: rgba(29,111,208,.12);
     border-radius: 4px; padding: 0 6px;
 }
 .dark .ap-slot-name { color: #9ecbff; background: rgba(124,192,255,.14); }
-.ap-slot-en { color: var(--text); font-family: Georgia, "Times New Roman", serif; }
+.ap-slot-en { color: var(--text); font-family: var(--font-en); }
 .ap-slot-cn { color: var(--text-light); font-size: .78rem; }
 .ap-tpls { display: flex; flex-direction: column; gap: 7px; }
 .ap-tpl-row {
     background: var(--bg); border: 1px solid var(--border);
     border-radius: 8px; padding: 8px 11px;
 }
-.ap-tpl-en { font-family: Georgia, "Times New Roman", serif; font-size: 1.03rem; line-height: 1.8; color: var(--text); }
+.ap-tpl-en { font-family: var(--font-en); font-size: 1.03rem; line-height: 1.8; color: var(--text); }
 .ap-tpl-cn { font-size: .94rem; color: var(--text-light); line-height: 1.7; margin-top: 3px; }
 .ap-tpl-src { font-size: .72rem; color: var(--text-light); opacity: .85; margin-top: 3px; }
 .ap-ph {
@@ -3937,7 +3939,7 @@ html.dark .rc-sub { color: #fb923c; }
 .rc-lines-neg .rc-en { color: var(--text-light); }
 .rc-line { padding: 4px 0; border-bottom: 1px dashed var(--border); }
 .rc-line:last-child { border-bottom: none; }
-.rc-en { font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; line-height: 1.7; color: var(--text); }
+.rc-en { font-family: var(--font-en); font-size: 1.05rem; line-height: 1.7; color: var(--text); }
 .rc-cn { font-size: .88rem; color: var(--text-light); line-height: 1.65; margin-top: 2px; }
 /* 占位符芯片：与写作页 .wr-ph 同一套观感（蓝底 + 斜体），再加一条虚线底边，
    让「这里要换词」在扫读时一眼可辨；.rc-en 里与可点词（.word）并存，两者不冲突 */
@@ -4006,7 +4008,7 @@ html.dark .wp-wn-t { color: #e0c968; }
 .wp-wn-flag.u { color: #b45309; background: rgba(245, 158, 11, .18); }
 .wp-wn-row { font-size: .8rem; color: var(--text); line-height: 1.7; margin-top: 3px; }
 .wp-wn-row b { color: var(--text-light); font-weight: 700; margin-right: 5px; }
-.wp-wn-ex { font-family: Georgia, "Times New Roman", serif; font-size: .82rem; color: var(--text); margin-top: 5px; line-height: 1.6; }
+.wp-wn-ex { font-family: var(--font-en); font-size: .82rem; color: var(--text); margin-top: 5px; line-height: 1.6; }
 .wp-wn-excn { font-size: .78rem; color: var(--text-light); line-height: 1.6; }
 .wp-wn-src { font-size: .7rem; color: var(--text-light); opacity: .8; margin-top: 3px; }
 .wp-unhl {
@@ -4293,7 +4295,7 @@ html.dark .rc-freq { color: #fbbf24; }
     display: flex; align-items: center; justify-content: center;
 }
 .wr-pop-txt { flex: 1 1 auto; min-width: 0; }
-.wr-pop-en { font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; line-height: 1.75; color: var(--text); }
+.wr-pop-en { font-family: var(--font-en); font-size: 1.05rem; line-height: 1.75; color: var(--text); }
 .wr-pop-cn { font-size: .93rem; color: var(--text-light); margin-top: 3px; line-height: 1.65; }
 
 /* ===== 作文模板：主干骨架高亮（淡紫） ===== */
@@ -4306,7 +4308,7 @@ html.dark .wr-line .wr-trunk { background: rgba(167, 139, 250, .22); }
     padding-bottom: 1px;
 }
 .wr-pop-c { z-index: 320; }
-.wr-pop-c .wp-phrase { font-family: Georgia, "Times New Roman", serif; font-size: .95rem; color: var(--primary); font-weight: 700; margin-bottom: 3px; }
+.wr-pop-c .wp-phrase { font-family: var(--font-en); font-size: .95rem; color: var(--primary); font-weight: 700; margin-bottom: 3px; }
 
 /* ===== 小作文页（smallwriting.html）===== */
 html.sw-zoom { font-size: 16.5px; }
@@ -4382,14 +4384,14 @@ html.sw-zoom { font-size: 16.5px; }
 .sw-para { margin: 0 0 14px; }
 .sw-para:last-child { margin-bottom: 0; }
 .sw-sal, .sw-sig, .sw-signame {
-    font-family: Georgia, "Times New Roman", serif; font-size: 1.02rem; line-height: 1.7; color: var(--text);
+    font-family: var(--font-en); font-size: 1.02rem; line-height: 1.7; color: var(--text);
 }
-.sw-title-line { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 1.05rem; letter-spacing: .14em; text-align: center; }
+.sw-title-line { font-family: var(--font-en); font-weight: 700; font-size: 1.05rem; letter-spacing: .14em; text-align: center; }
 .sw-signote { font-size: .78rem; color: var(--text-light); margin-top: 2px; }
 /* 正文段 = 作文排版：首行缩进 2em、句以 inline span 连排成段、衬线体 */
 .sw-para-body {
     text-indent: 2em; line-height: 1.95;
-    font-family: Georgia, "Times New Roman", serif; font-size: 1.03rem; color: var(--text);
+    font-family: var(--font-en); font-size: 1.03rem; color: var(--text);
 }
 .sw-letter .sw-ls { padding: 0; margin: 0; border: none; }
 /* 分三段翻译：段末按钮 + 段译块（hidden 不参与排版，不打断段落流） */
@@ -4453,7 +4455,7 @@ details[open] > summary.sw-h2::before { content: '▾ '; }
 .sw-list { margin: 0; padding: 0 14px 12px; list-style: none; }
 .sw-line { padding: 8px 0; border-bottom: 1px dashed var(--border); }
 .sw-line:last-child { border-bottom: none; }
-.sw-en { font-family: Georgia, "Times New Roman", serif; font-size: 1.02rem; line-height: 1.7; color: var(--text); display: flex; gap: 8px; }
+.sw-en { font-family: var(--font-en); font-size: 1.02rem; line-height: 1.7; color: var(--text); display: flex; gap: 8px; }
 .sw-no { flex: 0 0 auto; min-width: 20px; color: var(--text-light); font-size: .78rem; font-family: system-ui, sans-serif; padding-top: .3em; }
 .sw-cn { font-size: .88rem; color: var(--text-light); line-height: 1.7; margin-top: 3px; padding-left: 28px; }
 .sw-ph { color: #62809f; font-weight: 500; font-style: italic; background: rgba(29, 111, 208, .05); border-radius: 3px; padding: 0 2px; margin: 0 1px; }
@@ -4461,7 +4463,7 @@ html.dark .sw-ph { color: #8fb4d8; background: rgba(124, 192, 255, .09); }
 .sw-ex { margin: 6px 0 0 28px; padding: 7px 10px; background: var(--bg); border-left: 3px solid var(--primary); border-radius: 0 8px 8px 0; }
 html.dark .sw-ex { background: #1f2937; }
 .sw-ex-tag { font-size: .74rem; font-weight: 700; color: var(--primary); margin-bottom: 3px; }
-.sw-ex-en { font-family: Georgia, "Times New Roman", serif; font-size: .95rem; line-height: 1.65; color: var(--text); }
+.sw-ex-en { font-family: var(--font-en); font-size: .95rem; line-height: 1.65; color: var(--text); }
 .sw-ex-cn { font-size: .84rem; color: var(--text-light); line-height: 1.65; margin-top: 2px; }
 .sw-note {
     background: var(--ann-bg); border: 1px solid var(--ann-border); border-left: 4px solid var(--warning);
@@ -4631,7 +4633,7 @@ html.dark .wr-flow-time { color: #5eead4; }
 .wr-dl-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 13px; }
 .wr-dl-name { font-size: .95rem; font-weight: 700; color: var(--primary); margin-bottom: 5px; }
 .wr-dl-words {
-    font-family: Georgia, "Times New Roman", serif; font-size: .95rem; line-height: 1.7;
+    font-family: var(--font-en); font-size: .95rem; line-height: 1.7;
     color: var(--text); padding: 5px 9px; margin-bottom: 6px;
     background: var(--bg); border-radius: 7px; word-break: break-word;
 }
@@ -4744,7 +4746,7 @@ html.dark .wr-frame-title, html.dark .rc-frame-title { color: #5eead4; }
 .phrase-zone .ls-head { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border); }
 .phrase-zone .ls-item { padding: 8px 0; border-bottom: 1px dashed var(--border); cursor: pointer; }
 .phrase-zone .ls-item:last-child { border-bottom: none; }
-.phrase-zone .ls-en { font-family: Georgia, "Times New Roman", serif; font-size: .95rem; line-height: 1.72; color: var(--text); }
+.phrase-zone .ls-en { font-family: var(--font-en); font-size: .95rem; line-height: 1.72; color: var(--text); }
 .phrase-zone .ls-en .phrase { background: #fff3b0; padding: 0 2px; border-radius: 3px; }
 html.dark .phrase-zone .ls-en .phrase { background: #6b5d1e; }
 .phrase-zone .ls-cn { font-size: .84rem; color: var(--text-light); line-height: 1.6; margin-top: 3px; }
@@ -4791,7 +4793,7 @@ html.dark .wr-upg:hover, html.dark .wr-upg.active {
     padding: 12px 14px;
     width: 320px;
     max-width: calc(100vw - 28px);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
     font-size: 0.88rem;
     line-height: 1.5;
     color: var(--text);
@@ -4833,7 +4835,7 @@ html.dark .wr-upg-pop .wup-tag {
     font-size: 0.84rem;
     color: var(--text-light);
     margin-bottom: 8px;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-en);
 }
 .wr-upg-pop .wup-orig b {
     color: var(--text);
@@ -4856,7 +4858,7 @@ html.dark .wr-upg-pop .wup-tag {
     font-weight: 600;
     font-size: 0.92rem;
     color: var(--primary, #4a7ab8);
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-en);
 }
 .wr-upg-pop .wup-cn {
     font-size: 0.8rem;
@@ -5030,7 +5032,7 @@ html.dark .wr-upg-pop .wup-tag {
 .lex-table .lx-d-common { color: var(--text-light); margin-bottom: 2px; }
 .lex-table .lx-d-uncommon { color: var(--text); margin-bottom: 4px; }
 .lex-table .lx-d-uncommon b { color: #A32D2D; }
-.lex-table .lx-d-sent { font-family: "Times New Roman", Times, Georgia, serif; word-spacing: 0.12em; color: var(--text); }
+.lex-table .lx-d-sent { font-family: var(--font-en); word-spacing: 0.12em; color: var(--text); }
 .lex-table .lx-d-sentcn { color: var(--text-light); margin: 2px 0 3px; }
 .lex-table .lx-d-src { font-size: 0.74rem; color: var(--text-light); opacity: 0.8; }
 
@@ -5080,7 +5082,7 @@ html.dark .lex-progress .lp-dot.d1 { background: #e05260; }
 /* 词列：主词一行（大号衬线）+ 徽标行一行（小号），彻底解决挤乱 */
 .lex-table .lx-w { width: 168px; }
 .lex-table .lx-w-main {
-    font-family: "Times New Roman", Times, Georgia, serif;
+    font-family: var(--font-en);
     font-size: 1.0rem;
     font-weight: 700;
     color: var(--text);
@@ -5508,7 +5510,7 @@ body.yt-modal-open { overflow: hidden; }
 .yt-essay { max-width: 62ch; }
 .yt-essay p {
     margin: 0 0 13px; font-size: .94rem; line-height: 1.95; color: var(--text);
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-en);
 }
 .yt-essay p:last-child { margin-bottom: 0; }
 .yt-essay .ye-h {
@@ -5601,7 +5603,7 @@ html.dark .yt-notes { background: rgba(13, 148, 136, .12); }
 .yt-note-zh { display: block; font-size: .755rem; color: var(--text-light); line-height: 1.5; }
 .yt-note-en {
     display: block; font-size: .845rem; color: var(--text); line-height: 1.55;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: var(--font-en);
 }
 
 @media (max-width: 640px) {
@@ -5650,10 +5652,10 @@ html.dark .kw:hover, html.dark .kw.on { background: rgba(13, 148, 136, .30); bor
 html.dark .kw-use { background: rgba(13, 148, 136, .15); }
 .kw-ex {
     margin-top: 8px; padding-top: 7px; border-top: 1px dashed var(--border);
-    font-family: Georgia, "Times New Roman", serif; font-size: .86rem; line-height: 1.6; color: var(--text);
+    font-family: var(--font-en); font-size: .86rem; line-height: 1.6; color: var(--text);
 }
 .kw-ex b {
-    font-family: -apple-system, "Microsoft YaHei", sans-serif; font-size: .68rem; font-weight: 700;
+    font-family: var(--font-ui); font-size: .68rem; font-weight: 700;
     color: var(--secondary); margin-right: 5px; vertical-align: 1px;
 }
 .kw-ex-cn { margin-top: 2px; font-size: .76rem; line-height: 1.55; color: var(--text-light); }
@@ -5709,7 +5711,7 @@ body.yt-modal-open .wr-layout { visibility: hidden; }
 
 .yt-cn {
     margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border);
-    font-family: -apple-system, "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
 }
 .yt-cn p {
     font-family: inherit; font-size: .92rem; line-height: 1.95;
@@ -5734,7 +5736,7 @@ html.dark .yt-essay mark.ap-own { background: rgba(252, 211, 77, .18); color: #f
 .yt-sent-tr {
     display: inline-block; vertical-align: baseline;
     margin: 0 2px 0 5px; padding: 0 2px;
-    font-family: -apple-system, "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
     font-size: .72rem; line-height: 1.5; font-weight: 600;
     color: var(--primary); background: none; border: none;
     opacity: .45; cursor: pointer; transition: opacity .15s ease;
@@ -5744,7 +5746,7 @@ html.dark .yt-sent-tr { color: #7edcd2; }
 /* 逐句译块：无边框，只留浅底与左缩进区分正文 */
 .yt-essay .yt-jsent-cn {
     display: block; text-indent: 0;
-    font-family: -apple-system, "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
     font-size: .88rem; line-height: 1.7; color: var(--primary-dark);
     background: var(--primary-soft); border: none;
     padding: 6px 12px; margin: 6px 0 10px;
@@ -5887,8 +5889,8 @@ html.dark .yt-en .yt-fill { background: none; border-color: transparent; }
 .sw-drill-list { list-style: none; margin: 0; padding: 4px 14px 10px; counter-reset: swdrill; }
 .sw-drill-line { counter-increment: swdrill; padding: 8px 0; border-bottom: 1px dashed var(--border, rgba(0,0,0,.08)); }
 .sw-drill-line:last-child { border-bottom: none; }
-.sw-drill-en { font-family: Georgia, "Times New Roman", serif; font-size: .98rem; line-height: 1.85; padding-left: 26px; position: relative; }
-.sw-drill-en::before { content: counter(swdrill) '.'; position: absolute; left: 0; top: 0; color: var(--text-light); font-family: -apple-system, sans-serif; font-size: .8rem; }
+.sw-drill-en { font-family: var(--font-en); font-size: .98rem; line-height: 1.85; padding-left: 26px; position: relative; }
+.sw-drill-en::before { content: counter(swdrill) '.'; position: absolute; left: 0; top: 0; color: var(--text-light); font-family: var(--font-ui); font-size: .8rem; }
 .sw-drill-cn { display: none; font-size: .86rem; line-height: 1.7; color: var(--text-light); padding: 5px 0 0 26px; }
 #swDrill.show-cn .sw-drill-cn { display: block; }
 /* 填空自测：占位符变下划线空白，点开 (.on) 才显内容 */
@@ -5954,7 +5956,7 @@ html.dark .yt-lg-swap { color: #c4b5fd; background: rgba(167, 139, 250, .18); }
     color: var(--text-light);
     line-height: 1.5;
     margin-bottom: 9px;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
 }
 .wr-swap-pop .wup-en { font-size: .9rem; line-height: 1.5; }
 .wr-swap-pop .wup-list { gap: 5px; }
@@ -5990,7 +5992,7 @@ html.dark .yt-lg-swap { color: #c4b5fd; background: rgba(167, 139, 250, .18); }
     border-radius: 4px; cursor: pointer; color: var(--text); text-align: left;
 }
 .wtp-item:hover { background: rgba(29,111,208,.16); }
-.wtp-en { color: #1f4e79; font-family: Georgia, serif; font-size: .84rem; }
+.wtp-en { color: #1f4e79; font-family: var(--font-en); font-size: .84rem; }
 .wtp-cn { color: var(--text-light); font-size: .74rem; }
 .dark .wtp-en { color: #8fb4d8; }
 .dark .wtp-item { background: rgba(124,192,255,.08); border-color: rgba(124,192,255,.22); }
@@ -6069,7 +6071,7 @@ html.dark body.sw-drill-on .sw-drill-ph.sw-topic-ph.is-filled:not(.on) { backgro
     width: 430px; max-width: calc(100vw - 24px); max-height: min(70vh, 640px); overflow-y: auto;
     background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px;
     box-shadow: 0 6px 28px rgba(0,0,0,.22); padding: 11px 13px;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-family: var(--font-ui);
     font-size: .86rem; line-height: 1.5; color: var(--text);
 }
 .swt-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
@@ -6094,7 +6096,7 @@ html.dark .swt-cur b { color: #6ee7b7; }
     border: 1px solid var(--border); background: var(--card-bg); color: var(--text); text-align: left;
 }
 .swt-item:hover { border-color: var(--primary); background: var(--primary-soft); }
-.swt-en { font-family: Georgia, "Times New Roman", serif; font-size: .84rem; color: var(--text); }
+.swt-en { font-family: var(--font-en); font-size: .84rem; color: var(--text); }
 .swt-cn { color: var(--text-light); font-size: .74rem; }
 .swt-custom { display: grid; grid-template-columns: 1fr 1fr auto; gap: 6px; align-items: center; margin-top: 9px; }
 .swt-custom-t { grid-column: 1 / -1; font-size: .76rem; font-weight: 700; color: var(--text-light); }
@@ -6250,10 +6252,10 @@ html.dark .sw-linker:hover, html.dark .sw-linker.active { background: rgba(167,1
 .ex-item { display: grid; grid-template-columns: minmax(180px, 1fr) 1.6fr auto; align-items: center; gap: 14px; padding: 12px 14px; border-bottom: 1px solid var(--border); }
 .ex-item:last-child { border-bottom: 0; }
 .ex-item:hover { background: var(--bg-2); }
-.ex-en b { font-size: .96rem; font-weight: 700; }
+.ex-en b { font-family: var(--font-en); font-size: 1rem; font-weight: 700; line-height: 1.6; }
 .ex-role { display: inline-block; margin-left: 8px; font-size: .68rem; color: var(--text-light); border: 1px solid var(--border); border-radius: 4px; padding: 0 6px; }
-.ex-zh { font-size: .82rem; color: var(--text-light); margin-top: 2px; }
-.ex-eg { font-size: .88rem; color: var(--text); }
+.ex-zh { font-family: var(--font-ui); font-size: .88rem; color: var(--text-light); margin-top: 3px; line-height: 1.65; }
+.ex-eg { font-family: var(--font-en); font-size: .94rem; color: var(--text); line-height: 1.7; }
 .ex-acts { display: flex; gap: 4px; }
 .ex-icon {
     appearance: none; border: 0; background: transparent; cursor: pointer; color: var(--text-light);
@@ -6268,7 +6270,7 @@ html.dark .ex-icon.on { color: #fbbf24; }
 .ex-pr-head h3 { font-size: 1.05rem; }
 .ex-pr-level { font-size: .7rem; color: var(--primary); background: var(--primary-soft); border-radius: 4px; padding: 2px 7px; }
 .ex-pr-topic { font-size: .78rem; color: var(--text-light); margin-left: auto; }
-.ex-pr-task, .ex-pr-pattern { font-size: .9rem; margin-bottom: 6px; }
+.ex-pr-task, .ex-pr-pattern { font-size: .94rem; margin-bottom: 6px; line-height: 1.7; }
 .ex-pr-pattern { color: var(--text-light); font-size: .84rem; }
 .ex-pr-label { display: block; font-size: .82rem; color: var(--text-light); margin: 12px 0 5px; }
 .ex-pr-input {
@@ -6278,7 +6280,7 @@ html.dark .ex-icon.on { color: #fbbf24; }
 .ex-pr-input:focus { outline: none; border-color: var(--primary); }
 .ex-ref { margin-top: 12px; border-top: 1px dashed var(--border); padding-top: 10px; }
 .ex-ref summary { cursor: pointer; color: var(--primary); font-size: .86rem; }
-.ex-ref-row { font-size: .88rem; margin: 8px 0; }
+.ex-ref-row { font-family: var(--font-en); font-size: .94rem; margin: 8px 0; line-height: 1.7; }
 .ex-checks { margin: 6px 0 0 20px; font-size: .84rem; color: var(--text-light); }
 .ex-pr-actions { display: flex; gap: 8px; margin-top: 12px; }
 .ex-pr-nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 16px 0; font-size: .85rem; color: var(--text-light); }
