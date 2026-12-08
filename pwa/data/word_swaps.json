@@ -1,240 +1,1293 @@
 {
  "meta": {
   "title": "用词替换表",
-  "desc": "写作模板和范文里出现频率最高、也最容易显得用词浅的简单词，按语域从低到高各给 3 个替换方案。",
-  "groups": 8,
-  "plans": 24
+  "desc": "按六类整理的写作高频简单词替换方案。每条英文例句都用该方案本身，可点查词。",
+  "categories": 6,
+  "groups": 54,
+  "plans": 145
  },
- "groups": [
+ "categories": [
   {
-   "id": "should",
-   "word": "should",
-   "cn": "应该",
-   "freq": 231,
-   "plans": [
+   "id": "modal",
+   "name": "情态与使役",
+   "groups": [
     {
-     "no": "方案一",
-     "en": "are supposed to",
-     "note": "按理说应该 / 有责任",
-     "eg": "Communities are supposed to provide accessible sports amenities.",
-     "egCn": "社区按理说应该提供便利的体育设施。"
+     "id": "should",
+     "word": "should",
+     "cn": "应该",
+     "plans": [
+      {
+       "en": "are supposed to",
+       "note": "按理说应该 / 有责任",
+       "eg": "Communities are supposed to provide accessible sports amenities.",
+       "egCn": "社区按理说应该提供便利的体育设施。"
+      },
+      {
+       "en": "ought to",
+       "note": "应当，比 should 略强，正式",
+       "eg": "Communities ought to provide accessible sports amenities.",
+       "egCn": "社区应当提供便利的体育设施。"
+      },
+      {
+       "en": "are advised to",
+       "note": "被建议去做，语气温和",
+       "eg": "Communities are advised to offer free access to public sports venues.",
+       "egCn": "建议社区免费开放公共体育场馆。"
+      },
+      {
+       "en": "it is advisable for sb to do sth",
+       "note": "最正式、最客观",
+       "eg": "It is advisable for communities to open public sports venues free of charge.",
+       "egCn": "建议社区免费开放公共体育场馆。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "are advised to",
-     "note": "被建议去做，语气温和",
-     "eg": "Communities are advised to offer free access to public sports venues.",
-     "egCn": "建议社区免费开放公共体育场馆。"
+     "id": "can",
+     "word": "can",
+     "cn": "能够 / 可以",
+     "plans": [
+      {
+       "en": "be able to",
+       "note": "有能力做，中性",
+       "eg": "Students are able to balance study and practice more effectively.",
+       "egCn": "学生能更有效地平衡学习与实践。"
+      },
+      {
+       "en": "have access to",
+       "note": "有机会 / 渠道接触",
+       "eg": "More students have access to online learning resources.",
+       "egCn": "更多学生有机会接触线上学习资源。"
+      },
+      {
+       "en": "it is possible for sb to do sth",
+       "note": "最客观正式",
+       "eg": "It is possible for young people to learn traditional culture online.",
+       "egCn": "年轻人有可能在线上学习传统文化。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "it is advisable for sb to do sth",
-     "note": "最正式、最客观",
-     "eg": "It is advisable for communities to open public sports venues free of charge.",
-     "egCn": "建议社区免费开放公共体育场馆。"
+     "id": "will",
+     "word": "will",
+     "cn": "将会",
+     "plans": [
+      {
+       "en": "be likely to",
+       "note": "很可能，留余地",
+       "eg": "Graduates are likely to face fierce competition.",
+       "egCn": "毕业生很可能面临激烈竞争。"
+      },
+      {
+       "en": "be bound to",
+       "note": "一定会，语气强",
+       "eg": "Those who keep practicing are bound to make progress.",
+       "egCn": "坚持练习的人一定会进步。"
+      },
+      {
+       "en": "stand to gain / lose",
+       "note": "有望获益 / 受损",
+       "eg": "Communities stand to benefit from these measures.",
+       "egCn": "社区有望从这些举措中获益。"
+      }
+     ]
+    },
+    {
+     "id": "let",
+     "word": "let",
+     "cn": "让",
+     "plans": [
+      {
+       "en": "have sb do",
+       "note": "安排某人做，中性",
+       "eg": "Teachers can have students discuss the topic in groups.",
+       "egCn": "老师可以让学生分组讨论这个话题。"
+      },
+      {
+       "en": "enable sb to do",
+       "note": "使能够，正式",
+       "eg": "Online platforms enable students to learn at their own pace.",
+       "egCn": "在线平台使学生能按自己的节奏学习。"
+      },
+      {
+       "en": "allow sb to do",
+       "note": "允许，中性正式",
+       "eg": "The policy allows students to choose their own reading materials.",
+       "egCn": "该政策允许学生自行选择阅读材料。"
+      }
+     ]
+    },
+    {
+     "id": "make",
+     "word": "make",
+     "cn": "使 / 让",
+     "plans": [
+      {
+       "en": "enable",
+       "note": "赋能，使能够",
+       "eg": "These measures enable more people to take regular exercise.",
+       "egCn": "这些措施让更多人能够规律锻炼。"
+      },
+      {
+       "en": "drive",
+       "note": "推动，促成",
+       "eg": "Public investment drives the growth of community sports.",
+       "egCn": "公共投资推动社区体育的发展。"
+      },
+      {
+       "en": "render",
+       "note": "使变得，很正式",
+       "eg": "Convenient transport renders travel much easier.",
+       "egCn": "便利的交通让出行容易得多。"
+      }
+     ]
     }
    ]
   },
   {
-   "id": "can",
-   "word": "can",
-   "cn": "能够 / 可以",
-   "freq": 333,
-   "plans": [
+   "id": "verb",
+   "name": "常用动词",
+   "groups": [
     {
-     "no": "方案一",
-     "en": "be able to",
-     "note": "有能力做，中性",
-     "eg": "Students are able to balance study and practice more effectively.",
-     "egCn": "学生能更有效地平衡学习与实践。"
+     "id": "use",
+     "word": "use",
+     "cn": "使用",
+     "plans": [
+      {
+       "en": "make use of",
+       "note": "利用，中性偏正式",
+       "eg": "Students should make use of digital resources wisely.",
+       "egCn": "学生应明智地利用数字资源。"
+      },
+      {
+       "en": "adopt",
+       "note": "采纳 / 采用方法",
+       "eg": "Many families adopt a balanced approach to reading.",
+       "egCn": "许多家庭采用平衡的阅读方式。"
+      },
+      {
+       "en": "utilize",
+       "note": "利用，最正式",
+       "eg": "Schools can utilize AI tools to support teaching.",
+       "egCn": "学校可以利用人工智能工具辅助教学。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "have access to",
-     "note": "有机会 / 渠道接触",
-     "eg": "More students have access to online learning resources.",
-     "egCn": "更多学生有机会接触线上学习资源。"
+     "id": "help",
+     "word": "help",
+     "cn": "帮助",
+     "plans": [
+      {
+       "en": "assist",
+       "note": "协助，正式",
+       "eg": "Volunteers assist elderly residents with daily reading.",
+       "egCn": "志愿者协助老年居民日常阅读。"
+      },
+      {
+       "en": "facilitate",
+       "note": "促进，使便利",
+       "eg": "Libraries facilitate access to printed books.",
+       "egCn": "图书馆便利了纸质书的获取。"
+      },
+      {
+       "en": "contribute to",
+       "note": "有助于，后接名词",
+       "eg": "Regular exercise contributes to better physical health.",
+       "egCn": "规律运动有助于改善身体健康。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "it is possible for sb to do sth",
-     "note": "最客观正式",
-     "eg": "It is possible for young people to learn traditional culture online.",
-     "egCn": "年轻人有可能在线上学习传统文化。"
+     "id": "show",
+     "word": "show",
+     "cn": "展示 / 表明",
+     "plans": [
+      {
+       "en": "demonstrate",
+       "note": "证明 / 展示",
+       "eg": "The chart demonstrates a significant change in reading habits.",
+       "egCn": "图表显示了阅读习惯的显著变化。"
+      },
+      {
+       "en": "illustrate",
+       "note": "阐明",
+       "eg": "The figures illustrate how students spend their spare time.",
+       "egCn": "数据阐明了学生如何度过业余时间。"
+      },
+      {
+       "en": "reveal",
+       "note": "揭示",
+       "eg": "The chart reveals a significant change in people's reading habits.",
+       "egCn": "图表揭示了人们阅读习惯的显著变化。"
+      }
+     ]
+    },
+    {
+     "id": "think",
+     "word": "think / believe",
+     "cn": "认为",
+     "plans": [
+      {
+       "en": "hold the view that",
+       "note": "持有……的观点",
+       "eg": "Some people hold the view that traditional culture should be protected.",
+       "egCn": "一些人认为传统文化应该受到保护。"
+      },
+      {
+       "en": "maintain that",
+       "note": "坚持认为",
+       "eg": "Some people maintain that traditional culture should be protected.",
+       "egCn": "一些人认为传统文化应该受到保护。"
+      },
+      {
+       "en": "argue that",
+       "note": "主张",
+       "eg": "Scholars argue that reading lays a foundation for learning.",
+       "egCn": "学者主张阅读为学习打下基础。"
+      }
+     ]
+    },
+    {
+     "id": "get",
+     "word": "get",
+     "cn": "获得 / 得到",
+     "plans": [
+      {
+       "en": "obtain",
+       "note": "正式获得",
+       "eg": "Students can obtain practical skills through online courses.",
+       "egCn": "学生可以通过网课获得实用技能。"
+      },
+      {
+       "en": "acquire",
+       "note": "通过学习 / 努力获得",
+       "eg": "Young people can acquire practical skills through online courses.",
+       "egCn": "年轻人可以通过网课获得实用技能。"
+      }
+     ]
+    },
+    {
+     "id": "solve",
+     "word": "solve",
+     "cn": "解决",
+     "plans": [
+      {
+       "en": "address",
+       "note": "着手解决",
+       "eg": "The government should take measures to address the environmental issue.",
+       "egCn": "政府应采取措施解决环境问题。"
+      },
+      {
+       "en": "tackle",
+       "note": "对付 / 处理",
+       "eg": "Schools must tackle the issue of excessive screen time.",
+       "egCn": "学校必须处理过度使用屏幕的问题。"
+      },
+      {
+       "en": "resolve",
+       "note": "彻底解决",
+       "eg": "The university resolved the conflict between study and work.",
+       "egCn": "大学彻底解决了学习与工作之间的冲突。"
+      }
+     ]
+    },
+    {
+     "id": "cause",
+     "word": "cause / 导致",
+     "cn": "导致",
+     "plans": [
+      {
+       "en": "lead to",
+       "note": "导致",
+       "eg": "Long working hours can lead to physical and mental health problems.",
+       "egCn": "长时间工作会导致身心健康问题。"
+      },
+      {
+       "en": "result in",
+       "note": "导致",
+       "eg": "Excessive screen time can result in poor sleep quality.",
+       "egCn": "过度使用屏幕会导致睡眠质量差。"
+      },
+      {
+       "en": "give rise to",
+       "note": "引发，多接问题或现象名词",
+       "eg": "Long working hours can give rise to health problems.",
+       "egCn": "长时间工作会引发健康问题。"
+      },
+      {
+       "en": "trigger",
+       "note": "引发，多指坏事",
+       "eg": "The policy may trigger heated debate among students.",
+       "egCn": "该政策可能在学生中引发激烈争论。"
+      }
+     ]
+    },
+    {
+     "id": "change",
+     "word": "change",
+     "cn": "改变",
+     "plans": [
+      {
+       "en": "transform",
+       "note": "彻底改变",
+       "eg": "Digital tools have transformed the way people read.",
+       "egCn": "数字工具改变了人们的阅读方式。"
+      },
+      {
+       "en": "shift",
+       "note": "转变",
+       "eg": "Reading habits have shifted toward online platforms.",
+       "egCn": "阅读习惯已转向线上平台。"
+      },
+      {
+       "en": "alter",
+       "note": "小幅改动",
+       "eg": "The new schedule altered our reading plan slightly.",
+       "egCn": "新日程略微改变了我们的阅读计划。"
+      }
+     ]
+    },
+    {
+     "id": "affect",
+     "word": "affect",
+     "cn": "影响",
+     "plans": [
+      {
+       "en": "have an impact on",
+       "note": "对……有影响",
+       "eg": "Screen time has a significant impact on students' attention.",
+       "egCn": "屏幕时间对学生注意力有显著影响。"
+      },
+      {
+       "en": "exert influence on",
+       "note": "施加影响",
+       "eg": "Family background can exert influence on reading habits.",
+       "egCn": "家庭背景会对阅读习惯施加影响。"
+      }
+     ]
+    },
+    {
+     "id": "focus",
+     "word": "focus on",
+     "cn": "关注",
+     "plans": [
+      {
+       "en": "attach importance to",
+       "note": "重视",
+       "eg": "Schools should attach importance to practical skills.",
+       "egCn": "学校应重视实践技能。"
+      },
+      {
+       "en": "place emphasis on",
+       "note": "强调",
+       "eg": "Teachers place emphasis on reading in the first year.",
+       "egCn": "教师在第一年强调阅读。"
+      }
+     ]
+    },
+    {
+     "id": "learn",
+     "word": "learn",
+     "cn": "学习 / 学会",
+     "plans": [
+      {
+       "en": "acquire",
+       "note": "通过学习获得",
+       "eg": "Young people can acquire practical skills through online courses.",
+       "egCn": "年轻人可以通过网课获得实用技能。"
+      },
+      {
+       "en": "master",
+       "note": "掌握",
+       "eg": "Students master basic translation skills through regular practice.",
+       "egCn": "学生通过定期练习掌握基本翻译技能。"
+      },
+      {
+       "en": "pick up",
+       "note": "顺便学会",
+       "eg": "Children pick up new words from daily reading.",
+       "egCn": "孩子从日常阅读中顺便学会新词。"
+      }
+     ]
+    },
+    {
+     "id": "find",
+     "word": "find",
+     "cn": "发现 / 找出",
+     "plans": [
+      {
+       "en": "identify",
+       "note": "识别出",
+       "eg": "Employers should identify why experienced staff are least satisfied.",
+       "egCn": "雇主应找出为何资深员工满意度最低。"
+      },
+      {
+       "en": "discover",
+       "note": "发现",
+       "eg": "Researchers discovered a clear link between reading and empathy.",
+       "egCn": "研究者发现了阅读与同理心之间的明显联系。"
+      },
+      {
+       "en": "reveal",
+       "note": "揭示出",
+       "eg": "The survey revealed a gap between online and offline reading.",
+       "egCn": "调查揭示了线上与线下阅读之间的差距。"
+      }
+     ]
+    },
+    {
+     "id": "improve",
+     "word": "improve",
+     "cn": "改善 / 提高",
+     "plans": [
+      {
+       "en": "enhance",
+       "note": "增强",
+       "eg": "Regular practice can significantly enhance your speaking skills.",
+       "egCn": "定期练习能显著提升你的口语能力。"
+      },
+      {
+       "en": "boost",
+       "note": "提升",
+       "eg": "Reading widely can boost your vocabulary.",
+       "egCn": "广泛阅读能提升你的词汇量。"
+      },
+      {
+       "en": "strengthen",
+       "note": "强化",
+       "eg": "Group discussion strengthens students' communication skills.",
+       "egCn": "小组讨论强化学生的沟通能力。"
+      }
+     ]
+    },
+    {
+     "id": "suggest",
+     "word": "suggest",
+     "cn": "表明（图表）",
+     "plans": [
+      {
+       "en": "indicate",
+       "note": "表明",
+       "eg": "The figures indicate that small green habits are becoming routine.",
+       "egCn": "数据表明小的环保习惯正成为常态。"
+      },
+      {
+       "en": "imply",
+       "note": "暗示",
+       "eg": "The trend implies a growing concern for the environment.",
+       "egCn": "这一趋势暗示人们对环境的关注在上升。"
+      }
+     ]
+    },
+    {
+     "id": "support",
+     "word": "support",
+     "cn": "支持",
+     "plans": [
+      {
+       "en": "advocate",
+       "note": "提倡",
+       "eg": "Communities should advocate second-hand markets and charity collection.",
+       "egCn": "社区应提倡二手市场和慈善回收。"
+      },
+      {
+       "en": "champion",
+       "note": "支持捍卫",
+       "eg": "The union championed the campaign for equal access.",
+       "egCn": "工会支持捍卫平等获取的运动。"
+      },
+      {
+       "en": "back",
+       "note": "支持",
+       "eg": "Local residents backed the plan for a public library.",
+       "egCn": "当地居民支持修建公共图书馆的计划。"
+      }
+     ]
+    },
+    {
+     "id": "understand",
+     "word": "understand",
+     "cn": "理解",
+     "plans": [
+      {
+       "en": "grasp",
+       "note": "领会",
+       "eg": "Reading widely helps you grasp complex ideas better.",
+       "egCn": "广泛阅读有助于更好地领会复杂观点。"
+      },
+      {
+       "en": "comprehend",
+       "note": "理解",
+       "eg": "Students comprehend the text more fully with background knowledge.",
+       "egCn": "学生凭借背景知识更全面地理解文章。"
+      },
+      {
+       "en": "make sense of",
+       "note": "弄懂",
+       "eg": "AI tools help learners make sense of difficult concepts.",
+       "egCn": "人工智能工具帮助学习者弄懂难懂的概念。"
+      }
+     ]
+    },
+    {
+     "id": "give",
+     "word": "give",
+     "cn": "给予 / 提供",
+     "plans": [
+      {
+       "en": "offer",
+       "note": "提供",
+       "eg": "AI tutoring offers students instant feedback.",
+       "egCn": "人工智能辅导给学生即时反馈。"
+      },
+      {
+       "en": "provide",
+       "note": "提供",
+       "eg": "Public libraries provide free access to printed books.",
+       "egCn": "公共图书馆提供纸质书的免费获取渠道。"
+      },
+      {
+       "en": "confer",
+       "note": "赋予",
+       "eg": "The award confers lasting recognition on the winners.",
+       "egCn": "该奖项赋予获奖者持久的认可。"
+      }
+     ]
+    },
+    {
+     "id": "expect",
+     "word": "expect",
+     "cn": "期待 / 预期",
+     "plans": [
+      {
+       "en": "anticipate",
+       "note": "预期",
+       "eg": "This shift has reshaped what people anticipate from daily life.",
+       "egCn": "这一转变重塑了人们对日常生活的期待。"
+      },
+      {
+       "en": "foresee",
+       "note": "预见",
+       "eg": "Experts foresee further growth in online learning.",
+       "egCn": "专家预见线上学习会进一步增长。"
+      }
+     ]
+    },
+    {
+     "id": "highlight",
+     "word": "highlight",
+     "cn": "凸显 / 强调",
+     "plans": [
+      {
+       "en": "underscore",
+       "note": "凸显",
+       "eg": "The event underscores the public's appreciation for traditional culture.",
+       "egCn": "该活动凸显了公众对传统文化的欣赏。"
+      },
+      {
+       "en": "emphasize",
+       "note": "强调",
+       "eg": "The report emphasizes the need for equal access.",
+       "egCn": "报告强调平等获取的必要性。"
+      },
+      {
+       "en": "bring into focus",
+       "note": "使凸显",
+       "eg": "The chart brings into focus the gap between age groups.",
+       "egCn": "图表使年龄组之间的差距凸显出来。"
+      }
+     ]
+    },
+    {
+     "id": "require",
+     "word": "require",
+     "cn": "需要",
+     "plans": [
+      {
+       "en": "call for",
+       "note": "需要",
+       "eg": "Equal participation calls for accessible facilities.",
+       "egCn": "平等参与需要无障碍设施。"
+      },
+      {
+       "en": "necessitate",
+       "note": "使必要",
+       "eg": "The shift necessitates a change in reading habits.",
+       "egCn": "这一转变使阅读习惯的改变成为必要。"
+      }
+     ]
     }
    ]
   },
   {
-   "id": "will",
-   "word": "will",
-   "cn": "将会",
-   "freq": 96,
-   "plans": [
+   "id": "logic",
+   "name": "逻辑与过渡",
+   "groups": [
     {
-     "no": "方案一",
-     "en": "be likely to",
-     "note": "很可能，留余地",
-     "eg": "Graduates are likely to face fierce competition.",
-     "egCn": "毕业生很可能面临激烈竞争。"
+     "id": "because",
+     "word": "because",
+     "cn": "因为",
+     "plans": [
+      {
+       "en": "owing to",
+       "note": "由于，接名词",
+       "eg": "Owing to great pressure, students need psychological counseling.",
+       "egCn": "由于压力很大，学生需要心理咨询。"
+      },
+      {
+       "en": "due to",
+       "note": "由于，作表语",
+       "eg": "The change is due to growing health awareness.",
+       "egCn": "这一变化源于健康意识的增强。"
+      },
+      {
+       "en": "given that",
+       "note": "考虑到，接句子",
+       "eg": "Given that students are under great pressure, schools should provide counseling.",
+       "egCn": "考虑到学生压力很大，学校应提供心理咨询。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "be bound to",
-     "note": "一定会，语气强",
-     "eg": "Those who keep practicing are bound to make progress.",
-     "egCn": "坚持练习的人一定会进步。"
+     "id": "so",
+     "word": "so",
+     "cn": "所以",
+     "plans": [
+      {
+       "en": "therefore",
+       "note": "因此",
+       "eg": "People are more health-conscious; therefore, they spend more time exercising.",
+       "egCn": "人们更注重健康了，因此花更多时间锻炼。"
+      },
+      {
+       "en": "consequently",
+       "note": "结果是",
+       "eg": "People are more health-conscious; consequently, they spend more time exercising.",
+       "egCn": "人们更注重健康了，因此花更多时间锻炼。"
+      },
+      {
+       "en": "as a result",
+       "note": "作为结果",
+       "eg": "Reading habits changed; as a result, book sales rose.",
+       "egCn": "阅读习惯改变了，因此图书销量上升。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "stand to gain / lose",
-     "note": "有望获益 / 受损",
-     "eg": "Communities stand to benefit from these measures.",
-     "egCn": "社区有望从这些举措中获益。"
+     "id": "but",
+     "word": "but",
+     "cn": "但是",
+     "plans": [
+      {
+       "en": "nevertheless",
+       "note": "然而，转折",
+       "eg": "The policy is popular; nevertheless, it brings new problems.",
+       "egCn": "该政策很受欢迎，然而它也带来新问题。"
+      },
+      {
+       "en": "whereas",
+       "note": "然而，对比",
+       "eg": "Some prefer city life, whereas others enjoy living in the countryside.",
+       "egCn": "有些人喜欢城市生活，而另一些人喜欢住在乡下。"
+      },
+      {
+       "en": "in contrast",
+       "note": "相反",
+       "eg": "Online reading rose; in contrast, printed books declined.",
+       "egCn": "线上阅读上升了，相反纸质书下降了。"
+      }
+     ]
+    },
+    {
+     "id": "opinion",
+     "word": "in my opinion",
+     "cn": "在我看来",
+     "plans": [
+      {
+       "en": "From my perspective",
+       "note": "在我看来",
+       "eg": "From my perspective, this trend is highly positive.",
+       "egCn": "在我看来，这个趋势是非常积极的。"
+      },
+      {
+       "en": "To my mind",
+       "note": "依我看",
+       "eg": "To my mind, reading is the key to lifelong learning.",
+       "egCn": "依我看，阅读是终身学习的关键。"
+      }
+     ]
+    },
+    {
+     "id": "known",
+     "word": "as we all know",
+     "cn": "众所周知",
+     "plans": [
+      {
+       "en": "It is widely acknowledged that",
+       "note": "众所周知",
+       "eg": "It is widely acknowledged that reading lays a solid foundation for learning.",
+       "egCn": "众所周知，阅读为学习打下坚实基础。"
+      }
+     ]
+    },
+    {
+     "id": "more",
+     "word": "more and more",
+     "cn": "越来越多",
+     "plans": [
+      {
+       "en": "an increasing number of",
+       "note": "越来越多的",
+       "eg": "An increasing number of students choose online courses.",
+       "egCn": "越来越多的学生选择在线课程。"
+      },
+      {
+       "en": "a growing number of",
+       "note": "越来越多的",
+       "eg": "A growing number of people read on digital devices.",
+       "egCn": "越来越多的人在数字设备上阅读。"
+      }
+     ]
     }
    ]
   },
   {
-   "id": "let",
-   "word": "let",
-   "cn": "让",
-   "freq": 11,
-   "plans": [
+   "id": "adj",
+   "name": "形容词",
+   "groups": [
     {
-     "no": "方案一",
-     "en": "have sb do",
-     "note": "安排某人做，中性",
-     "eg": "Teachers can have students discuss the topic in groups.",
-     "egCn": "老师可以让学生分组讨论这个话题。"
+     "id": "important",
+     "word": "important",
+     "cn": "重要的",
+     "plans": [
+      {
+       "en": "essential",
+       "note": "必不可少",
+       "eg": "Reading is essential to personal growth.",
+       "egCn": "阅读对个人成长必不可少。"
+      },
+      {
+       "en": "vital",
+       "note": "至关重要",
+       "eg": "Community sports play a vital role in public health.",
+       "egCn": "社区体育在公共卫生中起至关重要的作用。"
+      },
+      {
+       "en": "of great significance",
+       "note": "意义重大，最正式",
+       "eg": "Traditional culture is of great significance to young people.",
+       "egCn": "传统文化对年轻人意义重大。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "enable sb to do",
-     "note": "使能够，正式",
-     "eg": "Online platforms enable students to learn at their own pace.",
-     "egCn": "在线平台使学生能按自己的节奏学习。"
+     "id": "many",
+     "word": "many / a lot of",
+     "cn": "很多",
+     "plans": [
+      {
+       "en": "numerous",
+       "note": "众多的",
+       "eg": "Numerous students joined the reading campaign.",
+       "egCn": "众多学生参加了阅读活动。"
+      },
+      {
+       "en": "a considerable number of",
+       "note": "相当数量的",
+       "eg": "The event attracted a considerable number of visitors.",
+       "egCn": "活动吸引了相当数量的游客。"
+      },
+      {
+       "en": "a host of",
+       "note": "大量的",
+       "eg": "A host of new books were donated to the library.",
+       "egCn": "大量新书被捐给图书馆。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "give rise to",
-     "note": "导致某事，后接名词",
-     "eg": "Long hours of screen time may give rise to sleeping problems.",
-     "egCn": "长时间看屏幕可能引发睡眠问题。"
+     "id": "good",
+     "word": "good / beneficial",
+     "cn": "好的 / 有益的",
+     "plans": [
+      {
+       "en": "rewarding",
+       "note": "有回报的",
+       "eg": "Volunteering is a highly rewarding experience.",
+       "egCn": "做志愿者是一段非常有回报的经历。"
+      },
+      {
+       "en": "constructive",
+       "note": "建设性的",
+       "eg": "Peer review offers constructive feedback on our writing.",
+       "egCn": "同伴互评给我们的写作提供建设性反馈。"
+      },
+      {
+       "en": "advantageous",
+       "note": "有利的",
+       "eg": "Early reading is advantageous to language development.",
+       "egCn": "早期阅读对语言发展有利。"
+      }
+     ]
+    },
+    {
+     "id": "bad",
+     "word": "bad / harmful",
+     "cn": "坏的 / 有害的",
+     "plans": [
+      {
+       "en": "detrimental",
+       "note": "有害的",
+       "eg": "Excessive screen time is detrimental to our eyesight.",
+       "egCn": "过度使用屏幕对视力有害。"
+      },
+      {
+       "en": "adverse",
+       "note": "不利的",
+       "eg": "Lack of sleep has an adverse effect on memory.",
+       "egCn": "睡眠不足对记忆有不利影响。"
+      },
+      {
+       "en": "negative",
+       "note": "负面的",
+       "eg": "Online rumors can have a negative impact on teenagers.",
+       "egCn": "网络谣言会对青少年产生负面影响。"
+      }
+     ]
+    },
+    {
+     "id": "clear",
+     "word": "clear / obvious",
+     "cn": "明显的",
+     "plans": [
+      {
+       "en": "evident",
+       "note": "明显的",
+       "eg": "The pattern is evident: a few items dominate the rest.",
+       "egCn": "这个模式很明显：少数项目占主导。"
+      },
+      {
+       "en": "apparent",
+       "note": "明显的",
+       "eg": "The problem has become apparent in recent years.",
+       "egCn": "这个问题在近年变得明显。"
+      },
+      {
+       "en": "manifest",
+       "note": "显而易见的，正式",
+       "eg": "The benefits of reading are manifest in daily life.",
+       "egCn": "阅读的好处在日常生活中显而易见。"
+      }
+     ]
+    },
+    {
+     "id": "easy",
+     "word": "easy / difficult",
+     "cn": "容易 / 困难",
+     "plans": [
+      {
+       "en": "straightforward",
+       "note": "简单直接的",
+       "eg": "These suggestions are practical and straightforward to follow.",
+       "egCn": "这些建议实用且易于遵循。"
+      },
+      {
+       "en": "demanding",
+       "note": "要求高的",
+       "eg": "Translating ancient texts is demanding work.",
+       "egCn": "翻译古籍是一项要求很高的工作。"
+      }
+     ]
+    },
+    {
+     "id": "few",
+     "word": "few / little",
+     "cn": "很少的",
+     "plans": [
+      {
+       "en": "scarce",
+       "note": "稀缺的",
+       "eg": "Such opportunities remain scarce in rural areas.",
+       "egCn": "这类机会在农村地区仍然稀缺。"
+      },
+      {
+       "en": "limited",
+       "note": "有限的",
+       "eg": "The library has limited space for new books.",
+       "egCn": "图书馆容纳新书的空间有限。"
+      },
+      {
+       "en": "a handful of",
+       "note": "少量的",
+       "eg": "Only a handful of students joined the debate.",
+       "egCn": "只有少量学生参加了辩论。"
+      }
+     ]
+    },
+    {
+     "id": "sure",
+     "word": "sure",
+     "cn": "确信的",
+     "plans": [
+      {
+       "en": "certain",
+       "note": "确信的",
+       "eg": "I am certain that the plan is practical.",
+       "egCn": "我确信这个计划是可行的。"
+      },
+      {
+       "en": "convinced",
+       "note": "深信的",
+       "eg": "I am convinced that the plan is practical.",
+       "egCn": "我深信这个计划是可行的。"
+      }
+     ]
+    },
+    {
+     "id": "different",
+     "word": "same / different",
+     "cn": "相同 / 不同",
+     "plans": [
+      {
+       "en": "identical",
+       "note": "完全相同的",
+       "eg": "The two versions are identical in content.",
+       "egCn": "两个版本在内容上完全相同。"
+      },
+      {
+       "en": "uniform",
+       "note": "统一的",
+       "eg": "The rules are uniform across all groups.",
+       "egCn": "规则在所有组别中是统一的。"
+      },
+      {
+       "en": "distinct",
+       "note": "截然不同的",
+       "eg": "Options vary, and each serves a distinct need.",
+       "egCn": "选项各不相同，各自满足一种不同的需求。"
+      },
+      {
+       "en": "divergent",
+       "note": "有分歧的",
+       "eg": "Opinions are divergent on this issue.",
+       "egCn": "在这个问题上意见有分歧。"
+      }
+     ]
+    },
+    {
+     "id": "useful",
+     "word": "useful",
+     "cn": "有用的",
+     "plans": [
+      {
+       "en": "beneficial",
+       "note": "有益的",
+       "eg": "Regular reading is beneficial to language learning.",
+       "egCn": "定期阅读对语言学习有益。"
+      },
+      {
+       "en": "of practical value",
+       "note": "有实用价值",
+       "eg": "These tips are of practical value to beginners.",
+       "egCn": "这些技巧对初学者有实用价值。"
+      },
+      {
+       "en": "worthwhile",
+       "note": "值得的",
+       "eg": "You will find these suggestions worthwhile.",
+       "egCn": "你会发现这些建议值得采纳。"
+      }
+     ]
     }
    ]
   },
   {
-   "id": "make",
-   "word": "make",
-   "cn": "使 / 让",
-   "freq": 140,
-   "plans": [
+   "id": "adv",
+   "name": "副词",
+   "groups": [
     {
-     "no": "方案一",
-     "en": "enable",
-     "note": "赋能，使能够",
-     "eg": "These measures enable more people to take regular exercise.",
-     "egCn": "这些措施让更多人能够规律锻炼。"
+     "id": "finally",
+     "word": "finally",
+     "cn": "最后",
+     "plans": [
+      {
+       "en": "ultimately",
+       "note": "最终",
+       "eg": "Ultimately, forming the habit matters more than the speed.",
+       "egCn": "最终，养成习惯比速度更重要。"
+      },
+      {
+       "en": "in the final analysis",
+       "note": "归根结底",
+       "eg": "In the final analysis, practice matters most.",
+       "egCn": "归根结底，练习最重要。"
+      },
+      {
+       "en": "one final point is that",
+       "note": "还有一点是",
+       "eg": "One final point is that consistency beats intensity.",
+       "egCn": "还有一点是，持续性比强度更重要。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "drive",
-     "note": "推动，促成",
-     "eg": "Public investment drives the growth of community sports.",
-     "egCn": "公共投资推动社区体育的发展。"
+     "id": "often",
+     "word": "often",
+     "cn": "经常",
+     "plans": [
+      {
+       "en": "frequently",
+       "note": "经常",
+       "eg": "Consumers frequently cannot tell good products from bad ones.",
+       "egCn": "消费者经常无法分辨产品好坏。"
+      },
+      {
+       "en": "more often than not",
+       "note": "往往",
+       "eg": "More often than not, students read for exams rather than pleasure.",
+       "egCn": "学生往往为考试而非乐趣阅读。"
+      },
+      {
+       "en": "on a regular basis",
+       "note": "定期地",
+       "eg": "Readers should review notes on a regular basis.",
+       "egCn": "读者应定期复习笔记。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "render",
-     "note": "使变得，很正式",
-     "eg": "Convenient transport renders travel much easier.",
-     "egCn": "便利的交通让出行容易得多。"
+     "id": "quickly",
+     "word": "quickly",
+     "cn": "快速地",
+     "plans": [
+      {
+       "en": "rapidly",
+       "note": "快速地",
+       "eg": "Technology has spread rapidly in recent years.",
+       "egCn": "近年来技术快速普及。"
+      },
+      {
+       "en": "swiftly",
+       "note": "迅速地",
+       "eg": "The library swiftly responded to the demand.",
+       "egCn": "图书馆迅速回应了这一需求。"
+      },
+      {
+       "en": "without delay",
+       "note": "毫不拖延地",
+       "eg": "Schools should act without delay on this issue.",
+       "egCn": "学校应毫不拖延地处理这个问题。"
+      }
+     ]
+    },
+    {
+     "id": "gradually",
+     "word": "gradually",
+     "cn": "逐渐地",
+     "plans": [
+      {
+       "en": "progressively",
+       "note": "逐步地",
+       "eg": "It rose progressively at first and then picked up speed.",
+       "egCn": "它起初逐步上升，随后加快。"
+      },
+      {
+       "en": "step by step",
+       "note": "一步一步地",
+       "eg": "Students build vocabulary step by step.",
+       "egCn": "学生一步一步地积累词汇。"
+      },
+      {
+       "en": "little by little",
+       "note": "一点一点地",
+       "eg": "Little by little, reading becomes a habit.",
+       "egCn": "一点一点地，阅读成为习惯。"
+      }
+     ]
+    },
+    {
+     "id": "widely",
+     "word": "widely",
+     "cn": "广泛地",
+     "plans": [
+      {
+       "en": "extensively",
+       "note": "广泛地",
+       "eg": "The Internet has made resources extensively available.",
+       "egCn": "互联网使资源得到广泛获取。"
+      },
+      {
+       "en": "broadly",
+       "note": "大体上 / 广泛地",
+       "eg": "The policy is broadly supported by residents.",
+       "egCn": "该政策得到居民的广泛支持。"
+      },
+      {
+       "en": "on a global scale",
+       "note": "在全球范围内",
+       "eg": "Online courses are available on a global scale.",
+       "egCn": "在线课程在全球范围内都可获取。"
+      }
+     ]
+    },
+    {
+     "id": "especially",
+     "word": "especially",
+     "cn": "尤其",
+     "plans": [
+      {
+       "en": "particularly",
+       "note": "尤其",
+       "eg": "The policy benefits young people particularly.",
+       "egCn": "该政策尤其使年轻人受益。"
+      },
+      {
+       "en": "notably",
+       "note": "值得注意的是",
+       "eg": "Reading rose among all groups, notably the elderly.",
+       "egCn": "阅读在所有群体中上升，老年人尤为明显。"
+      },
+      {
+       "en": "in particular",
+       "note": "尤其",
+       "eg": "The policy benefits young people in particular.",
+       "egCn": "该政策尤其使年轻人受益。"
+      }
+     ]
     }
    ]
   },
   {
-   "id": "use",
-   "word": "use",
-   "cn": "使用",
-   "freq": 71,
-   "plans": [
+   "id": "chart",
+   "name": "图表与短语",
+   "groups": [
     {
-     "no": "方案一",
-     "en": "make use of",
-     "note": "利用，中性偏正式",
-     "eg": "Students should make use of digital resources wisely.",
-     "egCn": "学生应明智地利用数字资源。"
+     "id": "account",
+     "word": "take up / make up",
+     "cn": "占据 / 占比例",
+     "plans": [
+      {
+       "en": "account for",
+       "note": "占比例",
+       "eg": "Working adults account for 65% of the total.",
+       "egCn": "在职成年人占总数的65%。"
+      },
+      {
+       "en": "constitute",
+       "note": "构成",
+       "eg": "Women constitute a majority of the readers.",
+       "egCn": "女性构成了读者的多数。"
+      },
+      {
+       "en": "represent",
+       "note": "占",
+       "eg": "Online readers represent 40% of the sample.",
+       "egCn": "线上读者占样本的40%。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "adopt",
-     "note": "采纳 / 采用方法",
-     "eg": "Many families adopt a balanced approach to reading.",
-     "egCn": "许多家庭采用平衡的阅读方式。"
+     "id": "goup",
+     "word": "go up",
+     "cn": "上升",
+     "plans": [
+      {
+       "en": "climb",
+       "note": "攀升",
+       "eg": "The proportion of online readers climbed steadily.",
+       "egCn": "线上读者比例稳步攀升。"
+      },
+      {
+       "en": "surge",
+       "note": "激增，幅度大",
+       "eg": "The number of readers surged after 2019.",
+       "egCn": "2019年后读者数量激增。"
+      },
+      {
+       "en": "soar",
+       "note": "飙升，幅度大",
+       "eg": "Sales soared during the holiday season.",
+       "egCn": "节日期间销量飙升。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "utilize",
-     "note": "利用，最正式",
-     "eg": "Schools can utilize AI tools to support teaching.",
-     "egCn": "学校可以利用人工智能工具辅助教学。"
-    }
-   ]
-  },
-  {
-   "id": "help",
-   "word": "help",
-   "cn": "帮助",
-   "freq": 116,
-   "plans": [
-    {
-     "no": "方案一",
-     "en": "assist",
-     "note": "协助，正式",
-     "eg": "Volunteers assist elderly residents with daily reading.",
-     "egCn": "志愿者协助老年居民日常阅读。"
+     "id": "godown",
+     "word": "go down",
+     "cn": "下降",
+     "plans": [
+      {
+       "en": "decline",
+       "note": "下降",
+       "eg": "Printed book sales declined over the same period.",
+       "egCn": "同期纸质书销量下降。"
+      },
+      {
+       "en": "drop",
+       "note": "跌落",
+       "eg": "The figure dropped sharply in the last year.",
+       "egCn": "该数字在最后一年大幅下降。"
+      },
+      {
+       "en": "plummet",
+       "note": "暴跌，幅度大",
+       "eg": "Printed book sales plummeted after 2020.",
+       "egCn": "2020年后纸质书销量暴跌。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "facilitate",
-     "note": "促进，使便利",
-     "eg": "Libraries facilitate access to printed books.",
-     "egCn": "图书馆便利了纸质书的获取。"
+     "id": "popular",
+     "word": "become popular",
+     "cn": "变得流行",
+     "plans": [
+      {
+       "en": "gain popularity",
+       "note": "获得普及",
+       "eg": "Online shopping has gained popularity among the young.",
+       "egCn": "网购在年轻人中获得普及。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "contribute to",
-     "note": "有助于，后接名词",
-     "eg": "Regular exercise contributes to better physical health.",
-     "egCn": "规律运动有助于改善身体健康。"
-    }
-   ]
-  },
-  {
-   "id": "important",
-   "word": "important",
-   "cn": "重要的",
-   "freq": 92,
-   "plans": [
-    {
-     "no": "方案一",
-     "en": "essential",
-     "note": "必不可少",
-     "eg": "Reading is essential to personal growth.",
-     "egCn": "阅读对个人成长必不可少。"
+     "id": "obvious",
+     "word": "become obvious",
+     "cn": "变得明显",
+     "plans": [
+      {
+       "en": "become apparent",
+       "note": "变得明显",
+       "eg": "The problem has become apparent in recent years.",
+       "egCn": "这个问题在近年变得明显。"
+      }
+     ]
     },
     {
-     "no": "方案二",
-     "en": "vital",
-     "note": "至关重要",
-     "eg": "Community sports play a vital role in public health.",
-     "egCn": "社区体育在公共卫生中起至关重要的作用。"
+     "id": "trend",
+     "word": "become a trend",
+     "cn": "成为趋势",
+     "plans": [
+      {
+       "en": "emerge as a trend",
+       "note": "作为一种趋势出现",
+       "eg": "Lifelong learning has emerged as a trend.",
+       "egCn": "终身学习已成为一种趋势。"
+      }
+     ]
     },
     {
-     "no": "方案三",
-     "en": "of great significance",
-     "note": "意义重大，最正式",
-     "eg": "Traditional culture is of great significance to young people.",
-     "egCn": "传统文化对年轻人意义重大。"
+     "id": "part",
+     "word": "become an important part of",
+     "cn": "成为……的重要部分",
+     "plans": [
+      {
+       "en": "play a vital role in",
+       "note": "在……中起重要作用",
+       "eg": "Exercise plays a vital role in our daily life.",
+       "egCn": "运动在我们的日常生活中起重要作用。"
+      }
+     ]
     }
    ]
   }

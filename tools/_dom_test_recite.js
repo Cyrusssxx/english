@@ -61,25 +61,54 @@ function wait(ms) { return new Promise(r => setTimeout(r, ms)); }
     else if (links[0].dataset.t !== 'rcSwaps') fail('目录首项不是用词替换表');
     else pass('目录 ' + links.length + ' 链接均指向有效分区（含顶部替换表）');
   }
-  // 3b. 顶部用词替换表：8 组 24 方案、替换短语可点、例句实词可点、无裸槽位
+  // 3b. 顶部用词替换表：六类折叠、54 组 145 方案、短语可点、无频次、无裸槽位
   const swData = JSON.parse(swaps);
-  const swGroups = d.querySelectorAll('#rcSwaps .rc-sw-g');
-  const swPlans = d.querySelectorAll('#rcSwaps .rc-sw-p');
-  if (swGroups.length !== swData.groups.length || swPlans.length !== swData.meta.plans)
-    fail(`替换表渲染 ${swGroups.length} 组 / ${swPlans.length} 方案`);
-  else pass(`替换表渲染 ${swGroups.length} 组 / ${swPlans.length} 方案`);
+  const swCats = d.querySelectorAll('#rcSwaps .rc-sw-cat');
+  const swGroups = d.querySelectorAll('#rcSwaps tr.rc-sw-g');
+  const swPlans = d.querySelectorAll('#rcSwaps .rc-sw-ph');
+  if (swCats.length !== swData.meta.categories * 2 || swGroups.length !== swData.meta.groups || swPlans.length !== swData.meta.plans * 2)
+    fail(`替换表渲染 ${swCats.length} 类 / ${swGroups.length} 组 / ${swPlans.length} 短语（应 ${swData.meta.categories * 2}/${swData.meta.groups}/${swData.meta.plans * 2}）`);
+  else pass(`前置速查表 ${swData.meta.categories} 类 + 后置例句明细 ${swData.meta.categories} 类，各 ${swPlans.length / 2} 短语`);
+  if (!d.querySelector('#rcSwaps .rc-sw-cat[open]') || !d.querySelector('#rcSwaps .rc-sw-detail .rc-sw-cat[open]'))
+    fail('两块折叠默认无展开项');
+  else pass('两块六类折叠均默认展开首类');
+  if (d.querySelector('#rcSwaps .rc-sw-tbl .rc-sw-eg')) fail('速查表误带例句');
+  else pass('前置速查表无例句列');
+  const dg = d.querySelectorAll('#rcSwaps .rc-sw-detail .rc-sw-g');
+  const de = d.querySelectorAll('#rcSwaps .rc-sw-detail .rc-sw-eg');
+  if (dg.length !== swData.meta.groups || de.length !== swData.meta.plans)
+    fail(`例句明细 ${dg.length} 组 / ${de.length} 条例句（应 ${swData.meta.groups}/${swData.meta.plans}）`);
+  else pass(`例句明细 ${dg.length} 组 / ${de.length} 条例句`);
   const chips = d.querySelectorAll('#rcSwaps .rc-sw-ph.word[data-w][data-ph="1"]');
-  if (chips.length !== swData.meta.plans) fail('替换短语可点数 ' + chips.length);
-  else pass('替换短语 ' + chips.length + ' 条均可点查词');
+  if (chips.length !== swData.meta.plans * 2) fail('替换短语可点数 ' + chips.length);
+  else pass('替换短语速查表+明细各 ' + swData.meta.plans + ' 条均可点查词');
   const badKey = [...chips].filter(x => /\bsb\b|\bsth\b/.test(x.dataset.w));
   if (badKey.length) fail('替换短语 key 残留 sb/sth: ' + badKey[0].dataset.w);
   else pass('替换短语 key 已把 sb/sth 展开为 someone/something');
-  const egWords = d.querySelectorAll('#rcSwaps .rc-sw-eg .word[data-w]');
-  if (!egWords.length || egWords.length < swData.meta.plans * 3) fail('例句可点实词过少: ' + egWords.length);
-  else pass('例句可点实词 ' + egWords.length + ' 个');
-  const rawSlot = [...d.querySelectorAll('#rcSwaps .rc-sw-ph')].filter(x => /\{\{|\}\}/.test(x.textContent));
+  const rawSlot = [...chips].filter(x => /\{\{|\}\}/.test(x.textContent));
   if (rawSlot.length) fail('替换短语含裸槽位');
   else pass('替换短语无裸槽位');
+  const freq = d.querySelectorAll('#rcSwaps .rc-sw-freq');
+  if (freq.length) fail('仍显示频次标记 ' + freq.length);
+  else pass('不显示频次');
+  const egWords = d.querySelectorAll('#rcSwaps .rc-sw-detail .rc-sw-eg .word[data-w]');
+  if (!egWords.length || egWords.length < swData.meta.plans * 3) fail('例句可点实词过少: ' + egWords.length);
+  else pass('例句可点实词 ' + egWords.length + ' 个');
+  // 例句数据本身：全部用替换方案，不残留被替换的原词
+  const banned = {
+    suggest: ['suggest'], support: ['support'], understand: ['understand'],
+    give: ['gives', 'gave'], expect: ['expect'], highlight: ['highlights'],
+    require: ['requires', 'required'], different: ['different options'], widely: ['widely'],
+  };
+  let badEg = [];
+  swData.categories.forEach(c => c.groups.forEach(g => (g.plans || []).forEach(p => {
+    (banned[g.id] || []).forEach(w => {
+      if (new RegExp('\\b' + w + '\\b', 'i').test(p.eg)) badEg.push(g.id + ': ' + p.eg);
+    });
+    if (!p.eg || !p.egCn) badEg.push(g.id + ': 例句/译文缺失');
+  })));
+  if (badEg.length) fail('例句残留原词或缺字段: ' + badEg.slice(0, 3).join(' | '));
+  else pass('全部 ' + swData.meta.plans + ' 条例句用替换方案且中英齐全');
   // 4. 英文词条可点（人名地名组除外，专名无词典释义）
   const parsed = JSON.parse(words);
   const nameN = parsed.groups.find(g => g.id === 'name').items.length;

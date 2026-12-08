@@ -42,23 +42,46 @@ function rcSentenceHtml(s) {
 function rcRenderSwaps() {
     const host = document.getElementById('rcSwaps');
     if (!host || !SWAPS) return;
-    const groups = SWAPS.groups || [];
+    const cats = SWAPS.categories || [];
+    const m = SWAPS.meta || {};
+    const chip = p => {
+        const key = String(p.en).replace(/\bsb\b/gi, 'someone').replace(/\bsth\b/gi, 'something').toLowerCase();
+        return '<span class="rc-sw-ph word" data-w="' + rcEsc(key) + '" data-ph="1">' + rcEsc(p.en) + '</span>';
+    };
+    // 前置：纯替换词速查表（六类折叠，无例句）
+    const quick = cats.map((c, ci) => {
+        const rows = (c.groups || []).map(g =>
+            '<tr class="rc-sw-g" id="rcSwQ_' + rcEsc(g.id) + '">' +
+            '<td class="rc-sw-w"><b>' + rcEsc(g.word) + '</b><span class="rc-sw-tcn">' + rcEsc(g.cn) + '</span></td>' +
+            '<td class="rc-sw-alts">' + (g.plans || []).map(p =>
+                '<span class="rc-sw-pair">' + chip(p) + '<span class="rc-sw-note">' + rcEsc(p.note) + '</span></span>').join('') +
+            '</td></tr>').join('');
+        return '<details class="rc-sw-cat" id="rcSwCat_' + rcEsc(c.id) + '"' + (ci === 0 ? ' open' : '') + '>' +
+            '<summary class="rc-sw-sum">' + rcEsc(c.name) +
+            '<span class="rc-sw-catn">' + (c.groups || []).length + ' 组</span></summary>' +
+            '<div class="rc-sw-wrap"><table class="rc-sw-tbl"><tbody>' + rows + '</tbody></table></div></details>';
+    }).join('');
+    // 后置：带例句的详细卡片（六类折叠，例句可点查词）
+    const detail = cats.map((c, ci) => {
+        const body = (c.groups || []).map(g =>
+            '<div class="rc-sw-g rc-sw-dg" id="rcSw_' + rcEsc(g.id) + '">' +
+            '<h3 class="rc-sw-t">' + rcEsc(g.word) + '<span class="rc-sw-tcn">' + rcEsc(g.cn) + '</span></h3>' +
+            (g.plans || []).map(p =>
+                '<div class="rc-sw-p"><div class="rc-sw-hd">' + chip(p) +
+                '<span class="rc-sw-note">' + rcEsc(p.note) + '</span></div>' +
+                '<div class="rc-sw-eg">' + rcSentenceHtml(p.eg) + '</div>' +
+                '<div class="rc-sw-egcn">' + rcEsc(p.egCn) + '</div></div>').join('') +
+            '</div>').join('');
+        return '<details class="rc-sw-cat rc-sw-dcat"' + (ci === 0 ? ' open' : '') + '>' +
+            '<summary class="rc-sw-sum">' + rcEsc(c.name) + ' · 例句' +
+            '<span class="rc-sw-catn">' + (c.groups || []).length + ' 组</span></summary>' +
+            '<div class="rc-sw-dbody">' + body + '</div></details>';
+    }).join('');
     host.innerHTML = '<h2 class="rc-h2 rc-sw-title">用词替换表<span class="rc-wg-n">' +
-        groups.length + ' 组 · ' + ((SWAPS.meta || {}).plans || 0) + ' 方案</span></h2>' +
-        '<p class="rc-sw-desc">' + rcEsc((SWAPS.meta || {}).desc || '') + '</p>' +
-        groups.map(g => '<div class="rc-sw-g" id="rcSw_' + rcEsc(g.id) + '">' +
-            '<h3 class="rc-sw-t">' + rcEsc(g.word) +
-            '<span class="rc-sw-tcn">' + rcEsc(g.cn) + '</span>' +
-            '<span class="rc-sw-freq">模板/范文 ×' + Number(g.freq || 0) + '</span></h3>' +
-            (g.plans || []).map(p => {
-                const key = String(p.en).replace(/\bsb\b/gi, 'someone').replace(/\bsth\b/gi, 'something').toLowerCase();
-                return '<div class="rc-sw-p">' +
-                    '<div class="rc-sw-hd"><span class="rc-sw-no">' + rcEsc(p.no) + '</span>' +
-                    '<span class="rc-sw-ph word" data-w="' + rcEsc(key) + '" data-ph="1">' + rcEsc(p.en) + '</span>' +
-                    '<span class="rc-sw-note">' + rcEsc(p.note) + '</span></div>' +
-                    '<div class="rc-sw-eg">' + rcSentenceHtml(p.eg) + '</div>' +
-                    '<div class="rc-sw-egcn">' + rcEsc(p.egCn) + '</div></div>';
-            }).join('') + '</div>').join('');
+        m.groups + ' 组 · ' + m.plans + ' 方案</span></h2>' +
+        '<p class="rc-sw-desc">' + rcEsc(m.desc || '') + '</p>' +
+        '<h3 class="rc-sw-sub">替换词速查</h3><div class="rc-sw-cats">' + quick + '</div>' +
+        '<h3 class="rc-sw-sub">例句明细</h3><div class="rc-sw-cats rc-sw-detail">' + detail + '</div>';
 }
 
 function rcRender() {

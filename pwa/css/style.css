@@ -6348,3 +6348,36 @@ html.dark .rc-sw-ph { color: #7fd4c8; }
 @media (max-width: 1180px) {
     .rc-swaps { padding-left: 32px; }
 }
+
+/* 用词替换表：六类折叠 + 速查表（2026-12-08，替掉旧卡片式） */
+.rc-sw-cats { display: flex; flex-direction: column; gap: 8px; }
+.rc-sw-cat { border: 1px solid var(--border); border-radius: 9px; background: var(--card-bg); overflow: hidden; }
+.rc-sw-sum { display: flex; align-items: center; gap: 8px; padding: 9px 12px; cursor: pointer; font-size: .94rem; font-weight: 600; color: var(--text); list-style: none; }
+.rc-sw-sum::-webkit-details-marker { display: none; }
+.rc-sw-sum::before { content: '▸'; font-size: .8rem; color: var(--text-light); transition: transform .15s; }
+.rc-sw-cat[open] > .rc-sw-sum::before { transform: rotate(90deg); }
+.rc-sw-catn { margin-left: auto; font-size: .74rem; font-weight: 400; color: var(--text-light); }
+.rc-sw-wrap { overflow-x: auto; }
+.rc-sw-tbl { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .86rem; }
+.rc-sw-tbl td { padding: 7px 12px; border-top: 1px solid var(--border); vertical-align: top; line-height: 1.7; }
+.rc-sw-tbl td:first-child { width: 26%; }
+.rc-sw-w b { font-family: var(--font-en); font-size: .92rem; color: var(--text); }
+.rc-sw-tcn { display: inline-block; margin-left: 6px; font-size: .76rem; color: var(--text-light); font-weight: 400; }
+.rc-sw-alts .rc-sw-ph { margin: 0 6px 4px 0; }
+.rc-sw-alts .rc-sw-note { margin-right: 10px; }
+@media (max-width: 640px) {
+    .rc-sw-tbl td:first-child { width: 34%; }
+    .rc-sw-tbl td { padding: 6px 9px; }
+    .rc-sw-sum { padding: 8px 9px; }
+}
+.rc-sw-pair { display: inline-block; margin: 0 10px 4px 0; }
+.rc-sw-pair .rc-sw-note { margin-right: 0; }
+@media (max-width: 640px) {
+    .rc-sw-pair { display: block; margin: 0 0 5px; }
+    .rc-sw-pair .rc-sw-note { display: inline-block; margin-left: 6px; }
+}
+.rc-sw-sub { font-size: .86rem; font-weight: 600; color: var(--text-light); margin: 14px 0 8px; }
+.rc-sw-detail { margin-top: 4px; }
+.rc-sw-dbody { padding: 10px 14px 14px; }
+.rc-sw-detail .rc-sw-g { margin: 0 0 16px; }
+.rc-sw-detail .rc-sw-g:last-child { margin-bottom: 0; }
