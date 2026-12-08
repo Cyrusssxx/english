@@ -493,7 +493,7 @@ P3_MID = [
 P2_LINKERS = [
     {'banned': 'First and foremost / The first one is', 'better': 'Primary among these is ... / The most immediate factor is ... / Chief among them is ...'},
     {'banned': 'Furthermore / What is more', 'better': 'Equally important, ... / Just as significant, ... / Beyond that, ...'},
-    {'banned': 'So / As a result（焊因果）', 'better': 'which 从句：..., which has lowered the threshold for ...'},
+    {'banned': 'So / As a result（焊因果）', 'better': 'which 从句（只挂第 2 条）：..., which has lowered the threshold for ...'},
 ]
 P3_LINKERS = [
     {'banned': 'To sum up / In conclusion', 'better': 'On balance / Taking everything into account / Given the trends above'},
@@ -507,11 +507,11 @@ P2_FRAMEWORK = [
     {'en': 'This phenomenon can be attributed to a combination of factors.', 'trans': '这一现象可归因于多种因素的综合作用。',
      'cn': '通用开头句：不承诺条数，17 年任何图表都成立；想点明条数再换 two / three / several major factors（见下方同义升级，须与正文条数一致）。'},
     {'en': 'Primary among these is + 机制句 ①', 'trans': '其中，首要的一条是……',
-     'cn': '第 1 条：高级衔接词开头，接句池里最有力的原因（押题句 / 观念 / 收入…）。'},
+     'cn': '第 1 条：高级衔接词开头，接句池里最有力的原因（押题句 / 观念 / 收入…）。不挂 which：主句已重，尾巴容易复述数据；要具体化就用 allowing / enabling + 具体动作。'},
     {'en': 'Equally important, + 机制句 ②', 'trans': '同样重要的是，……',
-     'cn': '第 2 条：换个衔接词、换个角度；句尾可用 which 从句焊因果（..., which has lowered the threshold for ...）。'},
+     'cn': '第 2 条：换个衔接词、换个角度；which 只挂这一条（..., which has lowered the threshold for ...）。尾巴必须是新信息或下游结果，不复述图表数据、不同义重复。'},
     {'en': '（可选）A further driver is + 机制句 ③', 'trans': '（可选）另一个推动因素是……',
-     'cn': '第 3 条想写就写（17 年的适配方案全是 3~4 条候选，写 3 条最稳）。'},
+     'cn': '第 3 条想写就写（17 年的适配方案全是 3~4 条候选，写 3 条最稳）；短机制句收尾即可，不再加 which。'},
 ]
 
 # 句池适配年数（fit）：该 tag 在 tools/apply_plan.py 的 17 年方案里被实际引用的年份数——
