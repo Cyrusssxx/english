@@ -3,8 +3,8 @@
   "title": "用词替换表",
   "desc": "按六类整理的写作高频简单词替换方案。每条英文例句都用该方案本身，可点查词。",
   "categories": 6,
-  "groups": 54,
-  "plans": 145
+  "groups": 67,
+  "plans": 183
  },
  "categories": [
   {
@@ -87,7 +87,7 @@
       {
        "en": "stand to gain / lose",
        "note": "有望获益 / 受损",
-       "eg": "Communities stand to benefit from these measures.",
+       "eg": "Communities stand to gain from these measures.",
        "egCn": "社区有望从这些举措中获益。"
       }
      ]
@@ -262,8 +262,8 @@
       {
        "en": "acquire",
        "note": "通过学习 / 努力获得",
-       "eg": "Young people can acquire practical skills through online courses.",
-       "egCn": "年轻人可以通过网课获得实用技能。"
+       "eg": "Students can acquire relevant knowledge through daily reading.",
+       "egCn": "学生可以通过日常阅读获得相关知识。"
       }
      ]
     },
@@ -594,7 +594,7 @@
       {
        "en": "bring into focus",
        "note": "使凸显",
-       "eg": "The chart brings into focus the gap between age groups.",
+       "eg": "The chart brings the gap between age groups into focus.",
        "egCn": "图表使年龄组之间的差距凸显出来。"
       }
      ]
@@ -749,6 +749,31 @@
        "egCn": "越来越多的人在数字设备上阅读。"
       }
      ]
+    },
+    {
+     "id": "equally",
+     "word": "Equally importantly",
+     "cn": "同样重要的是",
+     "plans": [
+      {
+       "en": "More importantly",
+       "note": "更重要的是",
+       "eg": "More importantly, regular practice reinforces the habit.",
+       "egCn": "更重要的是，定期练习强化了这个习惯。"
+      },
+      {
+       "en": "Equally significant is that",
+       "note": "同样重要的是，倒装",
+       "eg": "Equally significant is that reading builds empathy.",
+       "egCn": "同样重要的是，阅读培养同理心。"
+      },
+      {
+       "en": "Of equal importance is",
+       "note": "同等重要的是，倒装",
+       "eg": "Of equal importance is the fact that practice reinforces the habit.",
+       "egCn": "同等重要的是，练习强化了这个习惯。"
+      }
+     ]
     }
    ]
   },
@@ -870,8 +895,8 @@
       {
        "en": "apparent",
        "note": "明显的",
-       "eg": "The problem has become apparent in recent years.",
-       "egCn": "这个问题在近年变得明显。"
+       "eg": "The difference is apparent from the two figures.",
+       "egCn": "两个数字之间的差异很明显。"
       },
       {
        "en": "manifest",
@@ -999,6 +1024,225 @@
        "egCn": "你会发现这些建议值得采纳。"
       }
      ]
+    },
+    {
+     "id": "real",
+     "word": "real",
+     "cn": "真实的",
+     "plans": [
+      {
+       "en": "genuine",
+       "note": "真实的，非表面",
+       "eg": "The figures reveal a genuine problem with online learning.",
+       "egCn": "数据揭示了在线学习中一个真实的问题。"
+      },
+      {
+       "en": "tangible",
+       "note": "实实在在的",
+       "eg": "Regular exercise brings tangible benefits to physical health.",
+       "egCn": "规律锻炼给身体健康带来实实在在的好处。"
+      },
+      {
+       "en": "actual",
+       "note": "实际的",
+       "eg": "The actual cost is far lower than expected.",
+       "egCn": "实际成本远低于预期。"
+      }
+     ]
+    },
+    {
+     "id": "main",
+     "word": "main / major",
+     "cn": "主要的",
+     "plans": [
+      {
+       "en": "primary",
+       "note": "首要的",
+       "eg": "Behind this pattern lie several primary reasons.",
+       "egCn": "这一模式背后有若干首要原因。"
+      },
+      {
+       "en": "principal",
+       "note": "最主要的",
+       "eg": "The principal reason is the rising cost of printed books.",
+       "egCn": "最主要的原因是纸质书成本上升。"
+      },
+      {
+       "en": "significant",
+       "note": "显著的",
+       "eg": "The policy has brought a significant improvement in daily life.",
+       "egCn": "该政策给日常生活带来了显著改善。"
+      }
+     ]
+    },
+    {
+     "id": "possible",
+     "word": "possible",
+     "cn": "可能的",
+     "plans": [
+      {
+       "en": "potential",
+       "note": "潜在的",
+       "eg": "These figures offer potential explanations for the change.",
+       "egCn": "这些数据为这一变化提供了可能的解释。"
+      },
+      {
+       "en": "plausible",
+       "note": "看似合理的",
+       "eg": "The report offers a plausible explanation for the trend.",
+       "egCn": "报告为这一趋势提供了看似合理的解释。"
+      },
+      {
+       "en": "feasible",
+       "note": "可行的",
+       "eg": "Online courses make lifelong learning feasible for working adults.",
+       "egCn": "在线课程让在职成年人终身学习成为可能。"
+      }
+     ]
+    },
+    {
+     "id": "enough",
+     "word": "enough",
+     "cn": "足够的",
+     "plans": [
+      {
+       "en": "sufficient",
+       "note": "充足的",
+       "eg": "A simple record of daily use is often sufficient to spot the problem.",
+       "egCn": "一份简单的日常使用记录往往足以发现问题。"
+      },
+      {
+       "en": "adequate",
+       "note": "足够的，够用",
+       "eg": "The current measures are adequate to address the problem.",
+       "egCn": "目前的措施足以解决这个问题。"
+      }
+     ]
+    },
+    {
+     "id": "convenient",
+     "word": "convenient",
+     "cn": "方便的",
+     "plans": [
+      {
+       "en": "accessible",
+       "note": "易接近 / 易获取的",
+       "eg": "The venue is accessible to all participants.",
+       "egCn": "场地对所有参与者都便利可达。"
+      },
+      {
+       "en": "user-friendly",
+       "note": "易用的",
+       "eg": "The app is user-friendly for elderly residents.",
+       "egCn": "这个应用对老年居民很易用。"
+      },
+      {
+       "en": "hassle-free",
+       "note": "省事的",
+       "eg": "Online booking makes travel hassle-free for local residents.",
+       "egCn": "在线预订让本地居民出行省事。"
+      }
+     ]
+    },
+    {
+     "id": "simple",
+     "word": "simple",
+     "cn": "简单的",
+     "plans": [
+      {
+       "en": "straightforward",
+       "note": "简单直接的",
+       "eg": "The instructions are straightforward to follow.",
+       "egCn": "这些说明简单易懂。"
+      },
+      {
+       "en": "uncomplicated",
+       "note": "不复杂的",
+       "eg": "The design is uncomplicated yet effective.",
+       "egCn": "这个设计不复杂但有效。"
+      },
+      {
+       "en": "minimal",
+       "note": "极简的",
+       "eg": "A minimal record of daily use is often sufficient.",
+       "egCn": "一份极简的日常使用记录往往就够。"
+      }
+     ]
+    },
+    {
+     "id": "ordinary",
+     "word": "ordinary",
+     "cn": "普通的",
+     "plans": [
+      {
+       "en": "everyday",
+       "note": "日常的",
+       "eg": "Greener choices fit easily into everyday routines.",
+       "egCn": "环保选择很容易融入日常起居。"
+      },
+      {
+       "en": "routine",
+       "note": "常规的",
+       "eg": "Exercise has become a routine part of their lives.",
+       "egCn": "锻炼已成为他们生活中的常规部分。"
+      },
+      {
+       "en": "commonplace",
+       "note": "常见的",
+       "eg": "Online learning is now commonplace among young people.",
+       "egCn": "在线学习如今在年轻人中很常见。"
+      }
+     ]
+    },
+    {
+     "id": "attractive",
+     "word": "attractive",
+     "cn": "有吸引力的",
+     "plans": [
+      {
+       "en": "appealing",
+       "note": "有吸引力的",
+       "eg": "Renewable energy is increasingly appealing to young buyers.",
+       "egCn": "可再生能源对年轻买家越来越有吸引力。"
+      },
+      {
+       "en": "desirable",
+       "note": "值得拥有的",
+       "eg": "A balanced lifestyle is desirable for long-term health.",
+       "egCn": "平衡的生活方式对长期健康是可取的。"
+      },
+      {
+       "en": "enticing",
+       "note": "诱人的",
+       "eg": "The discounts make second-hand goods enticing to students.",
+       "egCn": "折扣让二手商品对学生很有吸引力。"
+      }
+     ]
+    },
+    {
+     "id": "quick",
+     "word": "quick",
+     "cn": "快速的",
+     "plans": [
+      {
+       "en": "brief",
+       "note": "短暂的",
+       "eg": "Entertainment offers a brief break from demanding work.",
+       "egCn": "娱乐让人从繁重的工作中得到短暂休息。"
+      },
+      {
+       "en": "prompt",
+       "note": "迅速的",
+       "eg": "The library made a prompt response to the demand.",
+       "egCn": "图书馆迅速回应了这一需求。"
+      },
+      {
+       "en": "immediate",
+       "note": "即时的",
+       "eg": "Online platforms offer immediate feedback to learners.",
+       "egCn": "在线平台给学习者提供即时反馈。"
+      }
+     ]
     }
    ]
   },
@@ -1114,8 +1358,8 @@
       {
        "en": "extensively",
        "note": "广泛地",
-       "eg": "The Internet has made resources extensively available.",
-       "egCn": "互联网使资源得到广泛获取。"
+       "eg": "Students can read extensively on a wide range of topics.",
+       "egCn": "学生可以广泛阅读各种主题的材料。"
       },
       {
        "en": "broadly",
@@ -1153,6 +1397,81 @@
        "note": "尤其",
        "eg": "The policy benefits young people in particular.",
        "egCn": "该政策尤其使年轻人受益。"
+      }
+     ]
+    },
+    {
+     "id": "surely",
+     "word": "surely",
+     "cn": "肯定地",
+     "plans": [
+      {
+       "en": "undoubtedly",
+       "note": "毫无疑问地",
+       "eg": "Lifelong learning will undoubtedly bring far-reaching benefits.",
+       "egCn": "终身学习无疑会带来深远影响。"
+      },
+      {
+       "en": "certainly",
+       "note": "肯定地",
+       "eg": "The plan will certainly benefit both individuals and society.",
+       "egCn": "该计划肯定会让个人和社会都受益。"
+      },
+      {
+       "en": "without question",
+       "note": "毫无疑问",
+       "eg": "Without question, practice is the key to progress.",
+       "egCn": "毫无疑问，练习是进步的关键。"
+      }
+     ]
+    },
+    {
+     "id": "actually",
+     "word": "actually",
+     "cn": "实际上",
+     "plans": [
+      {
+       "en": "in practice",
+       "note": "在实践中",
+       "eg": "In practice, the rules are strictly enforced.",
+       "egCn": "在实践中，这些规则得到严格执行。"
+      },
+      {
+       "en": "in reality",
+       "note": "实际上",
+       "eg": "In reality, the plan brings both gains and costs.",
+       "egCn": "实际上，该计划既带来收益也带来成本。"
+      },
+      {
+       "en": "genuinely",
+       "note": "真正地",
+       "eg": "The policy genuinely benefits local residents.",
+       "egCn": "该政策真正让本地居民受益。"
+      }
+     ]
+    },
+    {
+     "id": "truly",
+     "word": "truly",
+     "cn": "真正地",
+     "plans": [
+      {
+       "en": "genuinely",
+       "note": "真正地",
+       "eg": "Your success is genuinely impressive and inspiring.",
+       "egCn": "你的成功确实令人印象深刻、鼓舞人心。"
+      },
+      {
+       "en": "in truth",
+       "note": "事实上",
+       "eg": "In truth, the change brings both gains and costs.",
+       "egCn": "事实上，这一变化既带来收益也带来成本。"
+      },
+      {
+       "en": "indeed",
+       "note": "确实",
+       "eg": "Reading indeed lays a solid foundation for learning.",
+       "egCn": "阅读确实为学习打下坚实基础。"
       }
      ]
     }
