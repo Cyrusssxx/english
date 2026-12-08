@@ -265,7 +265,7 @@ MECH = [
     # 仍追加在末尾，不插队：老句 tag 引用与 apply_plan 的 f:tag 全部不动。
     (3, '逐利', 'Some providers put immediate profit first, which leaves quality and safety poorly managed.',
      '一些商家把眼前利润放在首位，导致质量与安全疏于管理。'),
-    (3, '规则滞后', 'Rules have not kept pace with how quickly {{topic}} has spread.',
+    (3, '规则滞后', 'Rules have not kept pace with how rapidly {{topic}} has spread.',
      '规则的更新速度，赶不上 {{topic}} 扩散的速度。'),
     # ── 2026-11-20 追加：从原范文提炼的「无槽」机制句 + 论证功能句 ──
     # 用户定调：① 纯原因句和论证功能句都要；② 一律不留 {{topic}} 槽（用 this shift / it 指代），
@@ -273,7 +273,7 @@ MECH = [
     # 仍追加末尾、不插队：老句索引与 apply_plan 的 f:tag 引用全部不动。
     (3, '技术降本', 'Technology has steadily lowered the cost of what once required far more time and money.',
      '技术不断降低那些过去需要更多时间和金钱才能获得的东西的成本。'),
-    (3, '供给响应', 'Suppliers have noticed the demand and moved quickly to meet it.',
+    (3, '供给响应', 'Suppliers have noticed the demand and moved swiftly to meet it.',
      '供给方察觉到了需求，并迅速作出回应。'),
     (3, '需求叠加', 'Different groups have piled their needs on top of one another, and supply has struggled to keep pace.',
      '不同群体的需求层层叠加，供给已经难以跟上。'),
@@ -304,7 +304,7 @@ MECH = [
     (2, '营销', 'Careful marketing has made {{topic}} look like a natural part of modern life.',
      '精心设计的营销，使 {{topic}} 看起来像现代生活理所当然的一部分。'),
     # 负面题专用（为什么出问题）
-    (2, '信息不对称', 'Consumers often cannot tell good {{topic}} from bad until it is too late.',
+    (2, '信息不对称', 'Consumers frequently cannot tell good {{topic}} from bad until it is too late.',
      '消费者往往直到为时已晚，才分得清 {{topic}} 的好坏。'),
     (2, '从众焦虑', 'The fear of missing out pushes people into {{topic}} before they have thought it through.',
      '害怕错过的焦虑，促使人们还没想清楚就投入 {{topic}}。'),
@@ -333,14 +333,14 @@ MECH = [
      '及时的帮助在紧急情况下能起决定作用。'),                 # NO12 二段②
     (3, '门槛降低', 'Courses open to communities and workplaces encourage more people to take part.',
      '向社区和职场开放的课程，鼓励更多人参与。'),                   # NO12 二段③
-    (3, '机会供给', 'Developments in research, technology and business provide attractive opportunities.',
+    (3, '机会供给', 'Developments in research, technology and business provide appealing opportunities.',
      '研究、技术和商业的发展提供了有吸引力的机会。'),                               # NO13 二段②
     (3, '互补优势', 'They can apply what they learned abroad while benefiting from local knowledge.',
      '他们能运用在海外所学，同时受益于本地经验。'),                         # NO13 二段③
     # ── 2026-11-20 第四批：可套用性审查补的 6 个空白角度 ──
     # 逐句核对 NO6-15 第二段 31 条机制后，发现这 6 个角度原池完全没有
     # （出生率 / 亲情 / 声誉 / 促销 / 线下即时 / 硬件设施）。仍追加末尾，老句下标与 f:tag 不动。
-    (3, '人口转型', 'Falling birth rates have gradually reduced the proportion of younger people in the population.',
+    (3, '人口转型', 'Falling birth rates have progressively reduced the proportion of younger people in the population.',
      '出生率下降，逐渐压低了年轻人口在总人口中的比重。'),                  # NO14 二段③
     (3, '亲情', 'Many people now value living close to their families more than a higher salary elsewhere.',
      '如今许多人更看重离家人近，而不是在别处拿更高薪水。'),              # NO13 二段④
@@ -432,7 +432,7 @@ P3_FW_POS = [
      'cn': '收束句：承接上面已给的对策说「成效能否保持」，不再凭空预测趋势会继续。'},
 ]
 P3_FW_NEG = [
-    {'en': 'On balance, the figures reveal a real problem with {{topic}}.',
+    {'en': 'On balance, the figures reveal a genuine problem with {{topic}}.',
      'trans': '总的来说，这些数据表明 {{topic}} 确实存在问题。',
      'cn': '立场句：负面题直接用，{{topic}} 按题目替换。'},
     {'en': 'To address this problem, + 对策句 ①', 'trans': '要解决这一问题，……',
@@ -453,10 +453,10 @@ P3_FW_MID = [
      'cn': '收束句：给一条条件性判断——代价有没有被像收益一样对待。比「取决于管理」实在，比「福祉还是负担」轻。'},
 ]
 P3_NEG = [
-    sent('On balance, the figures reveal a real problem with {{topic}}.',
+    sent('On balance, the figures reveal a genuine problem with {{topic}}.',
          '总的来说，这些数据表明 {{topic}} 确实存在问题。',
          [[S('On balance', 'trans'), S(', the figures', 't'), S(' reveal', 'p'),
-           S(' a real problem with {{topic}}', 'o'), S('.', '')]]),
+           S(' a genuine problem with {{topic}}', 'o'), S('.', '')]]),
     sent('Such measures would address the problem at its source.',
          '这类举措能从根源上解决问题。',
          [[S('Such measures', 't'), S(' would address', 'p'),
@@ -564,19 +564,19 @@ SUBJ_POS = [
     (3, '学校', 'Schools can build {{topic}} into daily routines instead of treating it as an extra.', '学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。'),
     (3, '家庭', 'Families matter most: children copy what adults do far more than what they are told.', '家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。'),
     (3, '企业/平台', 'Companies can make {{topic}} cheaper and easier to use, so that it reaches more people.', '企业可以让 {{topic}} 更低价、更便捷，从而让更多人能够使用。'),
-    (3, '媒体', 'Media should report on {{topic}} honestly, without exaggerating its benefits or its risks.', '媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。'),
-    (3, '个人', 'Individuals should choose what fits their own situation rather than follow the crowd.', '个人应按自身情况选择，而不是随大流。'),
+    (3, '媒体', 'Media ought to report on {{topic}} honestly, without exaggerating its benefits or its risks.', '媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。'),
+    (3, '个人', 'Individuals ought to choose what fits their own situation rather than follow the crowd.', '个人应按自身情况选择，而不是随大流。'),
     (2, '政府·长效', 'Clear rules and steady funding matter more than one-off campaigns.', '明确的规则和持续投入，比一次性活动更重要。'),
     (2, '平台·设计', 'Platforms should design simple, honest services instead of ones that hold users\u2019 attention for as long as possible.', '平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。'),
-    (2, '媒体·展示', 'Documentaries and short videos can show how {{topic}} works in real life.', '纪录片和短视频可以展示 {{topic}} 在现实生活中的运作方式。'),
+    (2, '媒体·展示', 'Documentaries and short videos can demonstrate how {{topic}} works in real life.', '纪录片和短视频可以展示 {{topic}} 在现实生活中的运作方式。'),
     (2, '个人·习惯', 'Small habits matter: a little {{topic}} every day adds up over a year.', '小习惯很重要：每天一点 {{topic}}，日积月累一年下来就不一样。'),
 ]
 SUBJ_NEG = [
-    (3, '政府', 'Authorities should set clear limits and make sure they are actually enforced.', '政府应设定明确的上限，并确保真正执行。'),
-    (3, '学校/家庭', 'Schools and families should warn young people before the habit takes hold.', '学校和家庭应在坏习惯形成之前提醒年轻人。'),
+    (3, '政府', 'Authorities should set clear limits and make sure they are genuinely enforced.', '政府应设定明确的上限，并确保真正执行。'),
+    (3, '学校/家庭', 'Schools and families ought to warn young people before the habit takes hold.', '学校和家庭应在坏习惯形成之前提醒年轻人。'),
     (3, '家庭', 'Parents who ignore their own habits cannot expect children to do better.', '父母若放任自己的坏习惯，就别指望孩子能做得更好。'),
-    (3, '企业/平台', 'Platforms should label or restrict content that encourages misuse.', '平台应对诱导滥用的内容加以标注或限制。'),
-    (3, '媒体', 'Media should report the real risks rather than treat them as scare stories.', '媒体应报道真实风险，而不是把它当成吓人的故事。'),
+    (3, '企业/平台', 'Platforms ought to label or restrict content that encourages misuse.', '平台应对诱导滥用的内容加以标注或限制。'),
+    (3, '媒体', 'Media ought to report the genuine risks rather than treat them as scare stories.', '媒体应报道真实风险，而不是把它当成吓人的故事。'),
     (3, '个人', 'Individuals need to watch their own habits instead of assuming they are safe.', '个人需要留意自己的习惯，而不是想当然认为没问题。'),
     (2, '企业·雇主', 'Employers should find out why experienced staff are the least satisfied, not just look at the overall figure.', '雇主应弄清为什么资深员工最不满意，而不是只看总体数字。'),
     (2, '企业·管理', 'A company that ignores this gap will lose the very people it most depends on.', '忽视这一差距的公司，会失去它最依赖的那批人。'),
@@ -587,7 +587,7 @@ SUBJ_NEG = [
 
 # 第三段通用功能句（2026-11-20 从原范文提炼，无槽）：三个版本共用，fit 高 → 前端置顶
 P3_EXTRA = [
-    (3, '立场·中性', 'We should bear in mind that what is at stake goes far beyond the figures themselves.',
+    (3, '立场·中性', 'We ought to bear in mind that what is at stake goes far beyond the figures themselves.',
      '我们应当记住，真正关键的远不止这些数字本身。'),
     (3, '收尾·回扣', 'In this way, it can become a lasting source of benefit rather than a passing fashion.',
      '这样，它才能成为长久的益处来源，而非一时的风潮。'),
@@ -597,7 +597,7 @@ P3_EXTRA = [
      '若这些措施得以落实，发展与保护之间的平衡便指日可待。'),
     # 2026-11-20 第三批：图表范文第三段原句原型（NO6–15 首句 "We should bear in mind that X is of great
     # importance to Y" 与双主体对策 "A should …, while B should …"）——原句在池里没有对应，直取挖槽。
-    (3, '立场·重要性', 'We should bear in mind that {{topic}} is of great importance to long-term development.',
+    (3, '立场·重要性', 'We ought to bear in mind that {{topic}} is of great importance to long-term development.',
      '我们应当记住，{{topic}} 对长远发展至关重要。'),
     (3, '分工·协同', 'Authorities can set the rules, but only providers and users can make them work in practice.',
      '政府可以制定规则，但只有供给方与使用者才能让规则真正落地。'),
@@ -756,7 +756,7 @@ TPL_SWAPS = [
      'alts': [
          {'en': 'The two charts above track the changes in {{topic1}} and {{topic2}} respectively from {{time1}} to {{time2}}.',
           'cn': '上述两张图分别追踪了 {{time1}} 至 {{time2}} 期间 {{topic1}} 与 {{topic2}} 的变化。'},
-         {'en': 'What the two charts above show is how {{topic1}} and {{topic2}} each changed from {{time1}} to {{time2}}.',
+         {'en': 'What the two charts above reveal is how {{topic1}} and {{topic2}} each changed from {{time1}} to {{time2}}.',
           'cn': '两张图展示的是 {{time1}} 至 {{time2}} 期间 {{topic1}} 与 {{topic2}} 各自的变化。'},
      ]},
     # ── 第一段 · 走势描述 ──
@@ -806,7 +806,7 @@ TPL_SWAPS = [
           'cn': '这样持续用力，成效才不会悄然流失。'},
      ]},
     # ── 第三段 · 负面版 ──
-    {'match': 'On balance, the figures reveal a real problem with {{topic}}',
+    {'match': 'On balance, the figures reveal a genuine problem with {{topic}}',
      'tag': '第三段立场', 'tips': '负面题开场表态，别写成「好坏参半」',
      'alts': [
          {'en': 'On balance, the figures expose a genuine weakness in {{topic}}.',
@@ -826,7 +826,7 @@ TPL_SWAPS = [
     {'match': 'On balance, the figures reveal both gains and costs in {{topic}}',
      'tag': '第三段立场', 'tips': '双面题开场：先承认两面并存，再给判断条件',
      'alts': [
-         {'en': 'On balance, the figures show {{topic}} yielding both benefits and drawbacks at the same time.',
+         {'en': 'On balance, the figures reveal {{topic}} yielding both benefits and drawbacks at the same time.',
           'cn': '总的来说，这些数据表明 {{topic}} 同时带来好处与弊端。'},
          {'en': 'Taken together, the figures present a mixed picture of {{topic}}, with promise and pressure side by side.',
           'cn': '综合来看，这些数据呈现出 {{topic}} 的复杂面貌：希望与压力并存。'},

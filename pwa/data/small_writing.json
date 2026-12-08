@@ -133,7 +133,7 @@
   [
    "achievement",
    "取得的成就",
-   "As far as {{topic}} is concerned, your success in {{achievement}} is truly impressive and inspiring."
+   "As far as {{topic}} is concerned, your success in {{achievement}} is genuinely impressive and inspiring."
   ],
   [
    "performance",
@@ -494,7 +494,7 @@
      "must": false,
      "freq": 3,
      "tag": "问候",
-     "alts": "I am truly glad to hear from you / It is a real pleasure to hear from you."
+     "alts": "I am genuinely glad to hear from you / It is a real pleasure to hear from you."
     },
     {
      "en": "We greatly appreciate all students for sparing your precious time to pay attention to this notice.",
@@ -736,7 +736,7 @@
    "label": "第二段 · 建议类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
+     "en": "One point worth noting is that {{ving}} {{topic}} into practice can help you grasp {{detail}} better.",
      "cn": "值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。",
      "tier": "must",
      "must": true,
@@ -744,7 +744,7 @@
      "tag": "具体展开"
     },
     {
-     "en": "In particular, you are advised to {{action}} around {{topic}} so that you can gradually improve {{detail}}.",
+     "en": "In particular, you are advised to {{action}} around {{topic}} so that you can progressively enhance {{detail}}.",
      "cn": "具体来说，建议你围绕{{topic}}来{{action}}，这样能逐步改善{{detail}}。",
      "tier": "ammo",
      "must": false,
@@ -913,7 +913,7 @@
      "tag": "具体展开"
     },
     {
-     "en": "As far as {{topic}} is concerned, your success in {{achievement}} is truly impressive and inspiring.",
+     "en": "As far as {{topic}} is concerned, your success in {{achievement}} is genuinely impressive and inspiring.",
      "cn": "你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。",
      "tier": "ammo",
      "must": false,
@@ -1283,7 +1283,7 @@
    "label": "第二段 · 观点类 第二句（我的看法）",
    "items": [
     {
-     "en": "One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
+     "en": "One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, particularly {{detail}}.",
      "cn": "值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。",
      "tag": "具体展开",
      "tier": "must",
@@ -1307,7 +1307,7 @@
    "label": "第二段 · 观点类 第三句（为什么这样看）",
    "items": [
     {
-     "en": "Works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in ordinary moments.",
+     "en": "Works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in everyday moments.",
      "cn": "此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
      "tag": "理由 / 深化",
      "tier": "must",
@@ -1454,7 +1454,7 @@
     ],
     [
      "p2_advice_s2#0",
-     "One point worth noting is that {{ving}} {{topic}} into practice can help you understand {{detail}} better.",
+     "One point worth noting is that {{ving}} {{topic}} into practice can help you grasp {{detail}} better.",
      "值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。"
     ],
     [
@@ -1936,7 +1936,7 @@
     ],
     [
      "p2s1#0",
-     "To be more specific, I would be truly grateful for your valuable insight regarding the following points.",
+     "To be more specific, I would be genuinely grateful for your valuable insight regarding the following points.",
      "具体而言，对于以下几点，若能得到您的宝贵指点我将不胜感激。"
     ],
     [
@@ -1995,7 +1995,7 @@
     ],
     [
      "p2_opinion_s2#0",
-     "One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, especially {{detail}}.",
+     "One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, particularly {{detail}}.",
      "值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。"
     ],
     [
@@ -2005,7 +2005,7 @@
     ],
     [
      "p2_opinion_s3#0",
-     "Works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in ordinary moments.",
+     "Works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in everyday moments.",
      "此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。"
     ],
     [
@@ -2558,7 +2558,7 @@
        "cn": "参加在线课程或寻求专业指导"
       },
       "gain": {
-       "en": "learn useful translation techniques more quickly and avoid common mistakes",
+       "en": "learn useful translation techniques more rapidly and avoid common mistakes",
        "cn": "更快学到有用的翻译技巧并避免常见错误"
       }
      }
@@ -2670,7 +2670,7 @@
        "cn": "参加在线课程或寻求专业指导"
       },
       "result": {
-       "en": "learn useful translation techniques more quickly and avoid common mistakes",
+       "en": "learn useful translation techniques more rapidly and avoid common mistakes",
        "cn": "更快学到有用的翻译技巧并避免常见错误"
       }
      },
@@ -2816,7 +2816,7 @@
      "freq": 1
     },
     {
-     "en": "I especially enjoy {{activity}}, as it gives us time to catch up and enjoy each other's company.",
+     "en": "I particularly enjoy {{activity}}, as it gives us time to catch up and enjoy each other's company.",
      "cn": "我特别喜欢{{activity}}，因为这给了我们叙旧和享受彼此陪伴的时间。",
      "tag": "个人感受",
      "cat": "介绍·说明",
@@ -2871,7 +2871,7 @@
      "freq": 2
     },
     {
-     "en": "There are probably several reasons for this change in {{topic}}.",
+     "en": "There are probably several reasons for this shift in {{topic}}.",
      "cn": "{{topic}}出现这一变化可能有几个原因。",
      "tag": "原因",
      "cat": "原因·解释",
@@ -2977,14 +2977,14 @@
    "title": "小作文 · 第三段（收尾）",
    "subtitle": "期待回复 / 客套收尾 + 落款",
    "skeleton": {
-    "en": "I hope you will find these suggestions useful. I look forward to your reply.",
+    "en": "I hope you will find these suggestions beneficial. I look forward to your reply.",
     "cn": "希望你觉得这些建议有用。期待你的回复。"
    },
    "skeletons": [
     {
      "name": "建议信",
      "tip": "希望建议有用 + 期待回复",
-     "en": "I hope you will find these suggestions useful. Looking forward to your reply.\nYours sincerely,\nLi Ming",
+     "en": "I hope you will find these suggestions beneficial. Looking forward to your reply.\nYours sincerely,\nLi Ming",
      "cn": "希望你觉得这些建议有用。期待你的回复。\n你真诚的，\n李明"
     },
     {
@@ -3047,11 +3047,11 @@
      "freq": 3
     },
     {
-     "en": "I am sure you will not only enjoy {{experience}} but also gain {{benefit}}.",
+     "en": "I am certain you will not only enjoy {{experience}} but also gain {{benefit}}.",
      "cn": "我相信你不仅能享受{{experience}}，还能收获{{benefit}}。",
      "def": {
       "benefit": {
-       "en": "a great deal of useful experience",
+       "en": "a great deal of worthwhile experience",
        "cn": "大量有用的经验"
       }
      },

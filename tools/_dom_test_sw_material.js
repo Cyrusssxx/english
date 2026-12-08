@@ -45,7 +45,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     'An interactive session will allow participants',
     'Our play is based on {{work}}',
     'It will feature lively dialogue',
-    'I especially enjoy {{activity}}',
+    'I particularly enjoy {{activity}}',
     'The primary reason for {{topic}} is that {{reason}}',
     'Could we reschedule our meeting for {{time}}',
   ];
