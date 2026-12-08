@@ -2,6 +2,7 @@
    英文词条可点查词（复用 dict.js 的词典/词组 + writing_senses + wordnotes）。
    旧的作文速记（骨架/句池/30天计划/划词高亮）已全部移除——功能并入大/小作文页。 */
 let RC = null;
+let SWAPS = null;
 
 function rcEsc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -24,6 +25,40 @@ function rcWordSpan(text, clickable) {
     // key 去掉括号注释（如 artificial intelligence (AI) → 主体词组），显示保留原文
     const key = String(text).replace(/\([^)]*\)/g, '').trim().toLowerCase();
     return `<span class="rcw word" data-w="${rcEsc(key)}" data-ph="1">${rcEsc(text)}</span>`;
+}
+
+/* ==================== 顶部用词替换表 ==================== */
+/** 例句逐词包 .word，虚词和标点跳过（复用 RC_STOP 与全局捕获查词委托）。 */
+function rcSentenceHtml(s) {
+    return String(s || '').split(/(\s+)/).map(tok => {
+        if (/^\s+$/.test(tok)) return ' ';
+        const m = tok.match(/^([A-Za-z][A-Za-z'-]*)(.*)$/);
+        if (!m) return rcEsc(tok);
+        if (RC_STOP.has(m[1].toLowerCase())) return rcEsc(tok);
+        return '<span class="word" data-w="' + rcEsc(m[1].toLowerCase()) + '">' + rcEsc(m[1]) + '</span>' + rcEsc(m[2]);
+    }).join('');
+}
+
+function rcRenderSwaps() {
+    const host = document.getElementById('rcSwaps');
+    if (!host || !SWAPS) return;
+    const groups = SWAPS.groups || [];
+    host.innerHTML = '<h2 class="rc-h2 rc-sw-title">用词替换表<span class="rc-wg-n">' +
+        groups.length + ' 组 · ' + ((SWAPS.meta || {}).plans || 0) + ' 方案</span></h2>' +
+        '<p class="rc-sw-desc">' + rcEsc((SWAPS.meta || {}).desc || '') + '</p>' +
+        groups.map(g => '<div class="rc-sw-g" id="rcSw_' + rcEsc(g.id) + '">' +
+            '<h3 class="rc-sw-t">' + rcEsc(g.word) +
+            '<span class="rc-sw-tcn">' + rcEsc(g.cn) + '</span>' +
+            '<span class="rc-sw-freq">模板/范文 ×' + Number(g.freq || 0) + '</span></h3>' +
+            (g.plans || []).map(p => {
+                const key = String(p.en).replace(/\bsb\b/gi, 'someone').replace(/\bsth\b/gi, 'something').toLowerCase();
+                return '<div class="rc-sw-p">' +
+                    '<div class="rc-sw-hd"><span class="rc-sw-no">' + rcEsc(p.no) + '</span>' +
+                    '<span class="rc-sw-ph word" data-w="' + rcEsc(key) + '" data-ph="1">' + rcEsc(p.en) + '</span>' +
+                    '<span class="rc-sw-note">' + rcEsc(p.note) + '</span></div>' +
+                    '<div class="rc-sw-eg">' + rcSentenceHtml(p.eg) + '</div>' +
+                    '<div class="rc-sw-egcn">' + rcEsc(p.egCn) + '</div></div>';
+            }).join('') + '</div>').join('');
 }
 
 function rcRender() {
@@ -65,9 +100,10 @@ function rcRender() {
         </section>`;
     }).join('');
     if (links) {
-        links.innerHTML = groups.map(g =>
-            `<a class="lv1" href="#rcG_${rcEsc(g.id)}" data-t="rcG_${rcEsc(g.id)}">${rcEsc(g.icon || '')} ${rcEsc(g.name)}</a>`
-        ).join('');
+        links.innerHTML = '<a class="lv1" href="#rcSwaps" data-t="rcSwaps">用词替换表</a>' +
+            groups.map(g =>
+                `<a class="lv1" href="#rcG_${rcEsc(g.id)}" data-t="rcG_${rcEsc(g.id)}">${rcEsc(g.icon || '')} ${rcEsc(g.name)}</a>`
+            ).join('');
     }
     const foot = document.getElementById('rcFoot');
     if (foot) {
@@ -275,11 +311,16 @@ async function rcInit() {
         const res = await fetch('data/writing_words.json');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         RC = await res.json();
+        try {
+            const swRes = await fetch('data/word_swaps.json');
+            if (swRes && swRes.ok) SWAPS = await swRes.json();
+        } catch (e) { SWAPS = null; }
     } catch (e) {
         const h = document.getElementById('rcGroups');
         if (h) h.innerHTML = '<p class="rc-desc">词库加载失败，请刷新重试。</p>';
         return;
     }
+    rcRenderSwaps();
     rcRender();
     Promise.all([loadDict(), rcLoadSense()]).catch(() => {});
 }

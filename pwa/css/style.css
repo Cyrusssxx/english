@@ -6320,3 +6320,31 @@ html.dark .ex-icon.on { color: #fbbf24; }
     .nav-links::-webkit-scrollbar { display: none; }
     .nav-link { white-space: nowrap; }
 }
+
+/* 速记页顶部：用词替换表（2026-12-08） */
+.rc-swaps { margin: 0 0 26px; padding: 16px 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg); scroll-margin-top: calc(var(--nav-h, 56px) + 12px); }
+.rc-sw-title { border-left: 0; padding-left: 0; margin: 0 0 2px; }
+.rc-sw-desc { color: var(--text-light); font-size: .84rem; line-height: 1.7; margin: 0 0 16px; }
+.rc-sw-g { margin: 0 0 18px; }
+.rc-sw-g:last-child { margin-bottom: 0; }
+.rc-sw-t { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 1rem; color: var(--text); margin: 0 0 10px; padding: 5px 0 6px; border-bottom: 1px solid var(--border); }
+.rc-sw-tcn { font-size: .88rem; color: var(--text-light); font-weight: 400; }
+.rc-sw-freq { margin-left: auto; font-size: .72rem; color: var(--text-light); font-weight: 400; }
+.rc-sw-p { margin: 0 0 12px; line-height: 1.6; }
+.rc-sw-p:last-child { margin-bottom: 0; }
+.rc-sw-hd { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.rc-sw-no { font-size: .86rem; font-weight: 700; color: var(--text); }
+.rc-sw-ph { display: inline-block; padding: 1px 7px; border-radius: 5px; background: var(--primary-soft); color: var(--primary-dark); font-family: var(--font-en); font-size: .9rem; font-weight: 700; cursor: pointer; border-bottom: 1px dashed var(--primary); }
+html.dark .rc-sw-ph { color: #7fd4c8; }
+.rc-sw-note { font-size: .82rem; color: var(--text-light); }
+.rc-sw-eg { margin: 5px 0 0 6px; padding: 2px 0 2px 12px; border-left: 3px solid var(--border); font-family: var(--font-en); font-size: .93rem; line-height: 1.7; color: var(--text); }
+.rc-sw-egcn { margin: 2px 0 0 18px; font-size: .8rem; color: var(--text-light); line-height: 1.6; }
+@media (max-width: 640px) {
+    .rc-swaps { padding: 14px; }
+    .rc-sw-freq { margin-left: 0; }
+}
+.rc-sw-eg .word { border-bottom-color: var(--border); }
+.rc-sw-eg .word:hover { border-bottom-color: var(--primary); }
+@media (max-width: 1180px) {
+    .rc-swaps { padding-left: 32px; }
+}

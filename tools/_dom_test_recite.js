@@ -6,6 +6,7 @@ const { JSDOM } = require('E:/deps_cache/jsdom-test/node_modules/jsdom');
 const PWA = path.join(__dirname, '..', 'pwa');
 const html = fs.readFileSync(path.join(PWA, 'recite.html'), 'utf8');
 const words = fs.readFileSync(path.join(PWA, 'data/writing_words.json'), 'utf8');
+const swaps = fs.readFileSync(path.join(PWA, 'data/word_swaps.json'), 'utf8');
 const dict = fs.readFileSync(path.join(PWA, 'data/dict.json'), 'utf8');
 const wn = fs.readFileSync(path.join(PWA, 'data/wordnotes.json'), 'utf8');
 
@@ -19,6 +20,7 @@ const { window } = dom;
 window.fetch = url => {
   let body = null;
   if (url === 'data/writing_words.json') body = words;
+  else if (url === 'data/word_swaps.json') body = swaps;
   else if (url === 'data/dict.json') body = dict;
   else if (url === 'data/wordnotes.json') body = wn;
   else if (url === 'data/writing_senses.json') body = JSON.stringify({ words: {} });
@@ -52,12 +54,32 @@ function wait(ms) { return new Promise(r => setTimeout(r, ms)); }
   if (secs.length !== groups.length) fail('分区数 ' + secs.length + ' != ' + groups.length); else pass('分区 ' + groups.length + ' 个');
   // 3. 目录链接与锚点对应（左侧 wr-toc）
   const links = [...d.querySelectorAll('#rcTocList a[data-t]')];
-  if (links.length !== groups.length) fail('目录链接数 ' + links.length);
+  if (links.length !== groups.length + 1) fail('目录链接数 ' + links.length + ' != ' + (groups.length + 1));
   else {
     const bad = links.filter(a => !d.getElementById(a.dataset.t));
     if (bad.length) fail('目录锚点失效 ' + bad.length);
-    else pass('目录 ' + groups.length + ' 链接均指向有效分区');
+    else if (links[0].dataset.t !== 'rcSwaps') fail('目录首项不是用词替换表');
+    else pass('目录 ' + links.length + ' 链接均指向有效分区（含顶部替换表）');
   }
+  // 3b. 顶部用词替换表：8 组 24 方案、替换短语可点、例句实词可点、无裸槽位
+  const swData = JSON.parse(swaps);
+  const swGroups = d.querySelectorAll('#rcSwaps .rc-sw-g');
+  const swPlans = d.querySelectorAll('#rcSwaps .rc-sw-p');
+  if (swGroups.length !== swData.groups.length || swPlans.length !== swData.meta.plans)
+    fail(`替换表渲染 ${swGroups.length} 组 / ${swPlans.length} 方案`);
+  else pass(`替换表渲染 ${swGroups.length} 组 / ${swPlans.length} 方案`);
+  const chips = d.querySelectorAll('#rcSwaps .rc-sw-ph.word[data-w][data-ph="1"]');
+  if (chips.length !== swData.meta.plans) fail('替换短语可点数 ' + chips.length);
+  else pass('替换短语 ' + chips.length + ' 条均可点查词');
+  const badKey = [...chips].filter(x => /\bsb\b|\bsth\b/.test(x.dataset.w));
+  if (badKey.length) fail('替换短语 key 残留 sb/sth: ' + badKey[0].dataset.w);
+  else pass('替换短语 key 已把 sb/sth 展开为 someone/something');
+  const egWords = d.querySelectorAll('#rcSwaps .rc-sw-eg .word[data-w]');
+  if (!egWords.length || egWords.length < swData.meta.plans * 3) fail('例句可点实词过少: ' + egWords.length);
+  else pass('例句可点实词 ' + egWords.length + ' 个');
+  const rawSlot = [...d.querySelectorAll('#rcSwaps .rc-sw-ph')].filter(x => /\{\{|\}\}/.test(x.textContent));
+  if (rawSlot.length) fail('替换短语含裸槽位');
+  else pass('替换短语无裸槽位');
   // 4. 英文词条可点（人名地名组除外，专名无词典释义）
   const parsed = JSON.parse(words);
   const nameN = parsed.groups.find(g => g.id === 'name').items.length;
