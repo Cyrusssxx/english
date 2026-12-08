@@ -4,7 +4,7 @@
   "desc": "按六类整理的写作高频简单词替换方案。每条英文例句都用该方案本身，可点查词。",
   "categories": 6,
   "groups": 67,
-  "plans": 183
+  "plans": 184
  },
  "categories": [
   {
@@ -64,6 +64,12 @@
        "note": "最客观正式",
        "eg": "It is possible for young people to learn traditional culture online.",
        "egCn": "年轻人有可能在线上学习传统文化。"
+      },
+      {
+       "en": "could",
+       "note": "表可能/建议，比 can 委婉；客观能力与结果从句别用",
+       "eg": "Students could balance study and practice more effectively.",
+       "egCn": "学生可以更有效地平衡学习与实践。"
       }
      ]
     },
