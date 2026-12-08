@@ -1717,18 +1717,59 @@ function locateRelated(qid) {
     if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
-function jumpQ(qid) {
-    currentQid = qid;
-    const el = document.getElementById('q-' + qid);
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+/** 只在自己的滚动容器里滚，不动 window —— scrollIntoView 会连同 window 一起滚，左侧正文会被拽跑 */
+function scrollOwn(el, box, gap) {
+    if (!el || !box) return;
+    const er = el.getBoundingClientRect(), br = box.getBoundingClientRect();
+    if (er.top - br.top < gap || er.bottom - br.bottom > -gap) {
+        box.scrollTop += er.top - br.top - (gap || 8);
+    }
 }
 
+/** 题号联动高亮：右栏题号条按钮 + 题块，左栏正文空位；先清后加 */
+function markActiveQ(qid) {
+    document.querySelectorAll('.qj-btn.active-q').forEach(el => el.classList.remove('active-q'));
+    document.querySelectorAll('.qblock.active-q').forEach(el => el.classList.remove('active-q'));
+    document.querySelectorAll('.blank.active-q').forEach(el => el.classList.remove('active-q'));
+    const q = (article.questions || []).find(x => x.id === qid);
+    const btn = document.getElementById('qj-' + qid);
+    const blk = document.getElementById('q-' + qid);
+    const blank = q ? document.getElementById('blank-' + q.number) : null;
+    if (btn) btn.classList.add('active-q');
+    if (blk) blk.classList.add('active-q');
+    if (blank) blank.classList.add('active-q');
+}
+
+/** 左栏正文空位滚进视野：正文随 window 滚，只调 window.scrollTo，不碰右栏 quizScroll */
+function scrollBlankIntoView(n) {
+    const blank = document.getElementById('blank-' + n);
+    if (!blank) return;
+    const r = blank.getBoundingClientRect();
+    const navH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 56;
+    if (r.top < navH + 40 || r.top > window.innerHeight - 80) {
+        window.scrollTo({ top: Math.max(0, window.scrollY + r.top - navH - 100), behavior: 'smooth' });
+    }
+}
+
+/** 点题号条：右栏题块滚到位 + 左栏正文空位滚到位（两侧独立滚动，互不拽） */
+function jumpQ(qid) {
+    currentQid = qid;
+    markActiveQ(qid);
+    scrollOwn(document.getElementById('q-' + qid), document.getElementById('quizScroll'), 10);
+    const q = (article.questions || []).find(x => x.id === qid);
+    if (q) scrollBlankIntoView(q.number);
+}
+
+/** 点正文空位：只滚右栏题块；左栏正文保持原地（正文就在眼前，再滚等于乱跳） */
 function onBlankClick(e, n) {
     e.stopPropagation();
     // 点完形空格：切到做题模式并跳到对应题
     if (!isQuizMode()) toggleMode();
     const q = (article.questions || []).find(x => x.number === n);
-    if (q) jumpQ(q.id);
+    if (!q) return;
+    currentQid = q.id;
+    markActiveQ(q.id);
+    scrollOwn(document.getElementById('q-' + q.id), document.getElementById('quizScroll'), 10);
 }
 
 // ============ 学习进度：滚动节流记录 + 恢复 ============

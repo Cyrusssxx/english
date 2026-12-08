@@ -6381,3 +6381,8 @@ html.dark .rc-sw-ph { color: #7fd4c8; }
 .rc-sw-dbody { padding: 10px 14px 14px; }
 .rc-sw-detail .rc-sw-g { margin: 0 0 16px; }
 .rc-sw-detail .rc-sw-g:last-child { margin-bottom: 0; }
+
+/* 完形填空题号↔正文空位双向联动高亮（2026-12-08） */
+.blank.active-q { box-shadow: 0 0 0 3px var(--primary-soft2, var(--primary-soft)); background: var(--primary-soft2, var(--primary-soft)); }
+.qblock.active-q { outline: 2px solid var(--primary); outline-offset: 4px; border-radius: 8px; }
+.qj-btn.active-q { border-color: var(--primary); background: var(--primary-soft2, var(--primary-soft)); color: var(--primary); font-weight: 700; }
