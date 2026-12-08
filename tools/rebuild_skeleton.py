@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import copy
 
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -205,6 +206,11 @@ DYN_SKELS_EXTRA = [
               'population in China from 2010 to 2023. During this period, average life expectancy climbed steadily from 74.8 to 78.6, '
               'while the proportion of the population aged 65 and over rose to 15.4%.')},
 ]
+
+# ══ ESSAY_SKELETONS BEGIN（add_essay_skeletons.py 维护，勿手改）══
+ESSAY_DYN_EXTRA = [{"label": "⑤ 双图 · 趋势 + 原因分布", "years": "NO28 消费方式 / NO38 全民健身（左图走势 + 右图原因占比）", "en": "The two charts above clearly illustrate how {{topic}} changed and what lay behind the shift. During this period, {{item1}} rose from {{num1}} to {{num2}}, while {{item2}} fell from {{num3}} to {{num4}}. Among the reasons for {{item1}}, {{reason1}} ranks first at {{percent1}}, followed by {{reason2}} at {{percent2}}.", "cn": "以上两幅图表清晰展示了 {{topic}} 的变化及其背后的原因。在此期间，{{item1}} 从 {{num1}} 升至 {{num2}}，而 {{item2}} 从 {{num3}} 降至 {{num4}}。在 {{item1}} 的原因中，{{reason1}} 以 {{percent1}} 位居首位，其次是 {{reason2}}，占 {{percent2}}。", "struct": [[["The two charts above", "t"], [" clearly illustrate", "p"], [" how {{topic}} changed", "o"], [" and what lay behind the shift", "o"], [".", ""]], [["During this period", "trans"], [", {{item1}}", "t"], [" rose", "p"], [" from {{num1}} to {{num2}}", "o"], [", while ", "trans"], ["{{item2}}", "t"], [" fell", "p"], [" from {{num3}} to {{num4}}", "o"], [".", ""]], [["Among the reasons for {{item1}}", "trans"], [", {{reason1}}", "t"], [" ranks first", "p"], [", at {{percent1}}", "o"], [", followed by ", "trans"], ["{{reason2}}", "t"], [" at {{percent2}}", "o"], [".", ""]]], "alts": {"clearly illustrate": "show / present", "what lay behind the shift": "the reasons for this change"}, "demo": ""}, {"label": "⑥ 双图 · 两饼图占比变化", "years": "NO15 冰激凌线上/线下（两张饼图、同一指标跨两年）", "en": "The two pie charts above clearly illustrate how the shares of {{item1}} and {{item2}} changed from {{time1}} to {{time2}}. In {{time1}}, {{item1}} accounted for {{percent1}} while {{item2}} made up {{percent2}}. By {{time2}}, the figures had shifted to {{percent3}} and {{percent4}} respectively.", "cn": "以上两张饼图清晰展示了 {{time1}} 至 {{time2}} 年间 {{item1}} 与 {{item2}} 占比的变化。{{time1}} 年，{{item1}} 占 {{percent1}}，{{item2}} 占 {{percent2}}。到 {{time2}} 年，两者分别变为 {{percent3}} 和 {{percent4}}。", "struct": [[["The two pie charts above", "t"], [" clearly illustrate", "p"], [" how the shares of {{item1}} and {{item2}} changed", "o"], [" from {{time1}} to {{time2}}", "o"], [".", ""]], [["In {{time1}}", "trans"], [", {{item1}}", "t"], [" accounted for", "p"], [" {{percent1}}", "o"], [" while ", "trans"], ["{{item2}}", "t"], [" made up", "p"], [" {{percent2}}", "o"], [";", ""]], [["By {{time2}}", "trans"], [", the figures", "t"], [" had shifted", "p"], [" to {{percent3}} and {{percent4}} respectively", "o"], [".", ""]]], "alts": {"clearly illustrate": "show / present", "had shifted to": "had changed to"}, "demo": ""}]
+ESSAY_CARTOON_SEC = {"id": "cartoon", "group": "大作文 · 第一段（图画描述）", "title": "图画作文第一段", "subtitle": "适用：单幅漫画 / 两幅图画（英一题型，英二不考）——两套骨架选一", "en": "The cartoon above {{depict}} a thought-provoking scene: {{scene}}. The caption {{point}} that {{message}}.", "cn": "上面的漫画{{depict}}一个发人深省的场景：{{scene}}。画面文字{{point}}：{{message}}。", "en_struct": [[["The cartoon above", "t"], [" {{depict}}", "p"], [" a thought-provoking scene", "o"], [": {{scene}}", "o"], [".", ""]], [["The caption", "t"], [" {{point}}", "p"], [" that {{message}}", "o"], [".", ""]]], "skeletons": [{"label": "① 单图画 · 场景 + 寓意", "years": "NO1-5（英一题型、英二不考；保留背诵）", "en": "The cartoon above {{depict}} a thought-provoking scene: {{scene}}. The caption {{point}} that {{message}}.", "cn": "上面的漫画{{depict}}一个发人深省的场景：{{scene}}。画面文字{{point}}：{{message}}。", "struct": [[["The cartoon above", "t"], [" {{depict}}", "p"], [" a thought-provoking scene", "o"], [": {{scene}}", "o"], [".", ""]], [["The caption", "t"], [" {{point}}", "p"], [" that {{message}}", "o"], [".", ""]]], "alts": {"depict": "presents / shows", "point": "suggests / reminds us"}, "demo": ""}, {"label": "② 双图画 · 两幅对照", "years": "NO16-18（英一题型、英二不考；保留背诵）", "en": "The pictures above {{present}} two scenes that invite reflection on {{topic}}. In the first, {{scene1}}; in the second, {{scene2}}.", "cn": "上面的两幅图{{present}}两个引发思考的场景，主题是 {{topic}}。第一幅中，{{scene1}}；第二幅中，{{scene2}}。", "struct": [[["The pictures above", "t"], [" {{present}}", "p"], [" two scenes that invite reflection on {{topic}}", "o"], [".", ""]], [["In the first", "trans"], [", {{scene1}}", "o"], ["; in the second", "trans"], [", {{scene2}}", "o"], [".", ""]]], "alts": {"present": "show / depict"}, "demo": ""}], "tips": ["图画题第一段只做两件事：把画面说清 + 点出寓意，别急着列原因。", "{{scene}} 写「谁在做什么」，用一句同位语或从句；{{message}} 用一句抽象名词短语，别写核心价值观。"], "phrases": [["a thought-provoking scene", "发人深省的场景"], ["invite reflection on", "引发对……的思考"]]}
+# ══ ESSAY_SKELETONS END ══
 
 # ══════════ 二、第二段：1 句引入 + 机制句池 ══════════
 # 万能开头句（2026-09-16 审计后定稿）：a combination of factors 不承诺条数，17 年全部成立
@@ -931,6 +937,10 @@ def main():
     _one['years'] = '2013 · 2023'
     _DYN_ORDER = [_two, _one]
     s['skeletons'] = _DYN_ORDER + DYN_SKELS_EXTRA
+    # add_essay_skeletons: 双图 ⑤⑥ + 图画 section
+    for _x in ESSAY_DYN_EXTRA:
+        if _x['label'] not in {k['label'] for k in s['skeletons']}:
+            s['skeletons'].append(_x)
     set_skeleton(s, [{'en': DYN[1]['en'], 'cn': DYN[1]['cn'], 'struct': DYN[1]['struct']}])
     s['en'] = DYN[1]['en']          # 兼容：sec['en'] 保留中间那套
     s['cn'] = DYN[1]['cn']
@@ -1041,7 +1051,11 @@ def main():
     mid['render_in'] = 'para3_positive'
 
     # 顺序：第一段 → 第二段 → 第三段（正面 / 负面 / 中性）
-    order = ['chart_static', 'chart_dynamic', 'para2_why', 'para3_positive', 'para3_negative', 'para3_neutral']
+    if 'cartoon' not in by_id:
+        _cartoon = copy.deepcopy(ESSAY_CARTOON_SEC)
+        secs.append(_cartoon)
+        by_id = {s['id']: s for s in secs}
+    order = ['chart_static', 'chart_dynamic', 'cartoon', 'para2_why', 'para3_positive', 'para3_negative', 'para3_neutral']
     by_id = {s['id']: s for s in secs}     # 插入 para2_why 后重建索引
     d['sections'] = [by_id[i] for i in order]
     d['_skeleton_ver'] = VER

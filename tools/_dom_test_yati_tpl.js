@@ -121,7 +121,11 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     12: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'On balance,'],
     13: ['The cartoon above depicts', 'while the chart below clearly illustrates the changes in', 'the materials highlight', 'On balance,'],
     14: ['the figure for', 'On balance,'],
-    15: ['illustrate how', 'were distributed', 'On balance,'],
+    15: ['The two pie charts above clearly illustrate how', 'On balance,'],
+    // 2026-12-09 首句套骨架后补（NO38 第三段是 In my view，非 On balance）
+    36: ['illustrates how', 'are distributed', 'On balance,'],
+    28: ['illustrate how', 'what lay behind the shift', 'On balance,'],
+    38: ['illustrate how', 'what lay behind the shift', 'In my view,'],
   };
   let skelBad = [];
   Object.entries(skelNeed).forEach(([no, phrases]) => {

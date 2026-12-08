@@ -171,6 +171,9 @@ const YT_SKEL_SEGS = [
     // 首句：illustrates 后面的 how / the changes in 也是模板原样背的一部分，
     // 早期正则只标到 illustrates，把 how … distributed、the changes in 当成填槽漏掉了。
     /\bThe (?:[A-Za-z]+ )?(?:charts?|graphs?|table|pictures?|diagrams?) (?:above|below) clearly illustrates?(?: how| the (?:sharp )?changes in)?/i,
+    // 2026-12-09 双图新骨架⑤⑥：The two pie charts above / The two charts above clearly illustrate how…
+    /\bThe (?:two )?(?:[A-Za-z]+ )?(?:charts?|graphs?|table) (?:above|below) clearly illustrate how\b/i,
+    /\band what lay behind the shift\b/i,
     // 双图首句的后半：while the chart above/below clearly illustrates …（NO11/12/13）
     /\bwhile the chart (?:above|below) clearly illustrates?(?: how| the (?:sharp )?changes in)?/i,
     /\b(?:is|are|was|were) distributed\b/i,       // 分布图收尾 how … is distributed（is/are/were 词形）
@@ -193,6 +196,7 @@ const YT_SKEL_SEGS = [
     // 第三段开头：模板 para3 三套骨架的 trans 都是 On balance（十篇范文全用），
     // 早先只列了 During this period / By contrast 这类第二段连接词，把它漏了。
     /\bOn balance,/i,
+    /\bIn my view,/i,
     /\bBy contrast,/i,
     /\bIn contrast,/i,
     /\bNevertheless,/i,
