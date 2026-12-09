@@ -491,7 +491,7 @@ def main():
         {'no': 1, 'name': '称呼（补充，原文未含）',
          'body': 'Dear Sir or Madam,（不认识对方）／ Dear Bob,（认识）／ Dear Mr. Smith,。顶格写，后面<b>用逗号</b>。'},
         {'no': 2, 'name': '第一段（2 句，约 25 词）',
-         'body': '首句<b>问候 / 自我介绍</b>（I hope this message finds you well.…）＋ 第二句<b>表明来意</b>（I am writing to…）。'},
+         'body': '首句<b>问候 / 自我介绍</b>（I hope this message finds you well.…）＋ 第二句<b>表明来意</b>（This letter concerns... / I would like to...）。'},
         {'no': 3, 'name': '第二段（2~4 句，约 55 词）',
          'body': '先用<b>通用首句</b>引出（To be more specific…），再按<b>信件类型</b>挑 2~3 句展开。这一段的句子可以跨类型混用。'},
         {'no': 4, 'name': '第三段（1~2 句，约 20 词）',
@@ -576,7 +576,7 @@ def main():
             for k, en in en2.items():
                 if k < len(b_['items']) and en:
                     b_['items'][k]['en'] = en
-    # 第三轮：中文中性化（不做文学化润色，平实直译好背）+ 英文精简（统一 I am writing to...）
+    # 第三轮：中文中性化（不做文学化润色，平实直译好背）+ 英文精简（统一 This letter concerns... / I would like to...）
     for b_ in data['banks']:
         cn3 = (EXTRA.CN_FIX3 or {}).get(b_['id'])
         if cn3:

@@ -99,7 +99,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   else pass('大作文图例不含「模板」项');
 
   /* 4. 关键句式覆盖：每类至少一句被高亮 */
-  const need = ['I hope this message finds you well.', 'I am writing to', 'I am looking forward to hearing from you soon.', 'the meeting concluded with'];
+  const need = ['I hope this message finds you well.', 'I would like to', 'I am looking forward to hearing from you soon.', 'the meeting concluded with'];
   const allSmallEn = data.groups.flatMap(g => g.items).filter(it => SMALL_NOS.has(it.no))
       .flatMap(it => (it.blocks || []).flatMap(b => (b.sents || []).map(s => s.en)));
   const hitEn = allSmallEn.filter(en => window.ytIsTplSent(en, 20));

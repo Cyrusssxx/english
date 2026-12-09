@@ -1852,15 +1852,15 @@
       },
       {
        "k": "p",
-       "v": "Thanks for your email. I am writing to offer some advice on managing your time at university.",
+       "v": "Thanks for your email. I would like to offer some advice on managing your time at university.",
        "sents": [
         {
          "en": "Thanks for your email.",
          "cn": "谢谢你的邮件。"
         },
         {
-         "en": "I am writing to offer some advice on managing your time at university.",
-         "cn": "我写信是想就如何管理大学时间给你一些建议。"
+         "en": "I would like to offer some advice on managing your time at university.",
+         "cn": "我想就如何管理大学时间给你一些建议。"
         }
        ]
       },
@@ -1954,7 +1954,7 @@
       },
       {
        "k": "p",
-       "v": "I was delighted to receive your email about the speech contest. I am writing to offer some suggestions.",
+       "v": "I was delighted to receive your email about the speech contest. I would like to offer some suggestions.",
        "sents": [
         {
          "en": "I was delighted to receive your email about the speech contest.",
@@ -1975,8 +1975,8 @@
          }
         },
         {
-         "en": "I am writing to offer some suggestions.",
-         "cn": "我写信是想提几点建议。",
+         "en": "I would like to offer some suggestions.",
+         "cn": "我想提几点建议。",
          "swap": {
           "tag": "点明来意",
           "tips": "建议信的标准来意句，可直接说「为演讲提几点建议」",
@@ -2090,7 +2090,7 @@
       },
       {
        "k": "p",
-       "v": "I hope this message finds you well. Knowing that you are looking for AI learning tools, I am writing to recommend ChatGPT to you.",
+       "v": "I hope this message finds you well. Knowing that you are looking for AI learning tools, I would like to recommend ChatGPT to you.",
        "sents": [
         {
          "en": "I hope this message finds you well.",
@@ -2111,19 +2111,19 @@
          }
         },
         {
-         "en": "Knowing that you are looking for AI learning tools, I am writing to recommend ChatGPT to you.",
-         "cn": "得知你在寻找人工智能学习工具，我写信向你推荐ChatGPT。",
+         "en": "Knowing that you are looking for AI learning tools, I would like to recommend ChatGPT to you.",
+         "cn": "得知你在寻找人工智能学习工具，我想向你推荐ChatGPT。",
          "swap": {
           "tag": "点明来意",
           "tips": "先交代「听说你在找……」，再引出推荐，衔接更自然",
           "alts": [
            {
-            "en": "Since you are looking for AI learning tools, I am writing to recommend ChatGPT.",
-            "cn": "既然你在寻找AI学习工具，我写信向你推荐ChatGPT。"
+            "en": "Since you are looking for AI learning tools, I would like to recommend ChatGPT.",
+            "cn": "既然你在寻找AI学习工具，我想向你推荐ChatGPT。"
            },
            {
-            "en": "You mentioned that you need an AI learning tool, so I am writing to suggest ChatGPT.",
-            "cn": "你提到需要一款AI学习工具，因此我写信推荐ChatGPT。"
+            "en": "You mentioned that you need an AI learning tool, so I would like to suggest ChatGPT.",
+            "cn": "你提到需要一款AI学习工具，因此我想推荐ChatGPT。"
            }
           ]
          }
@@ -2226,18 +2226,18 @@
       },
       {
        "k": "p",
-       "v": "I am writing to introduce our campus English Corner and invite you to join us.",
+       "v": "I would like to introduce our campus English Corner and invite you to join us.",
        "sents": [
         {
-         "en": "I am writing to introduce our campus English Corner and invite you to join us.",
-         "cn": "我写信是想介绍我们的校园英语角，并邀请您参加。",
+         "en": "I would like to introduce our campus English Corner and invite you to join us.",
+         "cn": "我想介绍我们的校园英语角，并邀请您参加。",
          "swap": {
           "tag": "点明来意",
           "tips": "",
           "alts": [
            {
-            "en": "I am writing to tell you about our campus English Corner and invite you to take part.",
-            "cn": "我写信是想介绍我们的校园英语角，并邀请您参加。"
+            "en": "I would like to tell you about our campus English Corner and invite you to take part.",
+            "cn": "我想介绍我们的校园英语角，并邀请您参加。"
            },
            {
             "en": "This email is to introduce our English Corner and see whether you could come and join us.",
@@ -2362,7 +2362,7 @@
       },
       {
        "k": "p",
-       "v": "Thanks for your email. I am writing to tell you more about our peer mentoring program for new students.",
+       "v": "Thanks for your email. I would like to tell you more about our peer mentoring program for new students.",
        "sents": [
         {
          "en": "Thanks for your email.",
@@ -2383,8 +2383,8 @@
          }
         },
         {
-         "en": "I am writing to tell you more about our peer mentoring program for new students.",
-         "cn": "我写信是想更多介绍我们为新生设立的朋辈指导项目。",
+         "en": "I would like to tell you more about our peer mentoring program for new students.",
+         "cn": "我想多介绍一些我们为新生设立的朋辈指导项目。",
          "swap": {
           "tag": "点明来意",
           "tips": "第二句说清这封信要做什么，收信人一眼就知道重点",
@@ -2498,17 +2498,17 @@
       },
       {
        "k": "p",
-       "v": "I am writing to express my gratitude for your kind assistance during my summer study program abroad.",
+       "v": "Please allow me to express my gratitude for your kind assistance during my summer study program abroad.",
        "sents": [
         {
-         "en": "I am writing to express my gratitude for your kind assistance during my summer study program abroad.",
-         "cn": "我写信是为了感谢您在我海外暑期学习项目期间给予的热情帮助。",
+         "en": "Please allow me to express my gratitude for your kind assistance during my summer study program abroad.",
+         "cn": "请允许我感谢您在我海外暑期学习项目期间给予的热情帮助。",
          "swap": {
           "tag": "点明来意",
           "tips": "感谢信首句点明感谢什么，for 后面写具体事由",
           "alts": [
            {
-            "en": "I am writing to thank you for your generous help during my summer program abroad.",
+            "en": "Please allow me to thank you for your generous help during my summer program abroad.",
             "cn": "我写信是为了感谢你在我暑期海外学习期间给予的热心帮助。"
            },
            {
@@ -2764,17 +2764,17 @@
       },
       {
        "k": "p",
-       "v": "I am writing to apologize for being unable to pick you up at the airport this Saturday. I have just learned that I have a compulsory examination that morning. Equally importantly, to make sure your arrival goes smoothly, I have asked my roommate to meet you instead. He will wait at the arrivals exit with a sign bearing your name and take you to your hotel. Finally, I will send you his phone number and confirm your flight details. You could then contact him as soon as you arrive.",
+       "v": "It is with great regret that I write to apologize for being unable to pick you up at the airport this Saturday. I have just learned that I have a compulsory examination that morning. Equally importantly, to make sure your arrival goes smoothly, I have asked my roommate to meet you instead. He will wait at the arrivals exit with a sign bearing your name and take you to your hotel. Finally, I will send you his phone number and confirm your flight details. You could then contact him as soon as you arrive.",
        "sents": [
         {
-         "en": "I am writing to apologize for being unable to pick you up at the airport this Saturday.",
-         "cn": "我写信是想为这周六没能去机场接你道歉。",
+         "en": "It is with great regret that I write to apologize for being unable to pick you up at the airport this Saturday.",
+         "cn": "很遗憾，这周六我无法去机场接你，特此致歉。",
          "swap": {
           "tag": "点明来意",
           "tips": "道歉信第一句就说明「为什么道歉」，不要绕",
           "alts": [
            {
-            "en": "I am writing to say how sorry I am that I cannot meet you at the airport this Saturday.",
+            "en": "It is with great regret that I write to say how sorry I am that I cannot meet you at the airport this Saturday.",
             "cn": "我写信是想说，很抱歉这周六无法去机场接你。"
            },
            {
@@ -2869,7 +2869,7 @@
        ]
       }
      ],
-     "words": 116
+     "words": 121
     },
     {
      "no": 40,
@@ -2890,17 +2890,17 @@
       },
       {
        "k": "p",
-       "v": "I am writing to complain about the seat occupation in the reading room.",
+       "v": "It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room.",
        "sents": [
         {
-         "en": "I am writing to complain about the seat occupation in the reading room.",
-         "cn": "我写信是想投诉阅览室的占座现象。",
+         "en": "It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room.",
+         "cn": "很遗憾，我要就阅览室的占座现象提出正式投诉。",
          "swap": {
           "tag": "点明来意",
           "tips": "",
           "alts": [
            {
-            "en": "I am writing to draw your attention to the occupied seats in the reading room.",
+            "en": "It is with great regret that I write to draw your attention to the occupied seats in the reading room.",
             "cn": "我写信是想请您注意阅览室里被占的座位。"
            },
            {
@@ -3005,7 +3005,7 @@
        ]
       }
      ],
-     "words": 116
+     "words": 124
     },
     {
      "no": 42,
@@ -3158,11 +3158,11 @@
       },
       {
        "k": "p",
-       "v": "As a university student majoring in English, I am writing to apply for a volunteer position at the Center for Cultural Interchange.",
+       "v": "As a university student majoring in English, I would like to apply for a volunteer position at the Center for Cultural Interchange.",
        "sents": [
         {
-         "en": "As a university student majoring in English, I am writing to apply for a volunteer position at the Center for Cultural Interchange.",
-         "cn": "作为一名英语专业的大学生，我写信申请文化交流中心的志愿者岗位。",
+         "en": "As a university student majoring in English, I would like to apply for a volunteer position at the Center for Cultural Interchange.",
+         "cn": "作为一名英语专业的大学生，我想申请文化交流中心的志愿者岗位。",
          "swap": {
           "tag": "点明来意",
           "tips": "申请信首句：身份 + 申请什么，一句说完",

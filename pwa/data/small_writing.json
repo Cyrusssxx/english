@@ -13,7 +13,7 @@
   {
    "no": 2,
    "name": "第一段（2 句，约 25 词）",
-   "body": "首句<b>问候 / 自我介绍</b>（I hope this message finds you well.…）＋ 第二句<b>表明来意</b>（I am writing to…）。"
+   "body": "首句<b>问候 / 自我介绍</b>（I hope this message finds you well.…）＋ 第二句<b>表明来意</b>（This letter concerns... / I would like to...）。"
   },
   {
    "no": 3,
@@ -518,7 +518,7 @@
      "cn": "这封信是关于{{topic}}的，希望听听你的看法。",
      "ex": [
       {
-       "en": "I am writing to you regarding the matter of my sincere thanks for your warm reception during my stay in the United States and my invitation for you to visit China in due course.",
+       "en": "This letter concerns my sincere thanks for your warm reception during my stay in the United States and my invitation for you to visit China in due course.",
        "cn": "我写信是关于两件事：一是对你在我赴美期间热情接待的诚挚感谢，二是诚挚邀请你在方便的时候来中国访问。",
        "src": "2010 英语二"
       }
@@ -529,8 +529,8 @@
      "tag": "来意"
     },
     {
-     "en": "I am writing to share with you several reflective thoughts on {{topic}}.",
-     "cn": "我想和你分享我对{{topic}}的几点看法。",
+     "en": "I would like to share with you several reflective thoughts on {{topic}}.",
+     "cn": "我想就{{topic}}分享几点看法。",
      "ex": [
       {
        "en": "With this letter, I would like to share my views on whether you should choose the art exhibition or the robot show this Sunday.",
@@ -589,7 +589,7 @@
      "tag": "推荐 / 介绍"
     },
     {
-     "en": "I am writing to express my profound gratitude for the generous assistance you have extended to me.",
+     "en": "Please allow me to express my profound gratitude for the generous assistance you have extended to me.",
      "cn": "非常感谢你给予我的慷慨帮助。",
      "tier": "ammo",
      "must": false,
@@ -601,7 +601,7 @@
      "cn": "很高兴邀请你参加{{topic}}。",
      "ex": [
       {
-       "en": "I am writing to invite you to take part in our upcoming online meeting about study and campus life at our university.",
+       "en": "It gives me great pleasure to invite you to take part in our upcoming online meeting about study and campus life at our university.",
        "cn": "我写信是邀请你参加我们即将举行的，以本校学习和校园生活为主题的线上会议。",
        "src": "2021 英语二"
       }
@@ -665,23 +665,23 @@
      "tag": "投诉"
     },
     {
-     "en": "On behalf of the Students' Union, I am writing to invite you to {{join}} {{topic}}.",
-     "cn": "我代表学生会写信邀请你参加{{topic}}。",
+     "en": "On behalf of the Students' Union, I would like to invite you to {{join}} {{topic}}.",
+     "cn": "我代表学生会邀请你参加{{topic}}。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
      "tag": "来意·邀请"
     },
     {
-     "en": "On behalf of the Students' Union, I am writing to inform you of the details of {{topic}}.",
-     "cn": "我代表学生会写信通知你{{topic}}的具体安排。",
+     "en": "On behalf of the Students' Union, I would like to inform you of the details of {{topic}}.",
+     "cn": "我代表学生会通知你{{topic}}的具体安排。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
      "tag": "来意·通知"
     },
     {
-     "en": "I am writing to introduce {{topic}} and invite you to {{join}} it.",
+     "en": "I would like to introduce {{topic}} and invite you to {{join}} it.",
      "cn": "我写信是想向你介绍{{topic}}，并邀请你来{{join}}。",
      "ex": [
       {
@@ -1542,8 +1542,8 @@
     ],
     [
      "p1s2#5",
-     "I am writing to express my profound gratitude for the generous assistance you have extended to me.",
-     "我写此信，旨在对你给予我的无私帮助表达由衷的谢意。"
+     "Please allow me to express my profound gratitude for the generous assistance you have extended to me.",
+     "请允许我对你给予我的无私帮助表达由衷的谢意。"
     ],
     [
      "p2s1#0",
@@ -1577,7 +1577,7 @@
     ]
    ],
    "cn_paras": [
-    "希望收到此信时你一切安好。我写此信，旨在对你给予我的无私帮助表达由衷的谢意。",
+    "希望收到此信时你一切安好。请允许我对你给予我的无私帮助表达由衷的谢意。",
     "具体而言，你的多方面善意格外值得我由衷感激。值得注意的一点是，在我逗留期间你所给予的热情款待让我深受触动。除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。",
     "再次向你致以诚挚的谢意，并衷心希望我们能保持密切联系。感谢你的宝贵时间与长久善意，祝你一切顺遂。"
    ]
@@ -1985,8 +1985,8 @@
     ],
     [
      "p1s2#1",
-     "I am writing to share with you several reflective thoughts on {{topic}}.",
-     "借此信，我想就{{topic}}与你交流几点思考。"
+     "I would like to share with you several reflective thoughts on {{topic}}.",
+     "我想就{{topic}}与你交流几点思考。"
     ],
     [
      "p2s1#0",
@@ -2020,7 +2020,7 @@
     ]
    ],
    "cn_paras": [
-    "希望收到此信时你一切安好。收到你用心写来的信函，我感到十分欣喜。借此信，我想就{{topic}}与你交流几点思考。",
+    "希望收到此信时你一切安好。收到你用心写来的信函，我感到十分欣喜。我想就{{topic}}与你交流几点思考。",
     "在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
     "若时间允许，我也极其好奇并期待了解你对这些见解的看法。感谢你慷慨分享你的创作历程，期待我们能保持持续的交流。"
    ]
@@ -2183,7 +2183,7 @@
   },
   {
    "q": "考到没准备过的题材怎么办？",
-   "a": "来意句用 <b>I am writing to you regarding the matter of {{topic}}.</b>（万能），第二段一律用「建议类」或「介绍类」的 ⭐ 必背句顶——这两类最能兜底。"
+   "a": "来意句用 <b>This letter concerns {{topic}}, and I would appreciate your thoughts on it.</b>（万能），第二段一律用「建议类」或「介绍类」的 ⭐ 必背句顶——这两类最能兜底。"
   },
   {
    "q": "考到「招募志愿者」怎么写？",
@@ -2227,7 +2227,7 @@
    "cn": "① 问候句：所有信通用；给老师/长辈换 Dear Professor / Dear Sir or Madam。"
   },
   {
-   "en": "I am writing to ...（单一型：invite you to / make a complaint about ...；结合型：introduce {{topic}} and invite you to {{join}} it）",
+   "en": "I would like to ... / This letter concerns ...（单一型：invite you to / lodge a complaint about ...；结合型：introduce {{topic}} and invite you to {{join}} it）",
    "trans": "我写信是为了……",
    "cn": "② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。"
   },
@@ -2279,14 +2279,14 @@
    "title": "小作文 · 第一段（开头）",
    "subtitle": "问候 + 背景 + 写信目的",
    "skeleton": {
-    "en": "I hope this message finds you well. I am writing to {{purpose}} about {{topic}}.",
-    "cn": "展信好。我写信是想就{{topic}}{{purpose}}。"
+    "en": "I hope this message finds you well. I would like to {{purpose}} about {{topic}}.",
+    "cn": "展信好。我想就{{topic}}{{purpose}}。"
    },
    "skeletons": [
     {
      "name": "建议信",
      "tip": "回信给朋友 / 学弟学妹 / 部门干事 · 先点明要建议的事",
-     "en": "Dear {{name}},\nI am writing to offer you some practical suggestions on {{topic}}.",
+     "en": "Dear {{name}},\nI would like to offer you some practical suggestions on {{topic}}.",
      "cn": "亲爱的{{name}}：\n我写信是想就{{topic}}给你提供一些实用建议。",
      "def": {
       "name": {
@@ -2343,8 +2343,8 @@
      "freq": 3
     },
     {
-     "en": "I am writing to share several practical suggestions on {{topic}}.",
-     "cn": "我写信想就{{topic}}分享几条实用建议。",
+     "en": "I would like to share several practical suggestions on {{topic}}.",
+     "cn": "我想就{{topic}}分享几条实用建议。",
      "tag": "来意",
      "cat": "万能开场",
      "freq": 3
@@ -2357,8 +2357,8 @@
      "freq": 2
     },
     {
-     "en": "I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I am writing to share several practical suggestions.",
-     "cn": "很高兴得知你计划{{task}}。为了帮你{{goal}}，我写信分享几条实用建议。",
+     "en": "I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I would like to share several practical suggestions.",
+     "cn": "很高兴得知你计划{{task}}。为了帮你{{goal}}，我想分享几条实用建议。",
      "tag": "建议信",
      "cat": "按题型开场",
      "freq": 3
@@ -2445,6 +2445,27 @@
      "en": "Thank you for inviting me to {{task}}. I would be delighted to accept.",
      "cn": "感谢你邀请我{{task}}。我很乐意接受。",
      "tag": "接受邀请",
+     "cat": "按题型开场",
+     "freq": 2
+    },
+    {
+     "en": "Please allow me to express my gratitude for your kind assistance during {{topic}}.",
+     "cn": "请允许我感谢你在{{topic}}期间给予的热情帮助。",
+     "tag": "感谢信",
+     "cat": "按题型开场",
+     "freq": 2
+    },
+    {
+     "en": "It is with great regret that I write to apologize for being unable to {{task}}.",
+     "cn": "很遗憾，我无法{{task}}，特此致歉。",
+     "tag": "道歉信",
+     "cat": "按题型开场",
+     "freq": 2
+    },
+    {
+     "en": "It is with great regret that I write to lodge a formal complaint about {{topic}}.",
+     "cn": "很遗憾，我要就{{topic}}提出正式投诉。",
+     "tag": "投诉信",
      "cat": "按题型开场",
      "freq": 2
     }

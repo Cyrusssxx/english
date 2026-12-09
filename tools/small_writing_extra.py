@@ -211,7 +211,7 @@ DECISIONS = [
                                '顶格写，后面用逗号。'},
     {'q': '落款怎么写？', 'a': '正式：<b>Yours sincerely,</b>；朋友：<b>Best wishes,</b>；通知不用落款人名。'
                                '下一行写题目给的名字（Li Ming），不要写自己的真名。'},
-    {'q': '考到没准备过的题材怎么办？', 'a': '来意句用 <b>I am writing to you regarding the matter of {{topic}}.</b>（万能），'
+    {'q': '考到没准备过的题材怎么办？', 'a': '来意句用 <b>This letter concerns {{topic}}, and I would appreciate your thoughts on it.</b>（万能），'
                                             '第二段一律用「建议类」或「介绍类」的 ⭐ 必背句顶——这两类最能兜底。'},
     {'q': '考到「招募志愿者」怎么写？',
      'a': '本质还是<b>通知</b>：来意句用通知类（…has decided to issue the following notice），'
@@ -320,7 +320,7 @@ LINKER_CN_PARAS = {
 # 同义升级（key = 句子替换后的原文，value = 替换串，背一句会三句）
 ALTS = {
     'I hope this message finds you well.': 'I hope this email reaches you well / I hope everything is going well with you.',
-    'I am writing to you regarding the matter of {{topic}}.': 'I am writing to you about {{topic}} / This letter is intended to discuss {{topic}}.',
+    'This letter concerns {{topic}}, and I would appreciate your thoughts on it.': 'This letter is intended to discuss {{topic}} / I would like to discuss {{topic}}.',
     'To be more specific, the main points can be arranged as follows.': 'The main points are as follows / To spell it out, the key points are these.',
     'I would appreciate it very much if you could {{expect}} by {{deadline}}.': 'I would be grateful if you could {{expect}} by {{deadline}} / Your early reply would be highly appreciated.',
     'I would like to express my heartfelt thanks for the warm reception you gave me during my stay.': 'I sincerely appreciate your warm hospitality during my stay.',
@@ -343,7 +343,7 @@ LINKERS = [
 FRAMEWORK = [
     {'en': 'I hope this message finds you well.', 'trans': '希望你一切安好。',
      'cn': '① 问候句：所有信通用；给老师/长辈换 Dear Professor / Dear Sir or Madam。'},
-    {'en': 'I am writing to ...（单一型：invite you to / make a complaint about ...；结合型：introduce {{topic}} and invite you to {{join}} it）', 'trans': '我写信是为了……',
+    {'en': 'I would like to ... / This letter concerns ...（单一型：invite you to / lodge a complaint about ...；结合型：introduce {{topic}} and invite you to {{join}} it）', 'trans': '我写信是为了……',
      'cn': '② 来意句：一句话点明写信目的。单一型换动词即可（p1s2 现成）；结合型把题干 (1)(2) 两个功能动词并列写进同一句，如介绍+邀请用 introduce ... and invite you to ...，别写成两句。'},
     {'en': '要点①（该类型 s2 必背句；第一点用 One point worth noting is that，或 so that 自带因果）', 'trans': '值得注意的一点是，……',
      'cn': '③ 主体第一点：从第二段对应类型挑第 2 句。第一点用 One point worth noting is that，第二点用 Equally importantly, / Beyond that,；收尾靠句子自带的 By doing so（正面）/ Otherwise（反面）收果；因果链靠 so that / This way 自带逻辑，别再写 First / To start with。'},
@@ -358,7 +358,7 @@ FRAMEWORK = [
 # 句子真源在外部 md（D:/cjx/下载/download/考研英语小作文功能句全集…），重跑 build_small_writing.py
 # 不会带出这句——重建后需按本常量手工补回 pwa/data/small_writing.json 的 p1s2.items 末尾。
 COMBINED_P1S2_PATCH = {
-    'en': 'I am writing to introduce {{topic}} and invite you to {{join}} it.',
+    'en': 'I would like to introduce {{topic}} and invite you to {{join}} it.',
     'cn': '我写信是想向你介绍{{topic}}，并邀请你来{{join}}。',
     'ex': [{'en': 'I am writing the email to introduce it to you and invite you to take part in it.',
             'cn': '我写这封邮件是想向你介绍它，并邀请你来参加。', 'src': '2025 英语二'}],
@@ -410,7 +410,7 @@ LETTERS = {
     'thanks': {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
-            ['p1s2#5', 'I am writing to express my profound gratitude for the generous assistance you have extended to me.', '我写此信，旨在对你给予我的无私帮助表达由衷的谢意。'],
+            ['p1s2#5', 'Please allow me to express my profound gratitude for the generous assistance you have extended to me.', '请允许我对你给予我的无私帮助表达由衷的谢意。'],
             ['p2s1#0', 'To be more specific, several aspects of your kindness warrant my particular appreciation.', '具体而言，你的多方面善意格外值得我由衷感激。'],
             ['p2_thanks_s2#0', 'First and foremost, I was deeply moved by the warm and gracious reception you accorded me during my stay.', '首先，在我逗留期间你所给予的热情款待让我深受触动。'],
             ['p2_thanks_s3#0', 'Furthermore, your unfailing patience and thoughtful guidance genuinely made me feel at home.', '此外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。'],
@@ -419,7 +419,7 @@ LETTERS = {
             ['p3#2', 'Thank you for your time and continued goodwill, and I wish you all the very best.', '感谢你的宝贵时间与长久善意，祝你一切顺遂。'],
         ],
         'cn_paras': [
-            '希望收到此信时你一切安好。我写此信，旨在对你给予我的无私帮助表达由衷的谢意。',
+            '希望收到此信时你一切安好。请允许我对你给予我的无私帮助表达由衷的谢意。',
             '具体而言，你的多方面善意格外值得我由衷感激。首先，在我逗留期间你所给予的热情款待让我深受触动。此外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。',
             '再次向你致以诚挚的谢意，并衷心希望我们能保持密切联系。感谢你的宝贵时间与长久善意，祝你一切顺遂。',
         ],
@@ -529,7 +529,7 @@ LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s1#1', 'It was a genuine pleasure to receive your thoughtful communication.', '收到你用心写来的信函，我感到十分欣喜。'],
-            ['p1s2#1', 'I am writing to share with you several reflective thoughts on {{topic}}.', '借此信，我想就{{topic}}与你交流几点思考。'],
+            ['p1s2#1', 'I would like to share with you several reflective thoughts on {{topic}}.', '我想就{{topic}}与你交流几点思考。'],
             ['p2s1#0', 'From my perspective, several distinct dimensions of your work resonate particularly strongly with me.', '在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。'],
             ['p2_opinion_s2#0', 'First, I was immensely impressed by the delicate emotional nuance captured in your narrative, particularly {{detail}}.', '首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。'],
             ['p2_opinion_s2#1', 'Without doubt, this creation demonstrates both keen observation and an authentic reverence for everyday existence.', '毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。'],
@@ -538,7 +538,7 @@ LETTERS = {
             ['p3#2', 'Thank you for generously sharing your creative journey, and I look forward to our continued dialogue.', '感谢你慷慨分享你的创作历程，期待我们能保持持续的交流。'],
         ],
         'cn_paras': [
-            '希望收到此信时你一切安好。收到你用心写来的信函，我感到十分欣喜。借此信，我想就{{topic}}与你交流几点思考。',
+            '希望收到此信时你一切安好。收到你用心写来的信函，我感到十分欣喜。我想就{{topic}}与你交流几点思考。',
             '在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。首先，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。',
             '若时间允许，我也极其好奇并期待了解你对这些见解的看法。感谢你慷慨分享你的创作历程，期待我们能保持持续的交流。',
         ],
@@ -712,7 +712,7 @@ HIDE_ITEMS = {
 CN_FIX3 = {
     'p1s2': {
         0: '这封信是关于{{topic}}的，希望听听你的看法。',
-        1: '我想和你分享我对{{topic}}的几点看法。',
+        1: '我想就{{topic}}分享几点看法。',
         3: '请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。',
         4: '在这封信里，我想把{{topic}}作为一个很好的选择介绍给你。',
         5: '非常感谢你给予我的慷慨帮助。',
@@ -738,14 +738,14 @@ CN_FIX3 = {
     'p3': {1: '请你{{expect}}，以便{{topic}}能够得到妥善安排。'},
 }
 # 英文升级：每类来意句与功能句用**高级句式 + 精准动词**，正式但避开烂大街模板
-# （⚠ 反面教材：I am writing to ... 是中国考生最泛滥的低阶开头，阅卷老师看腻了——
+# （⚠ 反面教材已清除：I am writing to ... 是中国考生最泛滥的低阶开头，阅卷老师看腻了——
 #  "精简"不等于"写简单"，要高级、不套路、且有实用性）
 EN_FIX3 = {
     'p1s2': {
         0: 'This letter concerns {{topic}}, and I would appreciate your thoughts on it.',
-        1: 'I am writing to share with you several reflective thoughts on {{topic}}.',
+        1: 'I would like to share with you several reflective thoughts on {{topic}}.',
         3: 'Please accept my sincere apology for any inconvenience and trouble that {{topic}} has brought you.',
-        5: 'I am writing to express my profound gratitude for the generous assistance you have extended to me.',
+        5: 'Please allow me to express my profound gratitude for the generous assistance you have extended to me.',
         6: 'It gives me great pleasure to invite you to {{topic}}.',
         8: 'I would appreciate the chance to discuss {{topic}} with you in more detail.',
         9: 'I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.',
@@ -787,11 +787,11 @@ EN_FIX3 = {
 # p1s2 两条必须排在 COMBINED_P1S2_PATCH 之前（测试锁死 p1s2 末项为结合型双动词句）。
 EXTRA_APPEND_ITEMS = {
     'p1s2': [
-        {'en': "On behalf of the Students' Union, I am writing to invite you to {{join}} {{topic}}.",
-         'cn': '我代表学生会写信邀请你参加{{topic}}。',
+        {'en': "On behalf of the Students' Union, I would like to invite you to {{join}} {{topic}}.",
+         'cn': '我代表学生会邀请你参加{{topic}}。',
          'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '来意·邀请'},
-        {'en': "On behalf of the Students' Union, I am writing to inform you of the details of {{topic}}.",
-         'cn': '我代表学生会写信通知你{{topic}}的具体安排。',
+        {'en': "On behalf of the Students' Union, I would like to inform you of the details of {{topic}}.",
+         'cn': '我代表学生会通知你{{topic}}的具体安排。',
          'tier': 'ammo', 'must': False, 'freq': 2, 'tag': '来意·通知'},
     ],
     'p2_advice_s2': [
@@ -876,13 +876,13 @@ FUNC_CARDS = [
         'title': '小作文 · 第一段（开头）',
         'subtitle': '问候 + 背景 + 写信目的',
         'skeleton': {
-            'en': 'I hope this message finds you well. I am writing to {{purpose}} about {{topic}}.',
-            'cn': '展信好。我写信是想就{{topic}}{{purpose}}。',
+            'en': 'I hope this message finds you well. I would like to {{purpose}} about {{topic}}.',
+            'cn': '展信好。我想就{{topic}}{{purpose}}。',
         },
         # 2026-12-02：按用户三套小作文场景配开场骨架（与第二段的场景骨架配套）。
         'skeletons': [
             {'name': '建议信', 'tip': '回信给朋友 / 学弟学妹 / 部门干事 · 先点明要建议的事',
-             'en': 'Dear {{name}},\nI am writing to offer you some practical suggestions on {{topic}}.',
+             'en': 'Dear {{name}},\nI would like to offer you some practical suggestions on {{topic}}.',
              'cn': '亲爱的{{name}}：\n我写信是想就{{topic}}给你提供一些实用建议。',
              'def': {'name': {'en': 'Jack', 'cn': '杰克'},
                      'topic': {'en': 'how to improve your English', 'cn': '如何提高英语'}}},
@@ -901,9 +901,13 @@ FUNC_CARDS = [
         ],
         'pool': [
             {'en': 'I hope this message finds you well!', 'cn': '展信好！', 'tag': '问候', 'cat': '万能开场', 'freq': 3},
-            {'en': 'I am writing to share several practical suggestions on {{topic}}.', 'cn': '我写信想就{{topic}}分享几条实用建议。', 'tag': '来意', 'cat': '万能开场', 'freq': 3},
+            {'en': 'I would like to share several practical suggestions on {{topic}}.', 'cn': '我想就{{topic}}分享几条实用建议。', 'tag': '来意', 'cat': '万能开场', 'freq': 3},
             {'en': 'I would be glad to share some details about {{topic}}.', 'cn': '我很乐意分享关于{{topic}}的一些细节。', 'tag': '介绍', 'cat': '万能开场', 'freq': 2},
-            {'en': 'I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I am writing to share several practical suggestions.', 'cn': '很高兴得知你计划{{task}}。为了帮你{{goal}}，我写信分享几条实用建议。', 'tag': '建议信', 'cat': '按题型开场', 'freq': 3},
+            # 押题范文好句（2026-12-09）：感谢 / 道歉 / 投诉，替换 low-tier 来意句
+            {'en': 'Please allow me to express my gratitude for your kind assistance during {{topic}}.', 'cn': '请允许我感谢你在{{topic}}期间给予的热情帮助。', 'tag': '感谢信', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'It is with great regret that I write to apologize for being unable to {{task}}.', 'cn': '很遗憾，我无法{{task}}，特此致歉。', 'tag': '道歉信', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'It is with great regret that I write to lodge a formal complaint about {{topic}}.', 'cn': '很遗憾，我要就{{topic}}提出正式投诉。', 'tag': '投诉信', 'cat': '按题型开场', 'freq': 2},
+            {'en': 'I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I would like to share several practical suggestions.', 'cn': '很高兴得知你计划{{task}}。为了帮你{{goal}}，我想分享几条实用建议。', 'tag': '建议信', 'cat': '按题型开场', 'freq': 3},
             # 蛋挞包 p3：共同任务 / 推荐 / 取消 / 询问回信 / 主动介绍
             {'en': 'Having given some thought to our {{task}}, I would like to share my plan with you and hear your views.',
              'cn': '仔细想了想我们的{{task}}，我想和你分享计划，也听听你的看法。',

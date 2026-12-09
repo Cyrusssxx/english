@@ -778,7 +778,7 @@ SWAPS = {
              {'en': 'It was good to hear from you.',
               'cn': '收到你的消息很高兴。'},
          ]},
-        {'match': 'I am writing to tell you more about our peer mentoring program',
+        {'match': 'I would like to tell you more about our peer mentoring program',
          'tag': '点明来意',
          'tips': '第二句说清这封信要做什么，收信人一眼就知道重点',
          'alts': [
@@ -807,7 +807,7 @@ SWAPS = {
              {'en': 'I was glad to hear from you about the speech contest.',
               'cn': '很高兴你来信谈起演讲比赛的事。'},
          ]},
-        {'match': 'I am writing to offer some suggestions',
+        {'match': 'I would like to offer some suggestions',
          'tag': '点明来意',
          'tips': '建议信的标准来意句，可直接说「为演讲提几点建议」',
          'alts': [
@@ -840,10 +840,10 @@ SWAPS = {
          'tag': '点明来意',
          'tips': '先交代「听说你在找……」，再引出推荐，衔接更自然',
          'alts': [
-             {'en': 'Since you are looking for AI learning tools, I am writing to recommend ChatGPT.',
-              'cn': '既然你在寻找AI学习工具，我写信向你推荐ChatGPT。'},
-             {'en': 'You mentioned that you need an AI learning tool, so I am writing to suggest ChatGPT.',
-              'cn': '你提到需要一款AI学习工具，因此我写信推荐ChatGPT。'},
+             {'en': 'Since you are looking for AI learning tools, I would like to recommend ChatGPT.',
+              'cn': '既然你在寻找AI学习工具，我想向你推荐ChatGPT。'},
+             {'en': 'You mentioned that you need an AI learning tool, so I would like to suggest ChatGPT.',
+              'cn': '你提到需要一款AI学习工具，因此我想推荐ChatGPT。'},
          ]},
         {'match': 'I hope you will find this recommendation helpful',
          'tag': '结尾祝愿',
@@ -856,11 +856,11 @@ SWAPS = {
          ]},
     ],
     22: [
-        {'match': 'I am writing to apologize for being unable to pick you up',
+        {'match': 'It is with great regret that I write to apologize for being unable to pick you up',
          'tag': '点明来意',
          'tips': '道歉信第一句就说明「为什么道歉」，不要绕',
          'alts': [
-             {'en': 'I am writing to say how sorry I am that I cannot meet you at the airport this Saturday.',
+             {'en': 'It is with great regret that I write to say how sorry I am that I cannot meet you at the airport this Saturday.',
               'cn': '我写信是想说，很抱歉这周六无法去机场接你。'},
              {'en': 'I must apologize: I will not be able to collect you from the airport this Saturday.',
               'cn': '我必须向你道歉：这周六我无法去机场接你。'},
@@ -885,11 +885,11 @@ SWAPS = {
          ]},
     ],
     23: [
-        {'match': 'I am writing to express my gratitude for your kind assistance',
+        {'match': 'Please allow me to express my gratitude for your kind assistance',
          'tag': '点明来意',
          'tips': '感谢信首句点明感谢什么，for 后面写具体事由',
          'alts': [
-             {'en': 'I am writing to thank you for your generous help during my summer program abroad.',
+             {'en': 'Please allow me to thank you for your generous help during my summer program abroad.',
               'cn': '我写信是为了感谢你在我暑期海外学习期间给予的热心帮助。'},
              {'en': 'This letter is to thank you for all the support you gave me during my summer study abroad.',
               'cn': '这封信是为了感谢你在我暑期留学期间给予我的全部支持。'},
@@ -914,7 +914,7 @@ SWAPS = {
          ]},
     ],
     24: [
-        {'match': 'As a university student majoring in English, I am writing to apply',
+        {'match': 'As a university student majoring in English, I would like to apply',
          'tag': '点明来意',
          'tips': '申请信首句：身份 + 申请什么，一句说完',
          'alts': [
@@ -1378,11 +1378,11 @@ SWAPS = {
 
 # ── NO39-42 小作文押题（功能句替换：开场/点明来意/过渡/收尾；主体与落款不动）──
 39: [
-    {'match': 'I am writing to introduce our campus English Corner and invite you to join us',
+    {'match': 'I would like to introduce our campus English Corner and invite you to join us',
      'tag': '点明来意',
      'alts': [
-         {'en': 'I am writing to tell you about our campus English Corner and invite you to take part.',
-          'cn': '我写信是想介绍我们的校园英语角，并邀请您参加。'},
+         {'en': 'I would like to tell you about our campus English Corner and invite you to take part.',
+          'cn': '我想介绍我们的校园英语角，并邀请您参加。'},
          {'en': 'This email is to introduce our English Corner and see whether you could come and join us.',
           'cn': '这封邮件是想介绍我们的英语角，看看您能否来参加。'},
      ]},
@@ -1405,10 +1405,10 @@ SWAPS = {
 ],
 
 40: [
-    {'match': 'I am writing to complain about the seat occupation in the reading room',
+    {'match': 'It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room',
      'tag': '点明来意',
      'alts': [
-         {'en': 'I am writing to draw your attention to the occupied seats in the reading room.',
+         {'en': 'It is with great regret that I write to draw your attention to the occupied seats in the reading room.',
           'cn': '我写信是想请您注意阅览室里被占的座位。'},
          {'en': 'This email is to report the problem of seats taken by bags and books in the reading room.',
           'cn': '这封邮件是想反映阅览室里座位被书包和书本占着的问题。'},
