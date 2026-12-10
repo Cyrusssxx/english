@@ -111,8 +111,13 @@ const wc = s => (String(s || '').trim().split(/\s+/).filter(x => /[A-Za-z0-9]/.t
   const steps = sw.steps || [];
   const pp = steps.find(s => /公私判定/.test(s.name || ''));
   if (!pp) fail('steps 里没有公私二分判定');
-  else if (!/私人信件/.test(pp.body) || !/公务信函/.test(pp.body)) fail('公私判定缺私人/公务两栏');
-  else pass('steps 含公私二分判定：' + pp.name);
+  else if (pp.layout !== 'compare' || !pp.compare) fail('公私判定缺 compare 两栏结构');
+  else {
+    const heads = (pp.compare.heads || []).join('|');
+    if (!/私人信函/.test(heads) || !/公务信函/.test(heads)) fail('公私判定两栏表头不对: ' + heads);
+    else if ((pp.compare.rows || []).length < 4) fail('公私判定对比行数不足');
+    else pass('steps 含公私判定两栏对比：' + heads + ' · ' + pp.compare.rows.length + ' 行');
+  }
   if (steps.map(s => s.no).join(',') !== steps.map((_, i) => i + 1).join(',')) fail('steps 编号不连续: ' + steps.map(s => s.no).join(','));
   else pass('steps 编号连续 1..' + steps.length);
 
@@ -143,6 +148,28 @@ const wc = s => (String(s || '').trim().split(/\s+/).filter(x => /[A-Za-z0-9]/.t
   }
   if (domBad.length) fail('DOM 渲染骨架不符: ' + domBad.join(' | '));
   else pass('DOM：10 型逐个切换均为 3 段 · 2/4/2 句 · 三衔接词在位 · 3 段译文块');
+
+  // 9. DOM：排版专项 —— 截图里「不写自我介绍」「，直接进来意句」断行的根因
+  if (stepBox) {
+    const cmp = stepBox.querySelector('.sw-step-cmp');
+    if (!cmp) fail('公私判定未渲染两栏对比 .sw-step-cmp');
+    else {
+      const heads = [...cmp.querySelectorAll('.sw-cmp-h span')].map(x => (x.textContent || '').trim()).filter(Boolean);
+      if (heads.join('|') !== '私人信函|公务信函') fail('两栏表头渲染不对: ' + heads.join('|'));
+      else if (cmp.querySelectorAll('.sw-cmp-r').length !== (pp ? pp.compare.rows.length : -1)) fail('对比渲染行数不符');
+      else pass('DOM：公私判定两栏对比 ' + heads.join(' / ') + ' · ' + cmp.querySelectorAll('.sw-cmp-r').length + ' 行');
+    }
+    const pairs = stepBox.querySelectorAll('.sw-step-pairs .sw-pair');
+    if (pairs.length !== 2) fail('称呼卡片未渲染成 2 行 pairs（实为 ' + pairs.length + '）');
+    else pass('DOM：称呼渲染成认识 / 不认识 2 行');
+    const css = fs.readFileSync(path.join(PWA, 'css/style.css'), 'utf8');
+    if (/\.sw-step-body b\s*\{[^}]*display:\s*block/.test(css)) fail('CSS 仍把正文 b 撑成 block（断行根因未除）');
+    else pass('CSS：正文加粗不再独占一行');
+    if (!/\.sw-cmp-h,\s*\.sw-cmp-r\s*\{\s*display:\s*grid/.test(css)) fail('CSS 缺两栏对比网格');
+    else pass('CSS：公私判定两栏网格在位');
+    if ((stepBox.textContent || '').indexOf('To be more specific') >= 0) fail('步骤文案残留过期衔接词 To be more specific');
+    else pass('步骤文案无过期衔接词');
+  }
 
   console.log(ok ? '\nALL PASS' : '\nHAS FAIL');
   process.exit(ok ? 0 : 1);

@@ -296,12 +296,36 @@ SKELETON_VARIANTS = {
 PUBLIC_PRIVATE_STEP = {
     'no': 2,
     'name': '公私判定（写信前先判这一步）',
-    'body': '收信人<b>认识你</b>（同学 / 朋友 / 已有往来）＝私人信件：称呼用 Dear + 名，'
-            '第一段<b>不写自我介绍</b>，直接进来意句。'
-            '收信人<b>不认识你</b>（教授 / 校长 / 机构 / 编辑）＝公务信函：称呼用 Dear Professor / '
-            'Dear Sir or Madam，第一段首句<b>必须补一句身份</b>（I am an undergraduate at a university, majoring in … / '
-            'On behalf of the Students\' Union, …）。'
-            '<b>除称呼和这一句身份外，两种信完全一样</b>——骨架、过渡句、三个衔接词、收尾全部通用。',
+    'body': '除称呼和首句身份外，两种信完全一样。',
+    'layout': 'compare',
+    'compare': {
+        'heads': ['私人信函', '公务信函'],
+        'rows': [
+            ['收信人', '认识你：同学 / 朋友 / 已有往来', '不认识你：教授 / 校长 / 机构 / 编辑'],
+            ['称呼', 'Dear + 名（Dear Bob,）', 'Dear Professor / Dear Sir or Madam,'],
+            ['第一段首句', '不写自我介绍，直接进来意句', '必须补一句身份'],
+            ['身份句（仅公务）', '——', 'I am an undergraduate at a university, majoring in … / On behalf of the Students\' Union, …'],
+        ],
+        'same': '除称呼和这一句身份外，两种信完全一样——骨架、过渡句、三个衔接词、收尾全部通用。',
+    },
+}
+
+# 其它步骤的排版覆盖（按 name 匹配，幂等）。
+# 只改展示文案/结构，不动 letters 正文句子。
+STEP_OVERRIDES = {
+    '称呼（补充，原文未含）': {
+        'body': '顶格写，称呼后用<b>逗号</b>，不用冒号。',
+        'layout': 'pairs',
+        'pairs': [
+            ['认识对方', 'Dear Bob, / Dear Mr. Smith,'],
+            ['不认识对方', 'Dear Sir or Madam,'],
+        ],
+    },
+    '第二段（2~4 句，约 55 词）': {
+        'body': '先用<b>通用过渡句</b>引出，再用三个固定衔接词展开：'
+                '<b>One point worth noting is that</b> → <b>Equally importantly,</b> → <b>Finally,</b> '
+                '每个衔接词后填该题型的内容，句子可跨类型混用。',
+    },
 }
 
 # 骨架句位顺序（测试 / 校验用）

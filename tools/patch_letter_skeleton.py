@@ -57,6 +57,14 @@ def main():
     steps.insert(idx + 1, copy.deepcopy(SK.PUBLIC_PRIVATE_STEP))
     for i, s in enumerate(steps):
         s['no'] = i + 1
+        if s.get('name') == SK.PUBLIC_PRIVATE_STEP['name']:
+            continue  # 刚插入的公私判定自带 layout/compare，勿清
+        # 排版字段先清再填，保证幂等、不留旧 layout 残骸
+        for k in ('layout', 'compare', 'pairs'):
+            s.pop(k, None)
+        ov = SK.STEP_OVERRIDES.get(s.get('name', ''))
+        if ov:
+            s.update(copy.deepcopy(ov))
     data['steps'] = steps
 
     after = {k: md5(data.get(k)) for k in KEEP_KEYS}

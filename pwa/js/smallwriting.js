@@ -1092,11 +1092,34 @@ function swRenderLegend() {
 function swRenderSteps() {
     const box = document.getElementById('swSteps');
     if (!box) return;
-    box.innerHTML = (SW.steps || []).map(s => `
-        <div class="sw-step">
+    box.innerHTML = (SW.steps || []).map(s => {
+        let inner = '';
+        if (s.layout === 'compare' && s.compare) {
+            const c = s.compare;
+            inner = '<div class="sw-step-cmp">'
+                + '<div class="sw-cmp-h"><span></span>'
+                + (c.heads || []).map(h => `<span>${swEsc(h)}</span>`).join('') + '</div>'
+                + (c.rows || []).map(r => `<div class="sw-cmp-r">`
+                    + `<span class="sw-cmp-k">${swEsc(r[0])}</span>`
+                    + `<span>${swRich(r[1] || '')}</span>`
+                    + `<span>${swRich(r[2] || '')}</span></div>`).join('')
+                + '</div>'
+                + (c.same ? `<div class="sw-cmp-same">${swRich(c.same)}</div>` : '');
+        } else {
+            if (s.layout === 'pairs' && s.pairs) {
+                inner = '<div class="sw-step-pairs">'
+                    + (s.pairs || []).map(p => `<div class="sw-pair">`
+                        + `<span class="sw-pair-k">${swEsc(p[0])}</span>`
+                        + `<span>${swRich(p[1] || '')}</span></div>`).join('')
+                    + '</div>';
+            }
+            if (s.body) inner += `<div class="sw-step-body">${swRich(s.body)}</div>`;
+        }
+        return `<div class="sw-step${s.layout ? ' sw-step-' + swEsc(s.layout) : ''}">
             <div class="sw-step-no">${s.no}</div>
-            <div class="sw-step-body"><b>${swEsc(s.name)}</b>${swRich(s.body)}</div>
-        </div>`).join('');
+            <div class="sw-step-main"><div class="sw-step-title">${swEsc(s.name)}</div>${inner}</div>
+        </div>`;
+    }).join('');
 }
 
 function swSyncViewBtns() {

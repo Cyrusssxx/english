@@ -4323,15 +4323,35 @@ html.sw-zoom { font-size: 16.5px; }
 .sw-legend[open] > summary::before { content: '▾'; }
 .sw-legend > summary::-webkit-details-marker { display: none; }
 .sw-legend > summary:hover { color: var(--primary-dark); }
-.sw-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; }
-.sw-step { display: flex; gap: 10px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 13px; }
+/* 步骤区：纵向堆叠。原 grid 自动铺三列，内容长短不一造成大片留白 + 正文被拆行。 */
+.sw-steps { display: flex; flex-direction: column; gap: 10px; }
+.sw-step { display: flex; gap: 12px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: 11px 14px; }
 .sw-step-no {
     flex: 0 0 auto; width: 22px; height: 22px; border-radius: 50%;
     background: var(--primary-soft); color: var(--primary-dark);
     font-size: .78rem; font-weight: 700; display: flex; align-items: center; justify-content: center;
 }
+.sw-step-main { flex: 1 1 auto; min-width: 0; }
+.sw-step-title { color: var(--primary); font-weight: 700; font-size: .92rem; line-height: 1.5; margin-bottom: 4px; }
 .sw-step-body { font-size: .9rem; line-height: 1.75; color: var(--text); }
-.sw-step-body b { display: block; color: var(--primary); margin-bottom: 2px; }
+/* 正文里的 b 只加粗，不独占一行（原来 display:block 把「不写自我介绍」等拆成孤行） */
+.sw-step-body b, .sw-step-pairs b, .sw-step-cmp b, .sw-cmp-same b { color: var(--primary); }
+.sw-step-pairs { display: flex; flex-direction: column; gap: 2px; margin-bottom: 5px; }
+.sw-pair { display: flex; gap: 8px; align-items: baseline; font-size: .9rem; line-height: 1.7; }
+.sw-pair-k { flex: 0 0 90px; color: var(--text-light); white-space: nowrap; }
+.sw-pair-k::after { content: '：'; }
+.sw-step-cmp { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-top: 4px; }
+.sw-cmp-h, .sw-cmp-r { display: grid; grid-template-columns: 120px 1fr 1fr; gap: 10px; padding: 7px 11px; align-items: start; }
+.sw-cmp-h { background: var(--primary-soft); color: var(--primary-dark); font-weight: 700; font-size: .88rem; }
+.sw-cmp-r { border-top: 1px solid var(--border); font-size: .88rem; line-height: 1.65; }
+.sw-cmp-r:nth-of-type(even) { background: var(--card-bg); }
+.sw-cmp-k { color: var(--text-light); font-weight: 600; }
+.sw-cmp-same { margin-top: 7px; padding: 7px 11px; border-radius: 7px; background: var(--primary-soft); font-size: .87rem; line-height: 1.7; }
+@media (max-width: 700px) {
+    .sw-cmp-h, .sw-cmp-r { grid-template-columns: 66px 1fr 1fr; gap: 5px; padding: 6px 7px; font-size: .79rem; }
+    .sw-pair { flex-wrap: wrap; gap: 0; }
+    .sw-pair-k { flex: none; }
+}
 .sw-viewbar {
     display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
     margin: 0 0 14px; padding: 9px 12px;
