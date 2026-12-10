@@ -18,7 +18,7 @@ const pass = m => console.log('OK   ' + m);
    断言只验「3 段 + 每段成句 + 逐句中英齐备 + 词数合理」，不再要求模板句式。 */
 const CJK = /[\u4e00-\u9fff]/;
 
-const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32, 39, 40, 41, 42]);
+const SMALL_NOS = new Set([19, 20, 21, 22, 23, 24, 25, 26, 32, 39, 40, 41, 42, 45, 46, 47, 48, 49, 50]);
 let bigN = 0, smallN = 0, sentN = 0, noCn = 0, enOnly = 0, badShape = [], wcBad = [];
 for (const g of data.groups) {
   for (const it of g.items) {
@@ -31,6 +31,7 @@ for (const g of data.groups) {
       if (words.length < 130 || words.length > 200) wcBad.push([it.no, words.length, 'big']);
       // 大作文 3 段正文，每段都有逐句
       const ps = bs.filter(b => b.k === 'p');
+      // 2027 预测新题 NO43/44 大作文仍是 3 段；若后续加入多段变体在此放宽
       if (ps.length !== 3) badShape.push([it.no, '正文段数 ' + ps.length]);
       // NO7 第三段 2026-11-23 定稿为一句（On balance … smarter driving experience），允许 1 句
       else if (ps.some((b, bi) => !Array.isArray(b.sents) || b.sents.length < (it.no === 7 && bi === 2 ? 1 : 2))) badShape.push([it.no, '段内缺逐句']);

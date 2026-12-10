@@ -126,6 +126,9 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     36: ['illustrates how', 'are distributed', 'On balance,'],
     28: ['illustrate how', 'what lay behind the shift', 'On balance,'],
     38: ['illustrate how', 'what lay behind the shift', 'In my view,'],
+    // 2027 预测新题：43 套动态单线骨架，44 双图静态分布 + In my view 第三段
+    43: ['illustrates the changes in'],
+    44: ['clearly illustrates how', 'are distributed', 'In my view,'],
   };
   let skelBad = [];
   Object.entries(skelNeed).forEach(([no, phrases]) => {

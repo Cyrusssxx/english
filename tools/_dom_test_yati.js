@@ -44,7 +44,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   // 2b. 组内优先级：每组第一项必为该组最该先背的题（构建期 LEVEL_ORDER 决定）
   const firstNos = data.groups.map(g => g.items[0].no);
-  const expectFirst = [36, 32, 29, 38, 1, 16];
+  const expectFirst = [43, 32, 29, 44, 1, 16];
   if (JSON.stringify(firstNos) !== JSON.stringify(expectFirst)) fail('组内首题 ' + JSON.stringify(firstNos));
   else pass('组内按优先级排，首题 ' + expectFirst.join(' / '));
 
@@ -55,7 +55,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   // 2d. 小作文组内按文种频率（用户 2026-11-30 定）：建议信→邀请/介绍→感谢/道歉→申请/纪要/通知
   const t1Nos = data.groups.find(g => g.name === '小作文').items.map(x => x.no);
-  const expectT1 = [32, 20, 21, 39, 19, 23, 41, 22, 40, 42, 24, 26, 25];
+  const expectT1 = [32, 20, 21, 39, 19, 23, 41, 22, 40, 42, 45, 46, 47, 48, 49, 50, 24, 26, 25];
   if (JSON.stringify(t1Nos) !== JSON.stringify(expectT1)) fail('小作文组顺序 ' + JSON.stringify(t1Nos));
   else pass('小作文组按文种频率排: ' + t1Nos.join(' → '));
 
