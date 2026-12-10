@@ -1122,3 +1122,16 @@ FUNC_CARDS = [
         ],
     },
 ]
+
+# ---------------- 统一 8 句位骨架覆盖（2026-12-10） ----------------
+# 上面 LETTERS / LETTER_VARIANTS 是旧版「10 套各自独立骨架」，已由
+# tools/letter_skeleton.py 的统一骨架取代（8 句位 + 三个固定衔接词）。
+# 这里做真源对齐：万一有人重跑 build_small_writing.py，产出的也是统一骨架。
+# ⚠️ 但 build 本身仍不安全（源 md 已漂移，会把「I am writing to」等旧写法写回 banks），
+#    日常改动请走 tools/patch_letter_skeleton.py 定点写 JSON。
+try:
+    from letter_skeleton import SKELETON_LETTERS, SKELETON_VARIANTS  # noqa: E402
+    LETTERS = SKELETON_LETTERS
+    LETTER_VARIANTS = SKELETON_VARIANTS
+except ImportError:  # 独立运行（无 tools 目录在 sys.path）时保持旧定义
+    pass

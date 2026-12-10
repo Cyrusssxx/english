@@ -12,21 +12,26 @@
   },
   {
    "no": 2,
+   "name": "公私判定（写信前先判这一步）",
+   "body": "收信人<b>认识你</b>（同学 / 朋友 / 已有往来）＝私人信件：称呼用 Dear + 名，第一段<b>不写自我介绍</b>，直接进来意句。收信人<b>不认识你</b>（教授 / 校长 / 机构 / 编辑）＝公务信函：称呼用 Dear Professor / Dear Sir or Madam，第一段首句<b>必须补一句身份</b>（I am an undergraduate at a university, majoring in … / On behalf of the Students' Union, …）。<b>除称呼和这一句身份外，两种信完全一样</b>——骨架、过渡句、三个衔接词、收尾全部通用。"
+  },
+  {
+   "no": 3,
    "name": "第一段（2 句，约 25 词）",
    "body": "首句<b>问候 / 自我介绍</b>（I hope this message finds you well.…）＋ 第二句<b>表明来意</b>（This letter concerns... / I would like to...）。"
   },
   {
-   "no": 3,
+   "no": 4,
    "name": "第二段（2~4 句，约 55 词）",
    "body": "先用<b>通用首句</b>引出（To be more specific…），再按<b>信件类型</b>挑 2~3 句展开。这一段的句子可以跨类型混用。"
   },
   {
-   "no": 4,
+   "no": 5,
    "name": "第三段（1~2 句，约 20 词）",
    "body": "客套收尾 / 期待回复（I would appreciate it very much if…）。"
   },
   {
-   "no": 5,
+   "no": 6,
    "name": "落款（补充，原文未含）",
    "body": "Yours sincerely,（正式）／ Best wishes,（朋友）＋ 换行写题目给的名字（Li Ming）。"
   }
@@ -1503,8 +1508,8 @@
     ],
     [
      "p2_invite_s2#0",
-     "In particular, I would be delighted to invite you to {{join}} {{topic}}, which will provide you with {{gain}}.",
-     "具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。"
+     "One point worth noting is that I would be delighted to invite you to {{join}} {{topic}}, which will provide you with {{gain}}.",
+     "值得注意的一点是，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。"
     ],
     [
      "p2_invite_s3#0",
@@ -1529,7 +1534,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。很高兴邀请你参加{{topic}}。",
-    "至于本次活动，具体安排如下。具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
+    "至于本次活动，具体安排如下。值得注意的一点是，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。",
     "我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。"
    ]
   },
@@ -1557,13 +1562,13 @@
     ],
     [
      "p2_thanks_s3#0",
-     "Beyond that, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
-     "除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。"
+     "Equally importantly, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
+     "同样重要的是，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。"
     ],
     [
      "p2_thanks_s2#1",
-     "Without your timely support, I could never have overcome the formidable obstacles in {{topic}}.",
-     "若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。"
+     "Finally, without your timely support, I could never have overcome the formidable obstacles in {{topic}}.",
+     "最后，若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。"
     ],
     [
      "",
@@ -1578,7 +1583,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。请允许我对你给予我的无私帮助表达由衷的谢意。",
-    "具体而言，你的多方面善意格外值得我由衷感激。值得注意的一点是，在我逗留期间你所给予的热情款待让我深受触动。除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。",
+    "具体而言，你的多方面善意格外值得我由衷感激。值得注意的一点是，在我逗留期间你所给予的热情款待让我深受触动。同样重要的是，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。最后，若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。",
     "再次向你致以诚挚的谢意，并衷心希望我们能保持密切联系。感谢你的宝贵时间与长久善意，祝你一切顺遂。"
    ]
   },
@@ -1595,19 +1600,19 @@
      "请允许我对你取得的骄人成绩致以最热烈的祝贺。"
     ],
     [
+     "p2s1#0",
+     "To be more specific, several aspects of this matter warrant your attention.",
+     "具体而言，此事有几个方面值得你关注。"
+    ],
+    [
      "p2_congrats_s2#0",
-     "To be more specific, your outstanding achievement in {{topic}} bears clear testimony to your exceptional {{quality}}.",
-     "更具体地说，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。"
+     "One point worth noting is that your outstanding achievement in {{topic}} bears clear testimony to your exceptional {{quality}}.",
+     "值得注意的一点是，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。"
     ],
     [
      "p2_congrats_s2#1",
-     "Your milestone in {{achievement}} is not only thoroughly deserved but also profoundly inspiring to all of us.",
-     "你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。"
-    ],
-    [
-     "p2_congrats_s3#0",
-     "To a large extent, this well-earned triumph stems from the sustained dedication and perseverance you have exhibited in {{topic}}.",
-     "在很大程度上，这一当之无愧的胜利源自你在{{topic}}中展现出的持续专注与毅力。"
+     "Equally importantly, your milestone in {{achievement}} is not only thoroughly deserved but also profoundly inspiring to all of us.",
+     "同样重要的是，你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。"
     ],
     [
      "p2_congrats_s4#0",
@@ -1627,7 +1632,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。请允许我对你取得的骄人成绩致以最热烈的祝贺。",
-    "更具体地说，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。在很大程度上，这一当之无愧的胜利源自你在{{topic}}中展现出的持续专注与毅力。最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。",
+    "具体而言，此事有几个方面值得你关注。值得注意的一点是，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。同样重要的是，你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。",
     "我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。愿你在未来的各项追求中继续斩获更辉煌的成就。"
    ]
   },
@@ -1650,18 +1655,18 @@
     ],
     [
      "p2_apology_s2#0",
-     "I must admit that the unforeseen complications regarding {{topic}} were primarily due to an oversight on my part.",
-     "我必须坦承，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。"
+     "One point worth noting is that the unforeseen complications regarding {{topic}} were primarily due to an oversight on my part.",
+     "值得注意的一点是，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。"
     ],
     [
      "p2_apology_s2#1",
-     "Consequently, you were subjected to {{impact}}, an outcome that was entirely contrary to my intentions.",
-     "结果导致你蒙受了{{impact}}，这完全有违我的本意。"
+     "Equally importantly, you were subjected to {{impact}}, an outcome that was entirely contrary to my intentions.",
+     "同样重要的是，你因此蒙受了{{impact}}，这完全有违我的本意。"
     ],
     [
      "p2_apology_s3#0",
-     "Although {{cause}} partly contributed to the delay, the primary accountability undoubtedly rests with me.",
-     "尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。"
+     "Finally, although {{cause}} partly contributed to the delay, the primary accountability undoubtedly rests with me.",
+     "最后，尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。"
     ],
     [
      "",
@@ -1676,7 +1681,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。",
-    "为向你如实说明情况，具体缘由详陈如下。我必须坦承，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。结果导致你蒙受了{{impact}}，这完全有违我的本意。尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。",
+    "为向你如实说明情况，具体缘由详陈如下。值得注意的一点是，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。同样重要的是，你因此蒙受了{{impact}}，这完全有违我的本意。最后，尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。",
     "我将立即采取严密举措，确保今后绝不再发生类似差错。我由衷祈求你的谅解，并随时准备配合进行任何必要的补救。"
    ]
   },
@@ -1699,18 +1704,18 @@
     ],
     [
      "p2_complaint_s2#0",
-     "To my profound disappointment, the {{product}} I purchased from your store has failed to function properly.",
-     "令我深感失望的是，我从贵店购买的{{product}}未能正常运转。"
+     "One point worth noting is that the {{product}} I purchased from your store has failed to function properly.",
+     "值得注意的一点是，我从贵店购买的{{product}}未能正常运转。"
     ],
     [
      "p2_complaint_s2#1",
-     "Specifically, a critical flaw concerning {{problem}} manifested itself merely three days after delivery, severely impairing its utility.",
-     "具体而言，交付仅三天后就出现了有关{{problem}}的重大缺陷，严重损害了其实用性。"
+     "Equally importantly, a critical flaw concerning {{problem}} manifested itself merely three days after delivery, severely impairing its utility.",
+     "同样重要的是，交付仅三天后就出现了有关{{problem}}的重大缺陷，严重损害了其实用性。"
     ],
     [
      "p2_complaint_s3#0",
-     "In light of these facts, I would appreciate it if you could arrange an immediate replacement or a full refund.",
-     "鉴于上述事实，如能尽快安排换货或全额退款，我将不胜感激。"
+     "Finally, in light of these facts, I would appreciate it if you could arrange an immediate replacement or a full refund.",
+     "最后，鉴于上述事实，如能尽快安排换货或全额退款，我将不胜感激。"
     ],
     [
      "p3#1",
@@ -1725,7 +1730,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。非常遗憾，我不得不就近期{{topic}}中存在的缺陷提出正式投诉。",
-    "为清楚陈述此事，相关细节列述如下。令我深感失望的是，我从贵店购买的{{product}}未能正常运转。具体而言，交付仅三天后就出现了有关{{problem}}的重大缺陷，严重损害了其实用性。鉴于上述事实，如能尽快安排换货或全额退款，我将不胜感激。",
+    "为清楚陈述此事，相关细节列述如下。值得注意的一点是，我从贵店购买的{{product}}未能正常运转。同样重要的是，交付仅三天后就出现了有关{{problem}}的重大缺陷，严重损害了其实用性。最后，鉴于上述事实，如能尽快安排换货或全额退款，我将不胜感激。",
     "亟需你方迅速介入，以便此问题能够以公正、专业的方式得以妥善解决。感谢你对此严肃事宜的重视，期待你方的迅速解决。"
    ]
   },
@@ -1742,24 +1747,24 @@
      "在这封信里，我想把{{topic}}作为一个极具价值的绝佳选项介绍给你。"
     ],
     [
+     "p2s1#0",
+     "To be more specific, several aspects of this matter warrant your attention.",
+     "具体而言，此事有几个方面值得你关注。"
+    ],
+    [
      "p2_intro_s2#0",
-     "To be more specific, {{topic}} represents {{subject}}, a concept distinguished by its distinctive {{feature}}.",
-     "具体而言，{{topic}}代表着{{subject}}，这一事物以其独特的{{feature}}而著称。"
+     "One point worth noting is that {{topic}} represents {{subject}}, a concept distinguished by its distinctive {{feature}}.",
+     "值得注意的一点是，{{topic}}代表着{{subject}}，这一事物以其独特的{{feature}}而著称。"
     ],
     [
      "p2_intro_s3#0",
-     "One point worth noting is that it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
-     "值得注意的一点是，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。"
-    ],
-    [
-     "p2_intro_s2#2",
-     "From a personal standpoint, my regular routine involves {{habit1}} and {{habit2}}, both of which contribute to {{advantage}}.",
-     "从个人角度而言，我的日常做法包括{{habit1}}与{{habit2}}，这两者都有助于保持{{advantage}}。"
+     "Equally importantly, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
+     "同样重要的是，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。"
     ],
     [
      "p2_intro_s4#0",
-     "Taken together, these compelling features render {{topic}} an ideal candidate for {{audience}} striving to {{need}}.",
-     "综上所述，这些引人注目的特质使{{topic}}成为追求{{need}}的{{audience}}的理想之选。"
+     "Finally, these compelling features render {{topic}} an ideal candidate for {{audience}} striving to {{need}}.",
+     "最后，这些引人注目的特质使{{topic}}成为追求{{need}}的{{audience}}的理想之选。"
     ],
     [
      "p3#4",
@@ -1774,7 +1779,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。在这封信里，我想把{{topic}}作为一个极具价值的绝佳选项介绍给你。",
-    "具体而言，{{topic}}代表着{{subject}}，这一事物以其独特的{{feature}}而著称。首先，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。从个人角度而言，我的日常做法包括{{habit1}}与{{habit2}}，这两者都有助于保持{{advantage}}。综上所述，这些引人注目的特质使{{topic}}成为追求{{need}}的{{audience}}的理想之选。",
+    "具体而言，此事有几个方面值得你关注。值得注意的一点是，{{topic}}代表着{{subject}}，这一事物以其独特的{{feature}}而著称。同样重要的是，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。最后，这些引人注目的特质使{{topic}}成为追求{{need}}的{{audience}}的理想之选。",
     "我由衷希望你能探究这一机会，亲自体验其独特优势。若需要任何进一步的信息或指引，请随时与我联系。"
    ],
    "variants": [
@@ -1795,19 +1800,24 @@
        "在这封信里，我想把《老人与海》作为一个很好的选择介绍给你。"
       ],
       [
+       "p2s1#0",
+       "To be more specific, several aspects of this matter warrant your attention.",
+       "具体而言，此事有几个方面值得你关注。"
+      ],
+      [
        "p2_intro_s2#1",
-       "From a practical perspective, the novel mainly involves a simple plot and plain language, aiming to leave readers with a lasting impression.",
-       "从实用的角度看，这部小说情节简单、语言平实，目的在于给读者留下持久的印象。"
+       "One point worth noting is that the novel mainly involves a simple plot and plain language, aiming to leave readers with a lasting impression.",
+       "值得注意的一点是，这部小说情节简单、语言平实，目的在于给读者留下持久的印象。"
       ],
       [
        "p2_intro_s3#0",
-       "One point worth noting is that it encompasses a moving story of an old fisherman, thereby empowering readers to gain a deeper understanding of perseverance.",
-       "值得注意的一点是，它包含一个老渔夫的动人故事，使读者能够更深入地理解坚持的意义。"
+       "Equally importantly, it encompasses a moving story of an old fisherman, thereby empowering readers to gain a deeper understanding of perseverance.",
+       "同样重要的是，它包含一个老渔夫的动人故事，使读者能够更深入地理解坚持的意义。"
       ],
       [
        "p2_intro_s4#0",
-       "Taken together, these compelling features render the novel an ideal candidate for readers striving to rebuild their confidence.",
-       "总的来说，这些特点使这部小说成为希望重建信心的读者的理想选择。"
+       "Finally, these compelling features render the novel an ideal candidate for readers striving to rebuild their confidence.",
+       "最后，这些特点使这部小说成为希望重建信心的读者的理想选择。"
       ],
       [
        "p3#4",
@@ -1822,7 +1832,7 @@
      ],
      "cn_paras": [
       "希望收到此信时你一切安好。在这封信里，我想把《老人与海》作为一个很好的选择介绍给你。",
-      "从实用的角度看，这部小说情节简单、语言平实，目的在于给读者留下持久的印象。首先，它包含一个老渔夫的动人故事，使读者能够更深入地理解坚持的意义。总的来说，这些特点使这部小说成为希望重建信心的读者的理想选择。",
+      "具体而言，此事有几个方面值得你关注。值得注意的一点是，这部小说情节简单、语言平实，目的在于给读者留下持久的印象。同样重要的是，它包含一个老渔夫的动人故事，使读者能够更深入地理解坚持的意义。最后，这些特点使这部小说成为希望重建信心的读者的理想选择。",
       "我由衷希望你能读一读，亲自体会它的独特魅力。若需要任何进一步的信息或指引，请随时与我联系。"
      ]
     }
@@ -1830,6 +1840,11 @@
   },
   "notice": {
    "rows": [
+    [
+     "p1s1#2",
+     "We greatly appreciate all students for sparing your precious time to pay attention to this notice.",
+     "我们十分感谢全体同学抽出宝贵时间关注本通知。"
+    ],
     [
      "p1s2#2",
      "In order to further promote {{topic}}, our school has decided to issue the following notice.",
@@ -1847,8 +1862,8 @@
     ],
     [
      "p2_notice_s3#0",
-     "Beyond that, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
-     "除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。"
+     "Equally importantly, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
+     "同样重要的是，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。"
     ],
     [
      "p2_notice_s4#0",
@@ -1867,8 +1882,8 @@
     ]
    ],
    "cn_paras": [
-    "为进一步推动{{topic}}，学校决定发布以下通知。",
-    "现将本次活动的具体安排通知如下。值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后，全体参会人员须严格遵守{{requirement}}，从而确保活动有序开展。",
+    "我们十分感谢全体同学抽出宝贵时间关注本通知。为进一步推动{{topic}}，学校决定发布以下通知。",
+    "现将本次活动的具体安排通知如下。值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。同样重要的是，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。",
     "请你{{expect}}，以便{{topic}}能够得到妥善安排。请仔细查阅本通知，并将有关详情转告给所有相关人员。"
    ],
    "variants": [
@@ -1878,6 +1893,11 @@
      "note": "2015 真题式（招募夏令营志愿者）：每句都出自你已背的通知类句库，只是把槽填成了具体内容——不新增任何必背句。落款写组织名（如 the Student Union），不写人名。",
      "title": "NOTICE",
      "rows": [
+      [
+       "p1s1#2",
+       "We greatly appreciate all students for sparing your precious time to pay attention to this notice.",
+       "我们十分感谢全体同学抽出宝贵时间关注本通知。"
+      ],
       [
        "p1s2#2",
        "In order to recruit volunteers for the summer camp, our school has decided to issue the following notice.",
@@ -1895,8 +1915,8 @@
       ],
       [
        "p2_notice_s3#0",
-       "Beyond that, the core agenda of the program will center around camp guidance, team activities and daily care for children, all of which align closely with the overarching theme.",
-       "除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。"
+       "Equally importantly, the core agenda of the program will center around camp guidance, team activities and daily care for children, all of which align closely with the overarching theme.",
+       "同样重要的是，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。"
       ],
       [
        "p2_notice_s4#0",
@@ -1915,8 +1935,8 @@
       ]
      ],
      "cn_paras": [
-      "为招募夏令营志愿者，学校决定发布以下通知。",
-      "本次活动的具体安排如下。值得注意的一点是，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。除此之外，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
+      "我们十分感谢全体同学抽出宝贵时间关注本通知。为招募夏令营志愿者，学校决定发布以下通知。",
+      "本次活动的具体安排如下。值得注意的一点是，志愿者培训将在学生活动中心举行，全体志愿者前往都很方便。同样重要的是，本次活动的核心内容将围绕营地引导、团队活动和儿童的日常照护展开，均与总体目标高度契合。最后，全体志愿者须严格遵守营地规定与组委会安排，以确保活动有序进行。",
       "请于 6 月 20 日前将报名表交至学生会办公室，以便活动得到妥善安排。请仔细阅读本通知并转告相关人员。"
      ]
     }
@@ -1946,13 +1966,13 @@
     ],
     [
      "p2_inquire_s2#1",
-     "Beyond that, I am seeking your professional judgment as to whether my preliminary proposal is practically feasible.",
-     "除此之外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。"
+     "Equally importantly, I am seeking your professional judgment as to whether my preliminary proposal is practically feasible.",
+     "同样重要的是，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。"
     ],
     [
      "p2_inquire_s3#0",
-     "Given your rich experience and profound familiarity with this field, your guidance would prove indispensable to me.",
-     "鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。"
+     "Finally, given your rich experience and profound familiarity with this field, your guidance would prove indispensable to me.",
+     "最后，鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。"
     ],
     [
      "p3#0",
@@ -1967,7 +1987,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。希望能有机会和你更详细地谈谈{{topic}}。",
-    "具体而言，对于以下几点，若能得到您的宝贵指点我将不胜感激。值得注意的一点是，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。除此之外，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。",
+    "具体而言，对于以下几点，若能得到您的宝贵指点我将不胜感激。值得注意的一点是，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。同样重要的是，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。最后，鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。",
     "若您能在百忙之中尽早赐复（如能在{{deadline}}前更好），我将感激不尽。万分感谢您的慷慨与宝贵时间，诚挚期待您的回音。"
    ]
   },
@@ -1977,11 +1997,6 @@
      "p1s1#0",
      "I hope this message finds you well.",
      "希望收到此信时你一切安好。"
-    ],
-    [
-     "p1s1#1",
-     "It was a genuine pleasure to receive your thoughtful communication.",
-     "收到你用心写来的信函，我感到十分欣喜。"
     ],
     [
      "p1s2#1",
@@ -2000,13 +2015,13 @@
     ],
     [
      "p2_opinion_s2#1",
-     "Without doubt, this creation demonstrates both keen observation and an authentic reverence for everyday existence.",
-     "毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。"
+     "Equally importantly, this creation demonstrates both keen observation and an authentic reverence for everyday existence.",
+     "同样重要的是，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。"
     ],
     [
      "p2_opinion_s3#0",
-     "Works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in everyday moments.",
-     "此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。"
+     "Finally, works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in everyday moments.",
+     "最后，此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。"
     ],
     [
      "",
@@ -2020,8 +2035,8 @@
     ]
    ],
    "cn_paras": [
-    "希望收到此信时你一切安好。收到你用心写来的信函，我感到十分欣喜。我想就{{topic}}与你交流几点思考。",
-    "在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
+    "希望收到此信时你一切安好。我想就{{topic}}与你交流几点思考。",
+    "在我看来，你的作品中有几个鲜明维度引起了我强烈的共鸣。值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。同样重要的是，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。最后，此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
     "若时间允许，我也极其好奇并期待了解你对这些见解的看法。感谢你慷慨分享你的创作历程，期待我们能保持持续的交流。"
    ]
   }
