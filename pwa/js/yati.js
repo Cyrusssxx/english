@@ -31,11 +31,16 @@ function ytRender() {
     YT_FLAT = [];
     host.innerHTML = groups.map((g, gi) => {
         const meta = YT_GROUP_META[g.id] || { desc: '', color: '#0d9488' };
-        const cards = (g.items || []).map(it => {
+        const cards = (g.items || []).map((it, i) => {
             YT_FLAT.push(it);
-            const key = (ytPad(it.no) + ' ' + it.title + ' ' + (it.en || '')).toLowerCase();
+            const label = it.letterTypeLabel || '';
+            const key = (ytPad(it.no) + ' ' + it.title + ' ' + (it.en || '') + ' ' + label).toLowerCase();
             const en = it.en ? `<span class="yt-card-en" title="${ytEsc(it.en)}">${ytEsc(it.en)}</span>` : '';
-            return `<button type="button" class="yt-card" data-no="${it.no}" data-k="${ytEsc(key)}">
+            // 小作文按信函类型分段（数据层已按优先级排好），段头跨满整行；大作文无 letterType 段头不出现。
+            const firstOfType = label && (i === 0 || g.items[i - 1].letterType !== it.letterType);
+            const sep = firstOfType
+                ? `<div class="yt-type-sep" data-t="${ytEsc(it.letterType)}"><span class="yt-type-sep-n">${ytEsc(label)}</span><span class="yt-type-sep-c"></span></div>` : '';
+            return sep + `<button type="button" class="yt-card" data-no="${it.no}" data-t="${ytEsc(it.letterType || '')}" data-k="${ytEsc(key)}">
                 <span class="yt-thumb"><img data-src="${ytEsc(it.img)}" alt="第 ${it.no} 题：${ytEsc(it.title)}" loading="lazy" decoding="async"></span>
                 <span class="yt-card-foot">
                     <span class="yt-no">${ytPad(it.no)}</span>
@@ -588,6 +593,19 @@ function ytFilter(q) {
         g.querySelector('.yt-grp-n').textContent = shown + ' 题';
         if (q) g.open = shown > 0;
         else g.open = false;                       // 清空搜索回到「默认全部收起」
+        // 类型分段：段内无可见卡片时整段隐藏，段头计数跟着搜索结果走。
+        let curSep = null, curN = 0;
+        const closeSep = () => {
+            if (!curSep) return;
+            curSep.querySelector('.yt-type-sep-c').textContent = curN + ' 篇';
+            curSep.hidden = curN === 0;
+            curSep = null; curN = 0;
+        };
+        [...g.querySelectorAll('.yt-grid > *')].forEach(el => {
+            if (el.classList.contains('yt-type-sep')) { closeSep(); curSep = el; return; }
+            if (curSep && el.classList.contains('yt-card') && !el.hidden) curN++;
+        });
+        closeSep();
         total += shown;
     });
     const empty = document.getElementById('ytEmpty');

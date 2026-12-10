@@ -5449,6 +5449,18 @@ html.dark .rcw { color: #7fd4c8; }
     grid-column: 1 / -1; grid-row: 2; font-size: .845rem; font-weight: 600;
     line-height: 1.45; color: var(--text);
 }
+/* 小作文信函类型分段头（跨满整行；优先级由数据层 LEVEL_ORDER 决定） */
+.yt-type-sep {
+    grid-column: 1 / -1; display: flex; align-items: center; gap: 9px;
+    margin: 10px 2px 0; padding-bottom: 5px; border-bottom: 1px dashed var(--border);
+}
+.yt-type-sep:first-child { margin-top: 0; }
+.yt-type-sep[hidden] { display: none; }
+.yt-type-sep-n {
+    font-size: .82rem; font-weight: 800; color: var(--primary);
+    background: var(--primary-soft); border-radius: 7px; padding: 3px 10px;
+}
+.yt-type-sep-c { font-size: .69rem; font-weight: 600; color: var(--text-light); }
 .yt-empty { text-align: center; color: var(--text-light); font-size: .86rem; padding: 30px 0; }
 .yt-err { text-align: center; color: var(--text-light); padding: 40px 0; }
 

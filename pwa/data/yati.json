@@ -1927,380 +1927,6 @@
    "type": "小作文",
    "items": [
     {
-     "no": 32,
-     "title": "时间管理建议：回复 Jack",
-     "en": "advice on managing time at university",
-     "notes": [],
-     "img": "data/yati/32.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Jack,",
-       "sents": [
-        {
-         "en": "Dear Jack,",
-         "cn": "亲爱的杰克："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Thanks for your email. I would like to offer some advice on managing your time at university.",
-       "sents": [
-        {
-         "en": "Thanks for your email.",
-         "cn": "谢谢你的邮件。"
-        },
-        {
-         "en": "I would like to offer some advice on managing your time at university.",
-         "cn": "我想就如何管理大学时间给你一些建议。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "One point worth noting is that the details are as follows. Make a simple daily plan and put the hardest task first. This stops assignments from piling up until late at night. Equally importantly, set a fixed time to stop work and keep it as strictly as a class. That leaves room for exercise and proper rest. Finally, break large assignments into small parts and finish one part each day. Steady progress beats a last-minute rush.",
-       "sents": [
-        {
-         "en": "One point worth noting is that the details are as follows.",
-         "cn": "值得注意的一点是，具体建议如下。"
-        },
-        {
-         "en": "Make a simple daily plan and put the hardest task first.",
-         "cn": "制定一个简单的每日计划，把最难的任务放在最前面。"
-        },
-        {
-         "en": "This stops assignments from piling up until late at night.",
-         "cn": "这样作业就不会堆积到深夜。"
-        },
-        {
-         "en": "Equally importantly, set a fixed time to stop work and keep it as strictly as a class.",
-         "cn": "同样重要的是，设定固定的收工时间，并像对待上课一样认真遵守。"
-        },
-        {
-         "en": "That leaves room for exercise and proper rest.",
-         "cn": "这为锻炼和充分休息留出了余地。"
-        },
-        {
-         "en": "Finally, break large assignments into small parts and finish one part each day.",
-         "cn": "最后，把大作业拆成几个小部分，每天完成一部分。"
-        },
-        {
-         "en": "Steady progress beats a last-minute rush.",
-         "cn": "稳步推进胜过临时赶工。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I hope these suggestions will help you find a better balance. Please do not hesitate to contact me if you have further questions.",
-       "sents": [
-        {
-         "en": "I hope these suggestions will help you find a better balance.",
-         "cn": "希望这些建议能帮你找到更好的平衡。"
-        },
-        {
-         "en": "Please do not hesitate to contact me if you have further questions.",
-         "cn": "若还有其他问题，请随时与我联系。"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Yours sincerely,",
-       "sents": [
-        {
-         "en": "Yours sincerely,",
-         "cn": "谨启，"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 122
-    },
-    {
-     "no": 20,
-     "title": "中国文化演讲：建议与安排",
-     "en": "a lecture on Chinese culture: suggestions and arrangements",
-     "notes": [],
-     "img": "data/yati/20.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Jane,",
-       "sents": [
-        {
-         "en": "Dear Jane,",
-         "cn": "亲爱的简："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I was delighted to receive your email about the speech contest. I would like to offer some suggestions.",
-       "sents": [
-        {
-         "en": "I was delighted to receive your email about the speech contest.",
-         "cn": "很高兴收到你关于演讲比赛的邮件。",
-         "swap": {
-          "tag": "开场寒暄",
-          "tips": "回应对方来信，顺带点出话题（演讲比赛）",
-          "alts": [
-           {
-            "en": "It was a pleasure to receive your email about the speech contest.",
-            "cn": "很高兴收到你关于演讲比赛的信。"
-           },
-           {
-            "en": "I was glad to hear from you about the speech contest.",
-            "cn": "很高兴你来信谈起演讲比赛的事。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "I would like to offer some suggestions.",
-         "cn": "我想提几点建议。",
-         "swap": {
-          "tag": "点明来意",
-          "tips": "建议信的标准来意句，可直接说「为演讲提几点建议」",
-          "alts": [
-           {
-            "en": "I am writing with several suggestions for your speech.",
-            "cn": "我写信是想为你的演讲提几点建议。"
-           },
-           {
-            "en": "Here are a few ideas that may help with your speech.",
-            "cn": "这里有几点想法，或许对你的演讲有帮助。"
-           }
-          ]
-         }
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "One point worth noting is that I would highly recommend Chinese tea culture for its rich history and close connection with daily life. Equally importantly, you could explain how serving tea expresses hospitality and share a personal experience. Finally, using pictures of tea sets would make your speech more engaging. A short story about a family tea ceremony would make it even more vivid. As for our video call, would 7 p.m. Beijing time this Saturday be convenient for you?",
-       "sents": [
-        {
-         "en": "One point worth noting is that I would highly recommend Chinese tea culture for its rich history and close connection with daily life.",
-         "cn": "值得注意的一点是，我强烈推荐中国文化中的茶文化，因为它历史悠久且与日常生活紧密相连。",
-         "swap": {
-          "tag": "提出建议",
-          "tips": "推荐要给出理由，for 后面就是理由",
-          "alts": [
-           {
-            "en": "Chinese tea culture would be my first choice, given its long history and its place in everyday life.",
-            "cn": "考虑到中国茶文化历史悠久且融入日常生活，我会首选它。"
-           },
-           {
-            "en": "I would suggest Chinese tea culture above all, as it has a long history and touches daily life.",
-            "cn": "我首先推荐中国茶文化，因为它历史悠久，又与日常生活紧密相连。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "Equally importantly, you could explain how serving tea expresses hospitality and share a personal experience.",
-         "cn": "同样重要的是，你可以讲讲奉茶如何表达待客之道，并分享一段个人经历。"
-        },
-        {
-         "en": "Finally, using pictures of tea sets would make your speech more engaging.",
-         "cn": "最后，配上几张茶具图片会让你的演讲更有吸引力。"
-        },
-        {
-         "en": "A short story about a family tea ceremony would make it even more vivid.",
-         "cn": "讲一个关于家庭茶礼的小故事也会让演讲更生动。"
-        },
-        {
-         "en": "As for our video call, would 7 p.m. Beijing time this Saturday be convenient for you?",
-         "cn": "至于我们的视频通话，本周六北京时间晚上7点你方便吗？"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Please feel free to ask if you need more ideas. I am looking forward to hearing from you soon.",
-       "sents": [
-        {
-         "en": "Please feel free to ask if you need more ideas.",
-         "cn": "如果还需要别的思路，随时告诉我。"
-        },
-        {
-         "en": "I am looking forward to hearing from you soon.",
-         "cn": "期待很快收到你的消息。"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Yours sincerely,",
-       "sents": [
-        {
-         "en": "Yours sincerely,",
-         "cn": "谨启，"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 123
-    },
-    {
-     "no": 21,
-     "title": "学习工具推荐：建议与说明",
-     "en": "recommending a study tool: advice and explanation",
-     "notes": [],
-     "img": "data/yati/21.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Alex,",
-       "sents": [
-        {
-         "en": "Dear Alex,",
-         "cn": "亲爱的亚历克斯："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I hope this message finds you well. Knowing that you are looking for AI learning tools, I would like to recommend ChatGPT to you.",
-       "sents": [
-        {
-         "en": "I hope this message finds you well.",
-         "cn": "希望你一切安好。",
-         "swap": {
-          "tag": "开场寒暄",
-          "tips": "通用开场，考场上可以换更朴素的说法",
-          "alts": [
-           {
-            "en": "I hope you are doing well.",
-            "cn": "希望你一切都好。"
-           },
-           {
-            "en": "I hope everything is going well with you.",
-            "cn": "希望你近来一切顺利。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "Knowing that you are looking for AI learning tools, I would like to recommend ChatGPT to you.",
-         "cn": "得知你在寻找人工智能学习工具，我想向你推荐ChatGPT。",
-         "swap": {
-          "tag": "点明来意",
-          "tips": "先交代「听说你在找……」，再引出推荐，衔接更自然",
-          "alts": [
-           {
-            "en": "Since you are looking for AI learning tools, I would like to recommend ChatGPT.",
-            "cn": "既然你在寻找AI学习工具，我想向你推荐ChatGPT。"
-           },
-           {
-            "en": "You mentioned that you need an AI learning tool, so I would like to suggest ChatGPT.",
-            "cn": "你提到需要一款AI学习工具，因此我想推荐ChatGPT。"
-           }
-          ]
-         }
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "One point worth noting is that it is flexible and interactive, which makes it useful for independent study. Equally importantly, you could ask it to explain difficult concepts, generate practice questions or give feedback on your English writing. Finally, follow-up questions help you clarify points you do not understand. It is available at any time and adapts to your pace. However, please check important information against reliable sources and complete your own work independently.",
-       "sents": [
-        {
-         "en": "One point worth noting is that it is flexible and interactive, which makes it useful for independent study.",
-         "cn": "值得注意的一点是，它灵活且具有互动性，适合自主学习。"
-        },
-        {
-         "en": "Equally importantly, you could ask it to explain difficult concepts, generate practice questions or give feedback on your English writing.",
-         "cn": "同样重要的是，你可以让它解释难懂的概念、生成练习题，或给你的英语写作提供反馈。"
-        },
-        {
-         "en": "Finally, follow-up questions help you clarify points you do not understand.",
-         "cn": "最后，追问能帮你弄懂不理解的地方。"
-        },
-        {
-         "en": "It is available at any time and adapts to your pace.",
-         "cn": "它随时可用，还能适应你的节奏。"
-        },
-        {
-         "en": "However, please check important information against reliable sources and complete your own work independently.",
-         "cn": "不过，重要信息请对照可靠来源核实，并独立完成自己的任务。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I hope you will find this recommendation helpful. I am looking forward to hearing about your experience.",
-       "sents": [
-        {
-         "en": "I hope you will find this recommendation helpful.",
-         "cn": "希望这个推荐对你有帮助。",
-         "swap": {
-          "tag": "结尾祝愿",
-          "tips": "推荐信的收尾，一句就够，不必再重复推荐理由",
-          "alts": [
-           {
-            "en": "I hope this suggestion proves useful.",
-            "cn": "希望这个建议对你有用。"
-           },
-           {
-            "en": "I hope the tool works well for you.",
-            "cn": "希望这款工具能帮到你。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "I am looking forward to hearing about your experience.",
-         "cn": "期待听你分享使用体验。"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Yours sincerely,",
-       "sents": [
-        {
-         "en": "Yours sincerely,",
-         "cn": "谨启，"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 121
-    },
-    {
      "no": 39,
      "title": "英语角活动：介绍与邀请",
      "en": "introducing the English Corner and inviting a professor",
@@ -2438,7 +2064,9 @@
        ]
       }
      ],
-     "words": 135
+     "words": 135,
+     "letterType": "intro",
+     "letterTypeLabel": "介绍信"
     },
     {
      "no": 19,
@@ -2574,116 +2202,193 @@
        ]
       }
      ],
-     "words": 113
+     "words": 113,
+     "letterType": "intro",
+     "letterTypeLabel": "介绍信"
     },
     {
-     "no": 23,
-     "title": "海外学习帮助：感谢与邀请",
-     "en": "help with overseas study: thanks and invitation",
-     "notes": [],
-     "img": "data/yati/23.jpg",
+     "no": 49,
+     "title": "回信介绍京剧",
+     "en": "a brief introduction to Peking Opera",
+     "notes": [
+      {
+       "zh": "回复 Paul：简要介绍京剧的特色与文化价值。",
+       "en": "a brief introduction to Peking Opera"
+      }
+     ],
+     "img": "data/yati/49.jpg",
      "blocks": [
       {
        "k": "p",
-       "v": "Dear Professor Thomas,",
+       "v": "Dear Paul,",
        "sents": [
         {
-         "en": "Dear Professor Thomas,",
-         "cn": "亲爱的托马斯教授："
+         "en": "Dear Paul,",
+         "cn": "亲爱的 Paul："
         }
        ]
       },
       {
        "k": "p",
-       "v": "It is a great pleasure to hear from you again. Please allow me to express my gratitude for your kind assistance during my summer study program abroad.",
+       "v": "Regarding your question about traditional Chinese art, I am glad you chose Peking Opera. It brings singing, speech, dance and martial arts together on a stage that can look surprisingly bare.",
        "sents": [
         {
-         "en": "It is a great pleasure to hear from you again.",
-         "cn": "再次收到你的来信，非常高兴。"
-        },
-        {
-         "en": "Please allow me to express my gratitude for your kind assistance during my summer study program abroad.",
-         "cn": "请允许我感谢您在我海外暑期学习项目期间给予的热情帮助。",
+         "en": "Regarding your question about traditional Chinese art, I am glad you chose Peking Opera.",
+         "cn": "关于你问的中国传统艺术，很高兴你选了京剧。",
          "swap": {
-          "tag": "点明来意",
-          "tips": "感谢信首句点明感谢什么，for 后面写具体事由",
+          "tag": "来意句",
+          "tips": "回信介绍京剧，都呼应对方的问题",
           "alts": [
            {
-            "en": "Please allow me to thank you for your generous help during my summer program abroad.",
-            "cn": "我写信是为了感谢你在我暑期海外学习期间给予的热心帮助。"
-           },
-           {
-            "en": "This letter is to thank you for all the support you gave me during my summer study abroad.",
-            "cn": "这封信是为了感谢你在我暑期留学期间给予我的全部支持。"
+            "en": "I was delighted to receive your email about Peking Opera, which is a fine choice for your course.",
+            "cn": "很高兴收到你关于京剧的邮件，这对你的课程来说是个很好的选择。"
            }
           ]
          }
+        },
+        {
+         "en": "It brings singing, speech, dance and martial arts together on a stage that can look surprisingly bare.",
+         "cn": "它把唱、念、舞和武打集中在舞台上，而布景往往出奇地简单。"
         }
        ]
       },
       {
        "k": "p",
-       "v": "One point worth noting is that your advice on my research and your help with library resources were invaluable. Without your generous help, I would not have had such a wonderful experience. Equally importantly, I learned a great deal from our discussions about different cultures. Your guidance has given me confidence in my future studies. Finally, I wonder if you could visit China during your next holiday. I would be glad to show you some historical sites and introduce you to local traditions. I am looking forward to hearing from you soon. Thank you again for your support.",
+       "v": "A performer can suggest a boat journey with a single oar. As the actor leans into each stroke and sways with the waves, the audience can picture the river. These gestures are taught from one generation of performers to the next, keeping a shared way of telling stories alive.",
        "sents": [
         {
-         "en": "One point worth noting is that your advice on my research and your help with library resources were invaluable.",
-         "cn": "值得注意的一点是，您对我研究的建议以及在图书馆资源方面的帮助极为宝贵。"
+         "en": "A performer can suggest a boat journey with a single oar.",
+         "cn": "演员可以用一支桨表现一段水上旅程。"
         },
         {
-         "en": "Without your generous help, I would not have had such a wonderful experience.",
-         "cn": "若没有您的慷慨相助，我不可能有如此美好的经历。",
-         "swap": {
-          "tag": "强调感谢",
-          "tips": "虚拟语气强调「没有你就没有这段经历」，注意时态搭配",
-          "alts": [
-           {
-            "en": "Had it not been for your generous help, my experience would have been far less rewarding.",
-            "cn": "若不是你的热心帮助，我的这段经历会失色许多。"
-           },
-           {
-            "en": "Your generous help made all the difference to my time abroad.",
-            "cn": "你的热心帮助让我在海外的时光截然不同。"
-           }
-          ]
-         }
+         "en": "As the actor leans into each stroke and sways with the waves, the audience can picture the river.",
+         "cn": "当他随着划桨的动作前倾、随波摆动时，观众仿佛看到了那条河。"
         },
         {
-         "en": "Equally importantly, I learned a great deal from our discussions about different cultures.",
-         "cn": "同样重要的是，我还从我们关于不同文化的讨论中学到很多。"
+         "en": "These gestures are taught from one generation of performers to the next, keeping a shared way of telling stories alive.",
+         "cn": "这些身段由一代代演员传下来，让一种共同的叙事方式得以延续。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "For your course, try showing a short clip of such a scene. I would love to hear what your classmates see in it. I hope this brief introduction proves useful for your course.",
+       "sents": [
+        {
+         "en": "For your course, try showing a short clip of such a scene.",
+         "cn": "对你的课程，可以放一段这样的片段。"
         },
         {
-         "en": "Your guidance has given me confidence in my future studies.",
-         "cn": "您的指导让我对今后的学习更有信心。"
+         "en": "I would love to hear what your classmates see in it.",
+         "cn": "我很想听听你的同学从中看到了什么。"
         },
         {
-         "en": "Finally, I wonder if you could visit China during your next holiday.",
-         "cn": "最后，不知您下次假期能否来中国。",
-         "swap": {
-          "tag": "发出邀请",
-          "tips": "邀请句用 I wonder if you could 最稳，后面给出「来了我带你做什么」",
-          "alts": [
-           {
-            "en": "Would it be possible for you to visit China during your next holiday? I would be glad to show you some historical sites and introduce you to local traditions.",
-            "cn": "你下次假期能否来中国？我很乐意带你参观一些历史古迹，并向你介绍当地传统。"
-           },
-           {
-            "en": "I would be delighted if you could come to China on your next holiday, so that I can show you around and share some local traditions.",
-            "cn": "如果你下次假期能来中国，我会非常高兴，届时可以带你四处看看，分享一些当地传统。"
-           }
-          ]
-         }
+         "en": "I hope this brief introduction proves useful for your course.",
+         "cn": "希望这个简短的介绍对你的课程有所帮助。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Yours,",
+       "sents": [
+        {
+         "en": "Yours,",
+         "cn": "祝好，"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 118,
+     "letterType": "intro",
+     "letterTypeLabel": "介绍信"
+    },
+    {
+     "no": 32,
+     "title": "时间管理建议：回复 Jack",
+     "en": "advice on managing time at university",
+     "notes": [],
+     "img": "data/yati/32.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Jack,",
+       "sents": [
+        {
+         "en": "Dear Jack,",
+         "cn": "亲爱的杰克："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Thanks for your email. I would like to offer some advice on managing your time at university.",
+       "sents": [
+        {
+         "en": "Thanks for your email.",
+         "cn": "谢谢你的邮件。"
         },
         {
-         "en": "I would be glad to show you some historical sites and introduce you to local traditions.",
-         "cn": "我很乐意带您看看一些历史遗迹，并介绍当地传统。"
+         "en": "I would like to offer some advice on managing your time at university.",
+         "cn": "我想就如何管理大学时间给你一些建议。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "One point worth noting is that the details are as follows. Make a simple daily plan and put the hardest task first. This stops assignments from piling up until late at night. Equally importantly, set a fixed time to stop work and keep it as strictly as a class. That leaves room for exercise and proper rest. Finally, break large assignments into small parts and finish one part each day. Steady progress beats a last-minute rush.",
+       "sents": [
+        {
+         "en": "One point worth noting is that the details are as follows.",
+         "cn": "值得注意的一点是，具体建议如下。"
         },
         {
-         "en": "I am looking forward to hearing from you soon.",
-         "cn": "期待很快收到您的消息。"
+         "en": "Make a simple daily plan and put the hardest task first.",
+         "cn": "制定一个简单的每日计划，把最难的任务放在最前面。"
         },
         {
-         "en": "Thank you again for your support.",
-         "cn": "再次感谢您的支持。"
+         "en": "This stops assignments from piling up until late at night.",
+         "cn": "这样作业就不会堆积到深夜。"
+        },
+        {
+         "en": "Equally importantly, set a fixed time to stop work and keep it as strictly as a class.",
+         "cn": "同样重要的是，设定固定的收工时间，并像对待上课一样认真遵守。"
+        },
+        {
+         "en": "That leaves room for exercise and proper rest.",
+         "cn": "这为锻炼和充分休息留出了余地。"
+        },
+        {
+         "en": "Finally, break large assignments into small parts and finish one part each day.",
+         "cn": "最后，把大作业拆成几个小部分，每天完成一部分。"
+        },
+        {
+         "en": "Steady progress beats a last-minute rush.",
+         "cn": "稳步推进胜过临时赶工。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I hope these suggestions will help you find a better balance. Please do not hesitate to contact me if you have further questions.",
+       "sents": [
+        {
+         "en": "I hope these suggestions will help you find a better balance.",
+         "cn": "希望这些建议能帮你找到更好的平衡。"
+        },
+        {
+         "en": "Please do not hesitate to contact me if you have further questions.",
+         "cn": "若还有其他问题，请随时与我联系。"
         }
        ]
       },
@@ -2708,7 +2413,736 @@
        ]
       }
      ],
-     "words": 132
+     "words": 122,
+     "letterType": "advice",
+     "letterTypeLabel": "建议信"
+    },
+    {
+     "no": 20,
+     "title": "中国文化演讲：建议与安排",
+     "en": "a lecture on Chinese culture: suggestions and arrangements",
+     "notes": [],
+     "img": "data/yati/20.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Jane,",
+       "sents": [
+        {
+         "en": "Dear Jane,",
+         "cn": "亲爱的简："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I was delighted to receive your email about the speech contest. I would like to offer some suggestions.",
+       "sents": [
+        {
+         "en": "I was delighted to receive your email about the speech contest.",
+         "cn": "很高兴收到你关于演讲比赛的邮件。",
+         "swap": {
+          "tag": "开场寒暄",
+          "tips": "回应对方来信，顺带点出话题（演讲比赛）",
+          "alts": [
+           {
+            "en": "It was a pleasure to receive your email about the speech contest.",
+            "cn": "很高兴收到你关于演讲比赛的信。"
+           },
+           {
+            "en": "I was glad to hear from you about the speech contest.",
+            "cn": "很高兴你来信谈起演讲比赛的事。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "I would like to offer some suggestions.",
+         "cn": "我想提几点建议。",
+         "swap": {
+          "tag": "点明来意",
+          "tips": "建议信的标准来意句，可直接说「为演讲提几点建议」",
+          "alts": [
+           {
+            "en": "I am writing with several suggestions for your speech.",
+            "cn": "我写信是想为你的演讲提几点建议。"
+           },
+           {
+            "en": "Here are a few ideas that may help with your speech.",
+            "cn": "这里有几点想法，或许对你的演讲有帮助。"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "One point worth noting is that I would highly recommend Chinese tea culture for its rich history and close connection with daily life. Equally importantly, you could explain how serving tea expresses hospitality and share a personal experience. Finally, using pictures of tea sets would make your speech more engaging. A short story about a family tea ceremony would make it even more vivid. As for our video call, would 7 p.m. Beijing time this Saturday be convenient for you?",
+       "sents": [
+        {
+         "en": "One point worth noting is that I would highly recommend Chinese tea culture for its rich history and close connection with daily life.",
+         "cn": "值得注意的一点是，我强烈推荐中国文化中的茶文化，因为它历史悠久且与日常生活紧密相连。",
+         "swap": {
+          "tag": "提出建议",
+          "tips": "推荐要给出理由，for 后面就是理由",
+          "alts": [
+           {
+            "en": "Chinese tea culture would be my first choice, given its long history and its place in everyday life.",
+            "cn": "考虑到中国茶文化历史悠久且融入日常生活，我会首选它。"
+           },
+           {
+            "en": "I would suggest Chinese tea culture above all, as it has a long history and touches daily life.",
+            "cn": "我首先推荐中国茶文化，因为它历史悠久，又与日常生活紧密相连。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "Equally importantly, you could explain how serving tea expresses hospitality and share a personal experience.",
+         "cn": "同样重要的是，你可以讲讲奉茶如何表达待客之道，并分享一段个人经历。"
+        },
+        {
+         "en": "Finally, using pictures of tea sets would make your speech more engaging.",
+         "cn": "最后，配上几张茶具图片会让你的演讲更有吸引力。"
+        },
+        {
+         "en": "A short story about a family tea ceremony would make it even more vivid.",
+         "cn": "讲一个关于家庭茶礼的小故事也会让演讲更生动。"
+        },
+        {
+         "en": "As for our video call, would 7 p.m. Beijing time this Saturday be convenient for you?",
+         "cn": "至于我们的视频通话，本周六北京时间晚上7点你方便吗？"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Please feel free to ask if you need more ideas. I am looking forward to hearing from you soon.",
+       "sents": [
+        {
+         "en": "Please feel free to ask if you need more ideas.",
+         "cn": "如果还需要别的思路，随时告诉我。"
+        },
+        {
+         "en": "I am looking forward to hearing from you soon.",
+         "cn": "期待很快收到你的消息。"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Yours sincerely,",
+       "sents": [
+        {
+         "en": "Yours sincerely,",
+         "cn": "谨启，"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 123,
+     "letterType": "advice",
+     "letterTypeLabel": "建议信"
+    },
+    {
+     "no": 21,
+     "title": "学习工具推荐：建议与说明",
+     "en": "recommending a study tool: advice and explanation",
+     "notes": [],
+     "img": "data/yati/21.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Alex,",
+       "sents": [
+        {
+         "en": "Dear Alex,",
+         "cn": "亲爱的亚历克斯："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I hope this message finds you well. Knowing that you are looking for AI learning tools, I would like to recommend ChatGPT to you.",
+       "sents": [
+        {
+         "en": "I hope this message finds you well.",
+         "cn": "希望你一切安好。",
+         "swap": {
+          "tag": "开场寒暄",
+          "tips": "通用开场，考场上可以换更朴素的说法",
+          "alts": [
+           {
+            "en": "I hope you are doing well.",
+            "cn": "希望你一切都好。"
+           },
+           {
+            "en": "I hope everything is going well with you.",
+            "cn": "希望你近来一切顺利。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "Knowing that you are looking for AI learning tools, I would like to recommend ChatGPT to you.",
+         "cn": "得知你在寻找人工智能学习工具，我想向你推荐ChatGPT。",
+         "swap": {
+          "tag": "点明来意",
+          "tips": "先交代「听说你在找……」，再引出推荐，衔接更自然",
+          "alts": [
+           {
+            "en": "Since you are looking for AI learning tools, I would like to recommend ChatGPT.",
+            "cn": "既然你在寻找AI学习工具，我想向你推荐ChatGPT。"
+           },
+           {
+            "en": "You mentioned that you need an AI learning tool, so I would like to suggest ChatGPT.",
+            "cn": "你提到需要一款AI学习工具，因此我想推荐ChatGPT。"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "One point worth noting is that it is flexible and interactive, which makes it useful for independent study. Equally importantly, you could ask it to explain difficult concepts, generate practice questions or give feedback on your English writing. Finally, follow-up questions help you clarify points you do not understand. It is available at any time and adapts to your pace. However, please check important information against reliable sources and complete your own work independently.",
+       "sents": [
+        {
+         "en": "One point worth noting is that it is flexible and interactive, which makes it useful for independent study.",
+         "cn": "值得注意的一点是，它灵活且具有互动性，适合自主学习。"
+        },
+        {
+         "en": "Equally importantly, you could ask it to explain difficult concepts, generate practice questions or give feedback on your English writing.",
+         "cn": "同样重要的是，你可以让它解释难懂的概念、生成练习题，或给你的英语写作提供反馈。"
+        },
+        {
+         "en": "Finally, follow-up questions help you clarify points you do not understand.",
+         "cn": "最后，追问能帮你弄懂不理解的地方。"
+        },
+        {
+         "en": "It is available at any time and adapts to your pace.",
+         "cn": "它随时可用，还能适应你的节奏。"
+        },
+        {
+         "en": "However, please check important information against reliable sources and complete your own work independently.",
+         "cn": "不过，重要信息请对照可靠来源核实，并独立完成自己的任务。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I hope you will find this recommendation helpful. I am looking forward to hearing about your experience.",
+       "sents": [
+        {
+         "en": "I hope you will find this recommendation helpful.",
+         "cn": "希望这个推荐对你有帮助。",
+         "swap": {
+          "tag": "结尾祝愿",
+          "tips": "推荐信的收尾，一句就够，不必再重复推荐理由",
+          "alts": [
+           {
+            "en": "I hope this suggestion proves useful.",
+            "cn": "希望这个建议对你有用。"
+           },
+           {
+            "en": "I hope the tool works well for you.",
+            "cn": "希望这款工具能帮到你。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "I am looking forward to hearing about your experience.",
+         "cn": "期待听你分享使用体验。"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Yours sincerely,",
+       "sents": [
+        {
+         "en": "Yours sincerely,",
+         "cn": "谨启，"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 121,
+     "letterType": "advice",
+     "letterTypeLabel": "建议信"
+    },
+    {
+     "no": 45,
+     "title": "食堂英文菜单改进建议",
+     "en": "suggestions on the cafeteria English menu",
+     "notes": [
+      {
+       "zh": "给食堂经理写信：说明留学生看不懂菜名（举例），建议加配料说明。",
+       "en": "suggestions on the cafeteria English menu"
+      }
+     ],
+     "img": "data/yati/45.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Cafeteria Manager,",
+       "sents": [
+        {
+         "en": "Dear Cafeteria Manager,",
+         "cn": "尊敬的食堂经理："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I hope this message finds you well. Regarding the English menu in our cafeteria, I would like to suggest a change on behalf of several international students who eat there regularly.",
+       "sents": [
+        {
+         "en": "I hope this message finds you well.",
+         "cn": "希望你一切安好。"
+        },
+        {
+         "en": "Regarding the English menu in our cafeteria, I would like to suggest a change on behalf of several international students who eat there regularly.",
+         "cn": "关于我校食堂的英文菜单，我想代表几位常在这里用餐的留学生提出一点改进建议。",
+         "swap": {
+          "tag": "来意句",
+          "tips": "同一目的的不同说法，都点明代表留学生",
+          "alts": [
+           {
+            "en": "This letter concerns the English menu in our cafeteria, and I would appreciate your thoughts on a small change.",
+            "cn": "这封信是关于我校食堂英文菜单的，希望能就一处小改动听听您的意见。"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "A classmate who dislikes mushrooms ordered \"Buddha's Delight\" without realizing it contained them. The name gave her no clue about the ingredients, and the lunch queue was too long for her to ask about every dish. Beyond that, could you add a short ingredient list beside each English name? Your staff could start with the daily specials and reuse the descriptions whenever those dishes return.",
+       "sents": [
+        {
+         "en": "A classmate who dislikes mushrooms ordered \"Buddha's Delight\" without realizing it contained them.",
+         "cn": "一位不吃蘑菇的同学点了「罗汉斋」，事先并不知道里面有蘑菇。"
+        },
+        {
+         "en": "The name gave her no clue about the ingredients, and the lunch queue was too long for her to ask about every dish.",
+         "cn": "菜名完全看不出配料，而午餐队伍又太长，不可能每道菜都问。"
+        },
+        {
+         "en": "Beyond that, could you add a short ingredient list beside each English name?",
+         "cn": "除此之外，能否在每个英文名旁边加一行简短的配料表？"
+        },
+        {
+         "en": "Your staff could start with the daily specials and reuse the descriptions whenever those dishes return.",
+         "cn": "工作人员可以先从每日特色菜做起，等这些菜再次供应时直接沿用之前的描述。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Please feel free to contact me if you would like help checking the English labels. Thank you for taking the time to consider this suggestion.",
+       "sents": [
+        {
+         "en": "Please feel free to contact me if you would like help checking the English labels.",
+         "cn": "如果您需要帮忙核对英文标签，随时可以联系我。"
+        },
+        {
+         "en": "Thank you for taking the time to consider this suggestion.",
+         "cn": "感谢你抽出时间考虑这个建议。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Yours sincerely,",
+       "sents": [
+        {
+         "en": "Yours sincerely,",
+         "cn": "谨启，"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 128,
+     "letterType": "advice",
+     "letterTypeLabel": "建议信"
+    },
+    {
+     "no": 47,
+     "title": "给校刊搭档的采访建议",
+     "en": "interview suggestions for the newspaper partner",
+     "notes": [
+      {
+       "zh": "回复校刊搭档 Alex：推荐一位校园里工作被忽视的人，并给两个采访问题。",
+       "en": "interview suggestions for the newspaper partner"
+      }
+     ],
+     "img": "data/yati/47.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Alex,",
+       "sents": [
+        {
+         "en": "Dear Alex,",
+         "cn": "亲爱的 Alex："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Regarding your idea for the next issue, I suggest interviewing Mr. Liu, the night porter at our residence hall. What distinguishes him most is his ability to notice when someone needs help, even on the quietest night.",
+       "sents": [
+        {
+         "en": "Regarding your idea for the next issue, I suggest interviewing Mr. Liu, the night porter at our residence hall.",
+         "cn": "关于你下一期的选题，我建议采访我们宿舍楼的夜班门卫刘师傅。",
+         "swap": {
+          "tag": "来意句",
+          "tips": "推荐采访对象，别丢「下一期」这个语境",
+          "alts": [
+           {
+            "en": "For your next issue, I would recommend interviewing Mr. Liu, the night porter at our residence hall.",
+            "cn": "下一期我建议采访我们宿舍楼的夜班门卫刘师傅。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "What distinguishes him most is his ability to notice when someone needs help, even on the quietest night.",
+         "cn": "他最可贵的地方，是在最安静的夜里也能察觉谁需要帮助。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "You might start by asking, \"What happens in the hall between midnight and breakfast that students seldom see?\" Beyond that, then ask, \"Can you recall a night when a small decision you made helped someone?\" The answers should give you both a picture of his routine and a memorable scene for the article.",
+       "sents": [
+        {
+         "en": "You might start by asking, \"What happens in the hall between midnight and breakfast that students seldom see?\"",
+         "cn": "你可以先问：「午夜到早餐这段时间，楼里发生了哪些学生很少看到的事？」"
+        },
+        {
+         "en": "Beyond that, then ask, \"Can you recall a night when a small decision you made helped someone?\"",
+         "cn": "除此之外，再问：「你能想起某个晚上，你一个小小的决定帮到了谁吗？」"
+        },
+        {
+         "en": "The answers should give you both a picture of his routine and a memorable scene for the article.",
+         "cn": "这些回答既能让你了解他的日常，也能为文章提供一个 memorable 的场景。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I can ask him when he would be free to meet. I would appreciate it if you could let me know what you think of this idea.",
+       "sents": [
+        {
+         "en": "I can ask him when he would be free to meet.",
+         "cn": "我可以帮他问问什么时候方便见面。"
+        },
+        {
+         "en": "I would appreciate it if you could let me know what you think of this idea.",
+         "cn": "如果你能告诉我对这个想法的看法，我将非常感激。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Best,",
+       "sents": [
+        {
+         "en": "Best,",
+         "cn": "祝好，"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 122,
+     "letterType": "advice",
+     "letterTypeLabel": "建议信"
+    },
+    {
+     "no": 48,
+     "title": "英文校园地图纠错通知",
+     "en": "notice on correcting the English campus map",
+     "notes": [
+      {
+       "zh": "国际学生办公室通知：请留学生报告英文校园地图错误，说明如何提交及需提供哪些信息。",
+       "en": "notice on correcting the English campus map"
+      }
+     ],
+     "img": "data/yati/48.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Notice",
+       "sents": [
+        {
+         "en": "Notice",
+         "cn": "通知"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "December 1, 2026",
+       "sents": [
+        {
+         "en": "December 1, 2026",
+         "cn": "2026 年 12 月 1 日"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "To help newcomers find their way around campus, the International Student Office is revising the English campus map. We invite international students to report any details that have led them astray.",
+       "sents": [
+        {
+         "en": "To help newcomers find their way around campus, the International Student Office is revising the English campus map.",
+         "cn": "为帮助新生熟悉校园，国际学生办公室正在修订英文校园地图。",
+         "swap": {
+          "tag": "通知·来意句",
+          "tips": "两种通知开头，都点明「修订地图」",
+          "alts": [
+           {
+            "en": "The International Student Office is updating its English campus map and invites international students to report errors.",
+            "cn": "国际学生办公室正在更新英文校园地图，邀请留学生报告其中的错误。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "We invite international students to report any details that have led them astray.",
+         "cn": "我们邀请留学生报告任何曾让他们走错路的信息。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Errors worth reporting include a bus stop marked on the wrong street, a building listed under its former name or a gate that no longer opens to pedestrians. Beyond that, please use the map feedback form on the student portal by December 8. Mark the spot on a screenshot, describe what you found there and suggest a corrected label or location.",
+       "sents": [
+        {
+         "en": "Errors worth reporting include a bus stop marked on the wrong street, a building listed under its former name or a gate that no longer opens to pedestrians.",
+         "cn": "值得报告的错误包括：公交站标错街道、建筑沿用旧名、某扇门已不对行人开放。"
+        },
+        {
+         "en": "Beyond that, please use the map feedback form on the student portal by December 8.",
+         "cn": "除此之外，请在 12 月 8 日前使用学生门户上的地图反馈表。"
+        },
+        {
+         "en": "Mark the spot on a screenshot, describe what you found there and suggest a corrected label or location.",
+         "cn": "在截图中标出位置，描述你看到的情况，并建议正确的名称或位置。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Your observations will help us check the map before the next edition appears. We would appreciate it if you could send your corrections before December 20.",
+       "sents": [
+        {
+         "en": "Your observations will help us check the map before the next edition appears.",
+         "cn": "你的观察将帮助我们在下一版印制前校正地图。"
+        },
+        {
+         "en": "We would appreciate it if you could send your corrections before December 20.",
+         "cn": "如果你能在 12 月 20 日前发送勘误，我们将非常感激。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "International Student Office",
+       "sents": [
+        {
+         "en": "International Student Office",
+         "cn": "国际学生办公室"
+        }
+       ]
+      }
+     ],
+     "words": 121,
+     "letterType": "notice",
+     "letterTypeLabel": "通知"
+    },
+    {
+     "no": 25,
+     "title": "文化旅游协会：志愿者招募通知",
+     "en": "volunteers wanted: notice from the tourism association",
+     "notes": [],
+     "img": "data/yati/25.jpg",
+     "blocks": [
+      {
+       "k": "h",
+       "v": "Notice",
+       "sents": [
+        {
+         "en": "Notice",
+         "cn": "通知"
+        }
+       ]
+      },
+      {
+       "k": "meta",
+       "v": "November 20, 2026",
+       "sents": [
+        {
+         "en": "November 20, 2026",
+         "cn": "2026年11月20日"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
+       "sents": [
+        {
+         "en": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
+         "cn": "我们很高兴宣布，文化与旅游协会正在招募学生志愿者。",
+         "swap": {
+          "tag": "通知开篇",
+          "tips": "通知首句直说「要招什么」，不必绕弯",
+          "alts": [
+           {
+            "en": "The Cultural and Tourism Association is now recruiting student volunteers.",
+            "cn": "文化旅游协会现正招募学生志愿者。"
+           },
+           {
+            "en": "We are glad to announce that student volunteers are now being recruited by the Cultural and Tourism Association.",
+            "cn": "我们很高兴地宣布，文化旅游协会正在招募学生志愿者。"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "One point worth noting is that applicants ought to be interested in local culture, communicate clearly and work well in a team. Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist with campus exhibitions. Finally, volunteers will work from 9 a.m. to noon every Saturday in December. Applications from first-year students are also welcome. Training will be provided before the first shift.",
+       "sents": [
+        {
+         "en": "One point worth noting is that applicants ought to be interested in local culture, communicate clearly and work well in a team.",
+         "cn": "值得注意的一点是，申请者应对本地文化感兴趣，表达清晰，并善于团队合作。",
+         "swap": {
+          "tag": "招募条件",
+          "tips": "条件句用 Applicants should + 并列三项，简洁好读",
+          "alts": [
+           {
+            "en": "Applicants are expected to show an interest in local culture, communicate clearly and work well in a team.",
+            "cn": "申请者应对本地文化有兴趣，表达清晰，并能良好地团队协作。"
+           },
+           {
+            "en": "Those who apply are advised to care about local culture, express themselves clearly and cooperate well with others.",
+            "cn": "申请者应关心本地文化，表达清楚，并善于与他人合作。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist with campus exhibitions.",
+         "cn": "除此之外，入选的志愿者将引导游客、介绍文化景点，并协助校园展览。"
+        },
+        {
+         "en": "Finally, volunteers will work from 9 a.m. to noon every Saturday in December.",
+         "cn": "最后，志愿者将在12月每周六上午9点至中午工作。"
+        },
+        {
+         "en": "Applications from first-year students are also welcome.",
+         "cn": "也欢迎大一学生申请。"
+        },
+        {
+         "en": "Training will be provided before the first shift.",
+         "cn": "首次值班前会提供培训。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "This is an ideal opportunity to contribute to cultural exchange while gaining valuable experience. Please register at the association office by November 28. We are looking forward to your enthusiastic participation.",
+       "sents": [
+        {
+         "en": "This is an ideal opportunity to contribute to cultural exchange while gaining valuable experience.",
+         "cn": "这是一个为文化交流贡献力量、同时获得宝贵经验的理想机会。"
+        },
+        {
+         "en": "Please register at the association office by November 28.",
+         "cn": "请在11月28日前到协会办公室报名。",
+         "swap": {
+          "tag": "报名指引",
+          "tips": "通知必须给出「怎么报名、截止到什么时候」",
+          "alts": [
+           {
+            "en": "Please sign up at the association office by November 28.",
+            "cn": "请于11月28日前到协会办公室报名。"
+           },
+           {
+            "en": "Those interested are advised to register at the association office no later than November 28.",
+            "cn": "有意者请于11月28日前到协会办公室登记。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "We are looking forward to your enthusiastic participation.",
+         "cn": "期待你的热情参与。"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Cultural and Tourism Association",
+       "sents": [
+        {
+         "en": "Cultural and Tourism Association",
+         "cn": "文化与旅游协会"
+        }
+       ]
+      }
+     ],
+     "words": 116,
+     "letterType": "notice",
+     "letterTypeLabel": "通知"
     },
     {
      "no": 41,
@@ -2848,7 +3282,501 @@
        ]
       }
      ],
-     "words": 128
+     "words": 128,
+     "letterType": "invite",
+     "letterTypeLabel": "邀请信"
+    },
+    {
+     "no": 46,
+     "title": "邀请同学演示自行车维修",
+     "en": "inviting Sam to demonstrate bicycle repair",
+     "notes": [
+      {
+       "zh": "邀请交换生 Sam 在社团维修工作坊做简短演示，建议新手能学的维修项目，并询问工具安排。",
+       "en": "inviting Sam to demonstrate bicycle repair"
+      }
+     ],
+     "img": "data/yati/46.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Sam,",
+       "sents": [
+        {
+         "en": "Dear Sam,",
+         "cn": "亲爱的 Sam："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Regarding our club's repair workshop next Saturday, I would like to invite you to give a short bicycle repair demonstration. You have a knack for explaining what you are doing as you work.",
+       "sents": [
+        {
+         "en": "Regarding our club's repair workshop next Saturday, I would like to invite you to give a short bicycle repair demonstration.",
+         "cn": "关于我们社团下周六的维修工作坊，我想邀请你做一次简短的自行车维修演示。",
+         "swap": {
+          "tag": "来意句",
+          "tips": "邀请演示，别丢「下周六」这个时间",
+          "alts": [
+           {
+            "en": "Our club is holding a repair workshop next Saturday, and I would like to invite you to give a short demonstration.",
+            "cn": "我们社团下周六有一场维修工作坊，我想邀请你做一次简短演示。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "You have a knack for explaining what you are doing as you work.",
+         "cn": "你一边动手一边讲解的本领我很佩服。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Would you show beginners how to get a slipped bicycle chain back onto the gears? Several members have had to walk home because they did not know how to do it. Please let me know which tools to have ready and whether an outdoor space would suit you. We can provide a bicycle for the demonstration.",
+       "sents": [
+        {
+         "en": "Would you show beginners how to get a slipped bicycle chain back onto the gears?",
+         "cn": "你能教新手怎么把脱落的链条装回齿轮上吗？"
+        },
+        {
+         "en": "Several members have had to walk home because they did not know how to do it.",
+         "cn": "有几位会员因为不会装，只能推车回家。"
+        },
+        {
+         "en": "Please let me know which tools to have ready and whether an outdoor space would suit you.",
+         "cn": "请告诉我们要准备哪些工具，以及户外场地是否合适。"
+        },
+        {
+         "en": "We can provide a bicycle for the demonstration.",
+         "cn": "我们可以提供一辆自行车用于演示。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I hope you can join us at the student center. I would be glad to walk you through the steps beforehand if needed.",
+       "sents": [
+        {
+         "en": "I hope you can join us at the student center.",
+         "cn": "希望你能来学生活动中心参加这次活动。"
+        },
+        {
+         "en": "I would be glad to walk you through the steps beforehand if needed.",
+         "cn": "如果需要，我很乐意事先带你熟悉一下步骤。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Best wishes,",
+       "sents": [
+        {
+         "en": "Best wishes,",
+         "cn": "祝好，"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 118,
+     "letterType": "invite",
+     "letterTypeLabel": "邀请信"
+    },
+    {
+     "no": 42,
+     "title": "班级徒步：计划与征求意见",
+     "en": "a class hiking plan and asking for opinions",
+     "notes": [],
+     "img": "data/yati/42.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Chris,",
+       "sents": [
+        {
+         "en": "Dear Chris,",
+         "cn": "亲爱的克里斯："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Thank you for sharing the plan for our class hiking trip. I am glad to join and would like to share my thoughts.",
+       "sents": [
+        {
+         "en": "Thank you for sharing the plan for our class hiking trip.",
+         "cn": "谢谢你分享我们班级徒步的计划。",
+         "swap": {
+          "tag": "回应计划",
+          "tips": "",
+          "alts": [
+           {
+            "en": "Thank you for telling me about our class hiking trip.",
+            "cn": "谢谢你告诉我我们班级徒步的计划。"
+           },
+           {
+            "en": "Thanks for the email about our class hiking trip.",
+            "cn": "谢谢你关于班级徒步的邮件。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "I am glad to join and would like to share my thoughts.",
+         "cn": "我很乐意参加，也想说说我的想法。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "One point worth noting is that the time and place work well for me. The city park is easy to reach from campus, and nine in the morning suits me fine. Equally importantly, a short picnic afterwards sounds enjoyable, and I will bring a favorite dish. As for suggestions, we ought to bring water and wear comfortable shoes, since the walk may take a couple of hours. We could also meet at the park gate so that nobody gets lost.",
+       "sents": [
+        {
+         "en": "One point worth noting is that the time and place work well for me.",
+         "cn": "值得注意的一点是，这个时间和地点对我很合适。",
+         "swap": {
+          "tag": "回答是否方便",
+          "tips": "",
+          "alts": [
+           {
+            "en": "The time and place are both fine for me.",
+            "cn": "时间和地点对我都很合适。"
+           },
+           {
+            "en": "I am free then, and the city park is easy to reach.",
+            "cn": "那天我有空，城市公园也容易到达。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "The city park is easy to reach from campus, and nine in the morning suits me fine.",
+         "cn": "城市公园从校园很容易到达，早上九点对我也合适。"
+        },
+        {
+         "en": "Equally importantly, a short picnic afterwards sounds enjoyable, and I will bring a favorite dish.",
+         "cn": "同样重要的是，之后简短的野餐听起来很愉快，我会带一道拿手菜。"
+        },
+        {
+         "en": "As for suggestions, we ought to bring water and wear comfortable shoes, since the walk may take a couple of hours.",
+         "cn": "至于建议，我们应该带水、穿舒适的鞋子，因为徒步可能要花几个小时。",
+         "swap": {
+          "tag": "给出建议",
+          "tips": "",
+          "alts": [
+           {
+            "en": "My suggestion is to bring water and wear comfortable shoes.",
+            "cn": "我的建议是带水、穿舒服的鞋。"
+           },
+           {
+            "en": "It would help to bring water and wear comfortable shoes.",
+            "cn": "带水、穿舒服的鞋会有帮助。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "We could also meet at the park gate so that nobody gets lost.",
+         "cn": "我们还可以在公园门口集合，这样就不会有人迷路。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Finally, I am looking forward to the trip and a pleasant day with the class. Please let me know if you have any other ideas before we finalize the plan.",
+       "sents": [
+        {
+         "en": "Finally, I am looking forward to the trip and a pleasant day with the class.",
+         "cn": "最后，我期待这次徒步，也期待和全班共度愉快的一天。"
+        },
+        {
+         "en": "Please let me know if you have any other ideas before we finalize the plan.",
+         "cn": "在最终确定计划前，如果你还有其他想法，请告诉我。"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Yours sincerely,",
+       "sents": [
+        {
+         "en": "Yours sincerely,",
+         "cn": "谨启，"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 139,
+     "letterType": "inquire",
+     "letterTypeLabel": "询问·征求意见"
+    },
+    {
+     "no": 50,
+     "title": "询问乡村志愿服务经历",
+     "en": "asking about rural volunteering experience",
+     "notes": [
+      {
+       "zh": "得知 Jack 刚从乡村志愿服务归来：表达赞赏，并询问项目细节。",
+       "en": "asking about rural volunteering experience"
+      }
+     ],
+     "img": "data/yati/50.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Jack,",
+       "sents": [
+        {
+         "en": "Dear Jack,",
+         "cn": "亲爱的 Jack："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Welcome home! I was impressed to hear that you spent your break volunteering in a rural community. I admire your willingness to devote that time to people you had never met.",
+       "sents": [
+        {
+         "en": "Welcome home!",
+         "cn": "欢迎回来！"
+        },
+        {
+         "en": "I was impressed to hear that you spent your break volunteering in a rural community.",
+         "cn": "听说你假期在一个乡村社区做志愿服务，我很受触动。"
+        },
+        {
+         "en": "I admire your willingness to devote that time to people you had never met.",
+         "cn": "你愿意把时间花在素不相识的人身上，这份心意让我敬佩。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I am curious about how the project worked in practice. Who helped your group find out what the residents wanted, and what part of the work did you take on? Beyond that, i would also like to know what you wish you had learned before you left. Your experience could help me prepare for a similar project next summer.",
+       "sents": [
+        {
+         "en": "I am curious about how the project worked in practice.",
+         "cn": "我很想知道这个项目实际是怎么运作的。"
+        },
+        {
+         "en": "Who helped your group find out what the residents wanted, and what part of the work did you take on?",
+         "cn": "是谁帮你们小组了解到居民真正需要什么，你自己承担了哪一部分工作？"
+        },
+        {
+         "en": "Beyond that, i would also like to know what you wish you had learned before you left.",
+         "cn": "除此之外，我还想知道，出发前你觉得自己本该先了解什么。"
+        },
+        {
+         "en": "Your experience could help me prepare for a similar project next summer.",
+         "cn": "你的经历能帮我准备明年夏天的类似项目。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "I would appreciate it if you could tell me more over lunch when you have settled back in. Thank you for sharing your experience with me.",
+       "sents": [
+        {
+         "en": "I would appreciate it if you could tell me more over lunch when you have settled back in.",
+         "cn": "等你安顿好了，如果你能午餐时多讲讲，我将不胜感激。",
+         "swap": {
+          "tag": "收尾句",
+          "tips": "两种约饭说法，都保持轻松语气",
+          "alts": [
+           {
+            "en": "Let me buy you lunch when you have time to talk.",
+            "cn": "等你有空聊的时候，我请你吃午饭。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "Thank you for sharing your experience with me.",
+         "cn": "感谢你与我分享你的经历。"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Best wishes,",
+       "sents": [
+        {
+         "en": "Best wishes,",
+         "cn": "祝好，"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 122,
+     "letterType": "inquire",
+     "letterTypeLabel": "询问·征求意见"
+    },
+    {
+     "no": 23,
+     "title": "海外学习帮助：感谢与邀请",
+     "en": "help with overseas study: thanks and invitation",
+     "notes": [],
+     "img": "data/yati/23.jpg",
+     "blocks": [
+      {
+       "k": "p",
+       "v": "Dear Professor Thomas,",
+       "sents": [
+        {
+         "en": "Dear Professor Thomas,",
+         "cn": "亲爱的托马斯教授："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "It is a great pleasure to hear from you again. Please allow me to express my gratitude for your kind assistance during my summer study program abroad.",
+       "sents": [
+        {
+         "en": "It is a great pleasure to hear from you again.",
+         "cn": "再次收到你的来信，非常高兴。"
+        },
+        {
+         "en": "Please allow me to express my gratitude for your kind assistance during my summer study program abroad.",
+         "cn": "请允许我感谢您在我海外暑期学习项目期间给予的热情帮助。",
+         "swap": {
+          "tag": "点明来意",
+          "tips": "感谢信首句点明感谢什么，for 后面写具体事由",
+          "alts": [
+           {
+            "en": "Please allow me to thank you for your generous help during my summer program abroad.",
+            "cn": "我写信是为了感谢你在我暑期海外学习期间给予的热心帮助。"
+           },
+           {
+            "en": "This letter is to thank you for all the support you gave me during my summer study abroad.",
+            "cn": "这封信是为了感谢你在我暑期留学期间给予我的全部支持。"
+           }
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "v": "One point worth noting is that your advice on my research and your help with library resources were invaluable. Without your generous help, I would not have had such a wonderful experience. Equally importantly, I learned a great deal from our discussions about different cultures. Your guidance has given me confidence in my future studies. Finally, I wonder if you could visit China during your next holiday. I would be glad to show you some historical sites and introduce you to local traditions. I am looking forward to hearing from you soon. Thank you again for your support.",
+       "sents": [
+        {
+         "en": "One point worth noting is that your advice on my research and your help with library resources were invaluable.",
+         "cn": "值得注意的一点是，您对我研究的建议以及在图书馆资源方面的帮助极为宝贵。"
+        },
+        {
+         "en": "Without your generous help, I would not have had such a wonderful experience.",
+         "cn": "若没有您的慷慨相助，我不可能有如此美好的经历。",
+         "swap": {
+          "tag": "强调感谢",
+          "tips": "虚拟语气强调「没有你就没有这段经历」，注意时态搭配",
+          "alts": [
+           {
+            "en": "Had it not been for your generous help, my experience would have been far less rewarding.",
+            "cn": "若不是你的热心帮助，我的这段经历会失色许多。"
+           },
+           {
+            "en": "Your generous help made all the difference to my time abroad.",
+            "cn": "你的热心帮助让我在海外的时光截然不同。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "Equally importantly, I learned a great deal from our discussions about different cultures.",
+         "cn": "同样重要的是，我还从我们关于不同文化的讨论中学到很多。"
+        },
+        {
+         "en": "Your guidance has given me confidence in my future studies.",
+         "cn": "您的指导让我对今后的学习更有信心。"
+        },
+        {
+         "en": "Finally, I wonder if you could visit China during your next holiday.",
+         "cn": "最后，不知您下次假期能否来中国。",
+         "swap": {
+          "tag": "发出邀请",
+          "tips": "邀请句用 I wonder if you could 最稳，后面给出「来了我带你做什么」",
+          "alts": [
+           {
+            "en": "Would it be possible for you to visit China during your next holiday? I would be glad to show you some historical sites and introduce you to local traditions.",
+            "cn": "你下次假期能否来中国？我很乐意带你参观一些历史古迹，并向你介绍当地传统。"
+           },
+           {
+            "en": "I would be delighted if you could come to China on your next holiday, so that I can show you around and share some local traditions.",
+            "cn": "如果你下次假期能来中国，我会非常高兴，届时可以带你四处看看，分享一些当地传统。"
+           }
+          ]
+         }
+        },
+        {
+         "en": "I would be glad to show you some historical sites and introduce you to local traditions.",
+         "cn": "我很乐意带您看看一些历史遗迹，并介绍当地传统。"
+        },
+        {
+         "en": "I am looking forward to hearing from you soon.",
+         "cn": "期待很快收到您的消息。"
+        },
+        {
+         "en": "Thank you again for your support.",
+         "cn": "再次感谢您的支持。"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Yours sincerely,",
+       "sents": [
+        {
+         "en": "Yours sincerely,",
+         "cn": "谨启，"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "Li Ming",
+       "sents": [
+        {
+         "en": "Li Ming",
+         "cn": "李明"
+        }
+       ]
+      }
+     ],
+     "words": 132,
+     "letterType": "thanks",
+     "letterTypeLabel": "感谢信"
     },
     {
      "no": 22,
@@ -2974,7 +3902,9 @@
        ]
       }
      ],
-     "words": 121
+     "words": 121,
+     "letterType": "apology",
+     "letterTypeLabel": "道歉信"
     },
     {
      "no": 40,
@@ -3114,769 +4044,9 @@
        ]
       }
      ],
-     "words": 134
-    },
-    {
-     "no": 42,
-     "title": "班级徒步：计划与征求意见",
-     "en": "a class hiking plan and asking for opinions",
-     "notes": [],
-     "img": "data/yati/42.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Chris,",
-       "sents": [
-        {
-         "en": "Dear Chris,",
-         "cn": "亲爱的克里斯："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Thank you for sharing the plan for our class hiking trip. I am glad to join and would like to share my thoughts.",
-       "sents": [
-        {
-         "en": "Thank you for sharing the plan for our class hiking trip.",
-         "cn": "谢谢你分享我们班级徒步的计划。",
-         "swap": {
-          "tag": "回应计划",
-          "tips": "",
-          "alts": [
-           {
-            "en": "Thank you for telling me about our class hiking trip.",
-            "cn": "谢谢你告诉我我们班级徒步的计划。"
-           },
-           {
-            "en": "Thanks for the email about our class hiking trip.",
-            "cn": "谢谢你关于班级徒步的邮件。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "I am glad to join and would like to share my thoughts.",
-         "cn": "我很乐意参加，也想说说我的想法。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "One point worth noting is that the time and place work well for me. The city park is easy to reach from campus, and nine in the morning suits me fine. Equally importantly, a short picnic afterwards sounds enjoyable, and I will bring a favorite dish. As for suggestions, we ought to bring water and wear comfortable shoes, since the walk may take a couple of hours. We could also meet at the park gate so that nobody gets lost.",
-       "sents": [
-        {
-         "en": "One point worth noting is that the time and place work well for me.",
-         "cn": "值得注意的一点是，这个时间和地点对我很合适。",
-         "swap": {
-          "tag": "回答是否方便",
-          "tips": "",
-          "alts": [
-           {
-            "en": "The time and place are both fine for me.",
-            "cn": "时间和地点对我都很合适。"
-           },
-           {
-            "en": "I am free then, and the city park is easy to reach.",
-            "cn": "那天我有空，城市公园也容易到达。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "The city park is easy to reach from campus, and nine in the morning suits me fine.",
-         "cn": "城市公园从校园很容易到达，早上九点对我也合适。"
-        },
-        {
-         "en": "Equally importantly, a short picnic afterwards sounds enjoyable, and I will bring a favorite dish.",
-         "cn": "同样重要的是，之后简短的野餐听起来很愉快，我会带一道拿手菜。"
-        },
-        {
-         "en": "As for suggestions, we ought to bring water and wear comfortable shoes, since the walk may take a couple of hours.",
-         "cn": "至于建议，我们应该带水、穿舒适的鞋子，因为徒步可能要花几个小时。",
-         "swap": {
-          "tag": "给出建议",
-          "tips": "",
-          "alts": [
-           {
-            "en": "My suggestion is to bring water and wear comfortable shoes.",
-            "cn": "我的建议是带水、穿舒服的鞋。"
-           },
-           {
-            "en": "It would help to bring water and wear comfortable shoes.",
-            "cn": "带水、穿舒服的鞋会有帮助。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "We could also meet at the park gate so that nobody gets lost.",
-         "cn": "我们还可以在公园门口集合，这样就不会有人迷路。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Finally, I am looking forward to the trip and a pleasant day with the class. Please let me know if you have any other ideas before we finalize the plan.",
-       "sents": [
-        {
-         "en": "Finally, I am looking forward to the trip and a pleasant day with the class.",
-         "cn": "最后，我期待这次徒步，也期待和全班共度愉快的一天。"
-        },
-        {
-         "en": "Please let me know if you have any other ideas before we finalize the plan.",
-         "cn": "在最终确定计划前，如果你还有其他想法，请告诉我。"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Yours sincerely,",
-       "sents": [
-        {
-         "en": "Yours sincerely,",
-         "cn": "谨启，"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 139
-    },
-    {
-     "no": 45,
-     "title": "食堂英文菜单改进建议",
-     "en": "suggestions on the cafeteria English menu",
-     "notes": [
-      {
-       "zh": "给食堂经理写信：说明留学生看不懂菜名（举例），建议加配料说明。",
-       "en": "suggestions on the cafeteria English menu"
-      }
-     ],
-     "img": "data/yati/45.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Cafeteria Manager,",
-       "sents": [
-        {
-         "en": "Dear Cafeteria Manager,",
-         "cn": "尊敬的食堂经理："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I hope this message finds you well. Regarding the English menu in our cafeteria, I would like to suggest a change on behalf of several international students who eat there regularly.",
-       "sents": [
-        {
-         "en": "I hope this message finds you well.",
-         "cn": "希望你一切安好。"
-        },
-        {
-         "en": "Regarding the English menu in our cafeteria, I would like to suggest a change on behalf of several international students who eat there regularly.",
-         "cn": "关于我校食堂的英文菜单，我想代表几位常在这里用餐的留学生提出一点改进建议。",
-         "swap": {
-          "tag": "来意句",
-          "tips": "同一目的的不同说法，都点明代表留学生",
-          "alts": [
-           {
-            "en": "This letter concerns the English menu in our cafeteria, and I would appreciate your thoughts on a small change.",
-            "cn": "这封信是关于我校食堂英文菜单的，希望能就一处小改动听听您的意见。"
-           }
-          ]
-         }
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "A classmate who dislikes mushrooms ordered \"Buddha's Delight\" without realizing it contained them. The name gave her no clue about the ingredients, and the lunch queue was too long for her to ask about every dish. Beyond that, could you add a short ingredient list beside each English name? Your staff could start with the daily specials and reuse the descriptions whenever those dishes return.",
-       "sents": [
-        {
-         "en": "A classmate who dislikes mushrooms ordered \"Buddha's Delight\" without realizing it contained them.",
-         "cn": "一位不吃蘑菇的同学点了「罗汉斋」，事先并不知道里面有蘑菇。"
-        },
-        {
-         "en": "The name gave her no clue about the ingredients, and the lunch queue was too long for her to ask about every dish.",
-         "cn": "菜名完全看不出配料，而午餐队伍又太长，不可能每道菜都问。"
-        },
-        {
-         "en": "Beyond that, could you add a short ingredient list beside each English name?",
-         "cn": "除此之外，能否在每个英文名旁边加一行简短的配料表？"
-        },
-        {
-         "en": "Your staff could start with the daily specials and reuse the descriptions whenever those dishes return.",
-         "cn": "工作人员可以先从每日特色菜做起，等这些菜再次供应时直接沿用之前的描述。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Please feel free to contact me if you would like help checking the English labels. Thank you for taking the time to consider this suggestion.",
-       "sents": [
-        {
-         "en": "Please feel free to contact me if you would like help checking the English labels.",
-         "cn": "如果您需要帮忙核对英文标签，随时可以联系我。"
-        },
-        {
-         "en": "Thank you for taking the time to consider this suggestion.",
-         "cn": "感谢你抽出时间考虑这个建议。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Yours sincerely,",
-       "sents": [
-        {
-         "en": "Yours sincerely,",
-         "cn": "谨启，"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 128
-    },
-    {
-     "no": 46,
-     "title": "邀请同学演示自行车维修",
-     "en": "inviting Sam to demonstrate bicycle repair",
-     "notes": [
-      {
-       "zh": "邀请交换生 Sam 在社团维修工作坊做简短演示，建议新手能学的维修项目，并询问工具安排。",
-       "en": "inviting Sam to demonstrate bicycle repair"
-      }
-     ],
-     "img": "data/yati/46.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Sam,",
-       "sents": [
-        {
-         "en": "Dear Sam,",
-         "cn": "亲爱的 Sam："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Regarding our club's repair workshop next Saturday, I would like to invite you to give a short bicycle repair demonstration. You have a knack for explaining what you are doing as you work.",
-       "sents": [
-        {
-         "en": "Regarding our club's repair workshop next Saturday, I would like to invite you to give a short bicycle repair demonstration.",
-         "cn": "关于我们社团下周六的维修工作坊，我想邀请你做一次简短的自行车维修演示。",
-         "swap": {
-          "tag": "来意句",
-          "tips": "邀请演示，别丢「下周六」这个时间",
-          "alts": [
-           {
-            "en": "Our club is holding a repair workshop next Saturday, and I would like to invite you to give a short demonstration.",
-            "cn": "我们社团下周六有一场维修工作坊，我想邀请你做一次简短演示。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "You have a knack for explaining what you are doing as you work.",
-         "cn": "你一边动手一边讲解的本领我很佩服。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Would you show beginners how to get a slipped bicycle chain back onto the gears? Several members have had to walk home because they did not know how to do it. Please let me know which tools to have ready and whether an outdoor space would suit you. We can provide a bicycle for the demonstration.",
-       "sents": [
-        {
-         "en": "Would you show beginners how to get a slipped bicycle chain back onto the gears?",
-         "cn": "你能教新手怎么把脱落的链条装回齿轮上吗？"
-        },
-        {
-         "en": "Several members have had to walk home because they did not know how to do it.",
-         "cn": "有几位会员因为不会装，只能推车回家。"
-        },
-        {
-         "en": "Please let me know which tools to have ready and whether an outdoor space would suit you.",
-         "cn": "请告诉我们要准备哪些工具，以及户外场地是否合适。"
-        },
-        {
-         "en": "We can provide a bicycle for the demonstration.",
-         "cn": "我们可以提供一辆自行车用于演示。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I hope you can join us at the student center. I would be glad to walk you through the steps beforehand if needed.",
-       "sents": [
-        {
-         "en": "I hope you can join us at the student center.",
-         "cn": "希望你能来学生活动中心参加这次活动。"
-        },
-        {
-         "en": "I would be glad to walk you through the steps beforehand if needed.",
-         "cn": "如果需要，我很乐意事先带你熟悉一下步骤。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Best wishes,",
-       "sents": [
-        {
-         "en": "Best wishes,",
-         "cn": "祝好，"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 118
-    },
-    {
-     "no": 47,
-     "title": "给校刊搭档的采访建议",
-     "en": "interview suggestions for the newspaper partner",
-     "notes": [
-      {
-       "zh": "回复校刊搭档 Alex：推荐一位校园里工作被忽视的人，并给两个采访问题。",
-       "en": "interview suggestions for the newspaper partner"
-      }
-     ],
-     "img": "data/yati/47.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Alex,",
-       "sents": [
-        {
-         "en": "Dear Alex,",
-         "cn": "亲爱的 Alex："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Regarding your idea for the next issue, I suggest interviewing Mr. Liu, the night porter at our residence hall. What distinguishes him most is his ability to notice when someone needs help, even on the quietest night.",
-       "sents": [
-        {
-         "en": "Regarding your idea for the next issue, I suggest interviewing Mr. Liu, the night porter at our residence hall.",
-         "cn": "关于你下一期的选题，我建议采访我们宿舍楼的夜班门卫刘师傅。",
-         "swap": {
-          "tag": "来意句",
-          "tips": "推荐采访对象，别丢「下一期」这个语境",
-          "alts": [
-           {
-            "en": "For your next issue, I would recommend interviewing Mr. Liu, the night porter at our residence hall.",
-            "cn": "下一期我建议采访我们宿舍楼的夜班门卫刘师傅。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "What distinguishes him most is his ability to notice when someone needs help, even on the quietest night.",
-         "cn": "他最可贵的地方，是在最安静的夜里也能察觉谁需要帮助。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "You might start by asking, \"What happens in the hall between midnight and breakfast that students seldom see?\" Beyond that, then ask, \"Can you recall a night when a small decision you made helped someone?\" The answers should give you both a picture of his routine and a memorable scene for the article.",
-       "sents": [
-        {
-         "en": "You might start by asking, \"What happens in the hall between midnight and breakfast that students seldom see?\"",
-         "cn": "你可以先问：「午夜到早餐这段时间，楼里发生了哪些学生很少看到的事？」"
-        },
-        {
-         "en": "Beyond that, then ask, \"Can you recall a night when a small decision you made helped someone?\"",
-         "cn": "除此之外，再问：「你能想起某个晚上，你一个小小的决定帮到了谁吗？」"
-        },
-        {
-         "en": "The answers should give you both a picture of his routine and a memorable scene for the article.",
-         "cn": "这些回答既能让你了解他的日常，也能为文章提供一个 memorable 的场景。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I can ask him when he would be free to meet. I would appreciate it if you could let me know what you think of this idea.",
-       "sents": [
-        {
-         "en": "I can ask him when he would be free to meet.",
-         "cn": "我可以帮他问问什么时候方便见面。"
-        },
-        {
-         "en": "I would appreciate it if you could let me know what you think of this idea.",
-         "cn": "如果你能告诉我对这个想法的看法，我将非常感激。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Best,",
-       "sents": [
-        {
-         "en": "Best,",
-         "cn": "祝好，"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 122
-    },
-    {
-     "no": 48,
-     "title": "英文校园地图纠错通知",
-     "en": "notice on correcting the English campus map",
-     "notes": [
-      {
-       "zh": "国际学生办公室通知：请留学生报告英文校园地图错误，说明如何提交及需提供哪些信息。",
-       "en": "notice on correcting the English campus map"
-      }
-     ],
-     "img": "data/yati/48.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Notice",
-       "sents": [
-        {
-         "en": "Notice",
-         "cn": "通知"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "December 1, 2026",
-       "sents": [
-        {
-         "en": "December 1, 2026",
-         "cn": "2026 年 12 月 1 日"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "To help newcomers find their way around campus, the International Student Office is revising the English campus map. We invite international students to report any details that have led them astray.",
-       "sents": [
-        {
-         "en": "To help newcomers find their way around campus, the International Student Office is revising the English campus map.",
-         "cn": "为帮助新生熟悉校园，国际学生办公室正在修订英文校园地图。",
-         "swap": {
-          "tag": "通知·来意句",
-          "tips": "两种通知开头，都点明「修订地图」",
-          "alts": [
-           {
-            "en": "The International Student Office is updating its English campus map and invites international students to report errors.",
-            "cn": "国际学生办公室正在更新英文校园地图，邀请留学生报告其中的错误。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "We invite international students to report any details that have led them astray.",
-         "cn": "我们邀请留学生报告任何曾让他们走错路的信息。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Errors worth reporting include a bus stop marked on the wrong street, a building listed under its former name or a gate that no longer opens to pedestrians. Beyond that, please use the map feedback form on the student portal by December 8. Mark the spot on a screenshot, describe what you found there and suggest a corrected label or location.",
-       "sents": [
-        {
-         "en": "Errors worth reporting include a bus stop marked on the wrong street, a building listed under its former name or a gate that no longer opens to pedestrians.",
-         "cn": "值得报告的错误包括：公交站标错街道、建筑沿用旧名、某扇门已不对行人开放。"
-        },
-        {
-         "en": "Beyond that, please use the map feedback form on the student portal by December 8.",
-         "cn": "除此之外，请在 12 月 8 日前使用学生门户上的地图反馈表。"
-        },
-        {
-         "en": "Mark the spot on a screenshot, describe what you found there and suggest a corrected label or location.",
-         "cn": "在截图中标出位置，描述你看到的情况，并建议正确的名称或位置。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Your observations will help us check the map before the next edition appears. We would appreciate it if you could send your corrections before December 20.",
-       "sents": [
-        {
-         "en": "Your observations will help us check the map before the next edition appears.",
-         "cn": "你的观察将帮助我们在下一版印制前校正地图。"
-        },
-        {
-         "en": "We would appreciate it if you could send your corrections before December 20.",
-         "cn": "如果你能在 12 月 20 日前发送勘误，我们将非常感激。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "International Student Office",
-       "sents": [
-        {
-         "en": "International Student Office",
-         "cn": "国际学生办公室"
-        }
-       ]
-      }
-     ],
-     "words": 121
-    },
-    {
-     "no": 49,
-     "title": "回信介绍京剧",
-     "en": "a brief introduction to Peking Opera",
-     "notes": [
-      {
-       "zh": "回复 Paul：简要介绍京剧的特色与文化价值。",
-       "en": "a brief introduction to Peking Opera"
-      }
-     ],
-     "img": "data/yati/49.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Paul,",
-       "sents": [
-        {
-         "en": "Dear Paul,",
-         "cn": "亲爱的 Paul："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Regarding your question about traditional Chinese art, I am glad you chose Peking Opera. It brings singing, speech, dance and martial arts together on a stage that can look surprisingly bare.",
-       "sents": [
-        {
-         "en": "Regarding your question about traditional Chinese art, I am glad you chose Peking Opera.",
-         "cn": "关于你问的中国传统艺术，很高兴你选了京剧。",
-         "swap": {
-          "tag": "来意句",
-          "tips": "回信介绍京剧，都呼应对方的问题",
-          "alts": [
-           {
-            "en": "I was delighted to receive your email about Peking Opera, which is a fine choice for your course.",
-            "cn": "很高兴收到你关于京剧的邮件，这对你的课程来说是个很好的选择。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "It brings singing, speech, dance and martial arts together on a stage that can look surprisingly bare.",
-         "cn": "它把唱、念、舞和武打集中在舞台上，而布景往往出奇地简单。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "A performer can suggest a boat journey with a single oar. As the actor leans into each stroke and sways with the waves, the audience can picture the river. These gestures are taught from one generation of performers to the next, keeping a shared way of telling stories alive.",
-       "sents": [
-        {
-         "en": "A performer can suggest a boat journey with a single oar.",
-         "cn": "演员可以用一支桨表现一段水上旅程。"
-        },
-        {
-         "en": "As the actor leans into each stroke and sways with the waves, the audience can picture the river.",
-         "cn": "当他随着划桨的动作前倾、随波摆动时，观众仿佛看到了那条河。"
-        },
-        {
-         "en": "These gestures are taught from one generation of performers to the next, keeping a shared way of telling stories alive.",
-         "cn": "这些身段由一代代演员传下来，让一种共同的叙事方式得以延续。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "For your course, try showing a short clip of such a scene. I would love to hear what your classmates see in it. I hope this brief introduction proves useful for your course.",
-       "sents": [
-        {
-         "en": "For your course, try showing a short clip of such a scene.",
-         "cn": "对你的课程，可以放一段这样的片段。"
-        },
-        {
-         "en": "I would love to hear what your classmates see in it.",
-         "cn": "我很想听听你的同学从中看到了什么。"
-        },
-        {
-         "en": "I hope this brief introduction proves useful for your course.",
-         "cn": "希望这个简短的介绍对你的课程有所帮助。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Yours,",
-       "sents": [
-        {
-         "en": "Yours,",
-         "cn": "祝好，"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 118
-    },
-    {
-     "no": 50,
-     "title": "询问乡村志愿服务经历",
-     "en": "asking about rural volunteering experience",
-     "notes": [
-      {
-       "zh": "得知 Jack 刚从乡村志愿服务归来：表达赞赏，并询问项目细节。",
-       "en": "asking about rural volunteering experience"
-      }
-     ],
-     "img": "data/yati/50.jpg",
-     "blocks": [
-      {
-       "k": "p",
-       "v": "Dear Jack,",
-       "sents": [
-        {
-         "en": "Dear Jack,",
-         "cn": "亲爱的 Jack："
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Welcome home! I was impressed to hear that you spent your break volunteering in a rural community. I admire your willingness to devote that time to people you had never met.",
-       "sents": [
-        {
-         "en": "Welcome home!",
-         "cn": "欢迎回来！"
-        },
-        {
-         "en": "I was impressed to hear that you spent your break volunteering in a rural community.",
-         "cn": "听说你假期在一个乡村社区做志愿服务，我很受触动。"
-        },
-        {
-         "en": "I admire your willingness to devote that time to people you had never met.",
-         "cn": "你愿意把时间花在素不相识的人身上，这份心意让我敬佩。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I am curious about how the project worked in practice. Who helped your group find out what the residents wanted, and what part of the work did you take on? Beyond that, i would also like to know what you wish you had learned before you left. Your experience could help me prepare for a similar project next summer.",
-       "sents": [
-        {
-         "en": "I am curious about how the project worked in practice.",
-         "cn": "我很想知道这个项目实际是怎么运作的。"
-        },
-        {
-         "en": "Who helped your group find out what the residents wanted, and what part of the work did you take on?",
-         "cn": "是谁帮你们小组了解到居民真正需要什么，你自己承担了哪一部分工作？"
-        },
-        {
-         "en": "Beyond that, i would also like to know what you wish you had learned before you left.",
-         "cn": "除此之外，我还想知道，出发前你觉得自己本该先了解什么。"
-        },
-        {
-         "en": "Your experience could help me prepare for a similar project next summer.",
-         "cn": "你的经历能帮我准备明年夏天的类似项目。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "I would appreciate it if you could tell me more over lunch when you have settled back in. Thank you for sharing your experience with me.",
-       "sents": [
-        {
-         "en": "I would appreciate it if you could tell me more over lunch when you have settled back in.",
-         "cn": "等你安顿好了，如果你能午餐时多讲讲，我将不胜感激。",
-         "swap": {
-          "tag": "收尾句",
-          "tips": "两种约饭说法，都保持轻松语气",
-          "alts": [
-           {
-            "en": "Let me buy you lunch when you have time to talk.",
-            "cn": "等你有空聊的时候，我请你吃午饭。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "Thank you for sharing your experience with me.",
-         "cn": "感谢你与我分享你的经历。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Best wishes,",
-       "sents": [
-        {
-         "en": "Best wishes,",
-         "cn": "祝好，"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "Li Ming",
-       "sents": [
-        {
-         "en": "Li Ming",
-         "cn": "李明"
-        }
-       ]
-      }
-     ],
-     "words": 122
+     "words": 134,
+     "letterType": "complaint",
+     "letterTypeLabel": "投诉信"
     },
     {
      "no": 24,
@@ -4008,7 +4178,9 @@
        ]
       }
      ],
-     "words": 121
+     "words": 121,
+     "letterType": "application",
+     "letterTypeLabel": "申请信"
     },
     {
      "no": 26,
@@ -4166,143 +4338,9 @@
        ]
       }
      ],
-     "words": 115
-    },
-    {
-     "no": 25,
-     "title": "文化旅游协会：志愿者招募通知",
-     "en": "volunteers wanted: notice from the tourism association",
-     "notes": [],
-     "img": "data/yati/25.jpg",
-     "blocks": [
-      {
-       "k": "h",
-       "v": "Notice",
-       "sents": [
-        {
-         "en": "Notice",
-         "cn": "通知"
-        }
-       ]
-      },
-      {
-       "k": "meta",
-       "v": "November 20, 2026",
-       "sents": [
-        {
-         "en": "November 20, 2026",
-         "cn": "2026年11月20日"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
-       "sents": [
-        {
-         "en": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
-         "cn": "我们很高兴宣布，文化与旅游协会正在招募学生志愿者。",
-         "swap": {
-          "tag": "通知开篇",
-          "tips": "通知首句直说「要招什么」，不必绕弯",
-          "alts": [
-           {
-            "en": "The Cultural and Tourism Association is now recruiting student volunteers.",
-            "cn": "文化旅游协会现正招募学生志愿者。"
-           },
-           {
-            "en": "We are glad to announce that student volunteers are now being recruited by the Cultural and Tourism Association.",
-            "cn": "我们很高兴地宣布，文化旅游协会正在招募学生志愿者。"
-           }
-          ]
-         }
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "One point worth noting is that applicants ought to be interested in local culture, communicate clearly and work well in a team. Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist with campus exhibitions. Finally, volunteers will work from 9 a.m. to noon every Saturday in December. Applications from first-year students are also welcome. Training will be provided before the first shift.",
-       "sents": [
-        {
-         "en": "One point worth noting is that applicants ought to be interested in local culture, communicate clearly and work well in a team.",
-         "cn": "值得注意的一点是，申请者应对本地文化感兴趣，表达清晰，并善于团队合作。",
-         "swap": {
-          "tag": "招募条件",
-          "tips": "条件句用 Applicants should + 并列三项，简洁好读",
-          "alts": [
-           {
-            "en": "Applicants are expected to show an interest in local culture, communicate clearly and work well in a team.",
-            "cn": "申请者应对本地文化有兴趣，表达清晰，并能良好地团队协作。"
-           },
-           {
-            "en": "Those who apply are advised to care about local culture, express themselves clearly and cooperate well with others.",
-            "cn": "申请者应关心本地文化，表达清楚，并善于与他人合作。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist with campus exhibitions.",
-         "cn": "除此之外，入选的志愿者将引导游客、介绍文化景点，并协助校园展览。"
-        },
-        {
-         "en": "Finally, volunteers will work from 9 a.m. to noon every Saturday in December.",
-         "cn": "最后，志愿者将在12月每周六上午9点至中午工作。"
-        },
-        {
-         "en": "Applications from first-year students are also welcome.",
-         "cn": "也欢迎大一学生申请。"
-        },
-        {
-         "en": "Training will be provided before the first shift.",
-         "cn": "首次值班前会提供培训。"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "This is an ideal opportunity to contribute to cultural exchange while gaining valuable experience. Please register at the association office by November 28. We are looking forward to your enthusiastic participation.",
-       "sents": [
-        {
-         "en": "This is an ideal opportunity to contribute to cultural exchange while gaining valuable experience.",
-         "cn": "这是一个为文化交流贡献力量、同时获得宝贵经验的理想机会。"
-        },
-        {
-         "en": "Please register at the association office by November 28.",
-         "cn": "请在11月28日前到协会办公室报名。",
-         "swap": {
-          "tag": "报名指引",
-          "tips": "通知必须给出「怎么报名、截止到什么时候」",
-          "alts": [
-           {
-            "en": "Please sign up at the association office by November 28.",
-            "cn": "请于11月28日前到协会办公室报名。"
-           },
-           {
-            "en": "Those interested are advised to register at the association office no later than November 28.",
-            "cn": "有意者请于11月28日前到协会办公室登记。"
-           }
-          ]
-         }
-        },
-        {
-         "en": "We are looking forward to your enthusiastic participation.",
-         "cn": "期待你的热情参与。"
-        }
-       ]
-      },
-      {
-       "k": "sign",
-       "v": "Cultural and Tourism Association",
-       "sents": [
-        {
-         "en": "Cultural and Tourism Association",
-         "cn": "文化与旅游协会"
-        }
-       ]
-      }
-     ],
-     "words": 116
+     "words": 115,
+     "letterType": "minutes",
+     "letterTypeLabel": "会议纪要"
     }
    ]
   },

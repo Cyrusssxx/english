@@ -44,7 +44,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   // 2b. 组内优先级：每组第一项必为该组最该先背的题（构建期 LEVEL_ORDER 决定）
   const firstNos = data.groups.map(g => g.items[0].no);
-  const expectFirst = [43, 32, 29, 44, 1, 16];
+  const expectFirst = [43, 39, 29, 44, 1, 16];
   if (JSON.stringify(firstNos) !== JSON.stringify(expectFirst)) fail('组内首题 ' + JSON.stringify(firstNos));
   else pass('组内按优先级排，首题 ' + expectFirst.join(' / '));
 
@@ -53,11 +53,31 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (t3Nos[t3Nos.length - 1] !== 15) fail('双图表组 NO15 未在末位: ' + JSON.stringify(t3Nos));
   else pass('双图表组 NO15 排末位: ' + t3Nos.join(' → '));
 
-  // 2d. 小作文组内按文种频率（用户 2026-11-30 定）：建议信→邀请/介绍→感谢/道歉→申请/纪要/通知
-  const t1Nos = data.groups.find(g => g.name === '小作文').items.map(x => x.no);
-  const expectT1 = [32, 20, 21, 39, 19, 23, 41, 22, 40, 42, 45, 46, 47, 48, 49, 50, 24, 26, 25];
+  // 2d. 小作文按信函类型分组排（用户 2026-12-10 定，与整信背诵 TYPE_ORDER 一致）：
+  //     介绍 → 建议 → 通知 → 邀请 → 询问 → 感谢/道歉/投诉 → 申请/纪要
+  const t1 = data.groups.find(g => g.name === '小作文');
+  const t1Nos = t1.items.map(x => x.no);
+  const expectT1 = [39, 19, 49, 32, 20, 21, 45, 47, 48, 25, 41, 46, 42, 50, 23, 22, 40, 24, 26];
   if (JSON.stringify(t1Nos) !== JSON.stringify(expectT1)) fail('小作文组顺序 ' + JSON.stringify(t1Nos));
-  else pass('小作文组按文种频率排: ' + t1Nos.join(' → '));
+  else pass('小作文组按信函类型排: ' + t1Nos.join(' → '));
+
+  // 2e. 小作文类型分段：段头数量 = 类型数，段内题号与数据一致，且每段紧跟本类型卡片。
+  const t1Grp = [...d.querySelectorAll('.yt-grp')].find(g => g.querySelector('.yt-grp-name').textContent.trim() === '小作文');
+  const seps = [...t1Grp.querySelectorAll('.yt-type-sep')];
+  const typeCount = new Set(t1.items.map(x => x.letterType)).size;
+  if (seps.length !== typeCount) fail('类型分段数 ' + seps.length + ' != ' + typeCount);
+  else pass('类型分段 ' + seps.length + ' 段: ' + seps.map(s => s.querySelector('.yt-type-sep-n').textContent).join(' · '));
+  const segmentOf = {};
+  let cur = null;
+  [...t1Grp.querySelector('.yt-grid').children].forEach(el => {
+    if (el.classList.contains('yt-type-sep')) { cur = el.dataset.t; segmentOf[cur] = []; }
+    else if (cur && el.classList.contains('yt-card')) segmentOf[cur].push(Number(el.dataset.no));
+  });
+  const sepOk = seps.every(sep =>
+    JSON.stringify(segmentOf[sep.dataset.t]) ===
+    JSON.stringify(t1.items.filter(x => x.letterType === sep.dataset.t).map(x => x.no)));
+  if (!sepOk) fail('类型分段内题号与数据不符 ' + JSON.stringify(segmentOf));
+  else pass('每段题号连续且与类型一致');
 
   // 3. 默认全部收起
   const openedGrp = grps.filter(g => g.open).length;
