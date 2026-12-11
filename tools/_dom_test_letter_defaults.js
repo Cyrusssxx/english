@@ -90,8 +90,10 @@ const clickType = id => { const b = d.querySelector('#swTypeTabs [data-t="' + id
       await wait(40);
       const clear = d.querySelector('.swt-clear');
       if (clear) { click(clear); await wait(50); }
-      if (!(d.getElementById('swLetter').textContent || '').includes('the charity sale')) fail('恢复后未回到默认词');
-      else pass('恢复后回到默认词 the charity sale');
+      // 当前在 invite 型：恢复应回到本型默认话题，不是全局 charity sale
+      const inviteDef = data.letters.invite.topic_def.en;
+      if (!(d.getElementById('swLetter').textContent || '').includes(inviteDef)) fail('恢复后未回到 invite 本型默认词 ' + inviteDef);
+      else pass('恢复后回到本型默认词 ' + inviteDef);
     }
   }
 
@@ -101,8 +103,20 @@ const clickType = id => { const b = d.querySelector('#swTypeTabs [data-t="' + id
   click(d.getElementById('swCopyLetter'));
   await wait(60);
   if (!copied || /\{\{[a-z0-9_]+\}\}/.test(copied)) fail('复制整封仍有空槽: ' + (copied || '').slice(0, 100));
-  else if (!copied.includes('the charity sale')) fail('复制整封未带默认词');
-  else pass('复制整封带默认词、零空槽');
+  else if (!copied.includes(data.letters.invite.topic_def.en)) fail('复制整封未带 invite 本型默认词');
+  else pass('复制整封带本型默认词、零空槽');
+
+  // 5. 逐信话题贴合本型正文，且 opinion/complaint 不再错配成义卖
+  clickType('opinion'); await wait(30);
+  s = d.getElementById('swLetter').textContent || '';
+  if (!s.includes(data.letters.opinion.topic_def.en)) fail('opinion 未用本型话题');
+  else if (/charity sale/.test(s)) fail('opinion 仍残留义卖活动错配');
+  else pass('opinion 话题贴合正文创作语境，无义卖错配');
+  clickType('complaint'); await wait(30);
+  s = d.getElementById('swLetter').textContent || '';
+  if (!s.includes('the laptop I purchased')) fail('complaint 未用笔记本电脑话题');
+  else if (/charity sale/.test(s)) fail('complaint 仍残留义卖活动错配');
+  else pass('complaint 话题贴合正文笔记本电脑，无义卖错配');
 
   console.log(ok ? '\nLETTER DEFAULTS ALL PASS' : '\nLETTER DEFAULTS FAILED');
   process.exit(ok ? 0 : 1);

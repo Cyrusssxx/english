@@ -203,6 +203,25 @@ SKELETON_LETTERS = {
     },
 }
 
+# ---------------------------------------------------------------- 逐信默认话题
+# 2026-12-11：整信默认填词后，全局 topic=the charity sale 硬套 10 型，
+# opinion（正文聊"你的作品/创作历程"）、complaint（正文聊"笔记本电脑/电池续航"）
+# 等信型出现"开头说义卖、正文讲别的"的错配，背下来是错的搭配。
+# 这里给每型配一个贴合本型正文的默认话题；只作兜底，用户点芯片选的词仍优先。
+# 句子本身不动，只覆盖 {{topic}} 的默认显示/复制值。
+LETTER_TOPIC_DEFS = {
+    'intro':    {'en': 'a traditional Chinese handicraft exhibition', 'cn': '一场中国传统手工艺展'},
+    'advice':   {'en': 'how to improve your translation skills', 'cn': '如何提高你的翻译水平'},
+    'notice':   {'en': 'the annual English speech contest', 'cn': '一年一度的英语演讲比赛'},
+    'invite':   {'en': 'our English speech contest', 'cn': '我们的英语演讲比赛'},
+    'inquire':  {'en': 'the local customs', 'cn': '当地的风俗习惯'},
+    'opinion':  {'en': 'your recent short story', 'cn': '你最近的短篇小说'},
+    'thanks':   {'en': 'my preparation for the speech contest', 'cn': '我为演讲比赛所做的准备'},
+    'congrats': {'en': 'the English speech contest', 'cn': '英语演讲比赛'},
+    'apology':  {'en': 'the delay in returning your book', 'cn': '归还你的书延误了'},
+    'complaint': {'en': 'the laptop I purchased', 'cn': '我购买的笔记本电脑'},
+}
+
 # ---------------------------------------------------------------- 场景范文（同一骨架）
 SKELETON_VARIANTS = {
     'notice': [{

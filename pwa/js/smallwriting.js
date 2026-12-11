@@ -383,18 +383,26 @@ function swTopicClose() { swFillClose(); }
 
 function swFillValue(tok) { return tok === 'topic' ? swTopic : swFills[tok]; }
 
-/** 复制时把占位符嵌进去（英文填 en）：用户选词 > 全局默认词 > 保留 {{token}}。
+/** 当前整信类型的逐信默认词（topic_def 等），用于渲染/复制时把 {{topic}} 填成贴合本型的词。
+    只作兜底：用户点芯片选过的词（swTopic/swFills）始终优先。 */
+function swLetterDefs() {
+    const L = SW && SW.letters && SW.letters[swType];
+    return (L && L.topic_def) ? { topic: L.topic_def } : null;
+}
+
+/** 复制时把占位符嵌进去（英文填 en）：用户选词 > 逐信默认词 > 全局默认词 > 保留 {{token}}。
     2026-12-11：整信正文已默认填词，复制必须和屏幕所见一致，不能又变回空槽。 */
-function swFillText(s) {
+function swFillText(s, defs) {
     if (!s) return s;
+    const own = defs || {};
     return String(s).replace(/\{\{([^}]+)\}\}/g, (m, tok) => {
         const v = swFillValue(tok);
         if (v && String(v.en || '').trim()) return String(v.en).trim();
-        const def = SW && SW.func_defaults && SW.func_defaults[tok];
+        const def = own[tok] || (SW && SW.func_defaults && SW.func_defaults[tok]);
         return (def && String(def.en || '').trim()) ? String(def.en).trim() : m;
     });
 }
-function swTopicFillText(s) { return swFillText(s); }
+function swTopicFillText(s, defs) { return swFillText(s, defs); }
 
 /** 填好主题词后重渲染所有用到占位符芯片的区域；高亮按主题词分桶，避免字符偏移错位 */
 function swTopicSyncBtn() {
@@ -945,12 +953,14 @@ function swLetterRender() {
             // span 之间补一个空格：.sw-ls 是 inline，句末无空白会黏连（below.One point）
             // 一行两句（动作句 + 效果句）依赖这个空格自然连排。
             // 整信也走默认填词（和功能句卡一致）：屏幕上是能直接背的完整句，点芯片仍可换词。
-            return `<span class="sw-ls" data-k="${swEsc(l.k)}" data-i="${i}" title="点句看该句中文">${swFuncPh(it.en)}</span> `
-                + `<div class="sw-ls-cn" data-for="${i}" hidden>${it.cn ? swFuncPh(it.cn) : ''}</div>`;
+            // 逐信 topic_def 作兜底，消掉「开头说义卖、正文讲别的」的错配；用户选词仍优先。
+            const ldef = swLetterDefs();
+            return `<span class="sw-ls" data-k="${swEsc(l.k)}" data-i="${i}" title="点句看该句中文">${swFuncPh(it.en, ldef)}</span> `
+                + `<div class="sw-ls-cn" data-for="${i}" hidden>${it.cn ? swFuncPh(it.cn, ldef) : ''}</div>`;
         }).join('');
         if (isBody && swLetterCnParas[pi]) {
             html += `<button type="button" class="sw-para-cn-btn" data-para="${pi}">📖 本段译文 ▾</button>`
-                + `<div class="sw-para-cn" data-para="${pi}" hidden>${swFuncPh(swLetterCnParas[pi])}</div>`;
+                + `<div class="sw-para-cn" data-para="${pi}" hidden>${swFuncPh(swLetterCnParas[pi], swLetterDefs())}</div>`;
         }
         return `<div class="${g.cls}">${html}</div>`;
     }).join('');
@@ -988,9 +998,10 @@ function swParaToggle(pi) {
 function swLetterCopy() {
     const txt = [];
     let prev = null;
+    const ldef = swLetterDefs();   // 复制与屏幕所见一致：逐信话题兜底
     swLetterCache.forEach(l => {
         if (l.kind === 'br') { txt.push(''); prev = 'br'; return; }
-        if (l.kind === 'sent') { txt.push(swTopicFillText(l.item.en)); prev = 'sent'; return; }
+        if (l.kind === 'sent') { txt.push(swTopicFillText(l.item.en, ldef)); prev = 'sent'; return; }
         if (l.kind === 'sig') { if (prev !== 'br' && txt.length) txt.push(''); txt.push(l.text); prev = 'sig'; return; }
         if (txt.length && prev !== 'br') txt.push('');
         txt.push(l.text); prev = l.kind;

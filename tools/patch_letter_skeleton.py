@@ -58,6 +58,12 @@ def main():
             rows[6][2] + rows[7][2],
         ]
 
+    # ---- 1b. 逐信默认话题（2026-12-11：消掉全局 topic 硬套各型的错配）----
+    for tid, tdef in SK.LETTER_TOPIC_DEFS.items():
+        if tid not in data['letters']:
+            raise SystemExit('letters 缺类型 %s（topic_def）' % tid)
+        data['letters'][tid]['topic_def'] = copy.deepcopy(tdef)
+
     # ---- 2. 场景范文（variants）覆盖 ----
     for tid, vs in SK.SKELETON_VARIANTS.items():
         variants = copy.deepcopy(vs)

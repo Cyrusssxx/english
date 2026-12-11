@@ -117,9 +117,10 @@ const click = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: t
   await wait(30);
   click(d.querySelector('.swt-clear'));
   await wait(40);
-  // 2026-12-11 整信默认填词后，「恢复」回到全局默认词而非空槽（和功能句卡一致）
-  if (![...d.querySelectorAll('#swLetter .sw-topic-ph')].some(x => x.textContent === 'the charity sale')) fail('恢复后未回到默认词 the charity sale');
-  else pass('一键恢复默认词 the charity sale');
+  // 2026-12-11 逐信话题后，「恢复」回到当前信型默认词而非全局 charity sale，也不是空槽
+  const curDef = JSON.parse(swjson).letters.intro.topic_def.en;
+  if (![...d.querySelectorAll('#swLetter .sw-topic-ph')].some(x => x.textContent === curDef)) fail('恢复后未回到本型默认词 ' + curDef);
+  else pass('一键恢复本型默认词 ' + curDef);
 
   console.log(ok ? '\nALL PASS' : '\nSOME FAILED');
   process.exit(ok ? 0 : 1);
