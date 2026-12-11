@@ -53,8 +53,13 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     const stars = c.querySelectorAll('.wr-freq');
     const vis = src.pool.filter(x => !x.hidden).length;
     if (stars.length !== vis) fail('卡片 ' + src.id + ' 星级数错: ' + stars.length + ' != 可见 ' + vis);
-    // 查重收口：hidden 句绝不渲染进 DOM
-    const hiddenHits = src.pool.filter(x => x.hidden).filter(x => c.textContent.includes(x.en.split('{{')[0].trim()));
+    // 查重/精简收口：hidden 句绝不渲染进 DOM（按整句精确比对，避免同前缀可见句误伤）
+    const shown = [...c.querySelectorAll('.wr-sent-en .wr-sent-txt')].map(x => x.textContent.trim());
+    const rendered = s => String(s.en).replace(/\{\{(\w+)\}\}/g, (m, k) => {
+        const all = Object.assign({}, data.func_defaults || {}, s.def || {});
+        return (all[k] && all[k].en) || m;
+    }).trim();
+    const hiddenHits = src.pool.filter(x => x.hidden).filter(x => shown.includes(rendered(x)));
     if (hiddenHits.length) fail('卡片 ' + src.id + ' hidden 句仍渲染: ' + hiddenHits.map(x => x.en.slice(0, 40)).join(' | '));
   });
   pass('每张卡骨架完整 / 分组数对 / 编号连续 / 星级齐全 / hidden 句不渲染');

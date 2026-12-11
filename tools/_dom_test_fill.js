@@ -88,6 +88,31 @@ const click = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: t
     else pass('无候选 token 可自己写并整页替换');
   }
 
+  // 6. 第一段精简：12 种信型意图合为 {{intent}}，点芯片出 12 条候选，选中整页同步
+  const intentChip = [...d.querySelectorAll('#swFuncCards [data-sw-token="intent"]')][0];
+  if (!intentChip) fail('万能意图句 {{intent}} 芯片未渲染');
+  else {
+    click(intentChip);
+    await wait(80);
+    const ip = d.querySelector('.sw-topic-pop');
+    if (!ip) fail('点 {{intent}} 未弹替换窗');
+    else {
+      const iEns = [...ip.querySelectorAll('.swt-item')].map(x => x.dataset.en);
+      if (iEns.length !== 12) fail('意图候选应 12 条，实为 ' + iEns.length);
+      else if (new Set(iEns).size !== 12) fail('意图候选有重复');
+      else pass('{{intent}} 芯片弹出 12 种信型意图，去重');
+      const target = iEns.find(x => x.indexOf('congratulate') >= 0);
+      if (!target) fail('缺祝贺意图候选');
+      else {
+        click([...ip.querySelectorAll('.swt-item')].find(x => x.dataset.en === target));
+        await wait(80);
+        const shown = [...d.querySelectorAll('#swFuncCards [data-sw-token="intent"]')].map(x => x.textContent);
+        if (shown.some(x => x.indexOf('{{intent}}') >= 0) || !shown.includes(target)) fail('意图选词后未整页同步: ' + shown.join(' | '));
+        else pass('意图选词整页同步（点一次换信型，不必背 12 句）');
+      }
+    }
+  }
+
   console.log(ok ? '\nFILL ALL PASS' : '\nFILL FAILED');
   process.exit(ok ? 0 : 1);
 })();

@@ -252,6 +252,21 @@ function swWBind() {
 
 /** 其它 token 的候选填法：每个 2~3 条，少而准；不在表里的 token 只给「自己写」 */
 const SW_FILL_WORDS = {
+    // 第一段「万能意图句」：12 种信型只差这一个动词短语，点芯片瞬时替换，不必背 12 句
+    intent: [
+        { en: 'express my gratitude for your kind assistance', cn: '对你的热情帮助表示感谢' },
+        { en: 'reply to your email about the plan', cn: '回复你关于该计划的邮件' },
+        { en: 'offer some practical suggestions on the project', cn: '就该项目提出几点实用建议' },
+        { en: 'inform you of the relevant details', cn: '告知你相关事宜' },
+        { en: 'invite you to join our activity', cn: '邀请你参加我们的活动' },
+        { en: 'recommend this book to you', cn: '向你推荐这本书' },
+        { en: 'inquire about the detailed arrangements', cn: '询问具体安排' },
+        { en: 'congratulate you on your remarkable achievement', cn: '祝贺你取得的优异成绩' },
+        { en: 'apologize for the trouble I have caused', cn: '为我造成的麻烦道歉' },
+        { en: 'lodge a formal complaint about the poor service', cn: '就糟糕的服务提出正式投诉' },
+        { en: 'clarify some misunderstandings about the policy', cn: '澄清关于该政策的一些误解' },
+        { en: 'call on everyone to protect the environment', cn: '号召大家保护环境' },
+    ],
     task: [
         { en: 'take an online course', cn: '参加在线课程' },
         { en: 'practise regularly', cn: '定期练习' },
@@ -698,7 +713,8 @@ function swThemeView() {
         const groups = c.pool_groups || [];
         if (!groups.length || !(c.pool || []).length) return;
         const seg = groups.map(g => {
-            const items = c.pool.map((it, i) => ({ it, i })).filter(x => x.it.cat === g.name && !x.it.hidden);
+            const items = c.pool.map((it, i) => ({ it, i })).filter(x => x.it.cat === g.name && !x.it.hidden)
+                .sort((a, b) => (a.it.rank || 99) - (b.it.rank || 99) || a.i - b.i);
             if (!items.length) return '';
             return `<div class="sw-theme-grp">
                 <div class="sw-theme-grp-head"><b>${swEsc(g.name)}</b><span>${items.length} 句 · ${swEsc(g.desc || '')}</span></div>
@@ -1283,7 +1299,8 @@ function swFuncRender() {
                 <div class="wr-sent-cn">${swFuncPh(s.cn, s.def)}</div>
             </li>`;
         const groupHtml = g => {
-            const list = pool.filter(s => s.cat === g.name);
+            const list = pool.filter(s => s.cat === g.name)
+                .sort((a, b) => (a.rank || 99) - (b.rank || 99));
             return `<div class="wr-pool-group">
                         <div class="wr-pool-head"><span class="wr-pool-name">${swEsc(g.name)}</span>${g.desc ? `<span class="wr-pool-desc">${swEsc(g.desc)}</span>` : ''}<span class="wr-pool-n">${list.length}</span></div>
                         <ol class="wr-sent-list">${list.map(sentItem).join('')}</ol>
