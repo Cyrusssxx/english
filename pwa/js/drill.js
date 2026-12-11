@@ -1,11 +1,12 @@
-/* 小作文带练页：data/small_drill.json 驱动。
-   五步内容来自讲义 PDF 第 32–33 页；第三、五步的成句已按本站小作文模板骨架替换。 */
+/* 小作文带练页：data/small_drill.json 驱动，英语二 7 篇。
+   顶部切年份，一篇五步。第三、五步句子按本站模板骨架重写。 */
 (function () {
     'use strict';
 
     const $ = id => document.getElementById(id);
-    const NARROW = 1180;
     let D = null;
+    let cur = 0;
+    const STEP_LABEL = ['审题', '选句', '默写', '辐射', '升级'];
 
     function esc(s) {
         return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({
@@ -28,7 +29,9 @@
 
     /* [[模板骨架]] 高亮，其余是按题目填的内容 */
     function skeletonHtml(en) {
-        const parts = String(en).split(/\[\[|\]\]/);
+        const s = String(en);
+        if (s.indexOf('[[') < 0) return esc(s);
+        const parts = s.split(/\[\[|\]\]/);
         return parts.map((p, i) => p ? '<span class="' + (i % 2 ? 'sd-skel' : 'sd-fill') + '">' + esc(p) + '</span>' : '').join('');
     }
 
@@ -36,103 +39,69 @@
         return String(en).replace(/\[\[|\]\]/g, '');
     }
 
-    function loadToc() {
-        try { return localStorage.getItem('sd_toc_folded') === '1'; } catch (e) { return false; }
+    function loadCur() {
+        try {
+            const y = Number(localStorage.getItem('sd_year'));
+            const i = D.papers.findIndex(p => p.year === y);
+            return i >= 0 ? i : 0;
+        } catch (e) { return 0; }
     }
 
-    function saveToc(folded) {
-        try { localStorage.setItem('sd_toc_folded', folded ? '1' : '0'); } catch (e) { /* 无痕模式忽略 */ }
+    function saveCur() {
+        try { localStorage.setItem('sd_year', String(D.papers[cur].year)); } catch (e) { /* 无痕模式忽略 */ }
     }
 
-    function applyFold(folded) {
-        document.body.classList.toggle('wr-toc-folded', folded);
-        if (folded) closeToc();
-        saveToc(folded);
-        const b = $('sdTocFold');
-        if (b) b.textContent = folded ? '› 展开' : '‹ 收起';
-    }
-
-    function openToc() {
-        document.body.classList.add('wr-toc-open');
-        const m = $('sdTocMask');
-        if (m) m.hidden = false;
-    }
-
-    function closeToc() {
-        document.body.classList.remove('wr-toc-open');
-        const m = $('sdTocMask');
-        if (m) m.hidden = true;
-    }
-
-    function bindToc() {
-        const fold = $('sdTocFold'), tab = $('sdTocTab'), mask = $('sdTocMask');
-        if (fold) fold.addEventListener('click', () => applyFold(!document.body.classList.contains('wr-toc-folded')));
-        if (tab) tab.addEventListener('click', () => {
-            if (window.innerWidth <= NARROW) openToc(); else applyFold(false);
-        });
-        if (mask) mask.addEventListener('click', closeToc);
-        applyFold(loadToc());
-        if ($('sdTocList')) {
-            $('sdTocList').addEventListener('click', e => {
-                const a = e.target.closest('a');
-                if (!a) return;
-                if (window.innerWidth <= NARROW) closeToc();
-            });
-        }
-    }
-
-    function buildToc() {
-        const box = $('sdTocList');
-        if (!box || !D) return;
-        box.innerHTML = D.steps.map(s =>
-            '<a class="lv1" href="#sd-step-' + s.no + '" data-sd-step="' + s.no + '">' + esc(s.title.replace(/（[^）]*）/g, '')) + '</a>'
+    function buildYearbar() {
+        $('sdYearbar').innerHTML = D.papers.map((p, i) =>
+            '<button type="button" class="sd-year' + (i === cur ? ' on' : '') + '" data-sd-year="' + i + '" role="tab" aria-selected="' + (i === cur) + '">' +
+            '<b>' + p.year + '</b><span>' + esc(p.type) + '</span><i>' + p.level + '</i></button>'
         ).join('');
     }
 
-    function tocSpy() {
-        const links = document.querySelectorAll('[data-sd-step]');
-        if (!links.length) return;
-        let active = '1';
-        links.forEach(a => {
-            const sec = document.getElementById('sd-step-' + a.dataset.sdStep);
-            if (sec && sec.getBoundingClientRect().top <= 130) active = a.dataset.sdStep;
-        });
-        links.forEach(a => a.classList.toggle('on', a.dataset.sdStep === active));
+    function buildStepbar() {
+        $('sdStepbar').innerHTML = STEP_LABEL.map((label, i) =>
+            '<a class="sd-step-link" href="#sd-step-' + (i + 1) + '" data-sd-step="' + (i + 1) + '">' +
+            '<em>' + (i + 1) + '</em>' + label + '</a>'
+        ).join('');
     }
 
-    function renderPrompt() {
-        const p = D.prompt;
+    function renderPrompt(p) {
+        $('sdPromptTag').textContent = p.prompt.tag;
         $('sdPrompt').innerHTML =
-            '<div class="sd-prompt-tag">' + esc(p.tag) + '</div>' +
-            '<p class="sd-prompt-en">' + nl(p.en) + '</p>' +
-            '<p class="sd-prompt-cn">' + esc(p.cn) + '</p>';
+            '<p class="sd-prompt-en">' + nl(p.prompt.en) + '</p>' +
+            '<p class="sd-prompt-cn">' + esc(p.prompt.cn) + '</p>';
     }
 
     function renderStep1(s) {
         return '<section class="sd-block sw-block" id="sd-step-1">' +
-            '<h2 class="sw-h2">第一步 · ' + esc(s.title) + '</h2>' +
+            '<h2 class="sw-h2"><span class="sd-step-no">1</span> ' + esc(s.title) + '</h2>' +
             '<div class="sd-cards">' +
                 '<div class="sd-card"><h3>审题分析</h3><p>' + rich(s.analysis) + '</p></div>' +
                 '<div class="sd-card"><h3>写作思路</h3><p>' + rich(s.thinking) + '</p></div>' +
             '</div></section>';
     }
 
-    function renderStep2(s) {
-        const rows = s.rows.map(r =>
-            '<tr><td class="sd-t-func">' + esc(r.func) + '</td>' +
-            '<td class="sd-t-pdf">' + esc(r.pdf) + '</td>' +
-            '<td class="sd-t-no">' + esc(r.no) + '</td>' +
-            '<td class="sd-t-tpl"><span class="sd-en">' + esc(r.tpl) + '</span><span class="sd-cn">' + esc(r.tplCn) + '</span></td></tr>'
-        ).join('');
-        return '<section class="sd-block sw-block" id="sd-step-2">' +
-            '<h2 class="sw-h2">第二步 · ' + esc(s.title) + '</h2>' +
-            '<p class="sd-note">' + rich(s.note) + '</p>' +
-            '<div class="sd-table-wrap"><table class="sd-table"><thead><tr>' +
-            '<th>功能</th><th>讲义原句</th><th>序号</th><th>我的模板对应（背这个）</th>' +
-            '</tr></thead><tbody>' + rows + '</tbody></table></div></section>';
+    function rowsTable(rows, head, cls) {
+        return '<div class="sd-table-wrap"><table class="sd-table ' + (cls || '') + '"><thead><tr>' +
+            head.map(h => '<th>' + h + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>';
     }
 
-    function renderStep3(s) {
+    function renderStep2(s) {
+        const rows = s.rows.map(r =>
+            '<tr>' +
+            '<td data-l="功能">' + esc(r.func) + '</td>' +
+            '<td data-l="讲义原句">' + esc(r.pdf) + '</td>' +
+            '<td data-l="序号">' + esc(r.no) + '</td>' +
+            '<td data-l="我的模板"><span class="sd-en">' + skeletonHtml(r.tpl) + '</span><span class="sd-cn">' + esc(r.tplCn) + '</span></td>' +
+            '</tr>'
+        ).join('');
+        return '<section class="sd-block sw-block" id="sd-step-2">' +
+            '<h2 class="sw-h2"><span class="sd-step-no">2</span> ' + esc(s.title) + '</h2>' +
+            '<p class="sd-note">' + esc(s.note) + '</p>' +
+            rowsTable(rows, ['功能', '讲义原句', '序号', '我的模板（背这个）']) + '</section>';
+    }
+
+    function renderStep3(s, wc) {
         const paras = s.paras.map(p => {
             const sents = p.sents.map(x =>
                 '<button type="button" class="sd-sent" data-sd-sent>' +
@@ -142,9 +111,9 @@
                 '</button>'
             ).join('');
             return '<div class="sd-para">' +
-                '<div class="sd-para-label">第 ' + p.no + ' 段</div>' +
+                '<div class="sd-para-head"><span class="sd-para-label">第 ' + p.no + ' 段</span>' +
+                '<button type="button" class="sd-para-cn-btn" data-sd-para-cn>📖 本段译文</button></div>' +
                 '<div class="sd-para-body">' + sents + '</div>' +
-                '<button type="button" class="sd-para-cn-btn" data-sd-para-cn>📖 本段译文</button>' +
                 '<div class="sd-para-cn" hidden>' + esc(p.cn) + '</div>' +
                 '</div>';
         }).join('');
@@ -152,9 +121,12 @@
         const tips = s.tips.map(t => '<li>' + rich(t) + '</li>').join('');
 
         return '<section class="sd-block sw-block" id="sd-step-3">' +
-            '<h2 class="sw-h2">第三步 · ' + esc(s.title) + '</h2>' +
-            '<p class="sd-note">' + esc(s.instruction) + '　<span class="sd-wc">' + s.wordCount + ' 词</span>' +
-            '<button type="button" class="sd-copy" data-sd-copy>复制模板替换版</button></p>' +
+            '<h2 class="sw-h2"><span class="sd-step-no">3</span> ' + esc(s.title) + '</h2>' +
+            '<div class="sd-step3-bar">' +
+                '<span class="sd-wc">正文 ' + wc + ' 词</span>' +
+                '<button type="button" class="sd-copy" data-sd-copy>复制模板替换版</button>' +
+            '</div>' +
+            '<p class="sd-note">' + esc(s.instruction) + '</p>' +
             '<details class="sd-ref"><summary>讲义原稿 · 默写后再展开对照</summary>' +
                 '<div class="sd-ref-grid"><div><h4>英文</h4><pre>' + esc(s.pdfEn) + '</pre></div>' +
                 '<div><h4>译文</h4><pre class="sd-ref-cn">' + esc(s.pdfCn) + '</pre></div></div>' +
@@ -170,38 +142,36 @@
 
     function renderStep4(s) {
         const rows = s.rows.map(r =>
-            '<tr><td>' + esc(r.year) + '</td><td>' + esc(r.type) + '</td><td>' + esc(r.level) + '</td></tr>'
+            '<tr><td data-l="年份">' + esc(r.year) + '</td><td data-l="题型">' + esc(r.type) + '</td><td data-l="难度">' + esc(r.level) + '</td></tr>'
         ).join('');
         return '<section class="sd-block sw-block" id="sd-step-4">' +
-            '<h2 class="sw-h2">第四步 · ' + esc(s.title) + '</h2>' +
-            '<div class="sd-table-wrap"><table class="sd-table sd-table-sm"><thead><tr>' +
-            '<th>年份</th><th>题型</th><th>难度</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+            '<h2 class="sw-h2"><span class="sd-step-no">4</span> ' + esc(s.title) + '</h2>' +
+            rowsTable(rows, ['年份', '题型', '难度'], 'sd-table-sm') +
             '<p class="sd-note">' + rich(s.note) + '</p></section>';
     }
 
     function renderStep5(s) {
         const rows = s.rows.map(r =>
-            '<tr><td class="sd-t-pdf"><span class="sd-en">' + esc(r.pdf) + '</span><span class="sd-cn">' + esc(r.cn) + '</span></td>' +
-            '<td class="sd-t-where">' + esc(r.where) + '</td>' +
-            '<td class="sd-t-tpl"><span class="sd-en"><b>' + esc(r.tpl) + '</b></span><span class="sd-cn">' + esc(r.tplCn) + '</span>' +
+            '<tr>' +
+            '<td data-l="讲义原句"><span class="sd-en">' + esc(r.pdf) + '</span><span class="sd-cn">' + esc(r.cn) + '</span></td>' +
+            '<td data-l="用在哪">' + esc(r.where) + '</td>' +
+            '<td data-l="我的模板"><span class="sd-en">' + skeletonHtml(r.tpl) + '</span><span class="sd-cn">' + esc(r.tplCn) + '</span>' +
             '<span class="sd-src">' + esc(r.src) + '</span></td></tr>'
         ).join('');
         return '<section class="sd-block sw-block" id="sd-step-5">' +
-            '<h2 class="sw-h2">第五步 · ' + esc(s.title) + '</h2>' +
-            '<p class="sd-note">' + rich(s.note) + '</p>' +
-            '<div class="sd-table-wrap"><table class="sd-table"><thead><tr>' +
-            '<th>讲义原句（仅对照）</th><th>用在哪</th><th>我的模板替换（背这个）</th>' +
-            '</tr></thead><tbody>' + rows + '</tbody></table></div></section>';
+            '<h2 class="sw-h2"><span class="sd-step-no">5</span> ' + esc(s.title) + '</h2>' +
+            '<p class="sd-note">' + esc(s.note) + '</p>' +
+            rowsTable(rows, ['讲义原句（仅对照）', '用在哪', '我的模板替换（背这个）']) + '</section>';
     }
 
     function copyLetter() {
-        const s = D.steps[2];
+        const s = D.papers[cur].steps[2];
         const lines = [s.salutation, ''];
         s.paras.forEach(p => {
             p.sents.forEach(x => lines.push(plain(x.en)));
             lines.push('');
         });
-        lines.push(s.close.replace(/\n/g, '\n'));
+        lines.push(s.close);
         const text = lines.join('\n');
         if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(text).then(() => say('已复制模板替换版'), () => fallbackCopy(text));
@@ -219,21 +189,57 @@
         document.body.removeChild(ta);
     }
 
-    function bindContent() {
+    function renderPaper() {
+        const p = D.papers[cur];
+        buildYearbar();
+        buildStepbar();
+        renderPrompt(p);
+        $('sdSteps').innerHTML = p.steps.map(s => {
+            if (s.no === 1) return renderStep1(s);
+            if (s.no === 2) return renderStep2(s);
+            if (s.no === 3) return renderStep3(s, p.wordCount);
+            if (s.no === 4) return renderStep4(s);
+            return renderStep5(s);
+        }).join('');
+        stepSpy();
+    }
+
+    function stepSpy() {
+        const links = document.querySelectorAll('[data-sd-step]');
+        if (!links.length) return;
+        let active = '1';
+        links.forEach(a => {
+            const sec = document.getElementById('sd-step-' + a.dataset.sdStep);
+            if (sec && sec.getBoundingClientRect().top <= 140) active = a.dataset.sdStep;
+        });
+        links.forEach(a => a.classList.toggle('on', a.dataset.sdStep === active));
+    }
+
+    function bind() {
+        $('sdYearbar').addEventListener('click', e => {
+            const b = e.target.closest('[data-sd-year]');
+            if (!b) return;
+            cur = Number(b.dataset.sdYear);
+            saveCur();
+            renderPaper();
+            window.scrollTo(0, 0);
+        });
         document.addEventListener('click', e => {
             const sent = e.target.closest('[data-sd-sent]');
             if (sent) { sent.classList.toggle('open'); return; }
             const pc = e.target.closest('[data-sd-para-cn]');
             if (pc) {
-                const box = pc.nextElementSibling;
+                const para = pc.closest('.sd-para');
+                const box = para && para.querySelector('.sd-para-cn');
                 if (box) {
                     box.hidden = !box.hidden;
-                    pc.textContent = box.hidden ? '📖 本段译文' : '🙈 收起本段译文';
+                    pc.textContent = box.hidden ? '📖 本段译文' : '🙈 收起译文';
                 }
                 return;
             }
             if (e.target.closest('[data-sd-copy]')) copyLetter();
         });
+        window.addEventListener('scroll', stepSpy, { passive: true });
     }
 
     function render() {
@@ -241,20 +247,9 @@
         $('sdTitle').textContent = '✍️ ' + D.meta.title;
         $('sdDesc').textContent = D.meta.desc;
         $('sdSource').textContent = '来源：' + D.meta.sourceNote;
-        renderPrompt();
-        const html = D.steps.map(s => {
-            if (s.no === 1) return renderStep1(s);
-            if (s.no === 2) return renderStep2(s);
-            if (s.no === 3) return renderStep3(s);
-            if (s.no === 4) return renderStep4(s);
-            return renderStep5(s);
-        }).join('');
-        $('sdSteps').innerHTML = html;
-        buildToc();
-        bindToc();
-        bindContent();
-        window.addEventListener('scroll', tocSpy, { passive: true });
-        tocSpy();
+        cur = loadCur();
+        bind();
+        renderPaper();
     }
 
     fetch('data/small_drill.json', { cache: 'no-cache' })

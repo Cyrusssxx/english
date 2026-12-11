@@ -1,183 +1,1263 @@
 {
-  "meta": {
-    "title": "小作文带练 · 2019 英二",
-    "kicker": "AI 归来《小作文代表性真题带练 V4》· 第 32–33 页",
-    "desc": "五步走完一篇：审题 → 选句 → 默写 → 辐射 → 升级。第三步和第五步的句子已按本站《小作文功能句库》的骨架重写，蓝色是模板原句照抄，黄色是按题目填的内容。",
-    "sourceNote": "题目原文取自本站 2019 年英语二 Part A；带练步骤出自讲义 PDF；模板句出自本站小作文功能句库。"
+ "meta": {
+  "title": "英语二小作文带练 · 7 篇",
+  "kicker": "AI 归来《小作文代表性真题带练 V4》· 英语二 2010–2024",
+  "desc": "顶部切年份，一篇五步走完：审题 → 选句 → 默写 → 辐射 → 升级。第三、五步已按本站《小作文功能句库》骨架重写：蓝色是模板原句照抄，黄色是按题目填的内容。",
+  "sourceNote": "题目原文取自本站各年英语二 Part A；带练步骤出自讲义 PDF 第 22–36 页；模板句出自本站小作文功能句库。"
+ },
+ "papers": [
+  {
+   "year": 2010,
+   "type": "感谢 + 邀请",
+   "level": "★★",
+   "pages": "22–23",
+   "prompt": {
+    "tag": "2010 · 英语二 Part A · 感谢 + 邀请 · 难度 ★★",
+    "en": "You have just come back from the U.S. as a member of a Sino-American cultural exchange program. Write a letter to your American colleague to 1) express your thanks for his/her warm reception; 2) welcome him/her to visit China in due course. You should write about 100 words on ANSWER SHEET 2. Do not sign your own name at the end of the letter. Use \"Zhang Wei\" instead. Do not write your address. (10 points)",
+    "cn": "你作为中美文化交流项目的一员刚从美国回来。给你的美国同事写一封信：1）对他的热情款待表示感谢；2）欢迎他适时来中国访问。写约 100 词，署名用「Zhang Wei」，不要写地址。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>美国同事</b>。核心动作是「<b>感谢 + 邀请</b>」：先感谢对方在美期间的接待，再欢迎他适时访问中国，两个要点都要覆盖。",
+     "thinking": "第一段表达感谢；第二段说明对方的接待让你收获了什么 + 邀请他来访中国（可回报）；第三段再次致谢、代问家人好、期盼见面。"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 定位 50 句）",
+     "note": "左列是讲义原句与序号；右列是本站模板库里的对应骨架。背的时候两套对照，写的时候只用右边。",
+     "rows": [
+      {
+       "func": "通用型",
+       "pdf": "Due to your enthusiasm and patience, it's possible...",
+       "no": "第 42 句",
+       "tpl": "[[By doing so, you can]] acquire a great deal of knowledge of American culture.",
+       "tplCn": "这样你就能获得大量美国文化的知识。"
+      },
+      {
+       "func": "感谢和道歉",
+       "pdf": "I am extremely grateful to you for your unselfish assistance...",
+       "no": "第 34 句",
+       "tpl": "[[Please allow me to express my gratitude for]] your generous assistance during the program.",
+       "tplCn": "请允许我对项目期间你的慷慨帮助表示感谢。"
+      },
+      {
+       "func": "通用型",
+       "pdf": "I wonder if you can visit my country...",
+       "no": "第 43 句",
+       "tpl": "[[I would like to]] invite you to visit China in due course so that you can experience the charm of traditional Chinese culture.",
+       "tplCn": "我想邀请你适时访问中国，体验中国传统文化的魅力。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear Mr. Lee,\nI hope this letter finds you well and it is my honor to participate in the Sino-American cultural exchange program. I am writing this letter in order to appreciate your warm reception.\nDue to your enthusiasm and patience, it's possible for me to acquire a great deal of knowledge of American culture. I am extremely grateful to you for your generous assistance during the program. I wonder if you can visit my country in due course so that you can experience the charm of traditional Chinese culture.\nPlease give my best regards to your family. I am looking forward to hearing from you soon.\nYours sincerely,\nZhang Wei",
+     "pdfCn": "尊敬的 Lee 先生：\n展信佳，很荣幸参加中美文化交流项目。我写这封信是为了感谢您的热情接待。\n正是您的热情与耐心，才让我得以获得大量美国文化的知识。我非常感谢您在项目期间给我的无私帮助。我想知道您是否能在适当的时候访问我的国家，体验中国传统文化的魅力。\n请代我向您的家人问好。期待很快收到您的回信。\n谨启，\n张伟",
+     "salutation": "Dear Mr. Lee,",
+     "close": "Yours sincerely,\nZhang Wei",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "希望收到此信时你一切安好。请允许我对中美文化交流项目期间你的热情款待表示感谢。",
+       "sents": [
+        {
+         "en": "[[I hope this message finds you well.]]",
+         "cn": "希望收到此信时你一切安好。",
+         "src": "第一段 · 问候句（模板句）"
+        },
+        {
+         "en": "[[Please allow me to express my gratitude for]] your warm reception during the Sino-American cultural exchange program.",
+         "cn": "请允许我对交流项目期间你的热情款待表示感谢。",
+         "src": "第一段 · 感谢来意骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "正是这份热情与耐心，让我得以了解美国文化。你的耐心指导让我这次停留宾至如归。我想邀请你适时访问中国，体验中国传统文化的魅力。",
+       "sents": [
+        {
+         "en": "[[By doing so, you can]] acquire a great deal of knowledge of American culture.",
+         "cn": "这样你就能获得大量美国文化的知识。",
+         "src": "第二段 · 效果句骨架"
+        },
+        {
+         "en": "[[I was deeply moved by]] your patient guidance, which made my stay here enjoyable.",
+         "cn": "你的耐心指导让我深受感动，使我的停留愉快难忘。",
+         "src": "第二段 · 感谢句骨架"
+        },
+        {
+         "en": "[[I would like to]] invite you to visit China in due course so that you can experience the charm of traditional Chinese culture.",
+         "cn": "我想邀请你适时访问中国，体验中国传统文化的魅力。",
+         "src": "第二段 · 邀请句骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "如果你能在本周五前告知行程，我将不胜感激。",
+       "sents": [
+        {
+         "en": "[[I would appreciate it very much if you could]] let me know your plan by this Friday.",
+         "cn": "如果你能在本周五前告知行程，我将不胜感激。",
+         "src": "第三段 · 收尾句骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "感谢信第一段用 Please allow me to express my gratitude for，别写 I am writing to。",
+      "第二段「收获 + 邀请」两句分工：By doing so 接结果，I would like to 接邀请。",
+      "署名是 <b>Zhang Wei</b>，不是 Li Ming——2010 年这封是给美国同事的私人信。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2016 英二",
+       "type": "感谢 + 建议",
+       "level": "★★★"
+      }
+     ],
+     "note": "同一套骨架，只换第二段三件事：感谢什么、收获什么、邀请做什么。"
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 同样用我的模板替换",
+     "note": "讲义原句仅作对照，右侧才是要背的版本。感谢走 Please allow me to，邀请走 I would like to，收尾走 I would appreciate it if...。",
+     "rows": [
+      {
+       "pdf": "I am writing to express my heartfelt thanks and to invite you to visit China.",
+       "cn": "我写信是想表达我衷心的感谢，并邀请你访问中国，用于第一段。",
+       "where": "第一段",
+       "tpl": "[[Please allow me to express my gratitude for]] your kindness and invite you to visit China.",
+       "tplCn": "请允许我对你的善意表示感谢，并邀请你访问中国。",
+       "src": "第一段 · 感谢来意骨架"
+      },
+      {
+       "pdf": "Your kindness and generosity left a deep impression on me.",
+       "cn": "你的善良与慷慨给我留下了深刻的印象，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I was deeply moved by]] your kindness and generosity during my stay.",
+       "tplCn": "你在我停留期间的善良与慷慨让我深受感动。",
+       "src": "第二段 · 感谢句骨架"
+      },
+      {
+       "pdf": "I would be delighted to return the favor when you visit China.",
+       "cn": "等你来中国，我很乐意回报这份情谊，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I would be delighted to]] return the favor when you visit China.",
+       "tplCn": "你来中国时，我很乐意回报这份情谊。",
+       "src": "第二段 · I would be delighted to 骨架"
+      },
+      {
+       "pdf": "Your hospitality made my stay in the U.S. both enjoyable and memorable.",
+       "cn": "你的盛情款待让我在美国的时光既愉快又难忘，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[Your patient guidance genuinely]] made my stay in the U.S. both enjoyable and memorable.",
+       "tplCn": "你的耐心指导让我在美国的时光既愉快又难忘。",
+       "src": "第二段 · 感谢句骨架"
+      },
+      {
+       "pdf": "You are always welcome in China, and it would be my pleasure to show you around.",
+       "cn": "中国永远欢迎你，我很乐意带你四处看看，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I would like to]] welcome you to China and show you around.",
+       "tplCn": "我想欢迎你来中国，并带你四处看看。",
+       "src": "第二段 · 邀请句骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 92
   },
-  "prompt": {
+  {
+   "year": 2013,
+   "type": "告知 + 邀请",
+   "level": "★★",
+   "pages": "24–25",
+   "prompt": {
+    "tag": "2013 · 英语二 Part A · 告知 + 邀请 · 难度 ★★",
+    "en": "Suppose your class is to hold a charity sale for kids in need of help. Write your classmates an email to 1) inform them about the details, and 2) encourage them to participate. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. Do not write your address. (10 points)",
+    "cn": "假设你们班将为需要帮助的孩子举办一场慈善义卖。给同学们写一封邮件：1）告知活动详情；2）鼓励大家参加。写约 100 词，署名用「Li Ming」，不要写地址。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>全班同学</b>。核心动作是「<b>告知 + 邀请</b>」：既告知慈善义卖的时间、地点、目的等详情，又鼓励大家参加。",
+     "thinking": "第一段表明「告知义卖并鼓励参加」；第二段交代时间、地点、义卖目的 + 参加的意义；第三段期盼大家参加。"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（四句 · 定位 50 句）",
+     "note": "四句分工：交代详情 → 目的 → 意义 → 期待。左边是讲义原句与序号，右边才是要背的骨架。",
+     "rows": [
+      {
+       "func": "活动的基本信息",
+       "pdf": "The charity sale will be held in... at...",
+       "no": "第 1 句",
+       "tpl": "[[Scheduled for]] 3:00 p.m. on Sunday, December 19th, the event will take place on the playground.",
+       "tplCn": "活动定于 12 月 19 日（周日）下午 3:00 在操场举行。"
+      },
+      {
+       "func": "活动的主题目的",
+       "pdf": "The purpose of the sale is to...",
+       "no": "第 6 句",
+       "tpl": "[[The purpose of the sale is to]] raise money for kids in need of help.",
+       "tplCn": "义卖的目的是为需要帮助的孩子筹集善款。"
+      },
+      {
+       "func": "活动的收获",
+       "pdf": "This will be a memorable and rewarding experience...",
+       "no": "第 17 句",
+       "tpl": "[[I am certain you will not only enjoy]] the activity but also contribute to a good cause.",
+       "tplCn": "我相信你不仅会享受这次活动，还会为公益事业出一份力。"
+      },
+      {
+       "func": "收获与期待",
+       "pdf": "I am confident that... not only... but also...",
+       "no": "第 50 句",
+       "tpl": "[[I am certain you will not only enjoy]] the activity [[but also gain]] a memorable experience.",
+       "tplCn": "我相信你不仅会享受这次活动，还会收获一段难忘的经历。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear Classmates,\nI am writing this letter in order to inform you of the details of our charity sale and encourage you to participate.\nThe details can be listed as follows. The charity sale will be held in the playground at 3:00 p.m. on Sunday, December 19th. The purpose of the sale is to raise money for kids in need of help. This will be a memorable and rewarding experience for everyone involved. I am confident that you will not only enjoy the activity but also contribute to a good cause.\nWe would appreciate it very much if you could accept our invitation. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的同学们：\n我写这封信是为了告知慈善义卖的详情，并鼓励大家参加。\n详情如下。慈善义卖将于 12 月 19 日（周日）下午 3:00 在操场举行。义卖的目的是为需要帮助的孩子筹集善款。这将是每个参与者都难忘而有收获的经历。我相信你们不仅会享受这次活动，还会为公益事业出一份力。\n如果您能接受我们的邀请，我们将不胜感激。期待很快收到您的来信。\n谨启，\n李明",
+     "salutation": "Dear Classmates,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "我们学校将举办一场为需要帮助的孩子筹款的慈善义卖，我想邀请你参加。",
+       "sents": [
+        {
+         "en": "[[Our university is going to hold]] a charity sale for kids in need of help, and I would like to invite you to participate.",
+         "cn": "我们学校将举办一场为需要帮助的孩子筹款的慈善义卖，我想邀请你参加。",
+         "src": "第一段 · 活动 + 邀请骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "相关信息如下。义卖定于 12 月 19 日（周日）下午 3:00 在操场举行。义卖目的是为需要帮助的孩子筹款。我相信你不仅会享受这次活动，还会为公益事业出一份力。",
+       "sents": [
+        {
+         "en": "[[Here is the relevant information:]]",
+         "cn": "相关信息如下。",
+         "src": "第二段 · 详情引出句"
+        },
+        {
+         "en": "[[Scheduled for]] 3:00 p.m. on Sunday, December 19th, the event will take place on the playground.",
+         "cn": "活动定于 12 月 19 日（周日）下午 3:00 在操场举行。",
+         "src": "第二段 · 活动时间地点骨架"
+        },
+        {
+         "en": "[[The purpose of the sale is to]] raise money for kids in need of help.",
+         "cn": "义卖的目的是为需要帮助的孩子筹集善款。",
+         "src": "第二段 · 主题目的骨架"
+        },
+        {
+         "en": "[[I am certain you will not only]] enjoy the activity [[but also]] contribute to a good cause.",
+         "cn": "我相信你不仅会享受这次活动，还会为公益事业出一份力。",
+         "src": "第二段 · not only...but also 效果句"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "如果你能本周五前确认参加，我将不胜感激。",
+       "sents": [
+        {
+         "en": "[[I would appreciate it very much if you could]] confirm your participation by this Friday.",
+         "cn": "如果你能本周五前确认参加，我将不胜感激。",
+         "src": "第三段 · 收尾句骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "时间地点用 Scheduled for ... the event will take place ...，一句搞定，别拆成两句。",
+      "「意义」句走 I am certain you will not only ... but also ...，把「参加」和「公益」连起来。",
+      "对象是同学，语气平等，别用 formal complaint 那类收尾。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2015 英二",
+       "type": "通知（介绍夏令营 + 招募志愿者）",
+       "level": "★★"
+      },
+      {
+       "year": "2010 / 2020 / 2023 英一",
+       "type": "通知（招募 / 告知）",
+       "level": "★★"
+      }
+     ],
+     "note": "同一套骨架：Our university is going to hold → Here is the relevant information → Scheduled for → 收尾。"
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 同样用我的模板替换",
+     "note": "讲义原句仅作对照，右侧才背。详情走 Here is the relevant information，参与意义走 not only...but also。",
+     "rows": [
+      {
+       "pdf": "I am writing to fill you in on the charity sale and to invite you to join.",
+       "cn": "我写信是想向你说明慈善义卖的情况，并邀请你参加，用于第一段。",
+       "where": "第一段",
+       "tpl": "[[I would like to inform you of]] the details of our charity sale and invite you to join.",
+       "tplCn": "我想告知你慈善义卖的详情并邀请你参加。",
+       "src": "第一段 · 告知来意骨架"
+      },
+      {
+       "pdf": "The proceeds will go directly to kids in need of help.",
+       "cn": "所得款项将直接用于需要帮助的孩子，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[The purpose of the sale is to]] raise money for kids in need of help.",
+       "tplCn": "义卖的目的是为需要帮助的孩子筹款。",
+       "src": "第二段 · 主题目的骨架"
+      },
+      {
+       "pdf": "Your participation would mean a great deal to those children.",
+       "cn": "你的参与对那些孩子意义重大，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[Your participation would]] mean a great deal to those children.",
+       "tplCn": "你的参与对那些孩子意义重大。",
+       "src": "第二段 · 参与意义骨架"
+      },
+      {
+       "pdf": "Every item you buy will help brighten the lives of children in need.",
+       "cn": "你购买的每一件物品都将帮助点亮需要帮助的孩子们的生活，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[By doing so, you can]] brighten the lives of children in need.",
+       "tplCn": "这样你就能点亮需要帮助的孩子的生活。",
+       "src": "第二段 · 效果句骨架"
+      },
+      {
+       "pdf": "Your participation, however small, will make a real difference to these kids.",
+       "cn": "你的参与，无论多小，都会对这些孩子产生实实在在的影响，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I am certain your participation will]] make a real difference to these kids.",
+       "tplCn": "我相信你的参与会给这些孩子带来实实在在的改变。",
+       "src": "第二段 · I am certain 骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 92
+  },
+  {
+   "year": 2014,
+   "type": "介绍 + 求助",
+   "level": "★★★★★",
+   "pages": "26–27",
+   "prompt": {
+    "tag": "2014 · 英语二 Part A · 介绍 + 求助 · 难度 ★★★★★",
+    "en": "Suppose you are going to study abroad and share an apartment with John, a local student. Write him an email to 1) tell him about your living habits, and 2) ask for advice about living there. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. Do not write your address. (10 points)",
+    "cn": "假设你即将出国留学，将与当地学生约翰合住一间公寓。给他写一封邮件：1）告诉他你的生活习惯；2）就当地生活征求建议。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>未来合租室友 John</b>。核心动作是「<b>介绍 + 求助</b>」：介绍自己的生活习惯，并请教在当地生活的建议，便于两人相处。",
+     "thinking": "第一段表明「介绍自己 + 请教建议」；第二段介绍生活习惯（作息、爱好等，注意礼貌）；第三段请教生活建议、表示感谢。"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 定位 50 句）",
+     "note": "讲义后两句都带 so that / if you could 结构，模板库里对应 Before...it is worth... 与 I would appreciate it if...。",
+     "rows": [
+      {
+       "func": "通用型",
+       "pdf": "it is necessary for me to..., which can really help...",
+       "no": "第 41 句变体",
+       "tpl": "[[Before]] moving in, [[it is worth]] mentioning that I go to bed early, so that I can keep a clear head the next day.",
+       "tplCn": "入住前提一下我习惯早睡，这样第二天能保持清醒。"
+      },
+      {
+       "func": "通用型",
+       "pdf": "I wonder if you can... so that...",
+       "no": "第 43 句",
+       "tpl": "[[Could you tell me more about]] the noise rules, so that I can arrange my guitar practice properly.",
+       "tplCn": "你能多说说噪音方面的规矩吗？这样我能安排好练吉他。"
+      },
+      {
+       "func": "感谢和道歉",
+       "pdf": "I would be extremely grateful if you could...",
+       "no": "第 34 句",
+       "tpl": "[[I would appreciate it very much if you could]] offer me some advice about living there.",
+       "tplCn": "如果你能给我一些当地生活的建议，我将不胜感激。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear John,\nI hope this email finds you well and I'm truly excited about studying abroad and sharing the apartment with you. I'm writing to briefly introduce my living habits and ask for your valuable advice.\nThe details can be listed as follows. To begin with, it is necessary for me to go to bed early, which can really help me keep a clear head the next day. Meanwhile, I wonder if you can put up with slight noise, so that I can play the guitar in the bedroom. Finally, I would be extremely grateful if you could offer me some advice about living there.\nPlease don't hesitate to let me know if you have any questions or concerns. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的 John：\n展信佳，出国留学并和你合住一间公寓，我真的很兴奋。我写信是为了简单介绍我的生活习惯，并寻求你的宝贵建议。\n具体情况如下。首先，我需要早点睡觉，这能让我第二天保持清醒的头脑。同时，我想知道你是否能接受轻微噪音，这样我就能在卧室弹吉他。最后，如果你能给我一些当地生活的建议，我将非常感激。\n如果你有任何问题或关切，请随时告诉我。期待你的回信。\n谨启，\n李明",
+     "salutation": "Dear John,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "很高兴得知是你将和我合住。我想简单介绍一下我的生活习惯，并请教你的建议。",
+       "sents": [
+        {
+         "en": "[[I was delighted to hear that]] you will be my roommate during my overseas study.",
+         "cn": "很高兴得知你将在我留学期间做我的室友。",
+         "src": "第一段 · 开头句骨架"
+        },
+        {
+         "en": "[[I would be glad to share some details about]] my living habits and ask for your advice.",
+         "cn": "我想简单介绍我的生活习惯并请教你的建议。",
+         "src": "第一段 · 来意句骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "相关信息如下。入住前提一下我习惯早睡，这样第二天能保持清醒。你能告诉我噪音方面的规矩吗？我想在卧室弹吉他。如果你能给我一些当地生活的建议，我将不胜感激。",
+       "sents": [
+        {
+         "en": "[[Here is the relevant information:]]",
+         "cn": "相关信息如下。",
+         "src": "第二段 · 详情引出句"
+        },
+        {
+         "en": "[[Before]] moving in, [[it is worth]] mentioning that I go to bed early, so that I can keep a clear head the next day.",
+         "cn": "入住前提一下我习惯早睡，这样第二天能保持清醒。",
+         "src": "第二段 · Before...it is worth 骨架"
+        },
+        {
+         "en": "[[Could you tell me more about]] the noise rules? I would like to play the guitar in the bedroom.",
+         "cn": "你能多说说噪音方面的规矩吗？我想在卧室弹吉他。",
+         "src": "第二段 · 求助句骨架"
+        },
+        {
+         "en": "[[I would appreciate it very much if you could]] offer me some advice about living there.",
+         "cn": "如果你能给我一些当地生活的建议，我将不胜感激。",
+         "src": "第二段 · 感谢求助骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "如果你有任何问题，请随时联系我。",
+       "sents": [
+        {
+         "en": "[[Should you have any further questions, please feel free to contact me.]]",
+         "cn": "如果你有任何问题，请随时联系我。",
+         "src": "第三段 · 收尾句骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "这是<b>最难的一篇</b>：求助要具体，别只写 give me some advice。",
+      "作息和噪音两句都要落到具体动作（go to bed early / play the guitar），否则空转。",
+      "语气要礼貌：Could you tell me... + I would appreciate it if... 两处不能少。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2006 早年",
+       "type": "求助 + 说明（寻找资助对象）",
+       "level": "★★★"
+      },
+      {
+       "year": "2017 英二",
+       "type": "介绍 + 说明",
+       "level": "★★★★"
+      },
+      {
+       "year": "2020 英二",
+       "type": "介绍 + 建议",
+       "level": "★★★"
+      }
+     ],
+     "note": "同一套骨架：I was delighted to hear that → Here is the relevant information → Before...it is worth → 感谢求助收尾。"
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 同样用我的模板替换",
+     "note": "讲义原句仅作对照，右侧才背。来意走 I would be glad to share，求助走 Could you tell me / I would appreciate it if。",
+     "rows": [
+      {
+       "pdf": "I am writing to fill you in on my daily routine and to ask for a few pointers.",
+       "cn": "我写信是想向你说明我的日常作息，并请教几点建议，用于第一段。",
+       "where": "第一段",
+       "tpl": "[[I would be glad to share some details about]] my daily routine and ask for a few pointers.",
+       "tplCn": "我想介绍一下我的日常作息并请教几点建议。",
+       "src": "第一段 · 来意句骨架"
+      },
+      {
+       "pdf": "I would really value your advice on how to settle in there.",
+       "cn": "我真的很想听听你对如何在那里安顿下来的建议，用于第三段。",
+       "where": "第三段",
+       "tpl": "[[I would appreciate it very much if you could]] advise me on how to settle in there.",
+       "tplCn": "如果你能就如何安顿下来给我建议，我将不胜感激。",
+       "src": "第三段 · 求助骨架"
+      },
+      {
+       "pdf": "Should anything in my habits bother you, please do not hesitate to let me know.",
+       "cn": "如果我的任何习惯可能打扰到你，请务必告诉我，用于第三段。",
+       "where": "第三段",
+       "tpl": "[[Should anything in my habits bother you, please]] do not hesitate to let me know.",
+       "tplCn": "如果我的习惯打扰到你，请务必告诉我。",
+       "src": "第三段 · Should 倒装骨架"
+      },
+      {
+       "pdf": "I tend to keep early hours and prefer a quiet environment in the evening.",
+       "cn": "我习惯早睡早起，晚上喜欢安静的环境，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I tend to]] keep early hours and prefer a quiet environment in the evening.",
+       "tplCn": "我习惯早睡早起，晚上喜欢安静的环境。",
+       "src": "第二段 · I tend to 骨架"
+      },
+      {
+       "pdf": "I would really appreciate any tips you might have on settling in there.",
+       "cn": "如果你对在那里安顿下来有任何建议，我将非常感激，用于第三段。",
+       "where": "第三段",
+       "tpl": "[[I would appreciate it very much if you could]] share any tips on settling in there.",
+       "tplCn": "如果你能分享安顿下来的经验，我将不胜感激。",
+       "src": "第三段 · 感谢求助骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 108
+  },
+  {
+   "year": 2017,
+   "type": "介绍 + 说明",
+   "level": "★★★★",
+   "pages": "28–29",
+   "prompt": {
+    "tag": "2017 · 英语二 Part A · 介绍 + 说明 · 难度 ★★★★",
+    "en": "Suppose you are invited by Professor Williams to give a presentation about Chinese culture to a group of international students. Write a reply to 1) accept the invitation, and 2) introduce the key points of your presentation.",
+    "cn": "假设威廉姆斯教授邀请你为一群国际学生做一场关于中国文化的报告。写一封回信：1）接受邀请；2）介绍你报告的重点。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "这是<b>答复信</b>——Williams 教授邀请你给国际学生做中国文化展示，你要回复。实质动作是「<b>介绍 + 说明</b>」：先接受邀请，再介绍展示的要点。",
+     "thinking": "第一段接受邀请；第二段介绍展示要点（聚焦中国传统节日等，说明意义）；第三段感谢邀请、期待安排。"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 定位 50 句）",
+     "note": "讲义「My presentation will focus on...」在本站库里没有逐字对应句，已换成同功能的 Themed around...will showcase...。",
+     "rows": [
+      {
+       "func": "介绍内容",
+       "pdf": "My presentation will focus on..., which are...",
+       "no": "无对应句",
+       "tpl": "[[Themed around]] traditional Chinese festivals, the presentation will [[showcase]] the most important parts of Chinese culture.",
+       "tplCn": "展示以中国传统节日为主题，呈现中国文化最重要的部分。"
+      },
+      {
+       "func": "通用型",
+       "pdf": "The presentation allows... to experience different cultures...",
+       "no": "第 49 句",
+       "tpl": "[[The presentation allows]] the international students to experience different cultures and social customs.",
+       "tplCn": "这场展示让国际学生体验不同的文化与社会习俗。"
+      },
+      {
+       "func": "通用型",
+       "pdf": "I am confident that... not only... but also...",
+       "no": "第 50 句",
+       "tpl": "[[I am certain they will not only]] learn about Chinese culture [[but also]] draw inspiration from it.",
+       "tplCn": "我相信他们不仅会了解中国文化，还会从中汲取灵感。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear Professor Williams,\nI am very glad to receive your invitation to give a presentation about Chinese culture. I am writing this letter in order to accept your invitation and introduce the key points of my presentation.\nThe details can be listed as follows. My presentation will focus on traditional Chinese festivals, which are among the most important parts of Chinese culture. The presentation allows the international students to experience different cultures and social customs. I am confident that they will not only have the opportunity to learn about Chinese culture, but also to draw inspiration from it.\nThank you again for your kind invitation. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+     "pdfCn": "尊敬的 Williams 教授：\n很高兴收到您的邀请，让我为国际学生做一场关于中国文化的展示。我写这封信是为了接受您的邀请，并介绍我展示的要点。\n详情如下。我的展示将聚焦中国传统节日，它们是中国文化最重要的组成部分之一。这场展示能让国际学生体验不同的文化与社会习俗。我相信他们不仅有机会了解中国文化，还能从中汲取灵感。\n再次感谢您的盛情邀请。期待很快收到您的来信。\n谨启，\n李明",
+     "salutation": "Dear Professor Williams,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "感谢你邀请我做这场中国文化展示，我非常乐意接受。",
+       "sents": [
+        {
+         "en": "[[Thank you for inviting me to]] give a presentation about Chinese culture. [[I would be delighted to accept.]]",
+         "cn": "感谢你邀请我做这场中国文化展示，我非常乐意接受。",
+         "src": "第一段 · 接受邀请骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "相关信息如下。展示以中国传统节日为主题，呈现中国文化最重要的部分。这场展示让国际学生体验不同的文化与社会习俗。我相信他们不仅会了解中国文化，还会从中汲取灵感。",
+       "sents": [
+        {
+         "en": "[[Here is the relevant information:]]",
+         "cn": "相关信息如下。",
+         "src": "第二段 · 详情引出句"
+        },
+        {
+         "en": "[[Themed around]] traditional Chinese festivals, the presentation will [[showcase]] the most important parts of Chinese culture.",
+         "cn": "展示以中国传统节日为主题，呈现中国文化最重要的部分。",
+         "src": "第二段 · Themed around 骨架"
+        },
+        {
+         "en": "[[The presentation allows]] the international students to experience different cultures and social customs.",
+         "cn": "这场展示让国际学生体验不同的文化与社会习俗。",
+         "src": "第二段 · allows...to experience 骨架"
+        },
+        {
+         "en": "[[I am certain they will not only]] learn about Chinese culture [[but also]] draw inspiration from it.",
+         "cn": "我相信他们不仅会了解中国文化，还会从中汲取灵感。",
+         "src": "第二段 · not only...but also 效果句"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "如果你能本周五前告知安排，我将不胜感激。",
+       "sents": [
+        {
+         "en": "[[I would appreciate it very much if you could]] let me know the arrangements by this Friday.",
+         "cn": "如果你能本周五前告知安排，我将不胜感激。",
+         "src": "第三段 · 收尾句骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "这是<b>答复信</b>：第一段先接受邀请（Thank you for inviting me to... I would be delighted to accept），别写成主动邀请。",
+      "展示内容要落到具体载体（traditional Chinese festivals），别只写 Chinese culture。",
+      "「意义」用 not only...but also 连接 learn 与 draw inspiration，层次才清楚。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2020 英二",
+       "type": "介绍 + 建议（介绍景点）",
+       "level": "★★★"
+      },
+      {
+       "year": "2019 英一",
+       "type": "答复（介绍项目）",
+       "level": "★★★"
+      }
+     ],
+     "note": "同一套骨架：Thank you for inviting me to → Here is the relevant information → Themed around → not only...but also。"
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 同样用我的模板替换",
+     "note": "讲义原句仅作对照，右侧才背。接受走 Thank you for inviting me to，展示内容走 Themed around / showcase。",
+     "rows": [
+      {
+       "pdf": "I am delighted to accept your kind invitation.",
+       "cn": "我很乐意接受您的诚挚邀请，用于第一段。",
+       "where": "第一段",
+       "tpl": "[[Thank you for inviting me to]] this event. [[I would be delighted to accept.]]",
+       "tplCn": "感谢你邀请我参加这次活动，我非常乐意接受。",
+       "src": "第一段 · 接受邀请骨架"
+      },
+      {
+       "pdf": "The presentation is designed to offer a window into the richness of Chinese culture.",
+       "cn": "这次展示旨在为深入了解博大精深的中国文化打开一扇窗，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[Themed around]] Chinese culture, the presentation will [[showcase]] its richness.",
+       "tplCn": "展示以中国文化为主题，呈现其博大精深。",
+       "src": "第二段 · Themed around 骨架"
+      },
+      {
+       "pdf": "It would give me great pleasure to share the beauty of Chinese culture with you.",
+       "cn": "能与你分享中国文化之美，我将倍感荣幸，用于第三段。",
+       "where": "第三段",
+       "tpl": "[[It gives me great pleasure to]] share the beauty of Chinese culture with you.",
+       "tplCn": "能与你分享中国文化之美，我倍感荣幸。",
+       "src": "第三段 · It gives me great pleasure 骨架"
+      },
+      {
+       "pdf": "The presentation will showcase the highlights of traditional Chinese festivals.",
+       "cn": "这次展示将呈现中国传统节日的精华，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[It will feature]] the highlights of traditional Chinese festivals.",
+       "tplCn": "展示将呈现中国传统节日的精华。",
+       "src": "第二段 · It will feature 骨架"
+      },
+      {
+       "pdf": "I will also touch on how these festivals reflect the values of Chinese culture.",
+       "cn": "我还会谈到这些节日如何体现中国文化的价值观，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[These customs reflect]] the values people place on family and harmony.",
+       "tplCn": "这些习俗体现了人们对家庭与和谐的重视。",
+       "src": "第二段 · These customs reflect 骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 86
+  },
+  {
+   "year": 2018,
+   "type": "道歉 + 解释 + 建议",
+   "level": "★★",
+   "pages": "30–31",
+   "prompt": {
+    "tag": "2018 · 英语二 Part A · 道歉 + 解释 + 建议 · 难度 ★★",
+    "en": "Suppose you have to cancel your travel plan and will not be able to visit Professor Smith. Write him an email to 1) apologize and explain the situation, and 2) suggest a future meeting. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. Do not write your address. (10 points)",
+    "cn": "假设你不得不取消旅行计划，无法拜访史密斯教授。给他写一封邮件：1）道歉并说明情况；2）建议改日会面。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是 <b>Smith 教授</b>。核心动作是「<b>道歉 + 解释 + 建议</b>」：道歉并解释无法拜访的原因，再建议未来改期会面。",
+     "thinking": "第一段表明「道歉 + 取消拜访」；第二段解释原因 + 建议改期会面；第三段再次致歉、期待回复。"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 定位 50 句）",
+     "note": "讲义三句分别是「解释原因 / 自写过渡 / 建议改期」，模板库都有对应骨架，直接照抄即可。",
+     "rows": [
+      {
+       "func": "解释原因（通用型）",
+       "pdf": "Due to..., it is impossible for me to...",
+       "no": "第 42 句",
+       "tpl": "[[I must admit that]] the cancellation was primarily due to an innovation contest at my university next week.",
+       "tplCn": "我必须承认，取消主要是因为下周学校的一场创新比赛。"
+      },
+      {
+       "func": "自写过渡",
+       "pdf": "Therefore, I have to cancel my travel plan.",
+       "no": "无对应句",
+       "tpl": "[[Therefore,]] I have to cancel my travel plan.",
+       "tplCn": "因此，我不得不取消旅行计划。"
+      },
+      {
+       "func": "建议改期（通用型）",
+       "pdf": "I wonder if you have free time... so that...",
+       "no": "第 43 句",
+       "tpl": "[[Could we reschedule our meeting for]] next month? If that does not suit your schedule, I would be happy to meet at another time.",
+       "tplCn": "我们能把会面改到下个月吗？若不方便，我很乐意另约时间。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear Professor Smith,\nI am writing to express my regret that I have to cancel my trip and will not be able to visit you next week. I am writing this letter in order to apologize for my decision.\nDue to the innovation contest to be held in my university next week, it is impossible for me to visit you. Therefore, I have to cancel my travel plan. I wonder if you have free time next month so that I can visit you and ask you some questions.\nPlease accept my sincere apology for any inconvenience that I have caused. I am looking forward to your reply at your earliest convenience.\nYours sincerely,\nLi Ming",
+     "pdfCn": "尊敬的 Smith 教授：\n我想表达我的遗憾——我不得不取消旅行，下周无法拜访您了。我写这封信是为我的决定道歉。\n取消的原因是下周我校将举办一场创新比赛。因此，我不得不取消旅行计划。我想知道您下个月是否有空，这样我就能拜访您并请教一些问题。\n对于我造成的任何不便，请接受我诚挚的歉意。期待您尽早回复。\n谨启，\n李明",
+     "salutation": "Dear Professor Smith,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "我一直期待着我们的会面，但恐怕无法出席。请接受我诚挚的歉意，请允许我说明情况。",
+       "sents": [
+        {
+         "en": "[[I have been looking forward to our scheduled meeting, but I am afraid I will be unable to attend. Please accept my sincere apologies and allow me to explain the situation.]]",
+         "cn": "我一直期待着我们的会面，但恐怕无法出席。请接受我诚挚的歉意，请允许我说明情况。",
+         "src": "第一段 · 道歉开头骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "我必须承认，取消主要是因为下周学校的一场创新比赛。因此，我不得不取消旅行计划。我们能把会面改到下个月吗？若不方便，我很乐意另约时间。",
+       "sents": [
+        {
+         "en": "[[I must admit that]] the cancellation was primarily due to an innovation contest at my university next week.",
+         "cn": "我必须承认，取消主要是因为下周学校的一场创新比赛。",
+         "src": "第二段 · 解释原因骨架"
+        },
+        {
+         "en": "[[Therefore,]] I have to cancel my travel plan.",
+         "cn": "因此，我不得不取消旅行计划。",
+         "src": "第二段 · 过渡句"
+        },
+        {
+         "en": "[[Could we reschedule our meeting for]] next month? If that does not suit your schedule, I would be happy to meet at another time.",
+         "cn": "我们能把会面改到下个月吗？若不方便，我很乐意另约时间。",
+         "src": "第二段 · 建议改期骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "如果你能尽早回复，我将不胜感激。",
+       "sents": [
+        {
+         "en": "[[I would appreciate it very much if you could]] reply at your earliest convenience.",
+         "cn": "如果你能尽早回复，我将不胜感激。",
+         "src": "第三段 · 收尾句骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "第一段用 I have been looking forward to...but I am afraid... 一句带过歉意，别两句 I am writing to。",
+      "解释原因用 I must admit that...primarily due to...，比 Due to 更自然。",
+      "改期句要给出备选（If that does not suit...I would be happy to...），显得真诚。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2008 早年",
+       "type": "道歉 + 建议（忘记还 CD）",
+       "level": "★★"
+      }
+     ],
+     "note": "同一套骨架：道歉开头 → I must admit that...due to → Could we reschedule → 感谢回复。"
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 同样用我的模板替换",
+     "note": "讲义原句仅作对照，右侧才背。道歉走 It is with great regret / I must apologize，改期走 Could we reschedule。",
+     "rows": [
+      {
+       "pdf": "I am writing to apologize for the cancellation and to propose an alternative.",
+       "cn": "我写信是为取消行程道歉，并提议一个替代方案，用于第一段。",
+       "where": "第一段",
+       "tpl": "[[Please allow me to apologize for]] the cancellation and propose an alternative.",
+       "tplCn": "请允许我为取消行程道歉，并提议一个替代方案。",
+       "src": "第一段 · 道歉来意骨架"
+      },
+      {
+       "pdf": "I will make it up to you when we next meet.",
+       "cn": "下次见面我一定补偿您，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I would be happy to]] make it up to you when we next meet.",
+       "tplCn": "下次见面我很乐意补偿您。",
+       "src": "第二段 · I would be happy to 骨架"
+      },
+      {
+       "pdf": "I sincerely regret any inconvenience this may cause you.",
+       "cn": "我由衷地为可能给您带来的不便表示歉意，用于第三段。",
+       "where": "第三段",
+       "tpl": "[[I sincerely regret]] any inconvenience this may cause you.",
+       "tplCn": "我由衷为可能造成的不便表示歉意。",
+       "src": "第三段 · 致歉骨架"
+      },
+      {
+       "pdf": "Something unexpected has come up, which forces me to cancel my visit.",
+       "cn": "出了点突发状况，我不得不取消这次拜访，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I must admit that]] something unexpected has come up, which forces me to cancel my visit.",
+       "tplCn": "我必须承认出了点突发状况，我不得不取消拜访。",
+       "src": "第二段 · 解释原因骨架"
+      },
+      {
+       "pdf": "I would be glad to make another arrangement that suits your schedule.",
+       "cn": "我很乐意另作安排，以配合您的日程，用于第二段。",
+       "where": "第二段",
+       "tpl": "[[I would be happy to]] make another arrangement that suits your schedule.",
+       "tplCn": "我很乐意另作安排以配合您的日程。",
+       "src": "第二段 · 改期骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 95
+  },
+  {
+   "year": 2019,
+   "type": "建议 + 告知",
+   "level": "★★★",
+   "pages": "32–33",
+   "prompt": {
     "tag": "2019 · 英语二 Part A · 建议 + 告知 · 难度 ★★★",
     "en": "Suppose Professor Smith asked you to plan a debate on the theme of city traffic. Write him an email to 1) suggest a specific topic with your reasons, and 2) tell him about your arrangements. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. Do not write your address. (10 points)",
     "cn": "假设 Smith 教授让你策划一场以「城市交通」为主题的辩论。给他写一封邮件：1）建议一个具体辩题并说明理由；2）告知你的安排。在答题纸上写约 100 词。不要写自己的名字，用「李明」代替。不要写地址。（10 分）"
-  },
-  "steps": [
+   },
+   "steps": [
     {
-      "no": 1,
-      "title": "审题分析 + 写作思路",
-      "analysis": "收信人是 <b>Smith 教授</b>，他让你策划一场「城市交通」主题的辩论。核心动作是「<b>建议 + 告知</b>」：建议一个具体辩题（附理由），并告知你的安排（时间、地点等）。",
-      "thinking": "第一段表明「建议辩题 + 告知安排」；第二段给出辩题（说明理由）+ 交代时间地点安排；第三段征询意见、期待回复。"
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是 <b>Smith 教授</b>，他让你策划一场「城市交通」主题的辩论。核心动作是「<b>建议 + 告知</b>」：建议一个具体辩题（附理由），并告知你的安排（时间、地点等）。",
+     "thinking": "第一段表明「建议辩题 + 告知安排」；第二段给出辩题（说明理由）+ 交代时间地点安排；第三段征询意见、期待回复。"
     },
     {
-      "no": 2,
-      "title": "选择第二段核心句式方案（三句话 · 定位 50 句）",
-      "note": "左列是讲义原句与序号；右列是本站模板库里的对应骨架。背的时候两套对照，写的时候只用右边——左边第 48 句「Everyone agrees that...」不在本站库里，已换成同功能的「One point worth noting is that ... is critical for ...」。",
-      "rows": [
-        {
-          "func": "推荐理由",
-          "pdf": "I would highly recommend... for its... and...",
-          "no": "第 26 句",
-          "tpl": "One point worth noting is that {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.",
-          "tplCn": "值得注意的一点是，{{noun}} 对 {{audience}} {{goal}} 至关重要，所以我建议 {{person}} {{verb}}。"
-        },
-        {
-          "func": "通用型",
-          "pdf": "Everyone agrees that... is the key to...",
-          "no": "第 48 句",
-          "tpl": "By doing so, you can raise an issue that is both thought-provoking and practically significant.",
-          "tplCn": "这样你就能提出一个既发人深省又具有现实意义的问题。"
-        },
-        {
-          "func": "活动的基本信息",
-          "pdf": "the debate will be held in... at...",
-          "no": "第 1 句",
-          "tpl": "Equally importantly, it is advisable to {{task}}, so that {{result}}.",
-          "tplCn": "同样重要的是，建议 {{task}}，这样就能 {{result}}。"
-        }
-      ]
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 定位 50 句）",
+     "note": "左列是讲义原句与序号；右列是本站模板库里的对应骨架。背的时候两套对照，写的时候只用右边——左边第 48 句「Everyone agrees that...」不在本站库里，已换成同功能的「One point worth noting is that ... is critical for ...」。",
+     "rows": [
+      {
+       "func": "推荐理由",
+       "pdf": "I would highly recommend... for its... and...",
+       "no": "第 26 句",
+       "tpl": "One point worth noting is that {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.",
+       "tplCn": "值得注意的一点是，{{noun}} 对 {{audience}} {{goal}} 至关重要，所以我建议 {{person}} {{verb}}。"
+      },
+      {
+       "func": "通用型",
+       "pdf": "Everyone agrees that... is the key to...",
+       "no": "第 48 句",
+       "tpl": "By doing so, you can raise an issue that is both thought-provoking and practically significant.",
+       "tplCn": "这样你就能提出一个既发人深省又具有现实意义的问题。"
+      },
+      {
+       "func": "活动的基本信息",
+       "pdf": "the debate will be held in... at...",
+       "no": "第 1 句",
+       "tpl": "Equally importantly, it is advisable to {{task}}, so that {{result}}.",
+       "tplCn": "同样重要的是，建议 {{task}}，这样就能 {{result}}。"
+      }
+     ]
     },
     {
-      "no": 3,
-      "title": "开始默写（10 分钟）· 用我的模板骨架替换",
-      "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。正文 109 词；点任意句子看中文。",
-      "pdfEn": "Dear Professor Smith,\nI am writing this letter in order to suggest a specific topic for the debate and tell you about my arrangements.\nThe details can be listed as follows. I would highly recommend the topic \"Should private cars be restricted in city centers?\" for its thought-provoking nature and practical significance. Everyone agrees that smooth city traffic is the key to a satisfactory living environment. As for the arrangements, the debate will be held in the multimedia room at 3:00 p.m. on Sunday, December 19th.\nI would be grateful if you could accept my suggestion. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
-      "pdfCn": "尊敬的 Smith 教授：\n我写这封信是为了就辩论赛提出一个具体主题，并告知您我的安排。\n详情如下。我强烈推荐「是否应在市中心限制私家车」这个主题，因为它发人深省且具有现实意义。大家都认为顺畅的城市交通是营造满意生活环境的关键。至于安排，辩论赛将于 12 月 19 日（周日）下午 3:00 在多媒体教室举行。\n如果您能接受我的建议，我将不胜感激。期待很快收到您的来信。\n谨启，\n李明",
-      "salutation": "Dear Professor Smith,",
-      "close": "Yours sincerely,\nLi Ming",
-      "wordCount": 109,
-      "paras": [
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。正文 109 词；点任意句子看中文。",
+     "pdfEn": "Dear Professor Smith,\nI am writing this letter in order to suggest a specific topic for the debate and tell you about my arrangements.\nThe details can be listed as follows. I would highly recommend the topic \"Should private cars be restricted in city centers?\" for its thought-provoking nature and practical significance. Everyone agrees that smooth city traffic is the key to a satisfactory living environment. As for the arrangements, the debate will be held in the multimedia room at 3:00 p.m. on Sunday, December 19th.\nI would be grateful if you could accept my suggestion. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+     "pdfCn": "尊敬的 Smith 教授：\n我写这封信是为了就辩论赛提出一个具体主题，并告知您我的安排。\n详情如下。我强烈推荐「是否应在市中心限制私家车」这个主题，因为它发人深省且具有现实意义。大家都认为顺畅的城市交通是营造满意生活环境的关键。至于安排，辩论赛将于 12 月 19 日（周日）下午 3:00 在多媒体教室举行。\n如果您能接受我的建议，我将不胜感激。期待很快收到您的来信。\n谨启，\n李明",
+     "salutation": "Dear Professor Smith,",
+     "close": "Yours sincerely,\nLi Ming",
+     "wordCount": 109,
+     "paras": [
+      {
+       "no": 1,
+       "cn": "希望收到此信时你一切安好。我想为我们的城市交通辩论提出一个具体辩题，并说明相关安排。",
+       "sents": [
         {
-          "no": 1,
-          "cn": "希望收到此信时你一切安好。我想为我们的城市交通辩论提出一个具体辩题，并说明相关安排。",
-          "sents": [
-            {
-              "en": "[[I hope this message finds you well.]]",
-              "cn": "希望收到此信时你一切安好。",
-              "src": "第一段 · 问候句（模板第 1 句）"
-            },
-            {
-              "en": "[[I would like to]] suggest a specific topic for our city-traffic debate and outline the arrangements.",
-              "cn": "我想为我们的城市交通辩论提出一个具体辩题，并说明相关安排。",
-              "src": "第一段 · 来意句骨架（替换讲义原稿来意句）"
-            }
-          ]
+         "en": "[[I hope this message finds you well.]]",
+         "cn": "希望收到此信时你一切安好。",
+         "src": "第一段 · 问候句（模板第 1 句）"
         },
         {
-          "no": 2,
-          "cn": "值得注意的一点是，你最好选用「是否应在市中心限制私家车？」作为辩题。这样你就能提出一个既发人深省又具有现实意义的问题。同样重要的是，建议将辩论安排在 12 月 19 日（周日）下午 3:00 的多媒体教室。最后，你不妨提前把辩题发给参与者。",
-          "sents": [
-            {
-              "en": "[[One point worth noting is that]] you would do well to adopt \"Should private cars be restricted in city centers?\" as our topic.",
-              "cn": "值得注意的一点是，你最好选用「是否应在市中心限制私家车？」作为辩题。",
-              "src": "第二段 · 衔接词① + 建议骨架"
-            },
-            {
-              "en": "[[By doing so, you can]] raise an issue that is both thought-provoking and practically significant.",
-              "cn": "这样你就能提出一个既发人深省又具有现实意义的问题。",
-              "src": "第二段 · 效果句骨架（替换讲义 Everyone agrees that... is the key to...）"
-            },
-            {
-              "en": "[[Equally importantly, it is advisable to]] hold the debate in the multimedia room at 3:00 p.m. on Sunday, December 19th.",
-              "cn": "同样重要的是，建议将辩论安排在 12 月 19 日（周日）下午 3:00 的多媒体教室。",
-              "src": "第二段 · 衔接词② + 建议骨架（替换讲义 the debate will be held in...）"
-            },
-            {
-              "en": "[[Finally, you might as well]] circulate the question in advance.",
-              "cn": "最后，你不妨提前把辩题发给参与者。",
-              "src": "第二段 · 衔接词③ + 补充建议骨架"
-            }
-          ]
-        },
-        {
-          "no": 3,
-          "cn": "如果你能在本周五前确认辩题和安排，我将不胜感激。",
-          "sents": [
-            {
-              "en": "[[I would appreciate it very much if you could]] confirm the topic and the arrangements by this Friday.",
-              "cn": "如果你能在本周五前确认辩题和安排，我将不胜感激。",
-              "src": "第三段 · 收尾句（模板第 1 句）"
-            }
-          ]
+         "en": "[[I would like to]] suggest a specific topic for our city-traffic debate and outline the arrangements.",
+         "cn": "我想为我们的城市交通辩论提出一个具体辩题，并说明相关安排。",
+         "src": "第一段 · 来意句骨架（替换讲义原稿来意句）"
         }
-      ],
-      "tips": [
-        "辩题必须写成一个<b>疑问句</b>（Should private cars be restricted...?），才像辩题，这是本题得分细节。",
-        "第一段的「建议 + 告知」用一句骨架带过，别拆成两句 I am writing to。",
-        "三个衔接词固定：One point worth noting is that → Equally importantly, → Finally,。"
-      ]
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "值得注意的一点是，你最好选用「是否应在市中心限制私家车？」作为辩题。这样你就能提出一个既发人深省又具有现实意义的问题。同样重要的是，建议将辩论安排在 12 月 19 日（周日）下午 3:00 的多媒体教室。最后，你不妨提前把辩题发给参与者。",
+       "sents": [
+        {
+         "en": "[[One point worth noting is that]] you would do well to adopt \"Should private cars be restricted in city centers?\" as our topic.",
+         "cn": "值得注意的一点是，你最好选用「是否应在市中心限制私家车？」作为辩题。",
+         "src": "第二段 · 衔接词① + 建议骨架"
+        },
+        {
+         "en": "[[By doing so, you can]] raise an issue that is both thought-provoking and practically significant.",
+         "cn": "这样你就能提出一个既发人深省又具有现实意义的问题。",
+         "src": "第二段 · 效果句骨架（替换讲义 Everyone agrees that... is the key to...）"
+        },
+        {
+         "en": "[[Equally importantly, it is advisable to]] hold the debate in the multimedia room at 3:00 p.m. on Sunday, December 19th.",
+         "cn": "同样重要的是，建议将辩论安排在 12 月 19 日（周日）下午 3:00 的多媒体教室。",
+         "src": "第二段 · 衔接词② + 建议骨架（替换讲义 the debate will be held in...）"
+        },
+        {
+         "en": "[[Finally, you might as well]] circulate the question in advance.",
+         "cn": "最后，你不妨提前把辩题发给参与者。",
+         "src": "第二段 · 衔接词③ + 补充建议骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "如果你能在本周五前确认辩题和安排，我将不胜感激。",
+       "sents": [
+        {
+         "en": "[[I would appreciate it very much if you could]] confirm the topic and the arrangements by this Friday.",
+         "cn": "如果你能在本周五前确认辩题和安排，我将不胜感激。",
+         "src": "第三段 · 收尾句（模板第 1 句）"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "辩题必须写成一个<b>疑问句</b>（Should private cars be restricted...?），才像辩题，这是本题得分细节。",
+      "第一段的「建议 + 告知」用一句骨架带过，别拆成两句 I am writing to。",
+      "三个衔接词固定：One point worth noting is that → Equally importantly, → Finally,。"
+     ]
     },
     {
-      "no": 4,
-      "title": "举一反三（同类信型辐射）",
-      "rows": [
-        {
-          "year": "2023 英二",
-          "type": "建议 + 说明（建议选择展览）",
-          "level": "★★★"
-        },
-        {
-          "year": "2011 英二",
-          "type": "建议（祝贺 + 建议）",
-          "level": "★★"
-        }
-      ],
-      "note": "两题都用同一套骨架，只换第二段的三个 {{槽位}}：给什么建议、理由是什么、安排是什么。"
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2023 英二",
+       "type": "建议 + 说明（建议选择展览）",
+       "level": "★★★"
+      },
+      {
+       "year": "2011 英二",
+       "type": "建议（祝贺 + 建议）",
+       "level": "★★"
+      }
+     ],
+     "note": "两题都用同一套骨架，只换第二段的三个 {{槽位}}：给什么建议、理由是什么、安排是什么。"
     },
     {
-      "no": 5,
-      "title": "补充升级功能句 · 同样用我的模板替换",
-      "note": "讲义原句保留在左侧供对照，右侧才是要背的版本。来意句不再用 I am writing to；理由句走 By doing so / be bound to；收尾句走 I would appreciate it very much if...。",
-      "rows": [
-        {
-          "pdf": "I am writing to put forward a topic and to outline the arrangements.",
-          "cn": "我写信是想提出一个主题，并概述相关安排，用于第一段。",
-          "where": "第一段",
-          "tpl": "I would like to suggest a specific topic and outline the relevant arrangements.",
-          "tplCn": "我想提出一个具体辩题并概述相关安排。",
-          "src": "第一段 · 来意句骨架"
-        },
-        {
-          "pdf": "The topic is both thought-provoking and highly relevant to our daily life.",
-          "cn": "这个主题既发人深省，又与我们的日常生活密切相关，用于第二段。",
-          "where": "第二段",
-          "tpl": "By doing so, you can raise an issue that is both thought-provoking and practically significant.",
-          "tplCn": "这样你就能提出一个既发人深省又具有现实意义的问题。",
-          "src": "第二段 · 效果句骨架"
-        },
-        {
-          "pdf": "I would be grateful if you could share your thoughts on this proposal.",
-          "cn": "如果你能就这个提议分享你的想法，我将非常感激，用于第三段。",
-          "where": "第三段",
-          "tpl": "I would appreciate it very much if you could share your thoughts on this proposal by this Friday.",
-          "tplCn": "如果你能在本周五前就此提议分享你的想法，我将不胜感激。",
-          "src": "第三段 · 收尾句（模板第 1 句）"
-        },
-        {
-          "pdf": "A well-chosen topic will spark a lively and thought-provoking discussion.",
-          "cn": "一个精心挑选的辩题会引发一场热烈而发人深省的讨论，用于第二段。",
-          "where": "第二段",
-          "tpl": "A well-chosen topic is bound to spark a lively discussion.",
-          "tplCn": "一个选得好的辩题必将引发一场热烈的讨论。",
-          "src": "第二段 · be bound to 结果句骨架"
-        },
-        {
-          "pdf": "The debate is scheduled for next Friday afternoon in the multimedia room.",
-          "cn": "辩论定于下周五下午在多媒体教室举行，用于第二段。",
-          "where": "第二段",
-          "tpl": "Equally importantly, it is advisable to hold the debate in the multimedia room at 3:00 p.m. on Sunday.",
-          "tplCn": "同样重要的是，建议将辩论定于周日下午 3:00 在多媒体教室举行。",
-          "src": "第二段 · 衔接词② + 安排句骨架"
-        }
-      ]
+     "no": 5,
+     "title": "补充升级功能句 · 同样用我的模板替换",
+     "note": "讲义原句保留在左侧供对照，右侧才是要背的版本。来意句不再用 I am writing to；理由句走 By doing so / be bound to；收尾句走 I would appreciate it very much if...。",
+     "rows": [
+      {
+       "pdf": "I am writing to put forward a topic and to outline the arrangements.",
+       "cn": "我写信是想提出一个主题，并概述相关安排，用于第一段。",
+       "where": "第一段",
+       "tpl": "I would like to suggest a specific topic and outline the relevant arrangements.",
+       "tplCn": "我想提出一个具体辩题并概述相关安排。",
+       "src": "第一段 · 来意句骨架"
+      },
+      {
+       "pdf": "The topic is both thought-provoking and highly relevant to our daily life.",
+       "cn": "这个主题既发人深省，又与我们的日常生活密切相关，用于第二段。",
+       "where": "第二段",
+       "tpl": "By doing so, you can raise an issue that is both thought-provoking and practically significant.",
+       "tplCn": "这样你就能提出一个既发人深省又具有现实意义的问题。",
+       "src": "第二段 · 效果句骨架"
+      },
+      {
+       "pdf": "I would be grateful if you could share your thoughts on this proposal.",
+       "cn": "如果你能就这个提议分享你的想法，我将非常感激，用于第三段。",
+       "where": "第三段",
+       "tpl": "I would appreciate it very much if you could share your thoughts on this proposal by this Friday.",
+       "tplCn": "如果你能在本周五前就此提议分享你的想法，我将不胜感激。",
+       "src": "第三段 · 收尾句（模板第 1 句）"
+      },
+      {
+       "pdf": "A well-chosen topic will spark a lively and thought-provoking discussion.",
+       "cn": "一个精心挑选的辩题会引发一场热烈而发人深省的讨论，用于第二段。",
+       "where": "第二段",
+       "tpl": "A well-chosen topic is bound to spark a lively discussion.",
+       "tplCn": "一个选得好的辩题必将引发一场热烈的讨论。",
+       "src": "第二段 · be bound to 结果句骨架"
+      },
+      {
+       "pdf": "The debate is scheduled for next Friday afternoon in the multimedia room.",
+       "cn": "辩论定于下周五下午在多媒体教室举行，用于第二段。",
+       "where": "第二段",
+       "tpl": "Equally importantly, it is advisable to hold the debate in the multimedia room at 3:00 p.m. on Sunday.",
+       "tplCn": "同样重要的是，建议将辩论定于周日下午 3:00 在多媒体教室举行。",
+       "src": "第二段 · 衔接词② + 安排句骨架"
+      }
+     ]
     }
-  ]
+   ],
+   "wordCount": 109
+  },
+  {
+   "year": 2024,
+   "type": "介绍 + 征询",
+   "level": "★★★★★",
+   "pages": "34–36",
+   "prompt": {
+    "tag": "2024 · 英语二 Part A · 介绍 + 征询 · 难度 ★★★★★",
+    "en": "Suppose you and Jack are going to do a survey on the protection of old houses in an ancient town. Write him an email to 1) put forward your plan, and 2) ask for his opinion. Write your answer in about 100 words on the ANSWER SHEET. Do not use your own name in your email; use \"Li Ming\" instead. (10 points)",
+    "cn": "假设你和杰克将对一座古镇的老房子保护情况开展调查。给他写一封邮件：1）提出你的计划；2）征求他的意见。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>搭档 Jack</b>，你们要做古镇老房子保护的调查。核心动作是「<b>介绍 + 征询</b>」：提出你的调查计划，并征求他的意见。",
+     "thinking": "第一段表明「提出计划 + 征询意见」；第二段介绍计划（查资料 → 实地走访 → 访谈居民）；第三段征求意见、期待回复。"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 做计划，无逐字对应句）",
+     "note": "讲义三句都是自写，本站库没有逐字对应。已换成同功能的 Before...it is worth / Equally importantly / Finally, try to 三个骨架。讲义末尾另附「制定计划 / 征求意见」补充句，见第五步。",
+     "rows": [
+      {
+       "func": "自写（做计划）",
+       "pdf": "Firstly, we can start with some desk research...",
+       "no": "无对应句",
+       "tpl": "[[Before]] the field trip, [[it is worth]] starting with desk research on official policies and the town's history.",
+       "tplCn": "实地走访前，值得先做案头研究，查官方政策和镇史。"
+      },
+      {
+       "func": "自写（做计划）",
+       "pdf": "Then, during our field trip...",
+       "no": "无对应句",
+       "tpl": "[[Equally importantly,]] during our visit we will take photos, interview residents and document the buildings' conditions.",
+       "tplCn": "同样重要的是，走访期间我们会拍照、访谈居民并记录建筑状况。"
+      },
+      {
+       "func": "自写（做计划）",
+       "pdf": "Finally, we will analyze...",
+       "no": "无对应句",
+       "tpl": "[[Finally, try to]] analyze all the findings and draft a report with practical suggestions.",
+       "tplCn": "最后，尽量分析所有发现并起草一份附切实建议的报告。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear Jack,\nI am very pleased to learn that we will be conducting a survey on the preservation of historical buildings in an ancient town. I am writing to outline my preliminary plan and seek your valuable opinion.\nThe details can be listed as follows. Firstly, we can start with some desk research on official policies and the town's history. Then, during our field trip, we will take photos, interview residents and officials, and document the buildings' conditions. Finally, we will analyze all findings and write a report with practical suggestions. What's your opinion on it? Please let me know if you have any suggestions.\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的 Jack：\n我非常高兴地得知，我们将对一座古镇的历史建筑保护情况开展调查。我写信是为了概述我的初步计划，并征求你宝贵的意见。\n具体情况如下。首先，我们可以从一些关于官方政策和该镇历史的案头研究开始。然后，在实地考察中，我们将拍照、采访居民和工作人员，并记录建筑物的状况。最后，我们将分析所有发现，并撰写一份附有切实建议的报告。你对此有什么看法？如果有任何建议，请告诉我。\n谨启，\n李明",
+     "salutation": "Dear Jack,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "考虑到我们要做的古镇老房子保护调查，我想分享我的计划并听听你的看法。",
+       "sents": [
+        {
+         "en": "[[Having given some thought to our]] survey on the preservation of old houses, I would like to share my plan with you and hear your views.",
+         "cn": "考虑到我们要做的老房子保护调查，我想分享我的计划并听听你的看法。",
+         "src": "第一段 · 计划 + 征询骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "相关信息如下。实地走访前，值得先做案头研究，查官方政策和镇史。同样重要的是，走访期间我们会拍照、访谈居民并记录建筑状况。最后，尽量分析所有发现并起草一份附切实建议的报告。",
+       "sents": [
+        {
+         "en": "[[Here is the relevant information:]]",
+         "cn": "相关信息如下。",
+         "src": "第二段 · 详情引出句"
+        },
+        {
+         "en": "[[Before]] the field trip, [[it is worth]] starting with desk research on official policies and the town's history.",
+         "cn": "实地走访前，值得先做案头研究，查官方政策和镇史。",
+         "src": "第二段 · Before...it is worth 骨架"
+        },
+        {
+         "en": "[[Equally importantly,]] during our visit we will take photos, interview residents and document the buildings' conditions.",
+         "cn": "同样重要的是，走访期间我们会拍照、访谈居民并记录建筑状况。",
+         "src": "第二段 · 衔接词② + 具体动作"
+        },
+        {
+         "en": "[[Finally, try to]] analyze all the findings and draft a report with practical suggestions.",
+         "cn": "最后，尽量分析所有发现并起草一份附切实建议的报告。",
+         "src": "第二段 · 衔接词③ + 收尾动作"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "我上面概述的计划可行吗？我很乐意做出调整。",
+       "sents": [
+        {
+         "en": "[[Would the plan I have outlined work for you? I would be happy to make adjustments.]]",
+         "cn": "我上面概述的计划可行吗？我很乐意做出调整。",
+         "src": "第三段 · 征询意见骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "这是<b>最难的一篇</b>：难点在「做计划」的三个环节，想不到就写不出。记牢：案头研究 → 实地走访 → 分析成稿。",
+      "具体动作必须写清楚：take photos / interview residents / document conditions，别只写 do a survey。",
+      "第三段用 Would the plan I have outlined work for you? 征询，比 What's your opinion 更自然。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2014 英二",
+       "type": "介绍 + 求助",
+       "level": "★★★★★"
+      },
+      {
+       "year": "2017 英二",
+       "type": "介绍 + 说明",
+       "level": "★★★★"
+      },
+      {
+       "year": "2020 英二",
+       "type": "介绍 + 建议",
+       "level": "★★★"
+      }
+     ],
+     "note": "同一套骨架：Having given some thought to our → Here is the relevant information → Before / Equally importantly / Finally → Would the plan...work for you?"
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 制定计划 + 征求意见",
+     "note": "讲义这里分两组给句。左侧原句仅作对照，右侧是模板骨架替换版。具体行动自己按题目选（take photographs / interview locals 等）。",
+     "rows": [
+      {
+       "pdf": "The proposed plan consists of the following three phases: initial preparation, on-site investigation, and data analysis.",
+       "cn": "该计划包含三个阶段：初期准备、实地调研和数据分析。（制定计划）",
+       "where": "第二段",
+       "tpl": "[[Before]] the survey, [[it is worth]] making a plan with three phases: preparation, on-site investigation and data analysis.",
+       "tplCn": "调查前，值得制定一个分三阶段的计划：准备、实地调研和数据分析。",
+       "src": "第二段 · Before...it is worth 骨架"
+      },
+      {
+       "pdf": "Our first step would be to conduct desk research to gather relevant background information.",
+       "cn": "我们的第一步是进行案头研究，收集相关背景信息。（制定计划）",
+       "where": "第二段",
+       "tpl": "[[To]] gather relevant background information, [[you can]] start with desk research.",
+       "tplCn": "为收集相关背景信息，可以先做案头研究。",
+       "src": "第二段 · To...you can 骨架"
+      },
+      {
+       "pdf": "The final phase will involve compiling all the data and drafting a report with actionable recommendations.",
+       "cn": "最后阶段包括整合所有数据并起草一份含可行建议的报告。（制定计划）",
+       "where": "第二段",
+       "tpl": "[[Finally, try to]] compile all the data and draft a report with actionable recommendations.",
+       "tplCn": "最后，尽量整合所有数据并起草一份含可行建议的报告。",
+       "src": "第二段 · Finally, try to 骨架"
+      },
+      {
+       "pdf": "What are your thoughts on this proposed approach? I am keen to hear your perspective.",
+       "cn": "你对这个提议方案有何看法？我非常渴望聆听你的见解。（征求意见）",
+       "where": "第三段",
+       "tpl": "[[Could you tell me more about]] this proposed approach? I would like to hear your perspective.",
+       "tplCn": "你能多说说这个提议方案吗？我想听听你的见解。",
+       "src": "第三段 · 征询骨架"
+      },
+      {
+       "pdf": "Please do not hesitate to point out any potential issues or omissions you might foresee.",
+       "cn": "如果你预见到任何潜在问题或疏漏，请务必指出。（征求意见）",
+       "where": "第三段",
+       "tpl": "[[I would appreciate it very much if you could]] point out any potential issues or omissions.",
+       "tplCn": "如果你能指出任何潜在问题或疏漏，我将不胜感激。",
+       "src": "第三段 · 征询骨架"
+      },
+      {
+       "pdf": "I am looking forward to a productive collaboration and hope to finalize the plan with your valuable input.",
+       "cn": "我期待一次富有成效的合作，并希望能借助你的宝贵意见最终确定计划。（征求意见）",
+       "where": "第三段",
+       "tpl": "[[I look forward to]] a productive collaboration and hope to finalize the plan with your input.",
+       "tplCn": "我期待一次富有成效的合作，并希望借助你的意见敲定计划。",
+       "src": "第三段 · I look forward to 骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 95
+  }
+ ]
 }

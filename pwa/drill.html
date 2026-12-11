@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>小作文带练 · 2019 英二 建议+告知 - 英语真题精翻</title>
+    <title>英语二小作文带练 · 7 篇 - 英语真题精翻</title>
     <link rel="manifest" href="manifest.webmanifest">
     <meta name="theme-color" content="#0d9488">
     <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
@@ -39,33 +39,25 @@
         </div>
     </nav>
 
-    <div class="wr-layout sd-layout">
-        <aside class="wr-toc" id="sdToc" aria-label="五步目录">
-            <div class="wr-toc-head">
-                <span class="wr-toc-title">五步目录</span>
-                <button type="button" class="wr-toc-fold" id="sdTocFold" title="收起目录">‹ 收起</button>
-            </div>
-            <nav class="wr-toc-list" id="sdTocList"></nav>
-        </aside>
-        <button type="button" class="wr-toc-tab" id="sdTocTab" title="展开目录">目录</button>
-        <div class="wr-toc-mask" id="sdTocMask" hidden></div>
+    <main class="sw-page sd-page">
+        <header class="sd-hero">
+            <p class="sd-kicker" id="sdKicker"></p>
+            <h1 class="sw-title" id="sdTitle"></h1>
+            <p class="sw-desc" id="sdDesc"></p>
+            <p class="sd-source" id="sdSource"></p>
+        </header>
 
-        <main class="sw-page sd-page">
-            <header class="sd-hero">
-                <p class="sd-kicker" id="sdKicker"></p>
-                <h1 class="sw-title" id="sdTitle"></h1>
-                <p class="sw-desc" id="sdDesc"></p>
-                <p class="sd-source" id="sdSource"></p>
-            </header>
+        <div class="sd-yearbar" id="sdYearbar" role="tablist" aria-label="选择年份"></div>
 
-            <section class="sd-block sd-prompt" id="sdPromptBlock">
-                <h2 class="sw-h2">📄 题目 <small>2019 英二 Part A</small></h2>
-                <div id="sdPrompt"></div>
-            </section>
+        <section class="sd-block sd-prompt" id="sdPromptBlock">
+            <h2 class="sw-h2">📄 题目 <small id="sdPromptTag"></small></h2>
+            <div id="sdPrompt"></div>
+        </section>
 
-            <div id="sdSteps"></div>
-        </main>
-    </div>
+        <nav class="sd-stepbar" id="sdStepbar" aria-label="五步导航"></nav>
+
+        <div id="sdSteps"></div>
+    </main>
 
     <script src="js/common.js"></script>
     <script src="js/drill.js"></script>
