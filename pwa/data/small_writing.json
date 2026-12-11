@@ -831,8 +831,8 @@
    "label": "第二段 · 建议类 第四句",
    "items": [
     {
-     "en": "Finally, you might as well ask your teacher for feedback. You will soon notice a real difference.",
-     "cn": "最后，你不妨请老师给些反馈。你很快就能看到实实在在的变化。",
+     "en": "Finally, you might as well ask your teacher for feedback. In the long run, that will make a real difference.",
+     "cn": "最后，你不妨请老师给些反馈。长远来看，这会带来实实在在的改变。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -847,8 +847,8 @@
    "label": "第二段 · 邀请类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that {{topic}} will open with a short performance. You will have a chance to {{gain}}.",
-     "cn": "值得注意的一点是，{{topic}}将以一场简短表演开场。你将有机会{{gain}}。",
+     "en": "One point worth noting is that {{topic}} will open with a short play staged by students. You will have a chance to {{gain}}.",
+     "cn": "值得注意的一点是，{{topic}}将以学生演出的一出短剧开场。你将有机会{{gain}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -904,8 +904,8 @@
    "label": "第二段 · 道歉类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that the problem with {{topic}} was due to an oversight on my part. I take full responsibility for it.",
-     "cn": "值得注意的一点是，{{topic}}的问题源于我的疏忽。我对此承担全部责任。",
+     "en": "One point worth noting is that {{topic}} was due to an oversight on my part. I take full responsibility for it.",
+     "cn": "值得注意的一点是，{{topic}}源于我的疏忽。我对此承担全部责任。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1001,8 +1001,8 @@
    "label": "第二段 · 介绍类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that {{topic}} is a showcase of {{feature}}. It offers a close look at the exhibits.",
-     "cn": "值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏展品。",
+     "en": "One point worth noting is that {{topic}} is a showcase of {{feature}}. Visitors can see these crafts up close.",
+     "cn": "值得注意的一点是，{{topic}}是展示{{feature}}的窗口。参观者能近距离看到这些手艺。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1097,8 +1097,8 @@
    "label": "第二段 · 通知类 第三句",
    "items": [
     {
-     "en": "Beyond that, the agenda centers on {{content1}}, {{content2}} and {{content3}}. These all align closely with the theme.",
-     "cn": "除此之外，议程围绕{{content1}}、{{content2}}和{{content3}}展开。这些都紧扣主题。",
+     "en": "Beyond that, the agenda centers on {{content1}}, {{content2}} and {{content3}}. The whole event runs for about two hours.",
+     "cn": "除此之外，议程围绕{{content1}}、{{content2}}和{{content3}}展开。整场活动大约持续两个小时。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1113,8 +1113,8 @@
    "label": "第二段 · 通知类 第四句",
    "items": [
     {
-     "en": "Finally, all {{audience}} should abide by {{requirement}}. This ensures that {{topic}} proceeds in an orderly way.",
-     "cn": "最后，全体{{audience}}须遵守{{requirement}}。这能确保{{topic}}有序进行。",
+     "en": "Finally, all {{audience}} should abide by {{requirement}}. This keeps things running smoothly.",
+     "cn": "最后，全体{{audience}}需遵守{{requirement}}。这能确保活动顺利进行。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -1244,8 +1244,8 @@
    "label": "第二段 · 投诉类 第二句（出了什么问题）",
    "items": [
     {
-     "en": "One point worth noting is that the {{product}} I purchased has failed to function properly. It has caused me real inconvenience.",
-     "cn": "值得注意的一点是，我购买的{{product}}无法正常运转。它给我带来了实实在在的不便。",
+     "en": "One point worth noting is that it has failed to function properly. This has caused me real inconvenience.",
+     "cn": "值得注意的一点是，它无法正常运转。这给我带来了实实在在的不便。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
@@ -1284,8 +1284,8 @@
    "label": "第二段 · 询问类 第二句（想问什么）",
    "items": [
     {
-     "en": "One point worth noting is that I am eager to know how to adapt to {{topic}}. Concrete examples from your experience would make things much clearer.",
-     "cn": "值得注意的一点是，我很想知道如何适应{{topic}}。你经历中的具体例子会让事情清楚很多。",
+     "en": "One point worth noting is that I am eager to know how to adapt to {{topic}}. Concrete examples would make things much clearer.",
+     "cn": "值得注意的一点是，我很想知道如何适应{{topic}}。具体例子会让事情清楚很多。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
@@ -1505,24 +1505,24 @@
     ],
     [
      "p2_advice_s4#0",
-     "Finally, you might as well ask your teacher for feedback. You will soon notice a real difference.",
-     "最后，你不妨请老师给些反馈。你很快就能看到实实在在的变化。"
+     "Finally, you might as well ask your teacher for feedback. In the long run, that will make a real difference.",
+     "最后，你不妨请老师给些反馈。长远来看，这会带来实实在在的改变。"
     ],
     [
      "p3#0",
-     "I would appreciate it very much if you could take these points into consideration by {{deadline}}.",
-     "如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。"
+     "You may find these suggestions helpful when you put them into practice.",
+     "希望你在把这些建议付诸实践时觉得有用。"
     ],
     [
      "p3#2",
-     "Thank you for your time and attention, and I look forward to your positive response.",
-     "感谢你的关注与时间，期待你的回复。"
+     "Thank you for your time, and I wish you every success in the days ahead.",
+     "感谢你的时间，愿你今后稳步进步。"
     ]
    ],
    "cn_paras": [
     "希望你近来学习顺利。我想就{{topic}}提几点建议，希望能对你有用。",
-    "很多同学一旦开始就会发现这几步很容易上手。值得注意的一点是，广泛阅读能积累词汇。这样你能更快掌握关键表达。同样重要的是，记下自己的错误能让你发现薄弱环节。这会帮你稳步进步。最后，你不妨请老师给些反馈。你很快就能看到实实在在的变化。",
-    "如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。感谢你的关注与时间，期待你的回复。"
+    "很多同学一旦开始就会发现这几步很容易上手。值得注意的一点是，广泛阅读能积累词汇。这样你能更快掌握关键表达。同样重要的是，记下自己的错误能让你发现薄弱环节。这会帮你稳步进步。最后，你不妨请老师给些反馈。长远来看，这会带来实实在在的改变。",
+    "希望你在把这些建议付诸实践时觉得有用。感谢你的时间，愿你今后稳步进步。"
    ],
    "topic_def": {
     "en": "how to improve your translation skills",
@@ -1548,8 +1548,8 @@
     ],
     [
      "p2_invite_s2#0",
-     "One point worth noting is that {{topic}} will open with a short performance. You will have a chance to {{gain}}.",
-     "值得注意的一点是，{{topic}}将以一场简短表演开场。你将有机会{{gain}}。"
+     "One point worth noting is that {{topic}} will open with a short play staged by students. You will have a chance to {{gain}}.",
+     "值得注意的一点是，{{topic}}将以学生演出的一出短剧开场。你将有机会{{gain}}。"
     ],
     [
      "p2_invite_s3#0",
@@ -1574,7 +1574,7 @@
    ],
    "cn_paras": [
     "希望你收到这封信时心情愉快。很高兴邀请你参加{{topic}}。",
-    "至于本次活动，具体安排如下。值得注意的一点是，{{topic}}将以一场简短表演开场。你将有机会{{gain}}。同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。最后，你的到来会让{{topic}}更加精彩。这也能帮你{{benefit}}。",
+    "至于本次活动，具体安排如下。值得注意的一点是，{{topic}}将以学生演出的一出短剧开场。你将有机会{{gain}}。同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。最后，你的到来会让{{topic}}更加精彩。这也能帮你{{benefit}}。",
     "我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。"
    ],
    "topic_def": {
@@ -1583,12 +1583,12 @@
    },
    "defs": {
     "gain": {
-     "en": "enjoy a lively stage performance",
-     "cn": "欣赏生动的舞台表演"
+     "en": "enjoy a lively show",
+     "cn": "欣赏生动的演出"
     },
     "task": {
-     "en": "watch other performances",
-     "cn": "观摩其他剧目"
+     "en": "compare different styles of acting",
+     "cn": "比较不同的表演风格"
     },
     "benefit": {
      "en": "build up your confidence",
@@ -1683,8 +1683,8 @@
     ],
     [
      "p3#4",
-     "I sincerely hope that you will celebrate this accomplishment to the fullest while seizing new opportunities.",
-     "我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。"
+     "I sincerely hope that you will make full use of this momentum to seize new opportunities.",
+     "我衷心希望你能充分利用这股势头去把握新的机遇。"
     ],
     [
      "p3#2",
@@ -1695,7 +1695,7 @@
    "cn_paras": [
     "相信你读到这封信时正意气风发。请允许我对你取得的骄人成绩致以最热烈的祝贺。",
     "你成功的消息很快在我们中间传开。值得注意的一点是，你在{{topic}}上的成就证明了你出众的{{quality}}。这是实至名归的。同样重要的是，你在{{achievement}}上的里程碑式成就令人鼓舞。它激励我们所有人更加努力。最后，这一突破将推动你走向更高的卓越。更大的成功定在前方。",
-    "我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。愿你在未来的各项追求中继续斩获更辉煌的成就。"
+    "我衷心希望你能充分利用这股势头去把握新的机遇。愿你在未来的各项追求中继续斩获更辉煌的成就。"
    ],
    "topic_def": {
     "en": "the school basketball tournament",
@@ -1731,8 +1731,8 @@
     ],
     [
      "p2_apology_s2#0",
-     "One point worth noting is that the problem with {{topic}} was due to an oversight on my part. I take full responsibility for it.",
-     "值得注意的一点是，{{topic}}的问题源于我的疏忽。我对此承担全部责任。"
+     "One point worth noting is that {{topic}} was due to an oversight on my part. I take full responsibility for it.",
+     "值得注意的一点是，{{topic}}源于我的疏忽。我对此承担全部责任。"
     ],
     [
      "p2_apology_s2#1",
@@ -1757,7 +1757,7 @@
    ],
    "cn_paras": [
     "希望你一切都好。请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。",
-    "我知道那天你对我寄予了多大期望。值得注意的一点是，{{topic}}的问题源于我的疏忽。我对此承担全部责任。同样重要的是，这给你带来了不小的麻烦。这完全违背了我的本意。最后，我会立即采取措施避免类似情况再次发生。你的理解对我意义重大。",
+    "我知道那天你对我寄予了多大期望。值得注意的一点是，{{topic}}源于我的疏忽。我对此承担全部责任。同样重要的是，这给你带来了不小的麻烦。这完全违背了我的本意。最后，我会立即采取措施避免类似情况再次发生。你的理解对我意义重大。",
     "请告诉我该如何弥补。我由衷祈求你的谅解，并随时准备配合进行任何必要的补救。"
    ],
    "topic_def": {
@@ -1784,8 +1784,8 @@
     ],
     [
      "p2_complaint_s2#0",
-     "One point worth noting is that the {{product}} I purchased has failed to function properly. It has caused me real inconvenience.",
-     "值得注意的一点是，我购买的{{product}}无法正常运转。它给我带来了实实在在的不便。"
+     "One point worth noting is that it has failed to function properly. This has caused me real inconvenience.",
+     "值得注意的一点是，它无法正常运转。这给我带来了实实在在的不便。"
     ],
     [
      "p2_complaint_s2#1",
@@ -1810,7 +1810,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。非常遗憾，我不得不就近期{{topic}}中存在的缺陷提出正式投诉。",
-    "我曾试图自己解决，但没有结果。值得注意的一点是，我购买的{{product}}无法正常运转。它给我带来了实实在在的不便。同样重要的是，交付三天后就出现了{{problem}}方面的缺陷。它的实用价值大打折扣。最后，如能尽快换货或全额退款，我将不胜感激。这样的处理能恢复我的信心。",
+    "我曾试图自己解决，但没有结果。值得注意的一点是，它无法正常运转。这给我带来了实实在在的不便。同样重要的是，交付三天后就出现了{{problem}}方面的缺陷。它的实用价值大打折扣。最后，如能尽快换货或全额退款，我将不胜感激。这样的处理能恢复我的信心。",
     "亟需你方迅速介入，以便此问题能够以公正、专业的方式得以妥善解决。感谢你对此严肃事宜的重视，期待你方的迅速解决。"
    ],
    "topic_def": {
@@ -1837,13 +1837,13 @@
     ],
     [
      "p2_intro_s2#0",
-     "One point worth noting is that {{topic}} is a showcase of {{feature}}. It offers a close look at the exhibits.",
-     "值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏展品。"
+     "One point worth noting is that {{topic}} is a showcase of {{feature}}. Visitors can see these crafts up close.",
+     "值得注意的一点是，{{topic}}是展示{{feature}}的窗口。参观者能近距离看到这些手艺。"
     ],
     [
      "p2_intro_s3#0",
-     "Equally importantly, it covers {{aspect1}}, which enables {{audience}} to {{gain1}} efficiently. This makes the visit truly worthwhile.",
-     "同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这让参观变得很值得。"
+     "Equally importantly, it traces {{aspect1}} in detail, which enables {{audience}} to {{gain1}} efficiently. This makes the visit truly worthwhile.",
+     "同样重要的是，它详细追溯{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这让参观变得很值得。"
     ],
     [
      "p2_intro_s4#0",
@@ -1857,14 +1857,14 @@
     ],
     [
      "",
-     "Please do not hesitate to contact me should you require any additional information or guidance.",
-     "若需要任何进一步的信息或指引，请随时与我联系。"
+     "Please let me know if you need any additional information or guidance.",
+     "若需要任何进一步的信息或指引，请告诉我。"
     ]
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。在这封信里，我想把{{topic}}作为一个极具价值的绝佳选项介绍给你。",
-    "它汇集了如今已不多见的传统技艺。值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏展品。同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这让参观变得很值得。最后，这些特点使{{topic}}成为{{audience}}的理想选择。它能充分满足你的需求。",
-    "我由衷希望你能探究这一机会，亲自体验其独特优势。若需要任何进一步的信息或指引，请随时与我联系。"
+    "它汇集了如今已不多见的传统技艺。值得注意的一点是，{{topic}}是展示{{feature}}的窗口。参观者能近距离看到这些手艺。同样重要的是，它详细追溯{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这让参观变得很值得。最后，这些特点使{{topic}}成为{{audience}}的理想选择。它能充分满足你的需求。",
+    "我由衷希望你能探究这一机会，亲自体验其独特优势。若需要任何进一步的信息或指引，请告诉我。"
    ],
    "variants": [
     {
@@ -1940,13 +1940,13 @@
    "rows": [
     [
      "p1s1#2",
-     "Please be informed of the following arrangements concerning {{topic}}.",
-     "现将与{{topic}}有关的具体安排通知如下。"
+     "Please be informed of the arrangements for {{topic}}.",
+     "现将{{topic}}的安排通知如下。"
     ],
     [
      "p1s2#2",
-     "In order to further promote {{topic}}, our school has decided to issue the following notice.",
-     "为进一步推动{{topic}}，学校决定发布以下通知。"
+     "The event is meant to give students a chance to grow, and everyone is encouraged to join in.",
+     "本次活动旨在给同学们一个成长的机会，欢迎踊跃参与。"
     ],
     [
      "p2s1#2",
@@ -1960,29 +1960,29 @@
     ],
     [
      "p2_notice_s3#0",
-     "Equally importantly, the agenda covers {{content1}}, {{content2}} and {{content3}}. These align closely with the theme.",
-     "同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。这些都紧扣主题。"
+     "Equally importantly, the agenda covers {{content1}}, {{content2}} and {{content3}}. The whole event runs for about two hours.",
+     "同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。整场活动大约持续两个小时。"
     ],
     [
      "p2_notice_s4#0",
-     "Finally, all {{audience}} should abide by {{requirement}}. This ensures that {{topic}} proceeds in an orderly way.",
-     "最后，全体{{audience}}须遵守{{requirement}}。这能确保{{topic}}有序进行。"
+     "Finally, all {{audience}} should abide by {{requirement}}. This keeps things running smoothly.",
+     "最后，全体{{audience}}须遵守{{requirement}}。这能确保活动顺利进行。"
     ],
     [
      "p3#1",
-     "You are kindly requested to {{expect}} so that {{topic}} can be properly arranged.",
-     "请你{{expect}}，以便{{topic}}能够得到妥善安排。"
+     "Participants are kindly requested to {{expect}} soon, so that the schedule can be finalized.",
+     "有意参与者请尽快{{expect}}，以便{{topic}}得到妥善安排。"
     ],
     [
      "p3#5",
-     "Please review this notice with care and convey the relevant particulars to all individuals concerned.",
-     "请仔细查阅本通知，并将有关详情转告给所有相关人员。"
+     "Please plan your schedule accordingly and arrive on time.",
+     "请据此安排好时间，准时到场。"
     ]
    ],
    "cn_paras": [
-    "现将与{{topic}}有关的具体安排通知如下。为进一步推动{{topic}}，学校决定发布以下通知。",
-    "现将本次活动的具体安排通知如下。值得注意的一点是，{{topic}}将在{{time}}举行。全体{{audience}}均须出席。同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。这些都紧扣主题。最后，全体{{audience}}须遵守{{requirement}}。这能确保{{topic}}有序进行。",
-    "请你{{expect}}，以便{{topic}}能够得到妥善安排。请仔细查阅本通知，并将有关详情转告给所有相关人员。"
+    "现将{{topic}}的安排通知如下。本次活动旨在给同学们一个成长的机会，欢迎踊跃参与。",
+    "现将本次活动的具体安排通知如下。值得注意的一点是，{{topic}}将在{{time}}举行。全体{{audience}}均须出席。同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。整场活动大约持续两个小时。最后，全体{{audience}}须遵守{{requirement}}。这能确保活动顺利进行。",
+    "有意参与者请尽快{{expect}}，以便{{topic}}得到妥善安排。请据此安排好时间，准时到场。"
    ],
    "variants": [
     {
@@ -2045,7 +2045,7 @@
    },
    "defs": {
     "expect": {
-     "en": "submit your registration form",
+     "en": "submit their registration forms",
      "cn": "提交报名表"
     }
    }
@@ -2069,8 +2069,8 @@
     ],
     [
      "p2_inquire_s2#0",
-     "One point worth noting is that I am eager to know how to adapt to {{topic}}. Concrete examples from your experience would make things much clearer.",
-     "值得注意的一点是，我很想知道如何适应{{topic}}。你经历中的具体例子会让事情清楚很多。"
+     "One point worth noting is that I am eager to know how to adapt to {{topic}}. Concrete examples would make things much clearer.",
+     "值得注意的一点是，我很想知道如何适应{{topic}}。具体例子会让事情清楚很多。"
     ],
     [
      "p2_inquire_s2#1",
@@ -2079,8 +2079,8 @@
     ],
     [
      "p2_inquire_s3#0",
-     "Finally, your experience in this field is widely recognized. Your advice on local practice would help me fit in quickly.",
-     "最后，你在此领域的经验广受认可。你关于当地做法的建议能帮我很快融入。"
+     "Finally, your experience in this field is widely recognized. Your advice would help me fit in quickly.",
+     "最后，你在此领域的经验广受认可。你的建议能帮我很快融入。"
     ],
     [
      "p3#0",
@@ -2095,7 +2095,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。希望能有机会和你更详细地谈谈{{topic}}。",
-    "毕竟你比我更了解这方面，若能请教你将不胜感激。值得注意的一点是，我很想知道如何适应{{topic}}。你经历中的具体例子会让事情清楚很多。同样重要的是，我想知道我的计划是否切实可行。你的意见能让我少犯代价高的错误。最后，你在此领域的经验广受认可。你关于当地做法的建议能帮我很快融入。",
+    "毕竟你比我更了解这方面，若能请教你将不胜感激。值得注意的一点是，我很想知道如何适应{{topic}}。具体例子会让事情清楚很多。同样重要的是，我想知道我的计划是否切实可行。你的意见能让我少犯代价高的错误。最后，你在此领域的经验广受认可。你的建议能帮我很快融入。",
     "若您能在百忙之中尽早赐复（如能在{{deadline}}前更好），我将感激不尽。万分感谢您的慷慨与宝贵时间，诚挚期待您的回音。"
    ],
    "topic_def": {
@@ -3832,8 +3832,8 @@
    "cn": "一项有意义的事业"
   },
   "aspect1": {
-   "en": "the origin of the exhibits",
-   "cn": "展品的来历"
+   "en": "the history behind these crafts",
+   "cn": "这些手艺背后的历史"
   },
   "gain1": {
    "en": "broaden their horizons",

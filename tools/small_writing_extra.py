@@ -874,7 +874,7 @@ FUNC_DEFAULTS = {
     'problem': {'en': 'battery life', 'cn': '电池续航'},
     'social_issue': {'en': 'environmental pollution', 'cn': '环境污染'},
     'subject': {'en': 'a meaningful cause', 'cn': '一项有意义的事业'},
-    'aspect1': {'en': 'the origin of the exhibits', 'cn': '展品的来历'},
+    'aspect1': {'en': 'the history behind these crafts', 'cn': '这些手艺背后的历史'},
     'gain1': {'en': 'broaden their horizons', 'cn': '开阔眼界'},
     'content1': {'en': 'the opening speech', 'cn': '开幕致辞'},
     'content2': {'en': "contestants' speeches", 'cn': '选手演讲'},

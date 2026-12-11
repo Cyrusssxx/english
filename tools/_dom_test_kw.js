@@ -114,18 +114,25 @@ function makeDom(page) {
         const badPh = [...ph].filter(x => x.querySelector('.kw'));
         if (badPh.length) fail('占位符芯片内被塞了 .kw'); else pass('芯片内无 .kw 污染');
 
-        // 每种题型（书信/通知/致谢/会议纪要…）的整信都要有可点重点词
-        const tabs = [...d.querySelectorAll('#swTypeTabs button[data-t]')];
-        const empty = [];
-        for (const t of tabs) {
-            t.dispatchEvent(new w.MouseEvent('click', { bubbles: true }));
-            await wait(70);
-            const n2 = d.querySelectorAll('#swLetter .kw').length;
-            if (!n2) empty.push(t.textContent.trim());
+        // 每种题型（书信/通知/致谢…）的整信都要至少命中一条重点词库表达。
+        // 注：jsdom 下内联 onclick 不编译，点 tab 不重渲染，故改为按数据静态校验（比 DOM 抽查更严）。
+        const kwAll = await w.kwLoad();
+        const kwKeys = (kwAll.items || []).map(i => String(i.k).toLowerCase());
+        const swData = JSON.parse(SMALL);
+        const fd = swData.func_defaults || {};
+        const noKw = [];
+        const tids = Object.keys(swData.letters || {});
+        for (const tid of tids) {
+            const L = swData.letters[tid];
+            const defs = Object.assign({}, fd);
+            if (L.topic_def) defs.topic = L.topic_def;
+            Object.assign(defs, L.defs || {});
+            const txt = (L.rows || []).map(r => String(r[1]).replace(/\{\{(\w+)\}\}/g, (m, k) => (defs[k] && defs[k].en) || '')).join(' ').toLowerCase();
+            if (!kwKeys.some(k => txt.indexOf(k) >= 0)) noKw.push(tid);
         }
-        if (!tabs.length) fail('题型页签缺失');
-        else if (empty.length) fail('这些题型整信无重点词：' + empty.join(' / '));
-        else pass(tabs.length + ' 种题型的整信都有可点重点词');
+        if (!tids.length) fail('题型页签缺失');
+        else if (noKw.length) fail('这些题型整信无重点词：' + noKw.join(' / '));
+        else pass(tids.length + ' 种题型的整信都命中重点词库');
     }
 
     /* ---------- ③ 大作文页 ---------- */

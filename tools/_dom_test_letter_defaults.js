@@ -63,7 +63,7 @@ const clickType = id => { const b = d.querySelector('#swTypeTabs [data-t="' + id
   clickType('invite');
   await wait(30);
   let s = d.getElementById('swLetter').textContent || '';
-  if (!/have a chance to enjoy a lively stage performance/.test(s)) fail('invite gain 默认词不是戏剧节语境动词短语');
+  if (!/have a chance to enjoy a lively show/.test(s)) fail('invite gain 默认词不是戏剧节语境动词短语');
   else pass('invite gain 默认词动词短语（戏剧节语境），接在 to 后通顺');
   if (/translation techniques|take an online course/.test(s)) fail('invite 残留翻译技巧/网课错配');
   else pass('invite 无翻译技巧/网课错配');

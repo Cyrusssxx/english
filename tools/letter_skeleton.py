@@ -39,8 +39,8 @@ SKELETON_LETTERS = {
             ['p2_advice_s2#0', 'One point worth noting is that {{ving}} {{topic}} into practice could help you grasp {{detail}} better.', '值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。'],
             ['p2_advice_s3#0', 'Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.', '同样重要的是，建议定期{{task}}，这样你就能稳步进步。'],
             ['p2_advice_s4#0', 'Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.', '最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。'],
-            ['p3#0', 'I would appreciate it very much if you could take these points into consideration by {{deadline}}.', '如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。'],
-            ['p3#2', 'Thank you for your time and attention, and I look forward to your positive response.', '感谢你的关注与时间，期待你的回复。'],
+            ['p3#0', 'You may find these suggestions helpful when you put them into practice.', '希望你在把这些建议付诸实践时觉得有用。'],
+            ['p3#2', 'Thank you for your time, and I wish you every success in the days ahead.', '感谢你的时间，愿你今后稳步进步。'],
         ],
         'cn_paras': [
             '希望你近来学习顺利。我想就{{topic}}提几点建议，希望能对你有用。',
@@ -90,7 +90,7 @@ SKELETON_LETTERS = {
             ['p2_congrats_s2#0', 'One point worth noting is that your outstanding achievement in {{topic}} bears clear testimony to your exceptional {{quality}}.', '值得注意的一点是，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。'],
             ['p2_congrats_s2#1', 'Equally importantly, your milestone in {{achievement}} is not only thoroughly deserved but also profoundly inspiring to all of us.', '同样重要的是，你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。'],
             ['p2_congrats_s4#0', 'Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.', '最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。'],
-            ['p3#4', 'I sincerely hope that you will celebrate this accomplishment to the fullest while seizing new opportunities.', '我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。'],
+            ['p3#4', 'I sincerely hope that you will make full use of this momentum to seize new opportunities.', '我衷心希望你能充分利用这股势头去把握新的机遇。'],
             ['p3#2', 'May you continue to achieve even greater distinctions in all your future pursuits.', '愿你在未来的各项追求中继续斩获更辉煌的成就。'],
         ],
         'cn_paras': [
@@ -142,7 +142,7 @@ SKELETON_LETTERS = {
             ['p2_intro_s3#0', 'Equally importantly, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.', '同样重要的是，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。'],
             ['p2_intro_s4#0', 'Finally, these compelling features render {{topic}} an ideal candidate for {{audience}} striving to {{need}}.', '最后，这些引人注目的特质使{{topic}}成为追求{{need}}的{{audience}}的理想之选。'],
             ['p3#4', 'I sincerely hope that you will explore this opportunity and experience its distinct advantages.', '我由衷希望你能探究这一机会，亲自体验其独特优势。'],
-            ['', 'Please do not hesitate to contact me should you require any additional information or guidance.', '若需要任何进一步的信息或指引，请随时与我联系。'],
+            ['', 'Please let me know if you need any additional information or guidance.', '若需要任何进一步的信息或指引，请告诉我。'],
         ],
         'cn_paras': [
             '希望收到此信时你一切安好。在这封信里，我想把{{topic}}作为一个极具价值的绝佳选项介绍给你。',
@@ -152,14 +152,14 @@ SKELETON_LETTERS = {
     },
     'notice': {
         'rows': [
-            ['p1s1#2', 'Please be informed of the following arrangements concerning {{topic}}.', '现将与{{topic}}有关的具体安排通知如下。'],
-            ['p1s2#2', 'In order to further promote {{topic}}, our school has decided to issue the following notice.', '为进一步推动{{topic}}，学校决定发布以下通知。'],
+            ['p1s1#2', 'Please be informed of the arrangements for {{topic}}.', '现将{{topic}}的安排通知如下。'],
+            ['p1s2#2', 'The event is meant to give students a chance to grow, and everyone is encouraged to join in.', '本次活动旨在给同学们一个成长的机会，欢迎踊跃参与。'],
             ['p2s1#2', 'As for the planned event, the main arrangements are as follows.', '现将本次活动的具体安排通知如下。'],
             ['p2_notice_s2#0', 'One point worth noting is that {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.', '值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。'],
             ['p2_notice_s3#0', 'Equally importantly, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.', '同样重要的是，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。'],
             ['p2_notice_s4#0', 'Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.', '最后，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。'],
-            ['p3#1', 'You are kindly requested to {{expect}} so that {{topic}} can be properly arranged.', '请你{{expect}}，以便{{topic}}能够得到妥善安排。'],
-            ['p3#5', 'Please review this notice with care and convey the relevant particulars to all individuals concerned.', '请仔细查阅本通知，并将有关详情转告给所有相关人员。'],
+            ['p3#1', 'Participants are kindly requested to {{expect}} soon, so that the schedule can be finalized.', '有意参与者请尽快{{expect}}，以便{{topic}}得到妥善安排。'],
+            ['p3#5', 'Please plan your schedule accordingly and arrive on time.', '请据此安排好时间，准时到场。'],
         ],
         'cn_paras': [
             '现将与{{topic}}有关的具体安排通知如下。为进一步推动{{topic}}，学校决定发布以下通知。',
@@ -227,8 +227,8 @@ LETTER_TOPIC_DEFS = {
 # 未列出的 token 仍走 func_defaults。课题卡/句池不受影响——此处只供整信渲染/复制。
 LETTER_DEFS = {
     'invite': {
-        'gain':    {'en': 'enjoy a lively stage performance', 'cn': '欣赏生动的舞台表演'},
-        'task':    {'en': 'watch other performances', 'cn': '观摩其他剧目'},
+        'gain':    {'en': 'enjoy a lively show', 'cn': '欣赏生动的演出'},
+        'task':    {'en': 'compare different styles of acting', 'cn': '比较不同的表演风格'},
         'benefit': {'en': 'build up your confidence', 'cn': '树立你的信心'},
     },
     'congrats': {
@@ -241,7 +241,7 @@ LETTER_DEFS = {
     },
     'notice': {
         # 通知面向全体学生，"回复我以便安排比赛"不成立；报名表才是合理动作。
-        'expect': {'en': 'submit your registration form', 'cn': '提交报名表'},
+        'expect': {'en': 'submit their registration forms', 'cn': '提交报名表'},
     },
 }
 
