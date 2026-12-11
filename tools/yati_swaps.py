@@ -1432,23 +1432,23 @@ SWAPS = {
 ],
 
 41: [
-    {'match': 'Thank you for inviting me to give a talk at the international culture festival',
-     'tag': '感谢邀请',
-     'alts': [
-         {'en': 'Thank you for your invitation to speak at the international culture festival.',
-          'cn': '感谢您邀请我在国际文化节上发言。'},
-         {'en': 'I appreciate your invitation to give a talk at the international culture festival.',
-          'cn': '感谢您邀请我在国际文化节上做一次演讲。'},
-     ]},
-    {'match': 'I am delighted to accept this invitation and am writing to share my plan',
+    {'match': 'I am delighted to accept your invitation to give a talk',
      'tag': '接受邀请',
      'alts': [
-         {'en': 'I am happy to accept this invitation and would like to share my plan with you.',
-          'cn': '我很高兴接受这个邀请，并想和你分享我的计划。'},
-         {'en': 'I gladly accept your invitation and am writing to outline my talk.',
-          'cn': '我很乐意接受您的邀请，写信概述一下我的演讲。'},
+         {'en': 'I am happy to accept your invitation to speak at the international culture festival.',
+          'cn': '我很乐意接受你的邀请，在国际文化节上发言。'},
+         {'en': 'I gladly accept your invitation to give a talk at the international culture festival.',
+          'cn': '我欣然接受你的邀请，在国际文化节上做一次演讲。'},
      ]},
-    {'match': 'I would appreciate it if you could tell me if the arrangement suits your schedule',
+    {'match': 'I would like to share my plan for the talk',
+     'tag': '来意句',
+     'alts': [
+         {'en': 'I would like to outline the arrangements for my talk.',
+          'cn': '我想概述一下我的演讲安排。'},
+         {'en': 'This letter concerns the plan for my upcoming talk.',
+          'cn': '这封信是关于我即将进行的演讲安排。'},
+     ]},
+    {'match': 'I would appreciate it if you could tell me whether the arrangement',
      'tag': '收尾询问',
      'alts': [
          {'en': 'Please let me know whether this arrangement works for you.',
@@ -1513,45 +1513,41 @@ SWAPS = {
          ]},
     ],
     45: [
-        {'match': 'Regarding the English menu in our cafeteria, I would like to suggest a change',
+        {'match': 'This letter concerns the English menu in our cafeteria',
          'tag': '来意句',
-         'tips': '同一目的的不同说法，都点明代表留学生',
          'alts': [
              {'en': 'This letter concerns the English menu in our cafeteria, and I would appreciate your thoughts on a small change.',
               'cn': '这封信是关于我校食堂英文菜单的，希望能就一处小改动听听您的意见。'},
          ]},
     ],
     46: [
-        {'match': "Regarding our club's repair workshop next Saturday, I would like to invite you",
-         'tag': '来意句',
-         'tips': '邀请演示，别丢「下周六」这个时间',
-         'alts': [
-             {'en': 'Our club is holding a repair workshop next Saturday, and I would like to invite you to give a short demonstration.',
-              'cn': '我们社团下周六有一场维修工作坊，我想邀请你做一次简短演示。'},
-         ]},
-    ],
+            {'match': "I would like to invite you to give a short bicycle repair demonstration",
+             'tag': '来意句',
+             'tips': '邀请演示，别丢「下周六」这个时间',
+             'alts': [
+                 {'en': 'Our club is holding a repair workshop next Saturday, and I would like to invite you to give a short demonstration.',
+                  'cn': '我们社团下周六有一场维修工作坊，我想邀请你做一次简短演示。'},
+             ]},
+        ],
     47: [
-        {'match': 'Regarding your idea for the next issue, I suggest interviewing Mr. Liu',
+        {'match': 'I would like to suggest interviewing Mr. Liu',
          'tag': '来意句',
-         'tips': '推荐采访对象，别丢「下一期」这个语境',
          'alts': [
              {'en': 'For your next issue, I would recommend interviewing Mr. Liu, the night porter at our residence hall.',
               'cn': '下一期我建议采访我们宿舍楼的夜班门卫刘师傅。'},
          ]},
     ],
     48: [
-        {'match': 'To help newcomers find their way around campus, the International Student Office',
-         'tag': '通知·来意句',
-         'tips': '两种通知开头，都点明「修订地图」',
+        {'match': 'Attention all international students!',
+         'tag': '通知·开头',
          'alts': [
              {'en': 'The International Student Office is updating its English campus map and invites international students to report errors.',
               'cn': '国际学生办公室正在更新英文校园地图，邀请留学生报告其中的错误。'},
          ]},
     ],
     49: [
-        {'match': 'Regarding your question about traditional Chinese art, I am glad you chose Peking Opera.',
-         'tag': '来意句',
-         'tips': '回信介绍京剧，都呼应对方的问题',
+        {'match': 'Thank you for your interest in traditional Chinese art',
+         'tag': '背景句',
          'alts': [
              {'en': 'I was delighted to receive your email about Peking Opera, which is a fine choice for your course.',
               'cn': '很高兴收到你关于京剧的邮件，这对你的课程来说是个很好的选择。'},
