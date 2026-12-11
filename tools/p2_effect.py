@@ -24,8 +24,8 @@ P2_OVERRIDES = {
          '最后，你不妨请老师给些反馈。你很快就能看到实实在在的变化。'),
     ],
     'invite': [
-        ('One point worth noting is that {{topic}} features speeches and a discussion. You will have a chance to {{gain}}.',
-         '值得注意的一点是，{{topic}}设有演讲和讨论环节。你将有机会{{gain}}。'),
+        ('One point worth noting is that {{topic}} features contestants\' speeches and judges\' comments. You will have a chance to {{gain}}.',
+         '值得注意的一点是，{{topic}}设有选手演讲和评委点评环节。你将有机会{{gain}}。'),
         ('Equally importantly, you can {{task}} during the event. This will prove immensely beneficial to you.',
          '同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。'),
         ('Finally, your presence will enrich {{topic}}. This will help you {{benefit}}.',

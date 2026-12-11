@@ -877,9 +877,9 @@ FUNC_DEFAULTS = {
     'aspect1': {'en': 'the origin of the exhibits', 'cn': '展品的来历'},
     'gain1': {'en': 'broaden their horizons', 'cn': '开阔眼界'},
     'content1': {'en': 'the opening speech', 'cn': '开幕致辞'},
-    'content2': {'en': 'the award ceremony', 'cn': '颁奖环节'},
-    'content3': {'en': 'a group discussion', 'cn': '分组讨论'},
-    'requirement': {'en': 'the safety rules', 'cn': '安全规定'},
+    'content2': {'en': "contestants' speeches", 'cn': '选手演讲'},
+    'content3': {'en': 'the award ceremony', 'cn': '颁奖环节'},
+    'requirement': {'en': 'the contest rules', 'cn': '比赛规则'},
 }
 
 # 2026-12-02：照大作文「必备骨架 + 弹药句池」格式新增的功能句卡。
@@ -1196,8 +1196,8 @@ FUNC_CARDS = [
              {
               "name": "介绍说明",
               "tip": "介绍活动 / 作品 / 传统节日 · 保留 Themed around 高级句，每点动作 + 效果",
-              "en": "One point worth noting is that the event has much to offer. Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public's appreciation for {{value}}. Equally importantly, participants can {{task}}. This will give them a closer look at {{culture}}. Finally, there will be a discussion session. By doing so, everyone can {{benefit}}.",
-              "cn": "值得注意的一点是，这次活动有很多值得期待的内容。以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。同样重要的是，参与者可以{{task}}。这会让他们近距离了解{{culture}}。最后，还会安排一个讨论环节。这样大家都能{{benefit}}。",
+              "en": "One point worth noting is that the event has much to offer. Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public's appreciation for {{value}}. Equally importantly, participants can {{task}}. This will give them a closer look at {{culture}}. Finally, there will be a question-and-answer session. By doing so, everyone can {{benefit}}.",
+              "cn": "值得注意的一点是，这次活动有很多值得期待的内容。以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。同样重要的是，参与者可以{{task}}。这会让他们近距离了解{{culture}}。最后，还会安排一个问答环节。这样大家都能{{benefit}}。",
               "def": {
                "theme": {
                 "en": "traditional Chinese culture",
@@ -1228,8 +1228,8 @@ FUNC_CARDS = [
              {
               "name": "邀请信",
               "tip": "主动邀请 · 三要点全部动作 + 效果",
-              "en": "One point worth noting is that the event will feature {{activity}}. By doing so, you can {{benefit1}}. Equally importantly, you will meet participants from other classes. This will broaden your horizons. Finally, there will be a discussion session. By doing so, you can {{benefit2}}.",
-              "cn": "值得注意的一点是，活动将包含{{activity}}。这样你就能{{benefit1}}。同样重要的是，你会认识其他班的同学。这会开阔你的眼界。最后，还会安排一个讨论环节。这样你就能{{benefit2}}。",
+              "en": "One point worth noting is that the event will feature {{activity}}. By doing so, you can {{benefit1}}. Equally importantly, you will meet participants from other classes. This will broaden your horizons. Finally, there will be a question-and-answer session. By doing so, you can {{benefit2}}.",
+              "cn": "值得注意的一点是，活动将包含{{activity}}。这样你就能{{benefit1}}。同样重要的是，你会认识其他班的同学。这会开阔你的眼界。最后，还会安排一个问答环节。这样你就能{{benefit2}}。",
               "def": {
                "activity": {
                 "en": "a speech contest",

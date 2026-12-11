@@ -142,7 +142,7 @@ PH = {
     '预期效果': 'effect',
     '重点环节 1': 'session1',
     '重点环节 2': 'session2',
-    '具体安排，如 group discussion or Q and A': 'arrangement',
+    '具体安排，如问答环节或经验分享': 'arrangement',
     '环节，如 free communication': 'session',
     '具体收获': 'gain',
     '注意事项或要求': 'requirement',

@@ -462,7 +462,7 @@
   ],
   [
    "arrangement",
-   "具体安排，如 group discussion or Q and A",
+   "具体安排，如问答环节或经验分享",
    "Besides, during {{topic}},{{arrangement}} will be arranged to encourage active participation."
   ],
   [
@@ -847,8 +847,8 @@
    "label": "第二段 · 邀请类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that {{topic}} features speeches and a discussion. You will have a chance to {{gain}}.",
-     "cn": "值得注意的一点是，{{topic}}设有演讲和讨论环节。你将有机会{{gain}}。",
+     "en": "One point worth noting is that {{topic}} features contestants' speeches and judges' comments. You will have a chance to {{gain}}.",
+     "cn": "值得注意的一点是，{{topic}}设有选手演讲和评委点评环节。你将有机会{{gain}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1548,8 +1548,8 @@
     ],
     [
      "p2_invite_s2#0",
-     "One point worth noting is that {{topic}} features speeches and a discussion. You will have a chance to {{gain}}.",
-     "值得注意的一点是，{{topic}}设有演讲和讨论环节。你将有机会{{gain}}。"
+     "One point worth noting is that {{topic}} features contestants' speeches and judges' comments. You will have a chance to {{gain}}.",
+     "值得注意的一点是，{{topic}}设有选手演讲和评委点评环节。你将有机会{{gain}}。"
     ],
     [
      "p2_invite_s3#0",
@@ -1574,7 +1574,7 @@
    ],
    "cn_paras": [
     "希望你收到这封信时心情愉快。很高兴邀请你参加{{topic}}。",
-    "比赛面向全体学生，必将热闹而有益。值得注意的一点是，{{topic}}设有演讲和讨论环节。你将有机会{{gain}}。同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。最后，你的到来会让{{topic}}更加精彩。这也能帮你{{benefit}}。",
+    "比赛面向全体学生，必将热闹而有益。值得注意的一点是，{{topic}}设有选手演讲和评委点评环节。你将有机会{{gain}}。同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。最后，你的到来会让{{topic}}更加精彩。这也能帮你{{benefit}}。",
     "我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。"
    ],
    "topic_def": {
@@ -3059,8 +3059,8 @@
     {
      "name": "介绍说明",
      "tip": "介绍活动 / 作品 / 传统节日 · 保留 Themed around 高级句，每点动作 + 效果",
-     "en": "One point worth noting is that the event has much to offer. Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public's appreciation for {{value}}. Equally importantly, participants can {{task}}. This will give them a closer look at {{culture}}. Finally, there will be a discussion session. By doing so, everyone can {{benefit}}.",
-     "cn": "值得注意的一点是，这次活动有很多值得期待的内容。以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。同样重要的是，参与者可以{{task}}。这会让他们近距离了解{{culture}}。最后，还会安排一个讨论环节。这样大家都能{{benefit}}。",
+     "en": "One point worth noting is that the event has much to offer. Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public's appreciation for {{value}}. Equally importantly, participants can {{task}}. This will give them a closer look at {{culture}}. Finally, there will be a question-and-answer session. By doing so, everyone can {{benefit}}.",
+     "cn": "值得注意的一点是，这次活动有很多值得期待的内容。以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。同样重要的是，参与者可以{{task}}。这会让他们近距离了解{{culture}}。最后，还会安排一个问答环节。这样大家都能{{benefit}}。",
      "def": {
       "theme": {
        "en": "traditional Chinese culture",
@@ -3091,8 +3091,8 @@
     {
      "name": "邀请信",
      "tip": "主动邀请 · 三要点全部动作 + 效果",
-     "en": "One point worth noting is that the event will feature {{activity}}. By doing so, you can {{benefit1}}. Equally importantly, you will meet participants from other classes. This will broaden your horizons. Finally, there will be a discussion session. By doing so, you can {{benefit2}}.",
-     "cn": "值得注意的一点是，活动将包含{{activity}}。这样你就能{{benefit1}}。同样重要的是，你会认识其他班的同学。这会开阔你的眼界。最后，还会安排一个讨论环节。这样你就能{{benefit2}}。",
+     "en": "One point worth noting is that the event will feature {{activity}}. By doing so, you can {{benefit1}}. Equally importantly, you will meet participants from other classes. This will broaden your horizons. Finally, there will be a question-and-answer session. By doing so, you can {{benefit2}}.",
+     "cn": "值得注意的一点是，活动将包含{{activity}}。这样你就能{{benefit1}}。同样重要的是，你会认识其他班的同学。这会开阔你的眼界。最后，还会安排一个问答环节。这样你就能{{benefit2}}。",
      "def": {
       "activity": {
        "en": "a speech contest",
@@ -3838,16 +3838,16 @@
    "cn": "开幕致辞"
   },
   "content2": {
+   "en": "contestants' speeches",
+   "cn": "选手演讲"
+  },
+  "content3": {
    "en": "the award ceremony",
    "cn": "颁奖环节"
   },
-  "content3": {
-   "en": "a group discussion",
-   "cn": "分组讨论"
-  },
   "requirement": {
-   "en": "the safety rules",
-   "cn": "安全规定"
+   "en": "the contest rules",
+   "cn": "比赛规则"
   }
  },
  "stats": {
