@@ -2336,9 +2336,9 @@
    "skeletons": [
     {
      "name": "建议信",
-     "tip": "回信给朋友 / 学弟学妹 / 部门干事 · 问候 + 背景 + 来意，固定两句正文",
-     "en": "Dear {{name}},\nI hope this message finds you well. Hearing that you are seeking advice on {{topic}}, I am writing to offer some practical suggestions.",
-     "cn": "亲爱的{{name}}：\n展信好。得知你正就{{topic}}寻求建议，我写信想提供几条实用建议。",
+     "tip": "回复朋友 / 学弟学妹 · 背景提要 + 来信意图，固定两句正文",
+     "en": "Dear {{name}},\nThanks for your email. I am glad to hear that you are seeking advice on {{topic}}, and I would like to offer some practical suggestions.",
+     "cn": "亲爱的{{name}}：\n谢谢你的来信。很高兴得知你正就{{topic}}寻求建议，我想提供几条实用建议。",
      "def": {
       "name": {
        "en": "Jack",
@@ -2352,9 +2352,9 @@
     },
     {
      "name": "通知邀请",
-     "tip": "学生会办活动 · 背景 + 活动 + 引出细节，固定两句正文",
-     "en": "Notice\nTo enrich students' campus life, our school will hold {{activity}} next Friday. Here are the details you need to know.",
-     "cn": "通知\n为丰富同学们的校园生活，我校将于下周五举办{{activity}}。以下是你需要了解的信息。",
+     "tip": "学生会办活动 · 通知概况 + 通知目的，固定两句正文",
+     "en": "Notice\nIt is a pleasure to inform everyone that {{activity}} will be held in our university. This notice is intended to introduce the relevant details.",
+     "cn": "通知\n很高兴通知大家，我校将举办{{activity}}。本通知旨在介绍相关事宜。",
      "def": {
       "activity": {
        "en": "the Traditional Culture Week",
@@ -2364,9 +2364,9 @@
     },
     {
      "name": "倡议书",
-     "tip": "呼吁低碳 / 节约 · 背景 + 影响 + 该行动了，固定两句正文",
-     "en": "Dear fellow students,\nAs {{problem}} becomes increasingly severe, our daily lives are being affected. It is high time that we took action.",
-     "cn": "亲爱的同学们：\n随着{{problem}}日益严重，我们的日常生活正受到影响。是我们采取行动的时候了。",
+     "tip": "呼吁低碳 / 节约 · 背景提要 + 来信意图，固定两句正文",
+     "en": "Dear fellow students,\nAs {{problem}} becomes increasingly severe, our daily lives are being affected. I would like to call on everyone to take action.",
+     "cn": "亲爱的同学们：\n随着{{problem}}日益严重，我们的日常生活正受到影响。我想号召大家行动起来。",
      "def": {
       "problem": {
        "en": "environmental pollution",
@@ -2377,12 +2377,20 @@
    ],
    "pool_groups": [
     {
-     "name": "万能开场",
-     "desc": "任何信都能接，先背这 3 句"
+     "name": "背景提要",
+     "desc": "第一段第一句：说明什么触发了这封信（讲义 §2.1）"
     },
     {
-     "name": "按题型开场",
-     "desc": "看题目要求挑一条，别混用"
+     "name": "来信意图",
+     "desc": "第一段第二句：一句话点明写信目的（讲义 §2.1）"
+    },
+    {
+     "name": "公务身份句",
+     "desc": "公务信函不可省：对方不认识你，先报身份（讲义 §2.1）"
+    },
+    {
+     "name": "通知概况+目的",
+     "desc": "通知第一段两句：概况 + 目的（讲义 §2.1）"
     }
    ],
    "pool": [
@@ -2390,28 +2398,49 @@
      "en": "I hope this message finds you well!",
      "cn": "展信好！",
      "tag": "问候",
-     "cat": "万能开场",
+     "cat": "背景提要",
      "freq": 3
     },
     {
      "en": "I would like to share several practical suggestions on {{topic}}.",
      "cn": "我想就{{topic}}分享几条实用建议。",
      "tag": "来意",
-     "cat": "万能开场",
+     "cat": "来信意图",
      "freq": 3
     },
     {
      "en": "I would be glad to share some details about {{topic}}.",
      "cn": "我很乐意分享关于{{topic}}的一些细节。",
      "tag": "介绍",
-     "cat": "万能开场",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "Please allow me to express my gratitude for your kind assistance during {{topic}}.",
+     "cn": "请允许我感谢你在{{topic}}期间给予的热情帮助。",
+     "tag": "感谢信",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "It is with great regret that I write to apologize for being unable to {{task}}.",
+     "cn": "很遗憾，我无法{{task}}，特此致歉。",
+     "tag": "道歉信",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "It is with great regret that I write to lodge a formal complaint about {{topic}}.",
+     "cn": "很遗憾，我要就{{topic}}提出正式投诉。",
+     "tag": "投诉信",
+     "cat": "来信意图",
      "freq": 2
     },
     {
      "en": "I was delighted to hear that you are planning to {{task}}. To help you {{goal}}, I would like to share several practical suggestions.",
      "cn": "很高兴得知你计划{{task}}。为了帮你{{goal}}，我想分享几条实用建议。",
      "tag": "建议信",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 3
     },
     {
@@ -2424,14 +2453,14 @@
       }
      },
      "tag": "共同任务",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 2
     },
     {
      "en": "Since you mentioned your interest in {{topic}}, I would like to tell you more about it and invite you to join us.",
      "cn": "既然你提到对{{topic}}感兴趣，我想向你详细介绍并邀请你加入。",
      "tag": "主动介绍+邀请",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 2
     },
     {
@@ -2448,21 +2477,21 @@
       }
      },
      "tag": "推荐",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 2
     },
     {
      "en": "I have been looking forward to our scheduled meeting, but I am afraid I will be unable to attend. Please accept my sincere apologies and allow me to explain the situation.",
      "cn": "我一直很期待我们原定的会面，但恐怕无法参加。请接受我诚挚的歉意，允许我解释一下情况。",
      "tag": "取消+解释",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 2
     },
     {
      "en": "In response to your inquiry, I would be glad to share some details about {{topic}}.",
      "cn": "针对你的询问，我很乐意分享关于{{topic}}的一些细节。",
      "tag": "询问回信",
-     "cat": "按题型开场",
+     "cat": "来信意图",
      "freq": 2
     },
     {
@@ -2475,49 +2504,238 @@
       }
      },
      "tag": "给机构建议",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 2
     },
     {
      "en": "Delighted to learn of your interest in {{topic}}. I would be happy to share some further details with you.",
      "cn": "很高兴得知你对{{topic}}感兴趣。我很乐意与你分享更多细节。",
      "tag": "介绍",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 3
     },
     {
      "en": "Our university is going to hold {{activity}}, and I would like to invite you to participate.",
      "cn": "我们大学将举办{{activity}}，我想邀请你来参加。",
      "tag": "通知邀请",
-     "cat": "按题型开场",
+     "cat": "通知概况+目的",
      "freq": 2
     },
     {
      "en": "Thank you for inviting me to {{task}}. I would be delighted to accept.",
      "cn": "感谢你邀请我{{task}}。我很乐意接受。",
      "tag": "接受邀请",
-     "cat": "按题型开场",
+     "cat": "背景提要",
      "freq": 2
     },
     {
-     "en": "Please allow me to express my gratitude for your kind assistance during {{topic}}.",
-     "cn": "请允许我感谢你在{{topic}}期间给予的热情帮助。",
-     "tag": "感谢信",
-     "cat": "按题型开场",
+     "en": "Thanks for your email. I am very glad to hear that {{topic}}.",
+     "cn": "谢谢你的来信。很高兴得知{{topic}}。",
+     "tag": "积极背景",
+     "cat": "背景提要",
+     "freq": 3
+    },
+    {
+     "en": "Thank you for sharing {{topic}} with me. I truly enjoyed it.",
+     "cn": "感谢你与我分享{{topic}}。我真的很喜欢。",
+     "tag": "积极背景",
+     "cat": "背景提要",
+     "freq": 3
+    },
+    {
+     "en": "I was delighted to receive your email about {{topic}}.",
+     "cn": "很高兴收到你关于{{topic}}的来信。",
+     "tag": "积极背景",
+     "cat": "背景提要",
      "freq": 2
     },
     {
-     "en": "It is with great regret that I write to apologize for being unable to {{task}}.",
-     "cn": "很遗憾，我无法{{task}}，特此致歉。",
-     "tag": "道歉信",
-     "cat": "按题型开场",
+     "en": "I'm sorry to hear that {{topic}}.",
+     "cn": "得知{{topic}}，我很难过。",
+     "tag": "消极背景",
+     "cat": "背景提要",
+     "freq": 3
+    },
+    {
+     "en": "I must apologize for {{topic}}.",
+     "cn": "我必须为{{topic}}道歉。",
+     "tag": "消极背景",
+     "cat": "背景提要",
      "freq": 2
     },
     {
-     "en": "It is with great regret that I write to lodge a formal complaint about {{topic}}.",
-     "cn": "很遗憾，我要就{{topic}}提出正式投诉。",
-     "tag": "投诉信",
-     "cat": "按题型开场",
+     "en": "I understand your concern about {{topic}}.",
+     "cn": "我理解你对{{topic}}的担忧。",
+     "tag": "消极背景",
+     "cat": "背景提要",
+     "freq": 2
+    },
+    {
+     "en": "Allow me to extend my warmest greetings to you.",
+     "cn": "请允许我向你致以最诚挚的问候。",
+     "tag": "通用寒暄",
+     "cat": "背景提要",
+     "freq": 2
+    },
+    {
+     "en": "It gives me great pleasure to write to you.",
+     "cn": "能给你写这封信，我倍感荣幸。",
+     "tag": "通用寒暄",
+     "cat": "背景提要",
+     "freq": 2
+    },
+    {
+     "en": "I would like to express my gratitude for {{topic}}.",
+     "cn": "我想对{{topic}}表达我的感激。",
+     "tag": "感谢",
+     "cat": "来信意图",
+     "freq": 3
+    },
+    {
+     "en": "I would like to clarify some misunderstandings about {{topic}}.",
+     "cn": "我想澄清关于{{topic}}的一些误解。",
+     "tag": "澄清",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "Please allow me to apologize for {{topic}}.",
+     "cn": "请允许我就{{topic}}道歉。",
+     "tag": "道歉",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "I would like to congratulate you on {{topic}}.",
+     "cn": "我想就{{topic}}向你表示祝贺。",
+     "tag": "祝贺",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "It gives me great pleasure to inquire about {{topic}}.",
+     "cn": "我很高兴询问{{topic}}的情况。",
+     "tag": "询问",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "I would like to invite you to participate in {{topic}}.",
+     "cn": "我想邀请你参加{{topic}}。",
+     "tag": "邀请",
+     "cat": "来信意图",
+     "freq": 3
+    },
+    {
+     "en": "I would like to inform you that {{topic}}.",
+     "cn": "我想通知你{{topic}}。",
+     "tag": "通知",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "I would like to complain about {{topic}}.",
+     "cn": "我想就{{topic}}提出投诉。",
+     "tag": "投诉",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "This letter concerns my suggestion about {{topic}}.",
+     "cn": "本信涉及我对{{topic}}的建议。",
+     "tag": "建议",
+     "cat": "来信意图",
+     "freq": 3
+    },
+    {
+     "en": "I would like to recommend {{topic}} to you.",
+     "cn": "我想向你推荐{{topic}}。",
+     "tag": "推荐",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "I would like to call on everyone to protect the environment.",
+     "cn": "我想号召大家保护环境。",
+     "tag": "呼吁",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "I would like to reply to your email about {{topic}}.",
+     "cn": "我想回复你关于{{topic}}的来信。",
+     "tag": "回复",
+     "cat": "来信意图",
+     "freq": 2
+    },
+    {
+     "en": "I am an undergraduate at a university, majoring in {{topic}}.",
+     "cn": "我是一名大学生，专业是{{topic}}。",
+     "tag": "学生身份",
+     "cat": "公务身份句",
+     "freq": 3
+    },
+    {
+     "en": "I am a student from the department of {{topic}} at a university.",
+     "cn": "我是某大学{{topic}}系的学生。",
+     "tag": "学生身份",
+     "cat": "公务身份句",
+     "freq": 2
+    },
+    {
+     "en": "I am currently pursuing a degree in {{topic}} at a university.",
+     "cn": "我目前在大学攻读{{topic}}学位。",
+     "tag": "学生身份",
+     "cat": "公务身份句",
+     "freq": 2
+    },
+    {
+     "en": "On behalf of the Students' Union, I would like to write to you.",
+     "cn": "我代表学生会给你写这封信。",
+     "tag": "学生会身份",
+     "cat": "公务身份句",
+     "freq": 2
+    },
+    {
+     "en": "We are pleased to announce that {{activity}} will be held in our university.",
+     "cn": "我们很高兴宣布，我校将举办{{activity}}。",
+     "tag": "通知概况",
+     "cat": "通知概况+目的",
+     "freq": 3
+    },
+    {
+     "en": "Attention all students interested in {{topic}} on campus!",
+     "cn": "校园里所有对{{topic}}感兴趣的同学请注意！",
+     "tag": "通知概况",
+     "cat": "通知概况+目的",
+     "freq": 2
+    },
+    {
+     "en": "To enrich students' extracurricular life, our club will host {{activity}}.",
+     "cn": "为了丰富同学们的课外生活，我们社团将举办{{activity}}。",
+     "tag": "通知概况",
+     "cat": "通知概况+目的",
+     "freq": 3
+    },
+    {
+     "en": "This notice serves the purpose of introducing {{topic}}.",
+     "cn": "本通知旨在介绍{{topic}}。",
+     "tag": "通知目的",
+     "cat": "通知概况+目的",
+     "freq": 2
+    },
+    {
+     "en": "The relevant matters are hereby notified as follows.",
+     "cn": "现将相关事宜通知如下。",
+     "tag": "通知目的",
+     "cat": "通知概况+目的",
+     "freq": 2
+    },
+    {
+     "en": "The following are the notifications of the relevant matters.",
+     "cn": "以下是有关事项的通知。",
+     "tag": "通知目的",
+     "cat": "通知概况+目的",
      "freq": 2
     }
    ]
