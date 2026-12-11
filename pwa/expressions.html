@@ -59,7 +59,18 @@
                 <select id="exSource" aria-label="选择来源"><option value="">全部来源</option></select>
                 <input type="search" id="exSearch" placeholder="搜索英文、中文或例句" aria-label="搜索词句">
                 <label class="ex-fav-label"><input type="checkbox" id="exFavOnly">只看收藏</label>
+                <button type="button" class="ex-btn" id="exExportFav" title="把词句练习的收藏导出成一段文本，可粘到另一台设备导入">📤 导出收藏（换设备用）</button>
+                <button type="button" class="ex-btn" id="exImportFav" title="粘贴另一台设备导出的收藏文本，导入到本页">📥 导入收藏</button>
                 <button type="button" class="ex-btn" id="exClear">清除搜索</button>
+            </div>
+            <div class="ex-fav-export" id="exFavExportBox" hidden>
+                <p>下面就是本页收藏（<span id="exFavExportN">0</span> 条）。<b>全选复制</b>后发给我；在目标设备点「导入收藏」粘进去即可。</p>
+                <textarea id="exFavOut" readonly rows="5" spellcheck="false"></textarea>
+            </div>
+            <div class="ex-fav-export" id="exFavImportBox" hidden>
+                <p>把另一台设备导出的收藏文本粘进来，点「确认导入」。已有收藏会<b>合并</b>，不会清掉。</p>
+                <textarea id="exFavIn" rows="5" spellcheck="false" placeholder='粘贴形如 ["英文|中文", ...] 的文本'></textarea>
+                <button type="button" class="ex-btn primary" id="exFavImportGo">确认导入</button>
             </div>
             <p class="ex-count" id="exCount"></p>
             <ul class="ex-list" id="exList"></ul>

@@ -6322,6 +6322,22 @@ html.dark .ex-icon.on { color: #fbbf24; }
 .ex-eg { margin: 0; }
 .ex-eg-zh { margin: 3px 0 0; font-family: var(--font-ui); font-size: .74rem; color: var(--text-light); line-height: 1.55; }
 /* 窄屏：筛选区两 select 一行 / 搜索独占一行 / 收藏+清除一行；词条两列且按钮靠上 */
+/* 词句练习收藏跨设备迁移：导出/导入框 */
+.ex-fav-export {
+    margin: 4px 0 12px; padding: 10px 13px 12px;
+    border: 1px solid var(--border); border-left: 3px solid var(--primary);
+    border-radius: 8px; background: var(--card-bg);
+}
+.ex-fav-export[hidden] { display: none; }
+.ex-fav-export p { margin: 0 0 7px; font-size: .84rem; line-height: 1.7; color: var(--text-light); }
+.ex-fav-export p b { color: var(--primary); }
+.ex-fav-export textarea {
+    width: 100%; box-sizing: border-box; resize: vertical;
+    font-family: var(--font-en); font-size: .84rem; line-height: 1.6;
+    padding: 8px 10px; border: 1px solid var(--border); border-radius: 7px;
+    background: var(--bg); color: var(--text);
+}
+.ex-fav-export .ex-btn { margin-top: 8px; }
 @media (max-width: 900px) {
     .ex-pr-topic { margin-left: 0; }
 }

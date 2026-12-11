@@ -527,7 +527,8 @@ async function backupExport() {
         quiz_answers: await dbAll('quiz_answers'),
         article_notes: await dbAll('article_notes'),
         decks: getDecks(),
-        active_deck: getActiveDeck()
+        active_deck: getActiveDeck(),
+        expressions_fav: (() => { try { return JSON.parse(localStorage.getItem('ex_fav_v1') || '[]'); } catch (e) { return []; } })()
     };
     const blob = new Blob([JSON.stringify(payload, null, 1)], { type: 'application/json' });
     const a = document.createElement('a');
@@ -558,6 +559,14 @@ async function backupImport(input) {
             // 词书元数据（localStorage）一并还原；清除迁移标记以便下次加载补齐缺失的 decks
             if (Array.isArray(body.decks)) localStorage.setItem('en2_decks', JSON.stringify(body.decks));
             if (body.active_deck) localStorage.setItem('en2_activeDeck', body.active_deck);
+            // 词句练习收藏：合并而非覆盖，避免导入旧备份清掉本机已有收藏
+            if (Array.isArray(body.expressions_fav)) {
+                let cur = [];
+                try { cur = JSON.parse(localStorage.getItem('ex_fav_v1') || '[]'); } catch (e) { cur = []; }
+                if (!Array.isArray(cur)) cur = [];
+                const merged = [...new Set(cur.concat(body.expressions_fav.filter(x => typeof x === 'string')))];
+                localStorage.setItem('ex_fav_v1', JSON.stringify(merged));
+            }
             localStorage.removeItem('en2_decksMigrated');
             toast('导入成功，即将刷新…');
             setTimeout(() => location.reload(), 1000);

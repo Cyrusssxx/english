@@ -109,6 +109,31 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   if (d.querySelectorAll('#exList .ex-item').length !== 1) fail('只看收藏筛选失败'); else pass('只看收藏：1 条');
   d.getElementById('exClear').dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
 
+  // 3a. 收藏跨设备迁移：导出框 / 导入合并去重 / 非法输入不炸
+  click(d.getElementById('exExportFav'));
+  if (d.getElementById('exFavExportBox').hidden) fail('导出框未展开');
+  else pass('导出收藏框展开');
+  const exp = JSON.parse(d.getElementById('exFavOut').value);
+  if (exp.length !== 1 || !exp[0].includes('|')) fail('导出收藏格式异常: ' + JSON.stringify(exp));
+  else pass('导出格式合法：en|zh 字符串数组');
+  const favKey0 = exp[0];
+  win.localStorage.setItem('ex_fav_v1', JSON.stringify([]));
+  win.exToggleFav(favKey0);
+  click(d.getElementById('exImportFav'));
+  d.getElementById('exFavIn').value = JSON.stringify([favKey0, favKey0, 'not-a-key']);
+  click(d.getElementById('exFavImportGo'));
+  const afterImport = JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]');
+  if (afterImport.length !== 1 || afterImport[0] !== favKey0) fail('导入合并去重失败: ' + JSON.stringify(afterImport));
+  else pass('导入：去重 + 过滤非法键 + 保留已有');
+  click(d.getElementById('exImportFav'));
+  d.getElementById('exFavIn').value = '{bad';
+  click(d.getElementById('exFavImportGo'));
+  const badKept = JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]');
+  if (badKept.length !== 1 || badKept[0] !== favKey0) fail('非法输入污染了收藏: ' + JSON.stringify(badKept));
+  else pass('非法输入被拒绝且不污染收藏');
+  click(d.getElementById('exExportFav'));
+  d.getElementById('exFavExportBox').hidden = true;
+
   // 4. 仿写练习：题数 / 切题 / 草稿留存 / 参考写法
   win.exSwitchTab('practice');
   if (d.getElementById('exPractice').hidden || !d.getElementById('exLibrary').hidden) fail('标签切换失败');
