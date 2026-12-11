@@ -182,8 +182,14 @@ const wc = s => (String(s || '').trim().split(/\s+/).filter(x => /[A-Za-z0-9]/.t
       else pass('DOM：公私判定两栏对比 ' + heads.join(' / ') + ' · ' + cmp.querySelectorAll('.sw-cmp-r').length + ' 行');
     }
     const pairs = stepBox.querySelectorAll('.sw-step-pairs .sw-pair');
-    if (pairs.length !== 2) fail('称呼卡片未渲染成 2 行 pairs（实为 ' + pairs.length + '）');
-    else pass('DOM：称呼渲染成认识 / 不认识 2 行');
+    if (pairs.length !== 0) fail('称呼卡片仍在重复举例（应只在公私判定表出现，实为 ' + pairs.length + ' 行）');
+    else pass('DOM：称呼举例已去重，只在公私判定表里出现');
+    const ident = ((pp && pp.compare.rows) || []).find(r => /身份句/.test(r[0] || ''));
+    if (!ident || /\.\.\.|…/.test(ident[2] || '')
+        || !/majoring in Computer Science\./.test(ident[2] || '')
+        || !/serve as a judge for our English speech contest\./.test(ident[2] || '')) {
+      fail('身份句举例仍是省略号或未补全: ' + (ident && ident[2]));
+    } else pass('身份句两个举例都补全成完整句');
     const css = fs.readFileSync(path.join(PWA, 'css/style.css'), 'utf8');
     if (/\.sw-step-body b\s*\{[^}]*display:\s*block/.test(css)) fail('CSS 仍把正文 b 撑成 block（断行根因未除）');
     else pass('CSS：正文加粗不再独占一行');

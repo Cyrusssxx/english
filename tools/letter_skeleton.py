@@ -302,9 +302,9 @@ PUBLIC_PRIVATE_STEP = {
         'heads': ['私人信函', '公务信函'],
         'rows': [
             ['收信人', '认识你：同学 / 朋友 / 已有往来', '不认识你：教授 / 校长 / 机构 / 编辑'],
-            ['称呼', 'Dear + 名（Dear Bob,）', 'Dear Professor / Dear Sir or Madam,'],
+            ['称呼', 'Dear Bob, / Dear Mr. Smith,', 'Dear Professor, / Dear Sir or Madam,'],
             ['第一段首句', '不写自我介绍，直接进来意句', '必须补一句身份'],
-            ['身份句（仅公务）', '——', 'I am an undergraduate at a university, majoring in … / On behalf of the Students\' Union, …'],
+            ['身份句（仅公务）', '——', 'I am an undergraduate at a university, majoring in Computer Science. / On behalf of the Students\' Union, I am writing to invite you to serve as a judge for our English speech contest.'],
         ],
         'same': '除称呼和这一句身份外，两种信完全一样——骨架、过渡句、三个衔接词、收尾全部通用。',
     },
@@ -314,12 +314,7 @@ PUBLIC_PRIVATE_STEP = {
 # 只改展示文案/结构，不动 letters 正文句子。
 STEP_OVERRIDES = {
     '称呼（补充，原文未含）': {
-        'body': '顶格写，称呼后用<b>逗号</b>，不用冒号。',
-        'layout': 'pairs',
-        'pairs': [
-            ['认识对方', 'Dear Bob, / Dear Mr. Smith,'],
-            ['不认识对方', 'Dear Sir or Madam,'],
-        ],
+        'body': '顶格写，称呼后用<b>逗号</b>，不用冒号。具体称呼见下一步的公私判定表。',
     },
     '第二段（2~4 句，约 55 词）': {
         'body': '先用<b>通用过渡句</b>引出，再用三个固定衔接词展开：'
