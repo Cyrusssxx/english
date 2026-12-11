@@ -117,8 +117,9 @@ const click = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: t
   await wait(30);
   click(d.querySelector('.swt-clear'));
   await wait(40);
-  if (![...d.querySelectorAll('#swLetter .sw-topic-ph')].some(x => x.textContent === '{{topic}}')) fail('恢复占位符失败');
-  else pass('一键恢复 {{topic}} 模板');
+  // 2026-12-11 整信默认填词后，「恢复」回到全局默认词而非空槽（和功能句卡一致）
+  if (![...d.querySelectorAll('#swLetter .sw-topic-ph')].some(x => x.textContent === 'the charity sale')) fail('恢复后未回到默认词 the charity sale');
+  else pass('一键恢复默认词 the charity sale');
 
   console.log(ok ? '\nALL PASS' : '\nSOME FAILED');
   process.exit(ok ? 0 : 1);

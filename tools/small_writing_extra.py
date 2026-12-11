@@ -847,7 +847,7 @@ FUNC_DEFAULTS = {
     'feature': {'en': 'paper cutting and calligraphy', 'cn': '剪纸和书法'},
     'value': {'en': 'persistence', 'cn': '坚持'},
     'activity': {'en': 'the English speech contest', 'cn': '英语演讲比赛'},
-    'gain': {'en': 'useful translation techniques', 'cn': '实用翻译技巧'},
+    'gain': {'en': 'learn useful translation techniques', 'cn': '学到实用的翻译技巧'},
     'bad_result': {'en': 'you may lose motivation', 'cn': '你可能失去动力'},
     'feature1': {'en': 'paper cutting', 'cn': '剪纸'},
     'feature2': {'en': 'calligraphy', 'cn': '书法'},
@@ -855,7 +855,7 @@ FUNC_DEFAULTS = {
     'value1': {'en': 'family ties', 'cn': '家庭纽带'},
     'value2': {'en': 'respect for elders', 'cn': '尊老'},
     'value3': {'en': 'perseverance', 'cn': '毅力'},
-    'time': {'en': 'next Friday', 'cn': '下周五'},
+    'time': {'en': 'Friday afternoon', 'cn': '周五下午'},
     'time1': {'en': '9 a.m.', 'cn': '上午9点'},
     'time2': {'en': '11 a.m.', 'cn': '上午11点'},
     'expect': {'en': 'reply to me', 'cn': '给我回信'},
@@ -864,6 +864,20 @@ FUNC_DEFAULTS = {
     # 2026-12-02 补：蛋挞包新材料引入的槽位
     'item': {'en': 'a book about Chinese culture', 'cn': '一本关于中国文化的书'},
     'work': {'en': 'the classic Chinese novel The White Snake', 'cn': '中国经典小说《白蛇传》'},
+    # 2026-12-11 补：整信背诵 10 型引入的槽位（此前整信只显示空槽，填默认词后需有词可落）
+    'detail': {'en': 'the subtle details', 'cn': '其中的微妙之处'},
+    'join': {'en': 'take part in', 'cn': '参加'},
+    'quality': {'en': 'perseverance', 'cn': '毅力'},
+    'achievement': {'en': 'the speech contest', 'cn': '演讲比赛'},
+    'product': {'en': 'laptop', 'cn': '笔记本电脑'},
+    'problem': {'en': 'battery life', 'cn': '电池续航'},
+    'subject': {'en': 'a meaningful cause', 'cn': '一项有意义的事业'},
+    'aspect1': {'en': 'the origin of the exhibits', 'cn': '展品的来历'},
+    'gain1': {'en': 'broaden their horizons', 'cn': '开阔眼界'},
+    'content1': {'en': 'the opening speech', 'cn': '开幕致辞'},
+    'content2': {'en': 'the award ceremony', 'cn': '颁奖环节'},
+    'content3': {'en': 'a group discussion', 'cn': '分组讨论'},
+    'requirement': {'en': 'the safety rules', 'cn': '安全规定'},
 }
 
 # 2026-12-02：照大作文「必备骨架 + 弹药句池」格式新增的功能句卡。

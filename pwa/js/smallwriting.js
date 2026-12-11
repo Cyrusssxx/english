@@ -383,12 +383,15 @@ function swTopicClose() { swFillClose(); }
 
 function swFillValue(tok) { return tok === 'topic' ? swTopic : swFills[tok]; }
 
-/** 复制整封/组复制时把已填占位符全部嵌进去（英文填 en） */
+/** 复制时把占位符嵌进去（英文填 en）：用户选词 > 全局默认词 > 保留 {{token}}。
+    2026-12-11：整信正文已默认填词，复制必须和屏幕所见一致，不能又变回空槽。 */
 function swFillText(s) {
     if (!s) return s;
     return String(s).replace(/\{\{([^}]+)\}\}/g, (m, tok) => {
         const v = swFillValue(tok);
-        return (v && String(v.en || '').trim()) ? v.en : m;
+        if (v && String(v.en || '').trim()) return String(v.en).trim();
+        const def = SW && SW.func_defaults && SW.func_defaults[tok];
+        return (def && String(def.en || '').trim()) ? String(def.en).trim() : m;
     });
 }
 function swTopicFillText(s) { return swFillText(s); }
@@ -941,12 +944,13 @@ function swLetterRender() {
             // 句译块：默认 hidden（不打断段落流），点句子开合（移植阅读页的点句翻译）
             // span 之间补一个空格：.sw-ls 是 inline，句末无空白会黏连（below.One point）
             // 一行两句（动作句 + 效果句）依赖这个空格自然连排。
-            return `<span class="sw-ls" data-k="${swEsc(l.k)}" data-i="${i}" title="点句看该句中文">${swKwPh(it.en)}</span> `
-                + `<div class="sw-ls-cn" data-for="${i}" hidden>${it.cn ? swPh(it.cn) : ''}</div>`;
+            // 整信也走默认填词（和功能句卡一致）：屏幕上是能直接背的完整句，点芯片仍可换词。
+            return `<span class="sw-ls" data-k="${swEsc(l.k)}" data-i="${i}" title="点句看该句中文">${swFuncPh(it.en)}</span> `
+                + `<div class="sw-ls-cn" data-for="${i}" hidden>${it.cn ? swFuncPh(it.cn) : ''}</div>`;
         }).join('');
         if (isBody && swLetterCnParas[pi]) {
             html += `<button type="button" class="sw-para-cn-btn" data-para="${pi}">📖 本段译文 ▾</button>`
-                + `<div class="sw-para-cn" data-para="${pi}" hidden>${swPh(swLetterCnParas[pi])}</div>`;
+                + `<div class="sw-para-cn" data-para="${pi}" hidden>${swFuncPh(swLetterCnParas[pi])}</div>`;
         }
         return `<div class="${g.cls}">${html}</div>`;
     }).join('');

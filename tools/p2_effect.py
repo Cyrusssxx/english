@@ -28,8 +28,8 @@ P2_OVERRIDES = {
          '值得注意的一点是，我很高兴邀请你{{join}}{{topic}}。你将有机会{{gain}}。'),
         ('Equally importantly, you can {{task}} during the event. This will prove immensely beneficial to you.',
          '同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。'),
-        ('Finally, your presence will enrich {{topic}}. You will also enjoy {{benefit}} to the fullest.',
-         '最后，你的到来会让{{topic}}更加精彩。你也能充分享受{{benefit}}。'),
+        ('Finally, your presence will enrich {{topic}}. This will help you {{benefit}} to the fullest.',
+         '最后，你的到来会让{{topic}}更加精彩。这也能帮你充分{{benefit}}。'),
     ],
     'thanks': [
         ('One point worth noting is that I was deeply moved by your warm reception during my stay. It made me feel at home.',
@@ -72,7 +72,7 @@ P2_OVERRIDES = {
          '最后，这些特点使{{topic}}成为{{audience}}的理想选择。它能充分满足你的需求。'),
     ],
     'notice': [
-        ('One point worth noting is that {{topic}} will take place at {{time}}. All {{audience}} are expected to be present.',
+        ('One point worth noting is that {{topic}} will take place on {{time}}. All {{audience}} are expected to be present.',
          '值得注意的一点是，{{topic}}将在{{time}}举行。全体{{audience}}均须出席。'),
         ('Equally importantly, the agenda covers {{content1}}, {{content2}} and {{content3}}. These align closely with the theme.',
          '同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。这些都紧扣主题。'),
