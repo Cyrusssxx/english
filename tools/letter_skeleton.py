@@ -35,7 +35,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope you are finding your studies rewarding.', '希望你近来学习顺利。'],
             ['p1s2#9', 'I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.', '我想就{{topic}}提几点建议，希望能对你有用。'],
-            ['p2s1#1', 'Many students find these steps easy to follow once they get started.', '很多同学一旦开始就会发现这几步很容易上手。'],
+            ['p2s1#1', 'As for the practical steps, the following points may be of help.', '至于具体做法，以下几点或许有帮助。'],
             ['p2_advice_s2#0', 'One point worth noting is that {{ving}} {{topic}} into practice could help you grasp {{detail}} better.', '值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。'],
             ['p2_advice_s3#0', 'Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.', '同样重要的是，建议定期{{task}}，这样你就能稳步进步。'],
             ['p2_advice_s4#0', 'Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.', '最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。'],
@@ -52,7 +52,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this letter finds you in good spirits.', '希望你收到这封信时心情愉快。'],
             ['p1s2#6', 'It gives me great pleasure to invite you to {{topic}}.', '很高兴邀请你参加{{topic}}。'],
-            ['p2s1#2', 'As for the planned event, the main arrangements are as follows.', '至于本次活动，具体安排如下。'],
+            ['p2s1#2', 'As for the drama festival, the main arrangements are as follows.', '至于本次戏剧节，具体安排如下。'],
             ['p2_invite_s2#0', 'One point worth noting is that I would be delighted to invite you to {{join}} {{topic}}, which will provide you with {{gain}}.', '值得注意的一点是，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。'],
             ['p2_invite_s3#0', 'Equally importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.', '同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。'],
             ['p2_invite_s4#0', 'Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.', '最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。'],
@@ -69,7 +69,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s2#5', 'Please allow me to express my profound gratitude for the generous assistance you have extended to me.', '请允许我对你给予我的无私帮助表达由衷的谢意。'],
-            ['p2s1#0', 'Your support made every difference during those busy weeks.', '那些忙碌的日子里，你的支持至关重要。'],
+            ['p2s1#0', 'As for the reasons for my gratitude, a few details deserve mention.', '至于我感谢的原因，有几点值得提及。'],
             ['p2_thanks_s2#0', 'One point worth noting is that I was deeply moved by the warm and gracious reception you accorded me during my stay.', '值得注意的一点是，在我逗留期间你所给予的热情款待让我深受触动。'],
             ['p2_thanks_s3#0', 'Equally importantly, your unfailing patience and thoughtful guidance genuinely made me feel at home.', '同样重要的是，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。'],
             ['p2_thanks_s2#1', 'Finally, without your timely support, I could never have overcome the formidable obstacles in {{topic}}.', '最后，若没有你的及时支持，我绝不可能克服{{topic}}中的重重障碍。'],
@@ -86,7 +86,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I trust this message reaches you in high spirits.', '相信你读到这封信时正意气风发。'],
             ['p1s2#7', 'Please allow me to extend my warmest congratulations on your remarkable success.', '请允许我对你取得的骄人成绩致以最热烈的祝贺。'],
-            ['p2s1#0', 'Word of your success spread quickly among all of us.', '你成功的消息很快在我们中间传开。'],
+            ['p2s1#0', 'As for your remarkable success, a few words can hardly convey my admiration.', '至于你的出色成功，寥寥数语难表我的赞赏。'],
             ['p2_congrats_s2#0', 'One point worth noting is that your outstanding achievement in {{topic}} bears clear testimony to your exceptional {{quality}}.', '值得注意的一点是，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。'],
             ['p2_congrats_s2#1', 'Equally importantly, your milestone in {{achievement}} is not only thoroughly deserved but also profoundly inspiring to all of us.', '同样重要的是，你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。'],
             ['p2_congrats_s4#0', 'Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.', '最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。'],
@@ -103,7 +103,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this finds you well.', '希望你一切都好。'],
             ['p1s2#3', 'Please accept my sincere apology for any inconvenience and trouble that {{topic}} has brought you.', '请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。'],
-            ['p2s1#0', 'I know how much you were counting on me that day.', '我知道那天你对我寄予了多大期望。'],
+            ['p2s1#0', 'As for what happened, I owe you a full explanation.', '至于事情经过，我该给你一个完整说明。'],
             ['p2_apology_s2#0', 'One point worth noting is that the unforeseen complications regarding {{topic}} were primarily due to an oversight on my part.', '值得注意的一点是，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。'],
             ['p2_apology_s2#1', 'Equally importantly, you were subjected to {{impact}}, an outcome that was entirely contrary to my intentions.', '同样重要的是，你因此蒙受了{{impact}}，这完全有违我的本意。'],
             ['p2_apology_s3#0', 'Finally, although {{cause}} partly contributed to the delay, the primary accountability undoubtedly rests with me.', '最后，尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。'],
@@ -120,7 +120,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s2#10', 'It is with great regret that I write to lodge a formal complaint regarding recent defects in {{topic}}.', '非常遗憾，我不得不就近期{{topic}}中存在的缺陷提出正式投诉。'],
-            ['p2s1#0', 'I have tried to resolve this on my own, but to no avail.', '我曾试图自己解决，但没有结果。'],
+            ['p2s1#0', 'As for the problems I encountered, a brief account is given below.', '至于我遇到的问题，兹简要说明如下。'],
             ['p2_complaint_s2#0', 'One point worth noting is that the {{product}} I purchased from your store has failed to function properly.', '值得注意的一点是，我从贵店购买的{{product}}未能正常运转。'],
             ['p2_complaint_s2#1', 'Equally importantly, a critical flaw concerning {{problem}} manifested itself merely three days after delivery, severely impairing its utility.', '同样重要的是，交付仅三天后就出现了有关{{problem}}的重大缺陷，严重损害了其实用性。'],
             ['p2_complaint_s3#0', 'Finally, in light of these facts, I would appreciate it if you could arrange an immediate replacement or a full refund.', '最后，鉴于上述事实，如能尽快安排换货或全额退款，我将不胜感激。'],
@@ -137,7 +137,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s2#4', 'In this letter, I would like to introduce {{topic}} to you as an exceptional option worthy of your attention.', '在这封信里，我想把{{topic}}作为一个极具价值的绝佳选项介绍给你。'],
-            ['p2s1#0', 'It brings together traditional skills that are rarely seen today.', '它汇集了如今已不多见的传统技艺。'],
+            ['p2s1#0', 'As for this recommendation, a few features are worth noting.', '至于这个推荐，有几点值得注意。'],
             ['p2_intro_s2#0', 'One point worth noting is that {{topic}} represents {{subject}}, a concept distinguished by its distinctive {{feature}}.', '值得注意的一点是，{{topic}}代表着{{subject}}，这一事物以其独特的{{feature}}而著称。'],
             ['p2_intro_s3#0', 'Equally importantly, it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.', '同样重要的是，它涵盖了{{aspect1}}，从而赋能{{audience}}高效地实现{{gain1}}。'],
             ['p2_intro_s4#0', 'Finally, these compelling features render {{topic}} an ideal candidate for {{audience}} striving to {{need}}.', '最后，这些引人注目的特质使{{topic}}成为追求{{need}}的{{audience}}的理想之选。'],
@@ -171,7 +171,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s2#8', 'I would appreciate the chance to discuss {{topic}} with you in more detail.', '希望能有机会和你更详细地谈谈{{topic}}。'],
-            ["p2s1#0", "I am writing at a friend's suggestion, as you know this area far better than I do.", '我经朋友建议写信，毕竟你比我更了解这方面。'],
+            ['p2s1#0', 'As for the local customs, I have several questions to consult you about.', '至于当地风俗，我有几个问题想请教你。'],
             ['p2_inquire_s2#0', 'One point worth noting is that I am eager to know how I can adapt to the local customs and lifestyle more smoothly.', '值得注意的一点是，我急切地想了解如何才能更加顺畅地适应当地的风俗与生活方式。'],
             ['p2_inquire_s2#1', 'Equally importantly, I am seeking your professional judgment as to whether my preliminary proposal is practically feasible.', '同样重要的是，我也想征询您的专业判断，了解我的初步设想是否具备实际可行性。'],
             ['p2_inquire_s3#0', 'Finally, given your rich experience and profound familiarity with this field, your guidance would prove indispensable to me.', '最后，鉴于您在此领域的丰富经验与深刻了解，您的指引对我而言将不可或缺。'],
@@ -188,7 +188,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
             ['p1s2#1', 'I would like to share with you several reflective thoughts on {{topic}}.', '我想就{{topic}}与你交流几点思考。'],
-            ['p2s1#0', 'Your story stayed with me long after I finished reading it.', '读完之后，你的故事仍久久萦绕在我心头。'],
+            ['p2s1#0', 'As for your story, I would like to share several thoughts.', '至于你的故事，我想分享几点看法。'],
             ['p2_opinion_s2#0', 'One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, particularly {{detail}}.', '值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。'],
             ['p2_opinion_s2#1', 'Equally importantly, this creation demonstrates both keen observation and an authentic reverence for everyday existence.', '同样重要的是，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。'],
             ['p2_opinion_s3#0', 'Finally, works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in everyday moments.', '最后，此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。'],
@@ -302,8 +302,8 @@ SKELETON_VARIANTS = {
              'In this letter, I would like to introduce The Old Man and the Sea to you as an excellent option.',
              '在这封信里，我想把《老人与海》作为一个很好的选择介绍给你。'],
             ['p2s1#0',
-             'To be more specific, several aspects of this matter warrant your attention.',
-             '具体而言，此事有几个方面值得你关注。'],
+             'As for this novel, a few features are worth noting.',
+             '至于这部小说，有几点值得注意。'],
             ['p2_intro_s2#1',
              'One point worth noting is that the novel mainly involves a simple plot and plain language, '
              'aiming to leave readers with a lasting impression.',
