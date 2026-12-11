@@ -698,14 +698,14 @@ function swThemeView() {
         const groups = c.pool_groups || [];
         if (!groups.length || !(c.pool || []).length) return;
         const seg = groups.map(g => {
-            const items = c.pool.map((it, i) => ({ it, i })).filter(x => x.it.cat === g.name);
+            const items = c.pool.map((it, i) => ({ it, i })).filter(x => x.it.cat === g.name && !x.it.hidden);
             if (!items.length) return '';
             return `<div class="sw-theme-grp">
                 <div class="sw-theme-grp-head"><b>${swEsc(g.name)}</b><span>${items.length} 句 · ${swEsc(g.desc || '')}</span></div>
                 <ol class="sw-list">${items.map(({ it, i }) => swLine(it, i + 1, 'TH:' + c.id + '#' + i, true)).join('')}</ol>
             </div>`;
         }).join('');
-        const total = c.pool.length;
+        const total = c.pool.filter(x => !x.hidden).length;
         html += `<details class="sw-card sw-theme-card" open id="swTheme-${swEsc(c.id)}">
             <summary class="sw-card-head">
                 <span class="sw-card-title">${swEsc(c.title.replace('小作文 · ', ''))} · 按主题</span>
@@ -1273,7 +1273,7 @@ function swFuncRender() {
     const box = document.getElementById('swFuncCards');
     if (!box || !SW || !SW.func_cards || !SW.func_cards.length) return;
     box.innerHTML = SW.func_cards.map(card => {
-        const pool = card.pool || [];
+        const pool = (card.pool || []).filter(s => !s.hidden);
         const groups = (card.pool_groups || []).filter(g => pool.some(s => s.cat === g.name));
         const rest = pool.filter(s => !groups.some(g => g.name === s.cat));
         let no = 0;

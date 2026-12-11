@@ -35,7 +35,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   else pass('功能句卡片渲染 ' + cards.length + ' 张');
 
   const total = cards.reduce((n, c) => n + c.querySelectorAll('.wr-sent').length, 0);
-  const expected = (data.func_cards || []).reduce((n, c) => n + (c.pool || []).length, 0);
+  const expected = (data.func_cards || []).reduce((n, c) => n + (c.pool || []).filter(x => !x.hidden).length, 0);
   if (total !== expected) fail('句池 DOM 数 ' + total + ' != 数据 ' + expected);
   else pass('句池句子渲染 ' + total + ' 条');
 
@@ -51,9 +51,13 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     const nos = [...c.querySelectorAll('.wr-sent-no')].map(x => Number(x.textContent));
     if (nos.some((n, k) => n !== k + 1)) fail('卡片 ' + src.id + ' 编号不连续: ' + nos.join(','));
     const stars = c.querySelectorAll('.wr-freq');
-    if (stars.length !== src.pool.length) fail('卡片 ' + src.id + ' 星级数错: ' + stars.length);
+    const vis = src.pool.filter(x => !x.hidden).length;
+    if (stars.length !== vis) fail('卡片 ' + src.id + ' 星级数错: ' + stars.length + ' != 可见 ' + vis);
+    // 查重收口：hidden 句绝不渲染进 DOM
+    const hiddenHits = src.pool.filter(x => x.hidden).filter(x => c.textContent.includes(x.en.split('{{')[0].trim()));
+    if (hiddenHits.length) fail('卡片 ' + src.id + ' hidden 句仍渲染: ' + hiddenHits.map(x => x.en.slice(0, 40)).join(' | '));
   });
-  pass('每张卡骨架完整 / 分组数对 / 编号连续 / 星级齐全');
+  pass('每张卡骨架完整 / 分组数对 / 编号连续 / 星级齐全 / hidden 句不渲染');
 
   const p2 = d.getElementById('sw_func_p2');
   const txt = p2 ? p2.textContent : '';
