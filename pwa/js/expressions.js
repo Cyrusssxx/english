@@ -128,51 +128,59 @@
         exRenderLibrary();
     }
 
-    /* 换设备迁移：导出成 en|zh 键数组；导入去重合并，绝不覆盖已有收藏 */
+    /* 换设备迁移：导出成 en|zh 键数组 JSON 文件；导入去重合并，绝不覆盖已有收藏 */
     function normalizeFavList(text) {
         const v = JSON.parse(String(text).trim());
-        if (!Array.isArray(v)) throw new Error('不是收藏列表');
-        // 容错：若粘进来的是整份备份 JSON，取其中的 expressions_fav
-        const list = v.length === 1 && v[0] && typeof v[0] === 'object' && v[0].version
-            ? (v[0].expressions_fav || []) : v;
-        if (!Array.isArray(list)) throw new Error('没有收藏字段');
+        // 三种来源：①本页导出的纯数组 ②整份备份 JSON ③只含 expressions_fav 的对象
+        let list = v;
+        if (!Array.isArray(v) && v && typeof v === 'object' && Array.isArray(v.expressions_fav)) {
+            list = v.expressions_fav;
+        } else if (Array.isArray(v) && v.length === 1 && v[0] && typeof v[0] === 'object' && v[0].version) {
+            list = v[0].expressions_fav || [];
+        }
+        if (!Array.isArray(list)) throw new Error('不是收藏列表');
         return list.filter(x => typeof x === 'string' && x.indexOf('|') > 0);
     }
 
     function exExportFav() {
-        const box = $('exFavExportBox');
-        const out = $('exFavOut');
-        if (!box || !out) return;
-        out.value = JSON.stringify([...favs]);
-        $('exFavExportN').textContent = String(favs.size);
-        box.hidden = false;
-        out.focus();
-        out.select();
-        try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(out.value); } catch (e) { /* 手动全选兜底 */ }
-        if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
+        const payload = [...favs];
+        const blob = new Blob([JSON.stringify(payload, null, 1)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = '词句练习收藏-' + new Date().toISOString().slice(0, 10) + '.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        say('已导出 ' + payload.length + ' 条收藏 JSON');
     }
 
     function exImportFav() {
-        const box = $('exFavImportBox');
-        if (!box) return;
-        box.hidden = false;
-        $('exFavIn').focus();
-        if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
+        const f = $('exFavFile');
+        if (!f) return;
+        f.value = '';
+        f.click();
     }
 
-    function exConfirmImportFav() {
-        const inp = $('exFavIn');
-        let incoming;
-        try { incoming = normalizeFavList(inp.value); }
-        catch (e) { say('格式不对，请粘导出框里的原文'); return; }
-        if (!incoming.length) { say('没有可导入的收藏'); return; }
-        const before = favs.size;
-        incoming.forEach(k => favs.add(k));
-        try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch (e) { /* 隐私模式忽略 */ }
-        $('exFavImportBox').hidden = true;
-        inp.value = '';
-        exRenderLibrary();
-        say('导入 ' + incoming.length + ' 条，新增 ' + (favs.size - before) + ' 条');
+    function exOnFavFile(e) {
+        const f = e.target;
+        const file = f.files && f.files[0];
+        if (!file) return;
+        const rd = new FileReader();
+        rd.onload = () => {
+            let incoming;
+            try { incoming = normalizeFavList(rd.result); }
+            catch (err) { say('文件格式不对，请选择导出的收藏 JSON'); f.value = ''; return; }
+            if (!incoming.length) { say('文件里没有可导入的收藏'); f.value = ''; return; }
+            const before = favs.size;
+            incoming.forEach(k => favs.add(k));
+            try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch (err) { /* 隐私模式忽略 */ }
+            exRenderLibrary();
+            say('导入 ' + incoming.length + ' 条，新增 ' + (favs.size - before) + ' 条');
+            f.value = '';
+        };
+        rd.onerror = () => { say('读取文件失败'); f.value = ''; };
+        rd.readAsText(file, 'utf-8');
     }
 
     // ── 句子仿写 ─────────────────────────────────────────
@@ -279,7 +287,7 @@
         });
         if ($('exExportFav')) $('exExportFav').addEventListener('click', exExportFav);
         if ($('exImportFav')) $('exImportFav').addEventListener('click', exImportFav);
-        if ($('exFavImportGo')) $('exFavImportGo').addEventListener('click', exConfirmImportFav);
+        if ($('exFavFile')) $('exFavFile').addEventListener('change', exOnFavFile);
         $('prTopic').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
         $('prLevel').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
         $('prPrev').addEventListener('click', () => exMove(-1));

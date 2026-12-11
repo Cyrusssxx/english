@@ -545,6 +545,17 @@ async function backupImport(input) {
     rd.onload = async () => {
         try {
             const body = JSON.parse(rd.result);
+            // 兼容「词句练习收藏」单独导出的 JSON（纯 en|zh 字符串数组）：只合并收藏，不动其它数据
+            if (Array.isArray(body) && body.every(x => typeof x === 'string' && x.indexOf('|') > 0)) {
+                let cur = [];
+                try { cur = JSON.parse(localStorage.getItem('ex_fav_v1') || '[]'); } catch (e) { cur = []; }
+                if (!Array.isArray(cur)) cur = [];
+                const merged = [...new Set(cur.concat(body))];
+                localStorage.setItem('ex_fav_v1', JSON.stringify(merged));
+                toast('收藏导入成功，新增 ' + (merged.length - cur.length) + ' 条');
+                input.value = '';
+                return;
+            }
             if (!Array.isArray(body.vocab)) throw new Error('备份文件格式不正确');
             const db = await openDB();
             for (const store of ['vocab', 'fav_sentences', 'article_progress', 'quiz_answers', 'article_notes']) {

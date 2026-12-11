@@ -80,6 +80,17 @@ win.HTMLAnchorElement.prototype.click = function () { downloaded = true; };
     if (kept.length !== 1 || kept[0] !== 'keep|保留') fail('旧备份导入清空了收藏: ' + JSON.stringify(kept));
     else pass('旧备份无字段：本机收藏不丢');
 
+    // 4. 单独的收藏 JSON（纯数组）从备份入口导入：只合并，不动其它数据，不 reload
+    win.localStorage.setItem('ex_fav_v1', JSON.stringify(['base|基础']));
+    win.FileReader = class {
+        readAsText() { this.result = JSON.stringify(['solo|单独', 'base|基础']); if (this.onload) this.onload(); }
+    };
+    Object.defineProperty(input, 'files', { value: [{}], configurable: true });
+    await win.backupImport(input);
+    const solo = JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]');
+    if (solo.length !== 2 || !solo.includes('solo|单独')) fail('单独收藏 JSON 导入失败: ' + JSON.stringify(solo));
+    else pass('单独收藏 JSON 从备份入口导入：合并去重');
+
     console.log(ok ? '\nBACKUP FAV ALL PASS' : '\nBACKUP FAV HAS FAILURES');
     process.exit(ok ? 0 : 1);
 })();
