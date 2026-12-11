@@ -15,15 +15,21 @@ const names = (card.skeletons || []).map(s => s.name);
 if (names.slice(0, 3).join('/') !== '建议信/通知邀请/倡议书') fail('骨架场景名不对: ' + names.join('/'));
 else pass('三套场景骨架：建议信 / 通知邀请 / 倡议书');
 const need = {
-  '建议信': [/Thanks for your email/, /would like to offer/],
-  '通知邀请': [/It is a pleasure to inform/, /This notice is intended/],
-  '倡议书': [/becomes increasingly severe/, /call on everyone to take action/],
+  '建议信': [/Thanks for your email/, /would like to \{\{intent\}\}\./],
+  '通知邀请': [/It is a pleasure to inform/, /This notice is intended to \{\{intent\}\}\./],
+  '倡议书': [/becomes increasingly severe/, /I would like to \{\{intent\}\}\./],
 };
 const skBad = [];
 Object.entries(need).forEach(([name, pats]) => {
   const s = card.skeletons.find(x => x.name === name);
   if (!s) { skBad.push(name + ' 缺'); return; }
   pats.forEach((p, i) => { if (!p.test(s.en)) skBad.push(name + ' 第' + (i + 1) + '句不符'); });
+  // intent 芯片嵌在句中，前后文字连成完整一句；中英都要有，且自带默认词
+  ['en', 'cn'].forEach(lang => {
+    const m = /(.+?)\{\{intent\}\}(.+)/.exec(s[lang]);
+    if (!m || !m[1].trim() || !m[2].trim()) skBad.push(name + ' ' + lang + ' intent 未接前后句');
+  });
+  if (!s.def || !s.def.intent || !s.def.intent.en) skBad.push(name + ' 缺 intent 默认词');
   if (/I am writing to/.test(s.en)) skBad.push(name + ' 复活 I am writing to');
 });
 if (skBad.length) fail('骨架两句式: ' + skBad.join(' | '));
