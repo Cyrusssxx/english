@@ -64,9 +64,10 @@ if (!intro || !/Themed around/.test(intro.en || '') || !/will showcase/.test(int
 } else {
     const f = Object.assign({}, data.func_defaults, intro.def || {});
     const filled = (intro.en || '').replace(/\{\{(\w+)\}\}/g, (m, k) => (f[k] && f[k].en) || m);
-    if (filled !== "Themed around traditional Chinese culture, the event will showcase paper-cutting and calligraphy, highlighting the public's appreciation for perseverance.") {
-        fail('介绍说明骨架填默认词后不符: ' + filled);
-    } else pass('介绍说明骨架升级 + 逐句默认词填出用户给的句子');
+    const upgraded = "Themed around traditional Chinese culture, the event will showcase paper-cutting and calligraphy, highlighting the public's appreciation for traditional Chinese art.";
+    if (!filled.includes(upgraded)) {
+        fail('介绍说明骨架填默认词后丢失 Themed around 高级句: ' + filled);
+    } else pass('介绍说明骨架保留 Themed around 高级句 + 六句动作效果结构');
 }
 const themedPool = (p2.pool || []).find(s => /Themed around/.test(s.en || ''));
 if (!themedPool || !/showcase/.test(themedPool.en) || !themedPool.def || !themedPool.def.value) {

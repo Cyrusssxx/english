@@ -82,7 +82,46 @@ function wc(s) { return (s.match(/[A-Za-z0-9][A-Za-z0-9'-]*/g) || []).length; }
   if (yBad.length) fail('押题范文: ' + yBad.slice(0, 8).join(' | '));
   else pass('押题 19 篇共 ' + effectRows + ' 条衔接词句全部动作+效果、单句 ≤22 词');
 
-  // 4. 三处默认句一致：整信 rows[3] 与句池 p2_*_s2 items[0] 必须同文
+  // 4. 功能句卡三段骨架：P1/P3 固定两句正文；P2 五套都是 3×（动作句+效果句）
+  const funcBad = [];
+  const FUNC_LINK = { '建议信': ['One point worth noting is that', 'Equally importantly,', 'Finally,'],
+                      '通知邀请': ['One point worth noting is that', 'Beyond that,', 'Finally,'],
+                      '倡议书': ['One point worth noting is that', 'Equally importantly,', 'Finally,'],
+                      '因果链': ['One point worth noting is that', 'Equally importantly,', 'Finally,'],
+                      '介绍说明': ['One point worth noting is that', 'Equally importantly,', 'Finally,'] };
+  const cardOf = id => (sw.func_cards || []).find(c => c.id === id);
+  const SKIP = /^(Dear|Notice|Yours|The Student Union|学生会|Li Ming)/;
+  const partsOf = en => en.split('\n').map(x => x.trim()).filter(x => x && !SKIP.test(x))
+                         .join('. ').split(/(?<=[.!?])\s+/).filter(x => x.trim());
+  const p2 = cardOf('sw_func_p2');
+  Object.entries(FUNC_LINK).forEach(([name, links]) => {
+    const s = p2 && (p2.skeletons || []).find(x => x.name === name);
+    if (!s) { funcBad.push('P2 ' + name + ' 骨架缺'); return; }
+    const parts = partsOf(s.en);
+    if (parts.length !== 6) funcBad.push('P2 ' + name + ' 句数 ' + parts.length + '（应 6）');
+    links.forEach((lk, k) => {
+      if (!parts[k * 2] || !parts[k * 2].startsWith(lk)) funcBad.push('P2 ' + name + ' 衔接词' + k + '错');
+      if (!parts[k * 2 + 1]) funcBad.push('P2 ' + name + ' 要点' + k + '缺效果句');
+    });
+    parts.forEach(p => { if (wc(p) > 22) funcBad.push('P2 ' + name + ' 单句超22词'); });
+    const toks = new Set((s.en.match(/\{\{(\w+)\}\}/g) || []).map(x => x.slice(2, -2)));
+    const keys = new Set(Object.keys(s.def || {}));
+    if (toks.size !== keys.size || [...toks].some(x => !keys.has(x))) funcBad.push('P2 ' + name + ' 占位符与 def 不齐');
+  });
+  const chain = p2 && (p2.skeletons || []).find(x => x.name === '因果链');
+  if (!chain || !/so that/.test(chain.en) || !/This way/.test(chain.en)) funcBad.push('因果链自带效果丢失');
+  ['sw_func_p1', 'sw_func_p3'].forEach(id => {
+    const c = cardOf(id);
+    ((c && c.skeletons) || []).forEach(s => {
+      const parts = partsOf(s.en);
+      if (parts.length !== 2) funcBad.push(id + ' ' + s.name + ' 正文句数 ' + parts.length + '（应 2）');
+      parts.forEach(p => { if (wc(p) > 22) funcBad.push(id + ' ' + s.name + ' 单句超22词'); });
+    });
+  });
+  if (funcBad.length) fail('功能句卡三段骨架: ' + funcBad.slice(0, 8).join(' | '));
+  else pass('功能句卡 P1/P3 固定两句正文；P2 五套×3 要点全部动作+效果；因果链 so that / This way 保留');
+
+  // 5. 三处默认句一致：整信 rows[3] 与句池 p2_*_s2 items[0] 必须同文
   const syncBad = [];
   types.forEach(t => {
     const a = sw.letters[t].rows[3][1];
