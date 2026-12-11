@@ -128,7 +128,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     ['p1s2', 2, 'In order to further promote'],
     ['p1s2', 0, 'This letter concerns'],
     ['p2_advice_s2', 1, 'In particular, you are advised to {{action}} around'],
-    ['p2_congrats_s2', 0, 'To be more specific, your outstanding achievement'],
+    ['p2_congrats_s2', 0, 'One point worth noting is that your achievement'],
     ['p3', 0, 'I would appreciate it very much if you could {{expect}}'],
   ];
   const bankOf = id => (data.banks || []).find(b => b.id === id);

@@ -32,7 +32,7 @@ window.fetch = url => Promise.resolve({ ok: true, status: 200, json: () => Promi
     const paras = it.blocks.filter(b => b.sents && b.sents.length && !/^(Dear |Yours|Best|Li Ming|Notice$|Minutes|Date:|Time:|Location:|Objective:|Attendees:|Recorded by:|International Student Office|Cultural|December|\d{4})/.test(b.sents[0].en));
     if (paras.length !== 3) { bad.push('NO' + no + ' 正文段数=' + paras.length); return; }
     if (paras[0].sents.length !== 2) bad.push('NO' + no + ' 首段=' + paras[0].sents.length + '句');
-    if (paras[1].sents[0].en !== 'The details can be listed as follows.') bad.push('NO' + no + ' 缺过渡句');
+    if (!paras[1].sents[0].en.startsWith('The details can be listed as follows.')) bad.push('NO' + no + ' 缺过渡句');
     if (paras[2].sents.length !== 2) bad.push('NO' + no + ' 尾段=' + paras[2].sents.length + '句');
     // 通知用讲义通知口径（请于某日前反馈），书信用期待回信口径
     const tailOk = no === 48

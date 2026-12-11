@@ -785,24 +785,24 @@
    "label": "第二段 · 建议类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that {{ving}} {{topic}} into practice could help you grasp {{detail}} better.",
-     "cn": "值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。",
+     "en": "One point worth noting is that you would do well to {{task}}. By doing so, you can grasp {{detail}} more clearly.",
+     "cn": "值得注意的一点是，你最好{{task}}。这样你就能更清楚地理解{{detail}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
      "tag": "具体展开"
     },
     {
-     "en": "In particular, you are advised to {{action}} around {{topic}} so that you can progressively enhance {{detail}}.",
-     "cn": "具体来说，建议你围绕{{topic}}来{{action}}，这样能逐步改善{{detail}}。",
+     "en": "In particular, you are advised to {{action}} around {{topic}}. This lets you enhance {{detail}} step by step.",
+     "cn": "具体来说，建议你围绕{{topic}}来{{action}}。这能让你逐步改善{{detail}}。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
      "tag": "具体展开"
     },
     {
-     "en": "It would be wise to {{action}} regularly, which will help you improve {{detail}}.",
-     "cn": "定期{{action}}是明智的，这会帮助你提高{{detail}}。",
+     "en": "It would be wise to {{action}} regularly. Doing so will help you improve {{detail}} over time.",
+     "cn": "定期{{action}}是明智的。这样做能帮你随着时间提高{{detail}}。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -810,8 +810,8 @@
      "hidden": true
     },
     {
-     "en": "It is advisable to {{task}} before reaching a final decision.",
-     "cn": "在做最后决定前先{{task}}是明智的。",
+     "en": "It is advisable to {{task}} before reaching a final decision. A clear mind leads to better choices.",
+     "cn": "在做最后决定前先{{task}}是明智的。头脑清醒才能做出更好的选择。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -826,8 +826,8 @@
    "label": "第二段 · 建议类 第三句",
    "items": [
     {
-     "en": "Equally importantly, it is advisable to {{task}} regularly, so that you can make steady progress.",
-     "cn": "同样重要的是，建议定期{{task}}，这样你就能稳步进步。",
+     "en": "Equally importantly, it is advisable to {{task}} on a regular basis. This will help you make steady progress.",
+     "cn": "同样重要的是，建议定期{{task}}。这会帮你稳步进步。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -842,8 +842,8 @@
    "label": "第二段 · 建议类 第四句",
    "items": [
     {
-     "en": "Finally, establishing a regular habit of {{task}} will undoubtedly yield substantial benefits in the long run.",
-     "cn": "最后，我建议你{{task}}，从长远看这会帮助你真正{{benefit}}。",
+     "en": "Finally, you might as well stick to this habit for a month. You are bound to make remarkable progress.",
+     "cn": "最后，你不妨把这个习惯坚持一个月。你必将取得显著进步。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -858,16 +858,16 @@
    "label": "第二段 · 邀请类 第二句",
    "items": [
     {
-     "en": "In particular, I would be delighted to invite you to {{join}} {{topic}}, which will provide you with {{gain}}.",
-     "cn": "具体而言，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。",
+     "en": "One point worth noting is that I would be delighted to invite you to {{join}} {{topic}}. You will have a chance to {{gain}}.",
+     "cn": "值得注意的一点是，我很高兴邀请你{{join}}{{topic}}。你将有机会{{gain}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
      "tag": "具体展开"
     },
     {
-     "en": "With regard to {{topic}}, it is my pleasure to invite you to {{join}}, which can greatly broaden {{gain}}.",
-     "cn": "关于{{topic}}，我很高兴邀请你{{join}}，这将极大拓展{{gain}}。",
+     "en": "With regard to {{topic}}, it is my pleasure to invite you to {{join}}. This can greatly broaden {{gain}}.",
+     "cn": "关于{{topic}}，我很高兴邀请你{{join}}。这能极大拓展{{gain}}。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -883,8 +883,8 @@
    "label": "第二段 · 邀请类 第三句",
    "items": [
     {
-     "en": "Equally importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.",
-     "cn": "同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。",
+     "en": "Equally importantly, you can {{task}} during the event. This will prove immensely beneficial to you.",
+     "cn": "同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -899,8 +899,8 @@
    "label": "第二段 · 邀请类 第四句",
    "items": [
     {
-     "en": "Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.",
-     "cn": "最后，你的到来将使{{topic}}更有意义，也能让你{{benefit}}。",
+     "en": "Finally, your presence will enrich {{topic}}. You will also enjoy {{benefit}} to the fullest.",
+     "cn": "最后，你的到来会让{{topic}}更加精彩。你也能充分享受{{benefit}}。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -915,16 +915,16 @@
    "label": "第二段 · 道歉类 第二句",
    "items": [
     {
-     "en": "I must admit that the unforeseen complications regarding {{topic}} were primarily due to an oversight on my part.",
-     "cn": "我必须坦承，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。",
+     "en": "One point worth noting is that the problem with {{topic}} was due to an oversight on my part. I take full responsibility for it.",
+     "cn": "值得注意的一点是，{{topic}}的问题源于我的疏忽。我对此承担全部责任。",
      "tier": "must",
      "must": true,
      "freq": 3,
      "tag": "具体展开"
     },
     {
-     "en": "As a result of {{fault}} with regard to {{topic}}, you had to face {{impact}}, which should not have happened.",
-     "cn": "由于我在{{topic}}方面{{fault}}，你不得不面对{{impact}}，这本不该发生。",
+     "en": "As a result of {{fault}} with regard to {{topic}}, you had to face {{impact}}. This should not have happened.",
+     "cn": "由于{{topic}}方面的{{fault}}，你不得不面对{{impact}}。这本不该发生。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -939,8 +939,8 @@
    "label": "第二段 · 道歉类 第三句",
    "items": [
     {
-     "en": "Although {{cause}} partly contributed to the delay, the primary accountability undoubtedly rests with me.",
-     "cn": "尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。",
+     "en": "Although {{cause}} partly contributed to the delay, the primary responsibility rests with me. I offer my sincere apologies.",
+     "cn": "虽然{{cause}}部分导致了延误，但主要责任在我。我致以诚挚的歉意。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -955,16 +955,16 @@
    "label": "第二段 · 祝贺类 第二句",
    "items": [
     {
-     "en": "To be more specific, your outstanding achievement in {{topic}} bears clear testimony to your exceptional {{quality}}.",
-     "cn": "更具体地说，你在{{topic}}上的出色表现清楚地展现了你的{{quality}}。",
+     "en": "One point worth noting is that your achievement in {{topic}} bears witness to your exceptional {{quality}}. It is well deserved.",
+     "cn": "值得注意的一点是，你在{{topic}}上的成就证明了你出众的{{quality}}。这是实至名归的。",
      "tier": "must",
      "must": true,
      "freq": 3,
      "tag": "具体展开"
     },
     {
-     "en": "As far as {{topic}} is concerned, your success in {{achievement}} is genuinely impressive and inspiring.",
-     "cn": "你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。",
+     "en": "As far as {{topic}} is concerned, your success in {{achievement}} is genuinely impressive. It inspires all of us.",
+     "cn": "就{{topic}}而言，你在{{achievement}}上的成功令人由衷钦佩。它激励了我们所有人。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -980,8 +980,8 @@
    "label": "第二段 · 祝贺类 第三句",
    "items": [
     {
-     "en": "To a large extent, this well-earned triumph stems from the sustained dedication and perseverance you have exhibited in {{topic}}.",
-     "cn": "在很大程度上，这一成功源于你在{{topic}}上持续付出的努力。",
+     "en": "To a large extent, this well-earned triumph stems from your sustained dedication. Your perseverance has truly paid off.",
+     "cn": "很大程度上，这份来之不易的成功源于你坚持不懈的付出。你的坚持得到了回报。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -996,8 +996,8 @@
    "label": "第二段 · 祝贺类 第四句",
    "items": [
     {
-     "en": "Finally, this breakthrough will surely propel you toward further excellence in your subsequent endeavors.",
-     "cn": "最后，{{topic}}上的这一成就必将激励你{{next step}}，助你迈向{{goal}}。",
+     "en": "Finally, this breakthrough will propel you toward further excellence. Greater successes surely lie ahead.",
+     "cn": "最后，这一突破将推动你走向更高的卓越。更大的成功定在前方。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -1012,24 +1012,24 @@
    "label": "第二段 · 介绍类 第二句",
    "items": [
     {
-     "en": "To be more specific, {{topic}} represents {{subject}}, a concept distinguished by its distinctive {{feature}}.",
-     "cn": "具体而言，{{topic}}代表着{{subject}}，这一事物以其独特的{{feature}}而著称。",
+     "en": "One point worth noting is that {{topic}} represents {{subject}}, a concept known for its {{feature}}. It stands out in many ways.",
+     "cn": "值得注意的一点是，{{topic}}代表{{subject}}，这是一个以{{feature}}著称的概念。它在很多方面都出众。",
      "tier": "must",
      "must": true,
      "freq": 3,
      "tag": "具体展开"
     },
     {
-     "en": "From a practical perspective, {{topic}} mainly involves {{content}}, aiming to {{purpose}}.",
-     "cn": "从实用的角度看，{{topic}}主要包括{{content}}，目的在于{{purpose}}。",
+     "en": "From a practical perspective, {{topic}} mainly involves {{content}}. It aims to {{purpose}} for daily use.",
+     "cn": "从实用角度看，{{topic}}主要涉及{{content}}。它旨在{{purpose}}，便于日常使用。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
      "tag": "具体展开"
     },
     {
-     "en": "More specifically, in my daily life I usually {{habit1}} and {{habit2}}, which helps me maintain {{advantage}}.",
-     "cn": "更具体而言，在日常生活中，我通常会{{habit1}}并且{{habit2}}，这有助于我保持{{advantage}}。",
+     "en": "More specifically, in my daily life I usually {{habit1}} and {{habit2}}. This helps me maintain {{advantage}}.",
+     "cn": "更具体地说，我日常生活中通常会{{habit1}}和{{habit2}}。这帮我保持{{advantage}}。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -1044,8 +1044,8 @@
    "label": "第二段 · 介绍类 第三句",
    "items": [
     {
-     "en": "One point worth noting is that it encompasses {{aspect1}}, thereby empowering {{audience}} to {{gain1}} with high efficiency.",
-     "cn": "值得注意的一点是，它涵盖{{aspect1}}，使{{audience}}能够{{gain1}}。",
+     "en": "One point worth noting is that it encompasses {{aspect1}}. This enables {{audience}} to {{gain1}} efficiently.",
+     "cn": "值得注意的一点是，它涵盖{{aspect1}}。这能让{{audience}}高效地{{gain1}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1060,8 +1060,8 @@
    "label": "第二段 · 介绍类 第四句",
    "items": [
     {
-     "en": "Taken together, these compelling features render {{topic}} an ideal candidate for {{audience}} striving to {{need}}.",
-     "cn": "总的来说，这些特点使{{topic}}成为希望{{need}}的{{audience}}的理想选择。",
+     "en": "Taken together, these compelling features render {{topic}} an ideal choice. It fully meets the needs of {{audience}}.",
+     "cn": "综合来看，这些引人注目的特点使{{topic}}成为理想之选。它充分满足{{audience}}的需求。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -1076,24 +1076,24 @@
    "label": "第二段 · 通知类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.",
-     "cn": "值得注意的一点是，{{time}}定为{{topic}}的正式时间，届时全体{{audience}}须准时参加。",
+     "en": "One point worth noting is that {{topic}} will take place at {{time}}. All {{audience}} are expected to be present.",
+     "cn": "值得注意的一点是，{{topic}}将在{{time}}举行。全体{{audience}}均须出席。",
      "tier": "must",
      "must": true,
      "freq": 3,
      "tag": "具体展开"
     },
     {
-     "en": "One point worth noting is that {{topic}} will take place at {{place}}, which is convenient for all {{audience}}.",
-     "cn": "值得注意的一点是，{{topic}}将在{{place}}举行，全体{{audience}}前往都很方便。",
+     "en": "One point worth noting is that {{topic}} will take place at {{place}}. This location is convenient for all {{audience}}.",
+     "cn": "值得注意的一点是，{{topic}}将在{{place}}举行。这个地点方便全体{{audience}}前往。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
      "tag": "具体展开"
     },
     {
-     "en": "The activity is scheduled from {{time1}} to {{time2}} at {{place}}.",
-     "cn": "活动定于{{time1}}至{{time2}}在{{place}}举行。",
+     "en": "The activity is scheduled from {{time1}} to {{time2}} at {{place}}. Please plan your arrival accordingly.",
+     "cn": "活动定于{{time1}}至{{time2}}在{{place}}举行。请据此安排到达时间。",
      "tier": "ammo",
      "must": false,
      "freq": 2,
@@ -1108,8 +1108,8 @@
    "label": "第二段 · 通知类 第三句",
    "items": [
     {
-     "en": "Beyond that, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.",
-     "cn": "除此之外，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。",
+     "en": "Beyond that, the agenda centers on {{content1}}, {{content2}} and {{content3}}. These all align closely with the theme.",
+     "cn": "除此之外，议程围绕{{content1}}、{{content2}}和{{content3}}展开。这些都紧扣主题。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1124,8 +1124,8 @@
    "label": "第二段 · 通知类 第四句",
    "items": [
     {
-     "en": "Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.",
-     "cn": "最后，全体{{audience}}须{{requirement}}，以确保{{topic}}有序进行。",
+     "en": "Finally, all {{audience}} should abide by {{requirement}}. This ensures that {{topic}} proceeds in an orderly way.",
+     "cn": "最后，全体{{audience}}须遵守{{requirement}}。这能确保{{topic}}有序进行。",
      "tier": "ammo",
      "must": false,
      "freq": 3,
@@ -1215,16 +1215,16 @@
    "label": "第二段 · 感谢类 第二句（具体谢什么）",
    "items": [
     {
-     "en": "One point worth noting is that I was deeply moved by the warm and gracious reception you accorded me during my stay.",
-     "cn": "我想衷心感谢你在我逗留期间给予的热情接待。",
+     "en": "One point worth noting is that I was deeply moved by your warm reception during my stay. It made me feel at home.",
+     "cn": "值得注意的一点是，你在我逗留期间的热情感待让我深受触动。它让我有宾至如归的感觉。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
      "freq": 3
     },
     {
-     "en": "Without your generous help, I could never have made such progress in {{topic}}.",
-     "cn": "若没有你慷慨的帮助，我不可能在{{topic}}上取得这样的进步。",
+     "en": "Without your generous help, I could never have made such progress in {{topic}}. Your support made all the difference.",
+     "cn": "若没有你慷慨的帮助，我不可能在{{topic}}上取得这样的进步。你的支持至关重要。",
      "tag": "具体展开",
      "tier": "ammo",
      "must": false,
@@ -1239,8 +1239,8 @@
    "label": "第二段 · 感谢类 第三句（说影响 / 感受）",
    "items": [
     {
-     "en": "Beyond that, your unfailing patience and thoughtful guidance genuinely made me feel at home.",
-     "cn": "除此之外，你始终如一的耐心与悉心指引，真正让我感到如在家般温暖。",
+     "en": "Beyond that, your unfailing patience and thoughtful guidance made me feel at home. I will always remember your kindness.",
+     "cn": "除此之外，你始终如一的耐心和贴心指导让我有宾至如归之感。我会一直记得你的善意。",
      "tag": "理由 / 深化",
      "tier": "must",
      "must": true,
@@ -1255,16 +1255,16 @@
    "label": "第二段 · 投诉类 第二句（出了什么问题）",
    "items": [
     {
-     "en": "To my profound disappointment, the {{product}} I purchased from your store has failed to function properly.",
-     "cn": "令我失望的是，上周在贵店购买的{{product}}无法正常使用。",
+     "en": "One point worth noting is that the {{product}} I purchased has failed to function properly. It has caused me real inconvenience.",
+     "cn": "值得注意的一点是，我购买的{{product}}无法正常运转。它给我带来了实实在在的不便。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
      "freq": 3
     },
     {
-     "en": "Specifically, {{problem}} appeared only three days after it arrived.",
-     "cn": "具体来说，到货仅三天就出现了{{problem}}。",
+     "en": "Specifically, {{problem}} appeared only three days after it arrived. The flaw has greatly reduced its practical value.",
+     "cn": "具体来说，{{problem}}在到货仅三天后就出现了。这一缺陷大大降低了它的实用价值。",
      "tag": "具体展开",
      "tier": "ammo",
      "must": false,
@@ -1279,8 +1279,8 @@
    "label": "第二段 · 投诉类 第三句（要求怎么解决）",
    "items": [
     {
-     "en": "In light of these facts, I would appreciate it if you could arrange an immediate replacement or a full refund.",
-     "cn": "若你能尽快安排维修或全额退款，我将不胜感激。",
+     "en": "In light of these facts, I would appreciate a prompt replacement or a full refund. Such a response would restore my confidence.",
+     "cn": "鉴于这些情况，如能尽快换货或全额退款，我将不胜感激。这样的处理能恢复我的信心。",
      "tag": "理由 / 深化",
      "tier": "must",
      "must": true,
@@ -1295,16 +1295,16 @@
    "label": "第二段 · 询问类 第二句（想问什么）",
    "items": [
     {
-     "en": "One point worth noting is that I am eager to know how I can adapt to the local customs and lifestyle more smoothly.",
-     "cn": "具体而言，我想知道如何更好地适应当地的生活。",
+     "en": "One point worth noting is that I am eager to know how to adapt to local customs. Your advice would help me greatly.",
+     "cn": "值得注意的一点是，我很想知道如何适应当地风俗。你的建议会大有帮助。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
      "freq": 3
     },
     {
-     "en": "More specifically, I am not sure whether my plan is practical, so I would value your opinion.",
-     "cn": "另外，我不确定自己的计划是否可行，很想听听你的意见。",
+     "en": "More specifically, I am not sure whether my plan is practical. I would value your opinion on this point.",
+     "cn": "更具体地说，我不确定我的计划是否可行。我会很重视你在这点上的意见。",
      "tag": "具体展开",
      "tier": "ammo",
      "must": false,
@@ -1319,8 +1319,8 @@
    "label": "第二段 · 询问类 第三句（说明为什么问你）",
    "items": [
     {
-     "en": "Given your rich experience and profound familiarity with this field, your guidance would prove indispensable to me.",
-     "cn": "鉴于你对当地情况很熟悉，你的建议对我将十分宝贵。",
+     "en": "Given your rich experience and profound familiarity with this field, your guidance would prove indispensable. It would save me much trial and error.",
+     "cn": "鉴于你丰富的经验和对该领域的深刻了解，你的指引将不可或缺。它能让我少走很多弯路。",
      "tag": "理由 / 深化",
      "tier": "must",
      "must": true,
@@ -1335,16 +1335,16 @@
    "label": "第二段 · 观点类 第二句（我的看法）",
    "items": [
     {
-     "en": "One point worth noting is that I was immensely impressed by the delicate emotional nuance captured in your narrative, particularly {{detail}}.",
-     "cn": "值得注意的一点是，你在叙事中所捕捉到的细腻情感令我极为震撼，特别是{{detail}}这一处。",
+     "en": "One point worth noting is that I was impressed by the emotional nuance in your narrative, especially {{detail}}. It moved me deeply.",
+     "cn": "值得注意的一点是，你叙事中的细腻情感打动了我，尤其是{{detail}}。它让我深受触动。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
      "freq": 3
     },
     {
-     "en": "If I may say so, it reflects your careful observation and genuine love for life.",
-     "cn": "毫无疑问，这一创作既展现了敏锐的观察力，也饱含对日常生活的真挚敬畏。",
+     "en": "If I may say so, it reflects your careful observation and genuine love for life. That quality shines through every line.",
+     "cn": "恕我直言，它体现了你细致的观察和对生活的真挚热爱。这种特质在字里行间都闪耀。",
      "tag": "具体展开",
      "tier": "ammo",
      "must": false,
@@ -1359,8 +1359,8 @@
    "label": "第二段 · 观点类 第三句（为什么这样看）",
    "items": [
     {
-     "en": "Works of this caliber are invaluable precisely because they prompt us to rediscover profound beauty in everyday moments.",
-     "cn": "此类高水准的作品之所以弥足珍贵，恰恰在于它们促使我们重新发掘平凡瞬间中的深刻之美。",
+     "en": "Works of this caliber are invaluable precisely because they prompt us to rediscover beauty in everyday moments. They deserve our appreciation.",
+     "cn": "这样水准的作品弥足珍贵，正是因为它们促使我们重新发现日常瞬间中的美。它们值得我们欣赏。",
      "tag": "理由 / 深化",
      "tier": "must",
      "must": true,

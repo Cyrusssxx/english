@@ -73,7 +73,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   const s3 = data.banks.find(b => b.id === 'p2_advice_s3').items.find(i => i.tier === 'must').en;
   if (/highly beneficial/.test(s2)) fail('必背 s2 仍是绕句 highly beneficial');
   if (/taking concrete steps|optimize the current situation/.test(s3)) fail('必背 s3 仍是绕句 taking concrete steps');
-  if (!/so that you can make steady progress/.test(s3)) fail('必背 s3 未换成短因果句');
+  if (!/make steady progress/.test(s3)) fail('必背 s3 未换成短因果句');
   const mustCount = (data.banks || []).reduce((n, b) => n + b.items.filter(i => i.tier === 'must' || i.tier === 'core').length, 0);
   if (mustCount !== 24) fail('必背句数 ' + mustCount + ' != 24');
   else pass('必背两句去绕完成，仍为 24 句');
