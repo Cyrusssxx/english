@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "title": "小作文带练 · 2019 英二",
+    "kicker": "AI 归来《小作文代表性真题带练 V4》· 第 32–33 页",
+    "desc": "五步走完一篇：审题 → 选句 → 默写 → 辐射 → 升级。第三步和第五步的句子已按本站《小作文功能句库》的骨架重写，蓝色是模板原句照抄，黄色是按题目填的内容。",
+    "sourceNote": "题目原文取自本站 2019 年英语二 Part A；带练步骤出自讲义 PDF；模板句出自本站小作文功能句库。"
+  },
+  "prompt": {
+    "tag": "2019 · 英语二 Part A · 建议 + 告知 · 难度 ★★★",
+    "en": "Suppose Professor Smith asked you to plan a debate on the theme of city traffic. Write him an email to 1) suggest a specific topic with your reasons, and 2) tell him about your arrangements. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. Do not write your address. (10 points)",
+    "cn": "假设 Smith 教授让你策划一场以「城市交通」为主题的辩论。给他写一封邮件：1）建议一个具体辩题并说明理由；2）告知你的安排。在答题纸上写约 100 词。不要写自己的名字，用「李明」代替。不要写地址。（10 分）"
+  },
+  "steps": [
+    {
+      "no": 1,
+      "title": "审题分析 + 写作思路",
+      "analysis": "收信人是 <b>Smith 教授</b>，他让你策划一场「城市交通」主题的辩论。核心动作是「<b>建议 + 告知</b>」：建议一个具体辩题（附理由），并告知你的安排（时间、地点等）。",
+      "thinking": "第一段表明「建议辩题 + 告知安排」；第二段给出辩题（说明理由）+ 交代时间地点安排；第三段征询意见、期待回复。"
+    },
+    {
+      "no": 2,
+      "title": "选择第二段核心句式方案（三句话 · 定位 50 句）",
+      "note": "左列是讲义原句与序号；右列是本站模板库里的对应骨架。背的时候两套对照，写的时候只用右边——左边第 48 句「Everyone agrees that...」不在本站库里，已换成同功能的「One point worth noting is that ... is critical for ...」。",
+      "rows": [
+        {
+          "func": "推荐理由",
+          "pdf": "I would highly recommend... for its... and...",
+          "no": "第 26 句",
+          "tpl": "One point worth noting is that {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.",
+          "tplCn": "值得注意的一点是，{{noun}} 对 {{audience}} {{goal}} 至关重要，所以我建议 {{person}} {{verb}}。"
+        },
+        {
+          "func": "通用型",
+          "pdf": "Everyone agrees that... is the key to...",
+          "no": "第 48 句",
+          "tpl": "By doing so, you can raise an issue that is both thought-provoking and practically significant.",
+          "tplCn": "这样你就能提出一个既发人深省又具有现实意义的问题。"
+        },
+        {
+          "func": "活动的基本信息",
+          "pdf": "the debate will be held in... at...",
+          "no": "第 1 句",
+          "tpl": "Equally importantly, it is advisable to {{task}}, so that {{result}}.",
+          "tplCn": "同样重要的是，建议 {{task}}，这样就能 {{result}}。"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+      "instruction": "讲义原稿先自己默写一遍，再对照下面的模板替换版。正文 109 词；点任意句子看中文。",
+      "pdfEn": "Dear Professor Smith,\nI am writing this letter in order to suggest a specific topic for the debate and tell you about my arrangements.\nThe details can be listed as follows. I would highly recommend the topic \"Should private cars be restricted in city centers?\" for its thought-provoking nature and practical significance. Everyone agrees that smooth city traffic is the key to a satisfactory living environment. As for the arrangements, the debate will be held in the multimedia room at 3:00 p.m. on Sunday, December 19th.\nI would be grateful if you could accept my suggestion. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+      "pdfCn": "尊敬的 Smith 教授：\n我写这封信是为了就辩论赛提出一个具体主题，并告知您我的安排。\n详情如下。我强烈推荐「是否应在市中心限制私家车」这个主题，因为它发人深省且具有现实意义。大家都认为顺畅的城市交通是营造满意生活环境的关键。至于安排，辩论赛将于 12 月 19 日（周日）下午 3:00 在多媒体教室举行。\n如果您能接受我的建议，我将不胜感激。期待很快收到您的来信。\n谨启，\n李明",
+      "salutation": "Dear Professor Smith,",
+      "close": "Yours sincerely,\nLi Ming",
+      "wordCount": 109,
+      "paras": [
+        {
+          "no": 1,
+          "cn": "希望收到此信时你一切安好。我想为我们的城市交通辩论提出一个具体辩题，并说明相关安排。",
+          "sents": [
+            {
+              "en": "[[I hope this message finds you well.]]",
+              "cn": "希望收到此信时你一切安好。",
+              "src": "第一段 · 问候句（模板第 1 句）"
+            },
+            {
+              "en": "[[I would like to]] suggest a specific topic for our city-traffic debate and outline the arrangements.",
+              "cn": "我想为我们的城市交通辩论提出一个具体辩题，并说明相关安排。",
+              "src": "第一段 · 来意句骨架（替换讲义原稿来意句）"
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "cn": "值得注意的一点是，你最好选用「是否应在市中心限制私家车？」作为辩题。这样你就能提出一个既发人深省又具有现实意义的问题。同样重要的是，建议将辩论安排在 12 月 19 日（周日）下午 3:00 的多媒体教室。最后，你不妨提前把辩题发给参与者。",
+          "sents": [
+            {
+              "en": "[[One point worth noting is that]] you would do well to adopt \"Should private cars be restricted in city centers?\" as our topic.",
+              "cn": "值得注意的一点是，你最好选用「是否应在市中心限制私家车？」作为辩题。",
+              "src": "第二段 · 衔接词① + 建议骨架"
+            },
+            {
+              "en": "[[By doing so, you can]] raise an issue that is both thought-provoking and practically significant.",
+              "cn": "这样你就能提出一个既发人深省又具有现实意义的问题。",
+              "src": "第二段 · 效果句骨架（替换讲义 Everyone agrees that... is the key to...）"
+            },
+            {
+              "en": "[[Equally importantly, it is advisable to]] hold the debate in the multimedia room at 3:00 p.m. on Sunday, December 19th.",
+              "cn": "同样重要的是，建议将辩论安排在 12 月 19 日（周日）下午 3:00 的多媒体教室。",
+              "src": "第二段 · 衔接词② + 建议骨架（替换讲义 the debate will be held in...）"
+            },
+            {
+              "en": "[[Finally, you might as well]] circulate the question in advance.",
+              "cn": "最后，你不妨提前把辩题发给参与者。",
+              "src": "第二段 · 衔接词③ + 补充建议骨架"
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "cn": "如果你能在本周五前确认辩题和安排，我将不胜感激。",
+          "sents": [
+            {
+              "en": "[[I would appreciate it very much if you could]] confirm the topic and the arrangements by this Friday.",
+              "cn": "如果你能在本周五前确认辩题和安排，我将不胜感激。",
+              "src": "第三段 · 收尾句（模板第 1 句）"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "辩题必须写成一个<b>疑问句</b>（Should private cars be restricted...?），才像辩题，这是本题得分细节。",
+        "第一段的「建议 + 告知」用一句骨架带过，别拆成两句 I am writing to。",
+        "三个衔接词固定：One point worth noting is that → Equally importantly, → Finally,。"
+      ]
+    },
+    {
+      "no": 4,
+      "title": "举一反三（同类信型辐射）",
+      "rows": [
+        {
+          "year": "2023 英二",
+          "type": "建议 + 说明（建议选择展览）",
+          "level": "★★★"
+        },
+        {
+          "year": "2011 英二",
+          "type": "建议（祝贺 + 建议）",
+          "level": "★★"
+        }
+      ],
+      "note": "两题都用同一套骨架，只换第二段的三个 {{槽位}}：给什么建议、理由是什么、安排是什么。"
+    },
+    {
+      "no": 5,
+      "title": "补充升级功能句 · 同样用我的模板替换",
+      "note": "讲义原句保留在左侧供对照，右侧才是要背的版本。来意句不再用 I am writing to；理由句走 By doing so / be bound to；收尾句走 I would appreciate it very much if...。",
+      "rows": [
+        {
+          "pdf": "I am writing to put forward a topic and to outline the arrangements.",
+          "cn": "我写信是想提出一个主题，并概述相关安排，用于第一段。",
+          "where": "第一段",
+          "tpl": "I would like to suggest a specific topic and outline the relevant arrangements.",
+          "tplCn": "我想提出一个具体辩题并概述相关安排。",
+          "src": "第一段 · 来意句骨架"
+        },
+        {
+          "pdf": "The topic is both thought-provoking and highly relevant to our daily life.",
+          "cn": "这个主题既发人深省，又与我们的日常生活密切相关，用于第二段。",
+          "where": "第二段",
+          "tpl": "By doing so, you can raise an issue that is both thought-provoking and practically significant.",
+          "tplCn": "这样你就能提出一个既发人深省又具有现实意义的问题。",
+          "src": "第二段 · 效果句骨架"
+        },
+        {
+          "pdf": "I would be grateful if you could share your thoughts on this proposal.",
+          "cn": "如果你能就这个提议分享你的想法，我将非常感激，用于第三段。",
+          "where": "第三段",
+          "tpl": "I would appreciate it very much if you could share your thoughts on this proposal by this Friday.",
+          "tplCn": "如果你能在本周五前就此提议分享你的想法，我将不胜感激。",
+          "src": "第三段 · 收尾句（模板第 1 句）"
+        },
+        {
+          "pdf": "A well-chosen topic will spark a lively and thought-provoking discussion.",
+          "cn": "一个精心挑选的辩题会引发一场热烈而发人深省的讨论，用于第二段。",
+          "where": "第二段",
+          "tpl": "A well-chosen topic is bound to spark a lively discussion.",
+          "tplCn": "一个选得好的辩题必将引发一场热烈的讨论。",
+          "src": "第二段 · be bound to 结果句骨架"
+        },
+        {
+          "pdf": "The debate is scheduled for next Friday afternoon in the multimedia room.",
+          "cn": "辩论定于下周五下午在多媒体教室举行，用于第二段。",
+          "where": "第二段",
+          "tpl": "Equally importantly, it is advisable to hold the debate in the multimedia room at 3:00 p.m. on Sunday.",
+          "tplCn": "同样重要的是，建议将辩论定于周日下午 3:00 在多媒体教室举行。",
+          "src": "第二段 · 衔接词② + 安排句骨架"
+        }
+      ]
+    }
+  ]
+}

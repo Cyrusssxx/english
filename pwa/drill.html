@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="sw-zoom">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小作文带练 · 2019 英二 建议+告知 - 英语真题精翻</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0d9488">
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+    <link rel="icon" type="image/png" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <script>if (localStorage.getItem('darkMode') === '1') document.documentElement.classList.add('dark');</script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">英二精翻</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">真题文章</a>
+                <a href="study.html" class="nav-link">背单词</a>
+                <a href="en1.html" class="nav-link">英语一阅读</a>
+                <a href="mindmap.html" class="nav-link">方法导图</a>
+                <a href="nearmap.html" class="nav-link">近义词·短语</a>
+                <a href="wordnotes.html" class="nav-link">熟词僻义</a>
+                <a href="writing.html" class="nav-link">大作文</a>
+                <a href="smallwriting.html" class="nav-link">小作文</a>
+                <a href="drill.html" class="nav-link active">带练</a>
+                <a href="yati.html" class="nav-link">押题</a>
+                <a href="expressions.html" class="nav-link">词句练习</a>
+                <a href="recite.html" class="nav-link">写作词库</a>
+                <a href="stats.html" class="nav-link">统计</a>
+            </div>
+            <div class="nav-tools">
+                <button class="nav-switch" id="darkSwitch" onclick="toggleDark()" title="夜间模式：深色主题护眼">
+                    夜间 <span class="switch-state" id="darkState">关</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="wr-layout sd-layout">
+        <aside class="wr-toc" id="sdToc" aria-label="五步目录">
+            <div class="wr-toc-head">
+                <span class="wr-toc-title">五步目录</span>
+                <button type="button" class="wr-toc-fold" id="sdTocFold" title="收起目录">‹ 收起</button>
+            </div>
+            <nav class="wr-toc-list" id="sdTocList"></nav>
+        </aside>
+        <button type="button" class="wr-toc-tab" id="sdTocTab" title="展开目录">目录</button>
+        <div class="wr-toc-mask" id="sdTocMask" hidden></div>
+
+        <main class="sw-page sd-page">
+            <header class="sd-hero">
+                <p class="sd-kicker" id="sdKicker"></p>
+                <h1 class="sw-title" id="sdTitle"></h1>
+                <p class="sw-desc" id="sdDesc"></p>
+                <p class="sd-source" id="sdSource"></p>
+            </header>
+
+            <section class="sd-block sd-prompt" id="sdPromptBlock">
+                <h2 class="sw-h2">📄 题目 <small>2019 英二 Part A</small></h2>
+                <div id="sdPrompt"></div>
+            </section>
+
+            <div id="sdSteps"></div>
+        </main>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/drill.js"></script>
+</body>
+</html>
