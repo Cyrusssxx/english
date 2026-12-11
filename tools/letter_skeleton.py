@@ -323,8 +323,9 @@ STEP_OVERRIDES = {
     },
     '第二段（2~4 句，约 55 词）': {
         'body': '先用<b>通用过渡句</b>引出，再用三个固定衔接词展开：'
-                '<b>One point worth noting is that</b> → <b>Equally importantly,</b> → <b>Finally,</b> '
-                '每个衔接词后填该题型的内容，句子可跨类型混用。',
+                '<b>One point worth noting is that</b> → <b>Equally importantly,</b> → <b>Finally,</b>。'
+                '每个衔接词后写<b>两句</b>：第一句给具体内容，第二句说效果或影响'
+                '（By doing so / This will / 结果陈述）。句子可跨类型混用。',
     },
 }
 

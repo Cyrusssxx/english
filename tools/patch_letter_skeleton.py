@@ -20,6 +20,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import letter_skeleton as SK          # noqa: E402
+import p2_effect as P2               # noqa: E402
 
 JSON_PATH = os.path.join(ROOT, 'pwa', 'data', 'small_writing.json')
 KEEP_KEYS = ['banks', 'guide', 'types', 'func_cards', 'decisions', 'placeholders',
@@ -44,12 +45,35 @@ def main():
     for tid, spec in SK.SKELETON_LETTERS.items():
         if tid not in data['letters']:
             raise SystemExit('letters 缺类型 %s' % tid)
-        data['letters'][tid]['rows'] = copy.deepcopy(spec['rows'])
-        data['letters'][tid]['cn_paras'] = copy.deepcopy(spec['cn_paras'])
+        rows = copy.deepcopy(spec['rows'])
+        # 第二段三要点：动作句 + 效果句（真源 p2_effect.py），src 保持不变
+        for i, (en, cn) in enumerate(P2.P2_OVERRIDES[tid]):
+            rows[3 + i][1] = en
+            rows[3 + i][2] = cn
+        data['letters'][tid]['rows'] = rows
+        # cn_paras 由 rows 自动重算（过渡句 + 三要点两句 = 第二段）
+        data['letters'][tid]['cn_paras'] = [
+            rows[0][2] + rows[1][2],
+            rows[2][2] + ''.join(r[2] for r in rows[3:6]),
+            rows[6][2] + rows[7][2],
+        ]
 
     # ---- 2. 场景范文（variants）覆盖 ----
     for tid, vs in SK.SKELETON_VARIANTS.items():
-        data['letters'][tid]['variants'] = copy.deepcopy(vs)
+        variants = copy.deepcopy(vs)
+        for vr in variants:
+            ov = P2.P2_VARIANT_OVERRIDES.get((tid, vr['id']))
+            if ov:
+                for i, (en, cn) in enumerate(ov):
+                    vr['rows'][3 + i][1] = en
+                    vr['rows'][3 + i][2] = cn
+                rr = vr['rows']
+                vr['cn_paras'] = [
+                    rr[0][2] + rr[1][2],
+                    rr[2][2] + ''.join(r[2] for r in rr[3:6]),
+                    rr[6][2] + rr[7][2],
+                ]
+        data['letters'][tid]['variants'] = variants
 
     # ---- 3. 公私二分判定插进步骤（幂等：按 name 去重，插在「称呼」之后） ----
     steps = [s for s in data.get('steps', []) if s.get('name') != SK.PUBLIC_PRIVATE_STEP['name']]
@@ -94,12 +118,25 @@ def main():
         n = wc(body)
         if n < 100:
             errs.append('%s 正文仅 %d 词（应 ≥100）' % (tid, n))
-        print('  %-9s 8 句 · %3d 词 · ①②③ 固定衔接 ✓' % (tid, n))
+        if n > 140:
+            errs.append('%s 正文 %d 词（应 ≤140，用户「不用到 150」）' % (tid, n))
+        # 三要点：每行必须「动作句. + 效果句.」两句，且每句 ≤22 词
+        for i in (3, 4, 5):
+            en = rows[i][1]
+            sents = [s for s in en.split('. ') if s.strip()]
+            if len(sents) < 2:
+                errs.append('%s 要点%d 不足两句: %s' % (tid, i - 2, en[:60]))
+            for s in sents:
+                if wc(s) > 22:
+                    errs.append('%s 要点%d 单句 %d 词（>22）: %s' % (tid, i - 2, wc(s), s[:60]))
+        print('  %-9s 8 句 · %3d 词 · ①②③ 动作+效果 ✓' % (tid, n))
     for tid, vs in data['letters'].items():
         for vr in (vs.get('variants') or []):
             if len(vr['rows']) != 8:
                 errs.append('%s:%s 句数=%d（应为 8）' % (tid, vr['id'], len(vr['rows'])))
             n = wc(' '.join(r[1] for r in vr['rows']))
+            if n > 140:
+                errs.append('%s:%s 正文 %d 词（应 ≤140）' % (tid, vr['id'], n))
             print('  %-9s [%s] 8 句 · %3d 词' % (tid, vr['id'], n))
     print('  steps %d 条（公私判定已插入）' % len(data['steps']))
     if errs:

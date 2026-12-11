@@ -86,18 +86,31 @@ const wc = s => (String(s || '').trim().split(/\s+/).filter(x => /[A-Za-z0-9]/.t
   if (hit.length) fail('整信残留旧衔接词: ' + hit.join(', '));
   else pass('整信正文旧衔接词清零（' + legacy.length + ' 种全部不再出现）');
 
-  // 4. cn_paras 三段齐全 + 正文 ≥100 词
+  // 4. cn_paras 三段齐全 + 正文 100..140 词
   const cnBad = [], wordBad = [];
   TYPES.forEach(t => {
     const L = sw.letters[t];
     if ((L.cn_paras || []).length !== 3) cnBad.push(t);
     const n = wc(L.rows.map(r => r[1]).join(' '));
-    if (n < 100) wordBad.push(t + '=' + n);
+    if (n < 100 || n > 140) wordBad.push(t + '=' + n);
   });
   if (cnBad.length) fail('cn_paras 段数不对: ' + cnBad.join(','));
   else pass('10 型 cn_paras 均为 3 段');
-  if (wordBad.length) fail('正文不足 100 词: ' + wordBad.join(','));
-  else pass('10 型正文均 ≥100 词');
+  if (wordBad.length) fail('正文词数越界（应 100..140）: ' + wordBad.join(','));
+  else pass('10 型正文均 100..140 词');
+
+  // 4b. 三要点每行「动作句 + 效果句」两句，单句 ≤22 词（2026-12-11 用户要求）
+  const p2Bad = [];
+  TYPES.forEach(t => {
+    [3, 4, 5].forEach(i => {
+      const en = sw.letters[t].rows[i][1];
+      const ss = en.split('. ').map(s => s.trim()).filter(Boolean);
+      if (ss.length < 2) p2Bad.push(t + '#' + i + ' 不足两句');
+      ss.forEach(s => { if (wc(s) > 22) p2Bad.push(t + '#' + i + ' 单句' + wc(s) + '词'); });
+    });
+  });
+  if (p2Bad.length) fail('要点动作+效果不达标: ' + p2Bad.slice(0, 8).join(', '));
+  else pass('10 型 × 3 要点均为动作句+效果句，单句 ≤22 词');
 
   // 5. 场景范文同骨架
   const varBad = [];
@@ -106,6 +119,15 @@ const wc = s => (String(s || '').trim().split(/\s+/).filter(x => /[A-Za-z0-9]/.t
   }));
   if (varBad.length) fail('场景范文骨架不一致: ' + varBad.join(', '));
   else pass('场景范文（推荐信 / 招募志愿者）同为 8 句位');
+  const varP2Bad = [];
+  TYPES.forEach(t => (sw.letters[t].variants || []).forEach(v => {
+    [3, 4, 5].forEach(i => {
+      const ss = (v.rows[i][1] || '').split('. ').filter(Boolean);
+      if (ss.length < 2) varP2Bad.push(t + ':' + v.id + '#' + i);
+    });
+  }));
+  if (varP2Bad.length) fail('场景范文要点缺效果句: ' + varP2Bad.join(','));
+  else pass('场景范文三要点同样动作+效果两句');
 
   // 6. 公私二分判定进了 steps，且编号连续
   const steps = sw.steps || [];

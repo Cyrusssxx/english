@@ -923,7 +923,9 @@ function swLetterRender() {
             const it = l.item;
             const i = no++;
             // 句译块：默认 hidden（不打断段落流），点句子开合（移植阅读页的点句翻译）
-            return `<span class="sw-ls" data-k="${swEsc(l.k)}" data-i="${i}" title="点句看该句中文">${swKwPh(it.en)}</span>`
+            // span 之间补一个空格：.sw-ls 是 inline，句末无空白会黏连（below.One point）
+            // 一行两句（动作句 + 效果句）依赖这个空格自然连排。
+            return `<span class="sw-ls" data-k="${swEsc(l.k)}" data-i="${i}" title="点句看该句中文">${swKwPh(it.en)}</span> `
                 + `<div class="sw-ls-cn" data-for="${i}" hidden>${it.cn ? swPh(it.cn) : ''}</div>`;
         }).join('');
         if (isBody && swLetterCnParas[pi]) {
