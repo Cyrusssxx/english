@@ -29,14 +29,14 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   await wait(250);
   const data = JSON.parse(swjson);
   const p2src = data.func_cards.find(c => c.id === 'sw_func_p2');
-  if (!p2src || !p2src.skeletons || p2src.skeletons.length !== 5) fail('第二段骨架不是 5 套');
-  else pass('数据：第二段 5 套骨架');
+  if (!p2src || !p2src.skeletons || p2src.skeletons.length < 5) fail('第二段骨架不足 5 套');
+  else pass('数据：第二段 ' + p2src.skeletons.length + ' 套骨架');
 
   const card = d.getElementById('sw_func_p2');
   const box = card.querySelector('.wr-tpl');
   const tabs = [...card.querySelectorAll('.sw-skel-tab')];
-  if (tabs.length !== 5) fail('tab 数 ' + tabs.length + ' != 5');
-  else pass('渲染：5 个骨架 tab');
+  if (tabs.length !== p2src.skeletons.length) fail('tab 数 ' + tabs.length + ' != ' + p2src.skeletons.length);
+  else pass('渲染：' + tabs.length + ' 个骨架 tab');
 
   const names = tabs.map(t => t.textContent.trim());
   const want = p2src.skeletons.map(s => s.name);
@@ -76,14 +76,14 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!reTabs[1].classList.contains('on')) fail('重渲染后未恢复记忆选择');
   else pass('重渲染恢复记忆选择');
 
-  // 第一 / 三段也按三套场景做了可切换骨架（2026-12-02）
+  // 第一 / 三段也做了可切换骨架（2026-12-11 增至 6 套：3 回复/通知 + 3 主动信）
   ['sw_func_p1', 'sw_func_p3'].forEach(id => {
     const c = d.getElementById(id);
     const src = data.func_cards.find(x => x.id === id);
     const n = c ? c.querySelectorAll('.sw-skel-tab').length : 0;
     if (n !== (src.skeletons || []).length) fail('卡片 ' + id + ' tab 数 ' + n + ' != ' + (src.skeletons || []).length);
   });
-  pass('第一 / 三段也各有三套场景骨架 tab');
+  pass('第一 / 三段骨架 tab 数量与数据一致');
 
   console.log(ok ? '\nSKEL SWITCH ALL PASS' : '\nSKEL SWITCH FAILED');
   process.exit(ok ? 0 : 1);

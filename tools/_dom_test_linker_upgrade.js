@@ -53,8 +53,8 @@ else pass('linkers / framework 说明文字口径一致');
 
 // 5. 骨架 5 套保留（用户上轮挑好的，不受本次升级影响）
 const p2 = data.func_cards.find(c => c.id === 'sw_func_p2');
-if (!p2 || (p2.skeletons || []).length !== 5) fail('第二段 5 套骨架被误改');
-else pass('可切换骨架 5 套保持原样');
+if (!p2 || (p2.skeletons || []).length < 5) fail('第二段原有 5 套骨架被误删');
+else pass('可切换骨架 ' + p2.skeletons.length + ' 套（原 5 套保留 + 新增主动信）');
 
 // 6. 介绍说明骨架升级：Themed around + showcase + highlighting（2026-12-02）
 const intro = (p2.skeletons || []).find(s => s.name === '介绍说明');

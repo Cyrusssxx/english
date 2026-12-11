@@ -881,22 +881,94 @@ FUNC_CARDS = [
         },
         # 2026-12-02：按用户三套小作文场景配开场骨架（与第二段的场景骨架配套）。
         'skeletons': [
-            {'name': '建议信', 'tip': '回复朋友 / 学弟学妹 · 背景提要 + 来信意图，固定两句正文',
-             'en': 'Dear {{name}},\nThanks for your email. I am glad to hear that you are seeking advice on {{topic}}, and I would like to {{intent}}.',
-             'cn': '亲爱的{{name}}：\n谢谢你的来信。很高兴得知你正就{{topic}}寻求建议，我想{{intent}}。',
-             'def': {'name': {'en': 'Jack', 'cn': '杰克'},
-                     'topic': {'en': 'how to improve your English', 'cn': '如何提高英语'},
-                     'intent': {'en': 'offer some practical suggestions', 'cn': '提供几条实用建议'}}},
-            {'name': '通知邀请', 'tip': '学生会办活动 · 通知概况 + 通知目的，固定两句正文',
-             'en': 'Notice\nIt is a pleasure to inform everyone that {{activity}} will be held in our university. This notice is intended to {{intent}}.',
-             'cn': '通知\n很高兴通知大家，我校将举办{{activity}}。本通知旨在{{intent}}。',
-             'def': {'activity': {'en': 'the Traditional Culture Week', 'cn': '传统文化周'},
-                     'intent': {'en': 'introduce the relevant details', 'cn': '介绍相关事宜'}}},
-            {'name': '倡议书', 'tip': '呼吁低碳 / 节约 · 背景提要 + 来信意图，固定两句正文',
-             'en': 'Dear fellow students,\nAs {{problem}} becomes increasingly severe, our daily lives are being affected. I would like to {{intent}}.',
-             'cn': '亲爱的同学们：\n随着{{problem}}日益严重，我们的日常生活正受到影响。我想{{intent}}。',
-             'def': {'problem': {'en': 'environmental pollution', 'cn': '环境污染'},
-                     'intent': {'en': 'call on everyone to take action', 'cn': '号召大家行动起来'}}},
+             {
+              "name": "建议信",
+              "tip": "回复朋友 / 学弟学妹 · 得知背景 + 双动作目的，固定两句正文",
+              "en": "Dear {{name}},\nI am very glad to hear that you are seeking advice on {{topic}}. I would like to offer some practical suggestions and tell you what has worked for me.",
+              "cn": "亲爱的{{name}}：\n很高兴得知你正就{{topic}}寻求建议。我想提供几条实用建议，并说说我的有效做法。",
+              "def": {
+               "name": {
+                "en": "Jack",
+                "cn": "杰克"
+               },
+               "topic": {
+                "en": "how to improve your English",
+                "cn": "如何提高英语"
+               }
+              }
+             },
+             {
+              "name": "通知邀请",
+              "tip": "学生会办活动 · 通知概况 + 双动作目的，固定两句正文",
+              "en": "Notice\nIt is my pleasure to inform you that {{activity}} will be held in our university. This notice is intended to explain the arrangements and encourage you to take part.",
+              "cn": "通知\n很高兴通知大家，我校将举办{{activity}}。本通知旨在说明安排并鼓励大家参加。",
+              "def": {
+               "activity": {
+                "en": "the Traditional Culture Week",
+                "cn": "传统文化周"
+               }
+              }
+             },
+             {
+              "name": "倡议书",
+              "tip": "呼吁低碳 / 节约 · 背景影响 + 双动作号召，固定两句正文",
+              "en": "Dear fellow students,\nAs {{problem}} becomes increasingly severe, our daily lives are being affected. I would like to call on everyone to take action and make small changes starting today.",
+              "cn": "亲爱的同学们：\n随着{{problem}}日益严重，我们的日常生活正受到影响。我想号召大家行动起来，从今天做起。",
+              "def": {
+               "problem": {
+                "en": "environmental pollution",
+                "cn": "环境污染"
+               }
+              }
+             },
+             {
+              "name": "邀请信",
+              "tip": "主动邀请 · 身份背景 + 双动作目的，固定两句正文",
+              "en": "Dear {{name}},\nAs a student in our department, it is my honor to inform you that {{activity}} will be held. I would like to invite you to join us and share the details with you.",
+              "cn": "亲爱的{{name}}：\n作为我们系的学生，我很荣幸通知你，{{activity}}将举行。我想邀请你参加，并向你说明细节。",
+              "def": {
+               "name": {
+                "en": "Jack",
+                "cn": "杰克"
+               },
+               "activity": {
+                "en": "an English speech contest",
+                "cn": "一场英语演讲比赛"
+               }
+              }
+             },
+             {
+              "name": "推荐信",
+              "tip": "主动推荐 · 高兴背景 + 双动作目的，固定两句正文",
+              "en": "Dear {{name}},\nIt gives me great pleasure to recommend {{item}} to you. I would like to explain the reasons and share my personal experience with it.",
+              "cn": "亲爱的{{name}}：\n我很高兴向你推荐{{item}}。我想说明推荐理由，并分享我的亲身体验。",
+              "def": {
+               "name": {
+                "en": "Jack",
+                "cn": "杰克"
+               },
+               "item": {
+                "en": "a useful book",
+                "cn": "一本有用的书"
+               }
+              }
+             },
+             {
+              "name": "询问信",
+              "tip": "主动询问 · 寒暄 + 双动作目的，固定两句正文",
+              "en": "Dear {{name}},\nI hope this letter finds you well. I would like to ask for some information about {{topic}} and seek your advice on how to proceed.",
+              "cn": "亲爱的{{name}}：\n希望你一切都好。我想询问{{topic}}的相关信息，并请教你该如何进行。",
+              "def": {
+               "name": {
+                "en": "Jack",
+                "cn": "杰克"
+               },
+               "topic": {
+                "en": "the training program",
+                "cn": "培训项目"
+               }
+              }
+             }
         ],
         # 2026-12-11：按 2.27 讲义原文重排为四类（背景提要 / 来信意图 / 公务身份 / 通知概况+目的），
         # 原有 2 组的 16 句全部保留，只改 cat 归到新组；不复活 I am writing to。
@@ -985,50 +1057,198 @@ FUNC_CARDS = [
         # 三套场景骨架：第一点 One point worth noting is that + 递进 + 收尾 By doing so / Otherwise。
         # 前端按 card.id 记住选择；中文中性直译、方便背诵。
         'skeletons': [
-            {'name': '建议信', 'tip': '给朋友 / 学弟学妹提建议 · 每个衔接词后先动作、再效果',
-             'en': 'One point worth noting is that you would do well to {{action1}}. By doing so, you can {{effect1}}. Equally importantly, it is highly recommended that you {{action2}}. This will make your {{skill}} more natural. Finally, you might as well {{action3}}. You are bound to {{benefit}}.',
-             'cn': '值得注意的一点是，你最好{{action1}}。这样你就能{{effect1}}。同样重要的是，强烈建议你{{action2}}。这会让你的{{skill}}更加自然。最后，你不妨{{action3}}。你一定能{{benefit}}。',
-             'def': {'action1': {'en': 'read English newspapers every day', 'cn': '每天读英文报纸'},
-                     'effect1': {'en': 'pick up useful expressions', 'cn': '学到实用表达'},
-                     'action2': {'en': 'find a language partner to practice speaking', 'cn': '找个语伴练习口语'},
-                     'skill': {'en': 'spoken English', 'cn': '英语口语'},
-                     'action3': {'en': 'stick to this habit for at least a month', 'cn': '把这个习惯至少坚持一个月'},
-                     'benefit': {'en': 'make steady progress', 'cn': '稳步进步'}}},
-            {'name': '通知邀请', 'tip': '介绍传统文化 / 环保活动 · 每个亮点后紧跟效果，注意事项用 Otherwise 警示',
-             'en': 'One point worth noting is that the event will feature {{feature1}}. This will give you a close look at {{value1}}. Beyond that, participants can {{feature2}}. You will gain a deeper understanding of {{value2}}. Finally, please remember to {{task}}. Otherwise, you might {{bad_result}}.',
-             'cn': '值得注意的一点是，活动将包含{{feature1}}。这会让你近距离了解{{value1}}。除此之外，参与者可以{{feature2}}。你会对{{value2}}有更深的理解。最后，请记得{{task}}。否则，你可能会{{bad_result}}。',
-             'def': {'feature1': {'en': 'paper-cutting and calligraphy', 'cn': '剪纸和书法'},
-                     'value1': {'en': 'traditional Chinese art', 'cn': '中国传统艺术'},
-                     'feature2': {'en': 'experience traditional crafts in person', 'cn': '亲身体验传统手工艺'},
-                     'value2': {'en': 'the culture behind them', 'cn': '背后的文化'},
-                     'task': {'en': 'sign up before Thursday', 'cn': '周四前报名'},
-                     'bad_result': {'en': 'miss the chance to join us', 'cn': '错过参加的机会'}}},
-            {'name': '倡议书', 'tip': '呼吁低碳出行 / 节约资源 · 三点都动作 + 效果，收尾落到共同行动',
-             'en': 'One point worth noting is that we should {{action1}}. This will ease traffic pressure in our city. Equally importantly, we must {{action2}}. It will cut down waste at source. Finally, everyone is supposed to {{action3}}. By doing so, we can {{benefit}}.',
-             'cn': '值得注意的一点是，我们应该{{action1}}。这会缓解城市交通压力。同样重要的是，我们必须{{action2}}。这会从源头减少浪费。最后，每个人都应该{{action3}}。这样我们就能{{benefit}}。',
-             'def': {'action1': {'en': 'choose public transport instead of private cars', 'cn': '选择公共交通而非私家车'},
-                     'action2': {'en': 'reduce the use of disposable plastic bags', 'cn': '减少使用一次性塑料袋'},
-                     'action3': {'en': 'take the initiative to sort the garbage', 'cn': '主动垃圾分类'},
-                     'benefit': {'en': 'build a greener and more sustainable campus', 'cn': '建设更绿色、更可持续的校园'}}},
-            {'name': '因果链', 'tip': '不靠序号词，靠 so that / This way 自带因果 · 每点动作 + 效果',
-             'en': 'One point worth noting is that {{prep}} comes first. By doing so, you can {{result}}, so that {{action}} becomes easier. Equally importantly, to {{goal}}, you can {{task}}. This way, you can {{gain}}. Finally, keep a record of your progress. By doing so, you will stay motivated.',
-             'cn': '值得注意的一点是，先{{prep}}。这样你就能{{result}}，从而让{{action}}这件事更轻松。同样重要的是，为了{{goal}}，你可以{{task}}。这样你就能{{gain}}。最后，记录下自己的进度。这样你就能保持动力。',
-             'def': {'action': {'en': 'starting your job search', 'cn': '开始求职'},
-                     'prep': {'en': 'learning about the basics', 'cn': '了解基础知识'},
-                     'result': {'en': 'decide where you would like to work', 'cn': '决定想去哪里工作'},
-                     'goal': {'en': 'improve your translation skills', 'cn': '提高翻译技能'},
-                     'task': {'en': 'take an online course or seek professional guidance', 'cn': '参加在线课程或寻求专业指导'},
-                     'gain': {'en': 'learn useful translation techniques more rapidly and avoid common mistakes', 'cn': '更快学到有用的翻译技巧并避免常见错误'}}},
-            {'name': '介绍说明', 'tip': '介绍活动 / 作品 / 传统节日 · 保留 Themed around 高级句，每点动作 + 效果',
-             'en': 'One point worth noting is that the event has much to offer. Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public\'s appreciation for {{value}}. Equally importantly, participants can {{task}}. This will give them a closer look at {{culture}}. Finally, there will be a discussion session. By doing so, everyone can {{benefit}}.',
-             'cn': '值得注意的一点是，这次活动有很多值得期待的内容。以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。同样重要的是，参与者可以{{task}}。这会让他们近距离了解{{culture}}。最后，还会安排一个讨论环节。这样大家都能{{benefit}}。',
-             'def': {'theme': {'en': 'traditional Chinese culture', 'cn': '中国传统文化'},
-                     'feature': {'en': 'paper-cutting and calligraphy', 'cn': '剪纸和书法'},
-                     'value': {'en': 'traditional Chinese art', 'cn': '中国传统艺术'},
-                     'task': {'en': 'experience traditional crafts in person', 'cn': '亲身体验传统手工艺'},
-                     'culture': {'en': 'the culture behind them', 'cn': '背后的文化'},
-                     'benefit': {'en': 'develop a lasting interest in it', 'cn': '对它产生持久兴趣'}}},
-        ],
+             {
+              "name": "建议信",
+              "tip": "给朋友 / 学弟学妹提建议 · 每个衔接词后先动作、再效果",
+              "en": "One point worth noting is that you would do well to {{action1}}. By doing so, you can {{effect1}}. Equally importantly, it is highly recommended that you {{action2}}. This will make your {{skill}} more natural. Finally, you might as well {{action3}}. You are bound to {{benefit}}.",
+              "cn": "值得注意的一点是，你最好{{action1}}。这样你就能{{effect1}}。同样重要的是，强烈建议你{{action2}}。这会让你的{{skill}}更加自然。最后，你不妨{{action3}}。你一定能{{benefit}}。",
+              "def": {
+               "action1": {
+                "en": "read English newspapers every day",
+                "cn": "每天读英文报纸"
+               },
+               "effect1": {
+                "en": "pick up useful expressions",
+                "cn": "学到实用表达"
+               },
+               "action2": {
+                "en": "find a language partner to practice speaking",
+                "cn": "找个语伴练习口语"
+               },
+               "skill": {
+                "en": "spoken English",
+                "cn": "英语口语"
+               },
+               "action3": {
+                "en": "stick to this habit for at least a month",
+                "cn": "把这个习惯至少坚持一个月"
+               },
+               "benefit": {
+                "en": "make steady progress",
+                "cn": "稳步进步"
+               }
+              }
+             },
+             {
+              "name": "通知邀请",
+              "tip": "介绍传统文化 / 环保活动 · 每个亮点后紧跟效果，注意事项用 Otherwise 警示",
+              "en": "One point worth noting is that the event will feature {{feature1}}. This will give you a close look at {{value1}}. Beyond that, participants can {{feature2}}. You will gain a deeper understanding of {{value2}}. Finally, please remember to {{task}}. Otherwise, you might {{bad_result}}.",
+              "cn": "值得注意的一点是，活动将包含{{feature1}}。这会让你近距离了解{{value1}}。除此之外，参与者可以{{feature2}}。你会对{{value2}}有更深的理解。最后，请记得{{task}}。否则，你可能会{{bad_result}}。",
+              "def": {
+               "feature1": {
+                "en": "paper-cutting and calligraphy",
+                "cn": "剪纸和书法"
+               },
+               "value1": {
+                "en": "traditional Chinese art",
+                "cn": "中国传统艺术"
+               },
+               "feature2": {
+                "en": "experience traditional crafts in person",
+                "cn": "亲身体验传统手工艺"
+               },
+               "value2": {
+                "en": "the culture behind them",
+                "cn": "背后的文化"
+               },
+               "task": {
+                "en": "sign up before Thursday",
+                "cn": "周四前报名"
+               },
+               "bad_result": {
+                "en": "miss the chance to join us",
+                "cn": "错过参加的机会"
+               }
+              }
+             },
+             {
+              "name": "倡议书",
+              "tip": "呼吁低碳出行 / 节约资源 · 三点都动作 + 效果，收尾落到共同行动",
+              "en": "One point worth noting is that we should {{action1}}. This will ease traffic pressure in our city. Equally importantly, we must {{action2}}. It will cut down waste at source. Finally, everyone is supposed to {{action3}}. By doing so, we can {{benefit}}.",
+              "cn": "值得注意的一点是，我们应该{{action1}}。这会缓解城市交通压力。同样重要的是，我们必须{{action2}}。这会从源头减少浪费。最后，每个人都应该{{action3}}。这样我们就能{{benefit}}。",
+              "def": {
+               "action1": {
+                "en": "choose public transport instead of private cars",
+                "cn": "选择公共交通而非私家车"
+               },
+               "action2": {
+                "en": "reduce the use of disposable plastic bags",
+                "cn": "减少使用一次性塑料袋"
+               },
+               "action3": {
+                "en": "take the initiative to sort the garbage",
+                "cn": "主动垃圾分类"
+               },
+               "benefit": {
+                "en": "build a greener and more sustainable campus",
+                "cn": "建设更绿色、更可持续的校园"
+               }
+              }
+             },
+             {
+              "name": "因果链",
+              "tip": "不靠序号词，靠 so that / This way 自带因果 · 每点动作 + 效果",
+              "en": "One point worth noting is that {{prep}} comes first. By doing so, you can {{result}}, so that {{action}} becomes easier. Equally importantly, to {{goal}}, you can {{task}}. This way, you can {{gain}}. Finally, keep a record of your progress. By doing so, you will stay motivated.",
+              "cn": "值得注意的一点是，先{{prep}}。这样你就能{{result}}，从而让{{action}}这件事更轻松。同样重要的是，为了{{goal}}，你可以{{task}}。这样你就能{{gain}}。最后，记录下自己的进度。这样你就能保持动力。",
+              "def": {
+               "action": {
+                "en": "starting your job search",
+                "cn": "开始求职"
+               },
+               "prep": {
+                "en": "learning about the basics",
+                "cn": "了解基础知识"
+               },
+               "result": {
+                "en": "decide where you would like to work",
+                "cn": "决定想去哪里工作"
+               },
+               "goal": {
+                "en": "improve your translation skills",
+                "cn": "提高翻译技能"
+               },
+               "task": {
+                "en": "take an online course or seek professional guidance",
+                "cn": "参加在线课程或寻求专业指导"
+               },
+               "gain": {
+                "en": "learn useful translation techniques more rapidly and avoid common mistakes",
+                "cn": "更快学到有用的翻译技巧并避免常见错误"
+               }
+              }
+             },
+             {
+              "name": "介绍说明",
+              "tip": "介绍活动 / 作品 / 传统节日 · 保留 Themed around 高级句，每点动作 + 效果",
+              "en": "One point worth noting is that the event has much to offer. Themed around {{theme}}, the event will showcase {{feature}}, highlighting the public's appreciation for {{value}}. Equally importantly, participants can {{task}}. This will give them a closer look at {{culture}}. Finally, there will be a discussion session. By doing so, everyone can {{benefit}}.",
+              "cn": "值得注意的一点是，这次活动有很多值得期待的内容。以{{theme}}为主题，活动将展示{{feature}}，凸显公众对{{value}}的重视。同样重要的是，参与者可以{{task}}。这会让他们近距离了解{{culture}}。最后，还会安排一个讨论环节。这样大家都能{{benefit}}。",
+              "def": {
+               "theme": {
+                "en": "traditional Chinese culture",
+                "cn": "中国传统文化"
+               },
+               "feature": {
+                "en": "paper-cutting and calligraphy",
+                "cn": "剪纸和书法"
+               },
+               "value": {
+                "en": "traditional Chinese art",
+                "cn": "中国传统艺术"
+               },
+               "task": {
+                "en": "experience traditional crafts in person",
+                "cn": "亲身体验传统手工艺"
+               },
+               "culture": {
+                "en": "the culture behind them",
+                "cn": "背后的文化"
+               },
+               "benefit": {
+                "en": "develop a lasting interest in it",
+                "cn": "对它产生持久兴趣"
+               }
+              }
+             },
+             {
+              "name": "邀请信",
+              "tip": "主动邀请 · 三要点全部动作 + 效果",
+              "en": "One point worth noting is that the event will feature {{activity}}. By doing so, you can {{benefit1}}. Equally importantly, you will meet participants from other classes. This will broaden your horizons. Finally, there will be a discussion session. By doing so, you can {{benefit2}}.",
+              "cn": "值得注意的一点是，活动将包含{{activity}}。这样你就能{{benefit1}}。同样重要的是，你会认识其他班的同学。这会开阔你的眼界。最后，还会安排一个讨论环节。这样你就能{{benefit2}}。",
+              "def": {
+               "activity": {
+                "en": "a speech contest",
+                "cn": "一场演讲比赛"
+               },
+               "benefit1": {
+                "en": "improve your public speaking",
+                "cn": "提高你的公众表达能力"
+               },
+               "benefit2": {
+                "en": "exchange ideas with others",
+                "cn": "和别人交流想法"
+               }
+              }
+             },
+             {
+              "name": "推荐信",
+              "tip": "主动推荐 · 三要点全部动作 + 效果",
+              "en": "One point worth noting is that this book explains ideas in plain language. By doing so, you can grasp the basics quickly. Equally importantly, it includes many real-life examples. This will help you apply what you learn. Finally, it offers exercises after each chapter. By doing so, you can {{benefit}}.",
+              "cn": "值得注意的一点是，这本书用通俗语言讲解观点。这样你就能快速掌握基础知识。同样重要的是，它包含很多真实案例。这会帮你学以致用。最后，每章后面都有练习。这样你就能{{benefit}}。",
+              "def": {
+               "benefit": {
+                "en": "check your progress step by step",
+                "cn": "一步步检验自己的进步"
+               }
+              }
+             },
+             {
+              "name": "询问信",
+              "tip": "主动询问 · 三要点全部动作 + 效果",
+              "en": "One point worth noting is that you could send me the application form. By doing so, I can prepare the required documents in time. Equally importantly, please let me know the deadline. This will help me arrange my schedule. Finally, you might share the contact information. By doing so, I can reach the right person directly.",
+              "cn": "值得注意的一点是，你可以把申请表发给我。这样我就能及时准备所需材料。同样重要的是，请告诉我截止时间。这会帮我安排时间。最后，你可以提供联系方式。这样我就能直接联系到负责人。",
+              "def": {}
+             }
+            ],
         'pool_groups': [
             {'name': '建议·三步法', 'desc': '做起来 → 做好 → 做稳，建议信主力'},
             {'name': '介绍·说明', 'desc': '活动 / 作品 / 传统 / 趋势'},
@@ -1142,15 +1362,42 @@ FUNC_CARDS = [
         },
         # 2026-12-02：三套场景收尾（与第二段的场景骨架配套，含落款）。
         'skeletons': [
-            {'name': '建议信', 'tip': '建议有用 + 后续联系 + 落款，固定两句正文',
-             'en': 'I hope you will find these suggestions practical and easy to follow. Should you have any further questions, please feel free to contact me.\nYours sincerely,\nLi Ming',
-             'cn': '希望你觉得这些建议实用、好操作。如有任何问题，请随时联系我。\n你真诚的，\n李明'},
-            {'name': '通知邀请', 'tip': '欢迎参加 + 报名提醒 + 组织方落款，固定两句正文',
-             'en': 'Everyone is welcome to participate. We would appreciate it if you could sign up before Thursday.\nThe Student Union',
-             'cn': '欢迎大家参加。如能周四前报名，我们将不胜感激。\n学生会'},
-            {'name': '倡议书', 'tip': '从小事做起 + 共同目标 + 个人落款，固定两句正文',
-             'en': 'Let us start with small steps and stick to them. Together, we can build a greener and more sustainable campus.\nYours,\nLi Ming',
-             'cn': '让我们从小事做起，并坚持下去。齐心协力，我们就能建设更绿色、更可持续的校园。\n你的，\n李明'},
+             {
+              "name": "建议信",
+              "tip": "建议有用 + 追问 + 期待回信，固定两句正文",
+              "en": "I hope these suggestions prove practical, and please let me know if you have any questions. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+              "cn": "希望这些建议切实可行，如有问题请告诉我。期待很快收到你的回信。\n你真诚的，\n李明"
+             },
+             {
+              "name": "通知邀请",
+              "tip": "恳请接受 + 期待回信，固定两句正文",
+              "en": "We would appreciate it very much if you could accept our invitation. I am looking forward to hearing from you soon.\nThe Student Union",
+              "cn": "如蒙应邀，我们将不胜感激。期待很快收到你的回信。\n学生会"
+             },
+             {
+              "name": "倡议书",
+              "tip": "呼吁同行 + 共同目标，固定两句正文",
+              "en": "I hope everyone can join us in this meaningful cause. Together, we can build a greener and more sustainable campus.\nYours,\nLi Ming",
+              "cn": "希望大家都能加入这项有意义的事业。齐心协力，我们就能建设更绿色、更可持续的校园。\n你的，\n李明"
+             },
+             {
+              "name": "邀请信",
+              "tip": "期待参加 + 期待回信，固定两句正文",
+              "en": "I would be delighted if you could join us. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+              "cn": "如果你能参加，我会非常高兴。期待很快收到你的回信。\n你真诚的，\n李明"
+             },
+             {
+              "name": "推荐信",
+              "tip": "推荐有用 + 期待回信，固定两句正文",
+              "en": "I hope my recommendation will be helpful to you. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+              "cn": "希望我的推荐对你有帮助。期待很快收到你的回信。\n你真诚的，\n李明"
+             },
+             {
+              "name": "询问信",
+              "tip": "感谢协助 + 期待回信，固定两句正文",
+              "en": "Thank you in advance for your time and assistance. I am looking forward to hearing from you soon.\nYours sincerely,\nLi Ming",
+              "cn": "提前感谢你的时间与协助。期待很快收到你的回信。\n你真诚的，\n李明"
+             }
         ],
         'pool_groups': [
             {'name': '期待回复', 'desc': '按题目要求挑一条'},
