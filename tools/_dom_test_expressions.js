@@ -26,21 +26,6 @@ win.fetch = url => {
 // jsdom 无 clipboard：捕获 execCommand，确认复制动作被触发
 let copied = false;
 win.document.execCommand = cmd => { if (cmd === 'copy') copied = true; return true; };
-// jsdom 无 Blob.text / createObjectURL：捕获导出下载的文件名与内容
-let exportedFile = null, exportedText = null;
-win.URL.createObjectURL = blob => { exportedFile = blob; return 'blob:fake'; };
-win.URL.revokeObjectURL = () => {};
-const realBlob = win.Blob;
-win.Blob = class extends realBlob {
-  constructor(parts, opts) { super(parts, opts); parts.forEach(p => { exportedText = String(p); }); }
-};
-let downloadedName = null;
-win.HTMLAnchorElement.prototype.click = function () { if (this.download) downloadedName = this.download; };
-// jsdom 无 FileReader：直接同步把 result 塞给 onload
-win.FileReader = class {
-  readAsText(file) { this.result = file.__text; if (this.onload) this.onload(); }
-};
-const makeFile = text => ({ __text: text });
 try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常: ' + e.message + '\n' + e.stack); }
 
 (async () => {
@@ -124,36 +109,10 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   if (d.querySelectorAll('#exList .ex-item').length !== 1) fail('只看收藏筛选失败'); else pass('只看收藏：1 条');
   d.getElementById('exClear').dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
 
-  // 3a. 收藏跨设备迁移：导出 JSON 文件 / 导入合并去重 / 非法文件不炸
-  click(d.getElementById('exExportFav'));
-  if (!downloadedName || !/^词句练习收藏-\d{4}-\d{2}-\d{2}\.json$/.test(downloadedName)) fail('导出未下载 JSON: ' + downloadedName);
-  else pass('导出收藏下载 JSON 文件：' + downloadedName);
-  let exp;
-  try { exp = JSON.parse(exportedText); } catch (e) { fail('导出非 JSON: ' + exportedText); }
-  if (!Array.isArray(exp) || exp.length !== 1 || !exp[0].includes('|')) fail('导出收藏格式异常: ' + exportedText);
-  else pass('导出格式合法：en|zh 字符串数组');
-  const favKey0 = exp[0];
-  const favFile = d.getElementById('exFavFile');
-  if (!favFile || favFile.type !== 'file') fail('缺文件选择 input');
-  else pass('导入走 type=file 选择器');
-  win.localStorage.setItem('ex_fav_v1', JSON.stringify([]));
-  win.exToggleFav(favKey0);
-  Object.defineProperty(favFile, 'files', { value: [makeFile(JSON.stringify([favKey0, favKey0, 'not-a-key']))], configurable: true });
-  favFile.dispatchEvent(new win.Event('change', { bubbles: true }));
-  const afterImport = JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]');
-  if (afterImport.length !== 1 || afterImport[0] !== favKey0) fail('导入合并去重失败: ' + JSON.stringify(afterImport));
-  else pass('导入 JSON：去重 + 过滤非法键 + 保留已有');
-  // 整份备份 JSON 也能被这里导入
-  win.localStorage.setItem('ex_fav_v1', JSON.stringify([]));
-  Object.defineProperty(favFile, 'files', { value: [makeFile(JSON.stringify([{ version: 1, expressions_fav: [favKey0] }]))], configurable: true });
-  favFile.dispatchEvent(new win.Event('change', { bubbles: true }));
-  if (JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]').length !== 1) fail('整份备份 JSON 导入失败');
-  else pass('导入：整份备份 JSON 也能识别');
-  Object.defineProperty(favFile, 'files', { value: [makeFile('{bad')], configurable: true });
-  favFile.dispatchEvent(new win.Event('change', { bubbles: true }));
-  const badKept = JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]');
-  if (badKept.length !== 1 || badKept[0] !== favKey0) fail('非法文件污染了收藏: ' + JSON.stringify(badKept));
-  else pass('非法文件被拒绝且不污染收藏');
+  // 3a. 收藏导出/导入已统一到首页「导出备份」，本页不再有独立按钮
+  if (d.getElementById('exExportFav') || d.getElementById('exImportFav') || d.getElementById('exFavFile')) {
+      fail('词句练习页仍残留导出/导入按钮');
+  } else pass('词句练习页无独立导出/导入按钮（统一走首页备份）');
 
   // 4. 仿写练习：题数 / 切题 / 草稿留存 / 参考写法
   win.exSwitchTab('practice');
