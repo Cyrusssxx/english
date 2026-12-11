@@ -678,7 +678,8 @@
      "tier": "ammo",
      "must": false,
      "freq": 2,
-     "tag": "询问"
+     "tag": "询问",
+     "hidden": true
     },
     {
      "en": "I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.",
@@ -716,7 +717,8 @@
      "tier": "ammo",
      "must": false,
      "freq": 2,
-     "tag": "来意·邀请"
+     "tag": "来意·邀请",
+     "hidden": true
     },
     {
      "en": "On behalf of the Students' Union, I would like to inform you of the details of {{topic}}.",
@@ -724,7 +726,8 @@
      "tier": "ammo",
      "must": false,
      "freq": 2,
-     "tag": "来意·通知"
+     "tag": "来意·通知",
+     "hidden": true
     },
     {
      "en": "I would like to introduce {{topic}} and invite you to {{join}} it.",
@@ -803,7 +806,8 @@
      "tier": "ammo",
      "must": false,
      "freq": 2,
-     "tag": "具体展开"
+     "tag": "具体展开",
+     "hidden": true
     },
     {
      "en": "It is advisable to {{task}} before reaching a final decision.",
@@ -964,7 +968,8 @@
      "tier": "ammo",
      "must": false,
      "freq": 2,
-     "tag": "具体展开"
+     "tag": "具体展开",
+     "hidden": true
     }
    ]
   },
@@ -1149,7 +1154,8 @@
      "tier": "ammo",
      "must": false,
      "freq": 3,
-     "tag": "收尾"
+     "tag": "收尾",
+     "hidden": true
     },
     {
      "en": "Thank you for your time and attention, and I look forward to your positive response.",

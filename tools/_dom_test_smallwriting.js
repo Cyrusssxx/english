@@ -114,6 +114,66 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     fail('p1s2 末尾缺双动词来意句（或误设为必背）');
   else pass('p1s2 末尾双动词来意句就位（ammo，不动必背数）');
 
+  // 9. 句池功能重复句隐藏（2026-12-11）：每组保留好句、藏次句；只过滤检索页，不破坏引用
+  const HIDDEN = [
+    ['p1s2', 11, 'On behalf of the Students\' Union, I would like to invite'],
+    ['p1s2', 12, 'On behalf of the Students\' Union, I would like to inform'],
+    ['p1s2', 8, 'I would appreciate the chance to discuss'],
+    ['p2_advice_s2', 2, 'It would be wise to {{action}} regularly'],
+    ['p2_congrats_s2', 1, 'As far as {{topic}} is concerned, your success'],
+    ['p3', 1, 'You are kindly requested to {{expect}}'],
+  ];
+  const KEEP = [
+    ['p1s2', 6, 'It gives me great pleasure to invite you'],
+    ['p1s2', 2, 'In order to further promote'],
+    ['p1s2', 0, 'This letter concerns'],
+    ['p2_advice_s2', 1, 'In particular, you are advised to {{action}} around'],
+    ['p2_congrats_s2', 0, 'To be more specific, your outstanding achievement'],
+    ['p3', 0, 'I would appreciate it very much if you could {{expect}}'],
+  ];
+  const bankOf = id => (data.banks || []).find(b => b.id === id);
+  const badHide = [], badKeep = [];
+  HIDDEN.forEach(([bid, i, pre]) => {
+    const it = bankOf(bid).items[i];
+    if (!it.hidden || !it.en.startsWith(pre)) badHide.push(bid + '#' + i);
+  });
+  KEEP.forEach(([bid, i, pre]) => {
+    const it = bankOf(bid).items[i];
+    if (it.hidden || !it.en.startsWith(pre)) badKeep.push(bid + '#' + i);
+  });
+  if (badHide.length) fail('该隐藏未隐藏/文本错位: ' + badHide.join(','));
+  else pass('6 组次句均 hidden:true');
+  if (badKeep.length) fail('保留句被误藏/文本错位: ' + badKeep.join(','));
+  else pass('6 组保留句仍可见');
+  const hiddenTierBad = HIDDEN.filter(([bid, i]) => {
+    const t = bankOf(bid).items[i].tier;
+    return t === 'core' || t === 'must';
+  });
+  if (hiddenTierBad.length) fail('隐藏了必背句: ' + hiddenTierBad.map(x => x[0] + '#' + x[1]).join(','));
+  else pass('隐藏句全是 ammo，不进必背清单');
+
+  // 检索页 DOM：隐藏句文本不出现，保留句出现
+  const bankText = [...d.querySelectorAll('#swBankBlock .sw-line')].map(x => x.textContent).join('\n');
+  const visibleHidden = HIDDEN.filter(([bid, i, pre]) => bankText.indexOf(pre.replace('{{', '')) >= 0);
+  if (visibleHidden.length) fail('检索页仍显示隐藏句: ' + visibleHidden.map(x => x[0] + '#' + x[1]).join(','));
+  else pass('检索页不渲染 6 句隐藏句（保留句已由数据层断言）');
+
+  // 整信引用不受影响（数据层）：src 指向 hidden 句的 row，en 仍完整保留
+  // 默认视图只渲染 intro 一种类型，DOM 层查 inquire/notice 会假阳性，故走数据层
+  const letters = data.letters;
+  const hiddenRefs = [];
+  Object.keys(letters).forEach(t => {
+    [].concat(letters[t].rows || [], ...(letters[t].variants || []).map(v => v.rows || [])).forEach(r => {
+      const m = /^(p\w+)#(\d+)$/.exec(r[0] || '');
+      if (!m) return;
+      const it = bankOf(m[1]).items[Number(m[2])];
+      if (it && it.hidden) hiddenRefs.push(t + '/' + r[0] + (r[1] ? '（正文在）' : '（正文缺失!）'));
+    });
+  });
+  const lost = hiddenRefs.filter(x => /缺失/.test(x));
+  if (lost.length) fail('hidden 句的整信正文丢失: ' + lost.join(','));
+  else pass('hidden 句的整信引用仍在（' + hiddenRefs.length + ' 处，正文完整）');
+
   console.log(ok ? '\nALL PASS' : '\nSOME FAILED');
   process.exit(ok ? 0 : 1);
 })();
