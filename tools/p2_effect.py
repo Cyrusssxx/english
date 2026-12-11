@@ -16,16 +16,16 @@
 """
 P2_OVERRIDES = {
     'advice': [
-        ('One point worth noting is that reading English articles daily can build up your vocabulary. By doing so, you grasp the key expressions faster.',
-         '值得注意的一点是，每天读英语文章能积累词汇。这样你能更快掌握关键表达。'),
-        ('Equally importantly, keeping a translation journal helps you notice your weak points. This will help you make steady progress.',
-         '同样重要的是，坚持写翻译日记能让你发现薄弱环节。这会帮你稳步进步。'),
+        ('One point worth noting is that wide reading can build up your vocabulary. By doing so, you grasp the key expressions faster.',
+         '值得注意的一点是，广泛阅读能积累词汇。这样你能更快掌握关键表达。'),
+        ('Equally importantly, taking notes of your mistakes helps you notice your weak points. This will help you make steady progress.',
+         '同样重要的是，记下自己的错误能让你发现薄弱环节。这会帮你稳步进步。'),
         ('Finally, you might as well ask your teacher for feedback. You will soon notice a real difference.',
          '最后，你不妨请老师给些反馈。你很快就能看到实实在在的变化。'),
     ],
     'invite': [
-        ('One point worth noting is that {{topic}} will open with a short play by our drama club. You will have a chance to {{gain}}.',
-         '值得注意的一点是，{{topic}}将以我们戏剧社的一出短剧开场。你将有机会{{gain}}。'),
+        ('One point worth noting is that {{topic}} will open with a short performance. You will have a chance to {{gain}}.',
+         '值得注意的一点是，{{topic}}将以一场简短表演开场。你将有机会{{gain}}。'),
         ('Equally importantly, you can {{task}} during the event. This will prove immensely beneficial to you.',
          '同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。'),
         ('Finally, your presence will enrich {{topic}}. This will help you {{benefit}}.',
@@ -64,8 +64,8 @@ P2_OVERRIDES = {
          '最后，如能尽快换货或全额退款，我将不胜感激。这样的处理能恢复我的信心。'),
     ],
     'intro': [
-        ('One point worth noting is that {{topic}} is a showcase of {{feature}}. It offers a close look at traditional crafts.',
-         '值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏传统工艺。'),
+        ('One point worth noting is that {{topic}} is a showcase of {{feature}}. It offers a close look at the exhibits.',
+         '值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏展品。'),
         ('Equally importantly, it covers {{aspect1}}, which enables {{audience}} to {{gain1}} efficiently. This makes the visit truly worthwhile.',
          '同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这让参观变得很值得。'),
         ('Finally, these features make {{topic}} an ideal choice for {{audience}}. It can fully meet your needs.',
@@ -80,12 +80,12 @@ P2_OVERRIDES = {
          '最后，全体{{audience}}须遵守{{requirement}}。这能确保{{topic}}有序进行。'),
     ],
     'inquire': [
-        ('One point worth noting is that I am eager to know how to adapt to local customs. Concrete examples from your experience would make things much clearer.',
-         '值得注意的一点是，我很想知道如何适应当地风俗。你经历中的具体例子会让事情清楚很多。'),
-        ('Equally importantly, I wonder whether my plan is practically feasible. A quick look at my itinerary would save me from costly mistakes.',
-         '同样重要的是，我想知道我的计划是否切实可行。帮我看一下行程能让我少犯代价高的错误。'),
-        ('Finally, your experience in this field is widely recognized. Tips on local etiquette would help me fit in quickly.',
-         '最后，你在此领域的经验广受认可。本地礼仪方面的建议能帮我很快融入。'),
+        ('One point worth noting is that I am eager to know how to adapt to {{topic}}. Concrete examples from your experience would make things much clearer.',
+         '值得注意的一点是，我很想知道如何适应{{topic}}。你经历中的具体例子会让事情清楚很多。'),
+        ('Equally importantly, I wonder whether my plan is practically feasible. Your comments on it would save me from costly mistakes.',
+         '同样重要的是，我想知道我的计划是否切实可行。你的意见能让我少犯代价高的错误。'),
+        ('Finally, your experience in this field is widely recognized. Your advice on local practice would help me fit in quickly.',
+         '最后，你在此领域的经验广受认可。你关于当地做法的建议能帮我很快融入。'),
     ],
     'opinion': [
         ('One point worth noting is that I was impressed by the emotional nuance in your narrative, especially {{detail}}. It moved me deeply.',
