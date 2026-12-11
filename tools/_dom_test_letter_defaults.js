@@ -38,6 +38,11 @@ const clickType = id => { const b = d.querySelector('#swTypeTabs [data-t="' + id
   const data = JSON.parse(swjson);
   const types = (data.types || []).map(t => t.id);
 
+  // 0. 10 型整信主题词两两不同（2026-12-11：此前 invite/thanks/congrats 全撞 notice 演讲比赛）
+  const topics = types.map(t => data.letters[t].topic_def.en);
+  if (new Set(topics).size !== topics.length) fail('整信主题词重复: ' + topics.join(' | '));
+  else pass('10 型整信主题词两两不同');
+
   // 1. 每种类型：正文 + 段译均无空槽
   const empty = [];
   const noDef = [];
@@ -58,8 +63,8 @@ const clickType = id => { const b = d.querySelector('#swTypeTabs [data-t="' + id
   clickType('invite');
   await wait(30);
   let s = d.getElementById('swLetter').textContent || '';
-  if (!/have a chance to practise public speaking/.test(s)) fail('invite gain 默认词不是演讲语境动词短语');
-  else pass('invite gain 默认词动词短语（演讲语境），接在 to 后通顺');
+  if (!/have a chance to enjoy a lively stage performance/.test(s)) fail('invite gain 默认词不是戏剧节语境动词短语');
+  else pass('invite gain 默认词动词短语（戏剧节语境），接在 to 后通顺');
   if (/translation techniques|take an online course/.test(s)) fail('invite 残留翻译技巧/网课错配');
   else pass('invite 无翻译技巧/网课错配');
   if (!/help you build up your confidence/.test(s)) fail('invite benefit 默认词未接 help you');

@@ -53,19 +53,23 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!d0.alts.every(a => a.en && a.cn)) fail('替换项缺 en 或 cn');
   pass('data-swap 合法，orig=' + d0.orig + '，alts ' + d0.alts.length + ' 条');
 
-  // 3. 默认正文仍是 One point worth noting is that（用户拍板保留），气泡候选含 Notably
+  // 3. 默认正文仍是 One point worth noting is that（用户拍板保留）；
+  //    气泡候选 2026-12-11 换成直接切入说法（As for 已引出，别再叠加"值得注意"）
   const allOrig = links.map(el => { try { return JSON.parse(el.getAttribute('data-swap')).orig; } catch (e) { return ''; } });
   if (!allOrig.includes('One point worth noting is that')) fail('默认第一点衔接词不在替换表里');
   const onePt = links.find(el => (el.getAttribute('data-swap') || '').indexOf('One point worth noting is that') >= 0);
   if (!onePt) fail('找不到 One point worth noting is that 替换点');
   else {
     const alts = JSON.parse(onePt.getAttribute('data-swap')).alts.map(a => a.en);
-    ['Notably,', 'It is worth noting that', 'First and foremost,'].forEach(x => {
+    ['In the first place,', 'First of all,', 'The first point is that'].forEach(x => {
       if (!alts.includes(x)) fail('第一点候选缺 ' + x);
+    });
+    ['It is worth noting that', 'Notably,', 'First and foremost,', 'Above all,', 'In particular,'].forEach(x => {
+      if (alts.includes(x)) fail('第一点候选仍是冗余引出词: ' + x);
     });
     if (alts.includes('Last but not least,')) fail('第一点候选混入已删的 Last but not least');
   }
-  pass('默认第一点保留，含 Notably / It is worth noting that / First and foremost，无 Last but not least');
+  pass('默认第一点保留；候选为直接切入说法，无"值得注意"类叠加、无 Last but not least');
 
   // 4. 衔接词本体仍可逐词点译（.sw-w），且点词带 data-cx 语境义
   const words = onePt.querySelectorAll('.sw-w');

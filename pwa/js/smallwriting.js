@@ -117,12 +117,12 @@ const SW_HANDOUT_THREE = [
 ];
 
 const SW_LINKER_ALTS = {
-    'One point worth noting is that': { tag: '第一点 · 换说法', tips: '默认保留；下面同档，直接接原句后半段', alts: [
-        { en: 'It is worth noting that', cn: '值得注意的是，……（It 形式主语，最稳）' },
-        { en: 'Notably,', cn: '值得注意的是，……（1 词，最短）' },
-        { en: 'In particular,', cn: '具体而言，……（2 词，好写）' },
-        { en: 'First and foremost,', cn: '首先也是最重要的，……（和 Finally 呼应）' },
-        { en: 'Above all,', cn: '最重要的是，……（2 词，短且有分量）' }
+    'One point worth noting is that': { tag: '第一点 · 换说法', tips: 'As for 已引出安排，这里换成直接切入的说法；接原句后半段', alts: [
+        { en: 'In the first place,', cn: '首先，……（讲义三点框架原句，直接切入）' },
+        { en: 'First of all,', cn: '首先，……（3 词，最直白）' },
+        { en: 'The first point is that', cn: '第一点是，……（名词化，接从句）' },
+        { en: 'To start with,', cn: '首先，……（2 词，好写）' },
+        { en: 'For one thing,', cn: '一方面，……（和 For another 呼应）' }
     ] },
     'Equally importantly,': { tag: '第二点 · 换说法', tips: '递进衔接；和 Beyond that 同档', alts: [
         { en: 'Beyond that,', cn: '除此之外，……' },

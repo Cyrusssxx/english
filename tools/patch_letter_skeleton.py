@@ -131,8 +131,9 @@ def main():
         n = wc(body)
         if n < 100:
             errs.append('%s 正文仅 %d 词（应 ≥100）' % (tid, n))
-        if n > 140:
-            errs.append('%s 正文 %d 词（应 ≤140，用户「不用到 150」）' % (tid, n))
+        # 2026-12-11 用户明确「超了一点点不用管」：145 为兜底，别为压词数牺牲句子具体度
+        if n > 145:
+            errs.append('%s 正文 %d 词（应 ≤145）' % (tid, n))
         # 三要点：每行必须「动作句. + 效果句.」两句，且每句 ≤22 词
         for i in (3, 4, 5):
             en = rows[i][1]
@@ -148,8 +149,8 @@ def main():
             if len(vr['rows']) != 8:
                 errs.append('%s:%s 句数=%d（应为 8）' % (tid, vr['id'], len(vr['rows'])))
             n = wc(' '.join(r[1] for r in vr['rows']))
-            if n > 140:
-                errs.append('%s:%s 正文 %d 词（应 ≤140）' % (tid, vr['id'], n))
+            if n > 145:
+                errs.append('%s:%s 正文 %d 词（应 ≤145）' % (tid, vr['id'], n))
             print('  %-9s [%s] 8 句 · %3d 词' % (tid, vr['id'], n))
     print('  steps %d 条（公私判定已插入）' % len(data['steps']))
     if errs:

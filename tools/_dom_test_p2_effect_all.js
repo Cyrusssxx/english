@@ -55,10 +55,10 @@ function wc(s) { return (s.match(/[A-Za-z0-9][A-Za-z0-9'-]*/g) || []).length; }
       en.split(/(?<=[.!?])\s+/).forEach(s => { if (wc(s) > 22) letterBad.push(t + ' row' + ri + ' 单句超22词'); });
     });
     const total = wc(L.rows.map(r => r[1]).join(' '));
-    if (total < 85 || total > 140) letterBad.push(t + ' 词数 ' + total + ' 越界');
+    if (total < 85 || total > 145) letterBad.push(t + ' 词数 ' + total + ' 越界');
   });
   if (letterBad.length) fail('整信正文: ' + letterBad.slice(0, 6).join(' | '));
-  else pass('整信 10 型 × 3 要点动作+效果、三衔接词固定、词数 85-140');
+  else pass('整信 10 型 × 3 要点动作+效果、三衔接词固定、词数 85-145');
 
   // 3. 押题 19 篇：主体块每个含 One point/Equally/Finally 的行都必须有第二句效果
   const t1 = yati.groups.find(g => g.id === 't1');

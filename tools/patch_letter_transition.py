@@ -1,5 +1,9 @@
 # -*- coding: utf-8 -*-
-"""整信第二段过渡句去空泛：把「如下/值得注意」式引出换成带具体信息的句子（幂等）。
+"""【2026-12-11 已废弃，勿重跑】用户随后明确要保留 invite/notice 的
+"As for the planned event, the main arrangements are as follows."，真源已恢复此句；
+重跑本脚本会把这句再次替换掉。保留文件仅作历史记录。
+
+整信第二段过渡句去空泛：把「如下/值得注意」式引出换成带具体信息的句子（幂等）。
 
 2026-12-11 用户反馈：
   invite/notice 的 p2s1 = "As for the planned event, the main arrangements are as follows."

@@ -86,18 +86,18 @@ const wc = s => (String(s || '').trim().split(/\s+/).filter(x => /[A-Za-z0-9]/.t
   if (hit.length) fail('整信残留旧衔接词: ' + hit.join(', '));
   else pass('整信正文旧衔接词清零（' + legacy.length + ' 种全部不再出现）');
 
-  // 4. cn_paras 三段齐全 + 正文 100..140 词
+  // 4. cn_paras 三段齐全 + 正文 100..145 词
   const cnBad = [], wordBad = [];
   TYPES.forEach(t => {
     const L = sw.letters[t];
     if ((L.cn_paras || []).length !== 3) cnBad.push(t);
     const n = wc(L.rows.map(r => r[1]).join(' '));
-    if (n < 100 || n > 140) wordBad.push(t + '=' + n);
+    if (n < 100 || n > 145) wordBad.push(t + '=' + n);
   });
   if (cnBad.length) fail('cn_paras 段数不对: ' + cnBad.join(','));
   else pass('10 型 cn_paras 均为 3 段');
-  if (wordBad.length) fail('正文词数越界（应 100..140）: ' + wordBad.join(','));
-  else pass('10 型正文均 100..140 词');
+  if (wordBad.length) fail('正文词数越界（应 100..145）: ' + wordBad.join(','));
+  else pass('10 型正文均 100..145 词');
 
   // 4b. 三要点每行「动作句 + 效果句」两句，单句 ≤22 词（2026-12-11 用户要求）
   const p2Bad = [];

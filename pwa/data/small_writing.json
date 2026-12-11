@@ -847,8 +847,8 @@
    "label": "第二段 · 邀请类 第二句",
    "items": [
     {
-     "en": "One point worth noting is that {{topic}} features contestants' speeches and judges' comments. You will have a chance to {{gain}}.",
-     "cn": "值得注意的一点是，{{topic}}设有选手演讲和评委点评环节。你将有机会{{gain}}。",
+     "en": "One point worth noting is that {{topic}} will open with a short play by our drama club. You will have a chance to {{gain}}.",
+     "cn": "值得注意的一点是，{{topic}}将以我们戏剧社的一出短剧开场。你将有机会{{gain}}。",
      "tier": "must",
      "must": true,
      "freq": 3,
@@ -1284,8 +1284,8 @@
    "label": "第二段 · 询问类 第二句（想问什么）",
    "items": [
     {
-     "en": "One point worth noting is that I am eager to know how to adapt to local customs. Your advice would help me greatly.",
-     "cn": "值得注意的一点是，我很想知道如何适应当地风俗。你的建议会大有帮助。",
+     "en": "One point worth noting is that I am eager to know how to adapt to local customs. Concrete examples from your experience would make things much clearer.",
+     "cn": "值得注意的一点是，我很想知道如何适应当地风俗。你经历中的具体例子会让事情清楚很多。",
      "tag": "具体展开",
      "tier": "must",
      "must": true,
@@ -1543,13 +1543,13 @@
     ],
     [
      "p2s1#2",
-     "The contest is open to all students and promises to be both lively and rewarding.",
-     "比赛面向全体学生，必将热闹而有益。"
+     "As for the planned event, the main arrangements are as follows.",
+     "至于本次活动，具体安排如下。"
     ],
     [
      "p2_invite_s2#0",
-     "One point worth noting is that {{topic}} features contestants' speeches and judges' comments. You will have a chance to {{gain}}.",
-     "值得注意的一点是，{{topic}}设有选手演讲和评委点评环节。你将有机会{{gain}}。"
+     "One point worth noting is that {{topic}} will open with a short play by our drama club. You will have a chance to {{gain}}.",
+     "值得注意的一点是，{{topic}}将以我们戏剧社的一出短剧开场。你将有机会{{gain}}。"
     ],
     [
      "p2_invite_s3#0",
@@ -1574,21 +1574,21 @@
    ],
    "cn_paras": [
     "希望你收到这封信时心情愉快。很高兴邀请你参加{{topic}}。",
-    "比赛面向全体学生，必将热闹而有益。值得注意的一点是，{{topic}}设有选手演讲和评委点评环节。你将有机会{{gain}}。同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。最后，你的到来会让{{topic}}更加精彩。这也能帮你{{benefit}}。",
+    "至于本次活动，具体安排如下。值得注意的一点是，{{topic}}将以我们戏剧社的一出短剧开场。你将有机会{{gain}}。同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。最后，你的到来会让{{topic}}更加精彩。这也能帮你{{benefit}}。",
     "我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。"
    ],
    "topic_def": {
-    "en": "our English speech contest",
-    "cn": "我们的英语演讲比赛"
+    "en": "an English drama festival",
+    "cn": "一场英语戏剧节"
    },
    "defs": {
     "gain": {
-     "en": "practise public speaking",
-     "cn": "练习公众演讲"
+     "en": "enjoy a lively stage performance",
+     "cn": "欣赏生动的舞台表演"
     },
     "task": {
-     "en": "watch other contestants",
-     "cn": "观摩其他选手"
+     "en": "watch other performances",
+     "cn": "观摩其他剧目"
     },
     "benefit": {
      "en": "build up your confidence",
@@ -1645,8 +1645,8 @@
     "再次向你致以诚挚的谢意，并衷心希望我们能保持密切联系。感谢你的宝贵时间与长久善意，祝你一切顺遂。"
    ],
    "topic_def": {
-    "en": "my preparation for the speech contest",
-    "cn": "我为演讲比赛所做的准备"
+    "en": "my exchange semester",
+    "cn": "我的交换学期"
    }
   },
   "congrats": {
@@ -1698,13 +1698,13 @@
     "我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。愿你在未来的各项追求中继续斩获更辉煌的成就。"
    ],
    "topic_def": {
-    "en": "the English speech contest",
-    "cn": "英语演讲比赛"
+    "en": "the school basketball tournament",
+    "cn": "校内篮球赛"
    },
    "defs": {
     "achievement": {
-     "en": "the final round",
-     "cn": "决赛"
+     "en": "the championship game",
+     "cn": "冠军争夺赛"
     },
     "quality": {
      "en": "perseverance and talent",
@@ -1842,8 +1842,8 @@
     ],
     [
      "p2_intro_s3#0",
-     "Equally importantly, it covers {{aspect1}}, which enables {{audience}} to {{gain1}} efficiently. This makes it highly practical.",
-     "同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这使它非常实用。"
+     "Equally importantly, it covers {{aspect1}}, which enables {{audience}} to {{gain1}} efficiently. This makes the visit truly worthwhile.",
+     "同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这让参观变得很值得。"
     ],
     [
      "p2_intro_s4#0",
@@ -1863,7 +1863,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。在这封信里，我想把{{topic}}作为一个极具价值的绝佳选项介绍给你。",
-    "它汇集了如今已不多见的传统技艺。值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏传统工艺。同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这使它非常实用。最后，这些特点使{{topic}}成为{{audience}}的理想选择。它能充分满足你的需求。",
+    "它汇集了如今已不多见的传统技艺。值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏传统工艺。同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这让参观变得很值得。最后，这些特点使{{topic}}成为{{audience}}的理想选择。它能充分满足你的需求。",
     "我由衷希望你能探究这一机会，亲自体验其独特优势。若需要任何进一步的信息或指引，请随时与我联系。"
    ],
    "variants": [
@@ -1950,8 +1950,8 @@
     ],
     [
      "p2s1#2",
-     "The contest is open to every student, and all are welcome to take part.",
-     "比赛面向全体学生，欢迎所有人参加。"
+     "As for the planned event, the main arrangements are as follows.",
+     "现将本次活动的具体安排通知如下。"
     ],
     [
      "p2_notice_s2#0",
@@ -1981,7 +1981,7 @@
    ],
    "cn_paras": [
     "现将与{{topic}}有关的具体安排通知如下。为进一步推动{{topic}}，学校决定发布以下通知。",
-    "比赛面向全体学生，欢迎所有人参加。值得注意的一点是，{{topic}}将在{{time}}举行。全体{{audience}}均须出席。同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。这些都紧扣主题。最后，全体{{audience}}须遵守{{requirement}}。这能确保{{topic}}有序进行。",
+    "现将本次活动的具体安排通知如下。值得注意的一点是，{{topic}}将在{{time}}举行。全体{{audience}}均须出席。同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。这些都紧扣主题。最后，全体{{audience}}须遵守{{requirement}}。这能确保{{topic}}有序进行。",
     "请你{{expect}}，以便{{topic}}能够得到妥善安排。请仔细查阅本通知，并将有关详情转告给所有相关人员。"
    ],
    "variants": [
@@ -2042,6 +2042,12 @@
    "topic_def": {
     "en": "the annual English speech contest",
     "cn": "一年一度的英语演讲比赛"
+   },
+   "defs": {
+    "expect": {
+     "en": "submit your registration form",
+     "cn": "提交报名表"
+    }
    }
   },
   "inquire": {
@@ -2063,18 +2069,18 @@
     ],
     [
      "p2_inquire_s2#0",
-     "One point worth noting is that I am eager to know how to adapt to local customs. Your advice would help me greatly.",
-     "值得注意的一点是，我很想知道如何适应当地风俗。你的建议会大有帮助。"
+     "One point worth noting is that I am eager to know how to adapt to local customs. Concrete examples from your experience would make things much clearer.",
+     "值得注意的一点是，我很想知道如何适应当地风俗。你经历中的具体例子会让事情清楚很多。"
     ],
     [
      "p2_inquire_s2#1",
-     "Equally importantly, I wonder whether my plan is practically feasible. Your judgment would be invaluable to me.",
-     "同样重要的是，我想知道我的计划是否切实可行。你的判断对我弥足珍贵。"
+     "Equally importantly, I wonder whether my plan is practically feasible. A quick look at my itinerary would save me from costly mistakes.",
+     "同样重要的是，我想知道我的计划是否切实可行。帮我看一下行程能让我少犯代价高的错误。"
     ],
     [
      "p2_inquire_s3#0",
-     "Finally, your experience in this field is widely recognized. Your guidance would prove indispensable to me.",
-     "最后，你在此领域的经验广受认可。你的指引对我不可或缺。"
+     "Finally, your experience in this field is widely recognized. Tips on local etiquette would help me fit in quickly.",
+     "最后，你在此领域的经验广受认可。本地礼仪方面的建议能帮我很快融入。"
     ],
     [
      "p3#0",
@@ -2089,7 +2095,7 @@
    ],
    "cn_paras": [
     "希望收到此信时你一切安好。希望能有机会和你更详细地谈谈{{topic}}。",
-    "我经朋友建议写信，毕竟你比我更了解这方面。值得注意的一点是，我很想知道如何适应当地风俗。你的建议会大有帮助。同样重要的是，我想知道我的计划是否切实可行。你的判断对我弥足珍贵。最后，你在此领域的经验广受认可。你的指引对我不可或缺。",
+    "我经朋友建议写信，毕竟你比我更了解这方面。值得注意的一点是，我很想知道如何适应当地风俗。你经历中的具体例子会让事情清楚很多。同样重要的是，我想知道我的计划是否切实可行。帮我看一下行程能让我少犯代价高的错误。最后，你在此领域的经验广受认可。本地礼仪方面的建议能帮我很快融入。",
     "若您能在百忙之中尽早赐复（如能在{{deadline}}前更好），我将感激不尽。万分感谢您的慷慨与宝贵时间，诚挚期待您的回音。"
    ],
    "topic_def": {

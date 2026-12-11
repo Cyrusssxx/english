@@ -52,7 +52,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#0', 'I hope this letter finds you in good spirits.', '希望你收到这封信时心情愉快。'],
             ['p1s2#6', 'It gives me great pleasure to invite you to {{topic}}.', '很高兴邀请你参加{{topic}}。'],
-            ['p2s1#2', 'The contest is open to all students and promises to be both lively and rewarding.', '比赛面向全体学生，必将热闹而有益。'],
+            ['p2s1#2', 'As for the planned event, the main arrangements are as follows.', '至于本次活动，具体安排如下。'],
             ['p2_invite_s2#0', 'One point worth noting is that I would be delighted to invite you to {{join}} {{topic}}, which will provide you with {{gain}}.', '值得注意的一点是，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。'],
             ['p2_invite_s3#0', 'Equally importantly, by {{task}} during {{topic}}, you will be able to {{gain}}, which will prove immensely beneficial to you.', '同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。'],
             ['p2_invite_s4#0', 'Finally, your distinguished presence will enrich {{topic}} and enable you to {{benefit}} to the fullest.', '最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。'],
@@ -154,7 +154,7 @@ SKELETON_LETTERS = {
         'rows': [
             ['p1s1#2', 'Please be informed of the following arrangements concerning {{topic}}.', '现将与{{topic}}有关的具体安排通知如下。'],
             ['p1s2#2', 'In order to further promote {{topic}}, our school has decided to issue the following notice.', '为进一步推动{{topic}}，学校决定发布以下通知。'],
-            ['p2s1#2', 'The contest is open to every student, and all are welcome to take part.', '比赛面向全体学生，欢迎所有人参加。'],
+            ['p2s1#2', 'As for the planned event, the main arrangements are as follows.', '现将本次活动的具体安排通知如下。'],
             ['p2_notice_s2#0', 'One point worth noting is that {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.', '值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。'],
             ['p2_notice_s3#0', 'Equally importantly, the core agenda of {{topic}} will center around {{content1}}, {{content2}} and {{content3}}, all of which align closely with the overarching theme.', '同样重要的是，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。'],
             ['p2_notice_s4#0', 'Finally, all {{audience}} are requested to strictly abide by {{requirement}}, thereby ensuring that {{topic}} proceeds in an orderly way.', '最后，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。'],
@@ -212,12 +212,13 @@ SKELETON_LETTERS = {
 LETTER_TOPIC_DEFS = {
     'intro':    {'en': 'a traditional Chinese handicraft exhibition', 'cn': '一场中国传统手工艺展'},
     'advice':   {'en': 'how to improve your translation skills', 'cn': '如何提高你的翻译水平'},
+    # 2026-12-11：10 型主题词必须两两不同——此前 invite/thanks/congrats 全撞 notice 的演讲比赛
     'notice':   {'en': 'the annual English speech contest', 'cn': '一年一度的英语演讲比赛'},
-    'invite':   {'en': 'our English speech contest', 'cn': '我们的英语演讲比赛'},
+    'invite':   {'en': 'an English drama festival', 'cn': '一场英语戏剧节'},
     'inquire':  {'en': 'the local customs', 'cn': '当地的风俗习惯'},
     'opinion':  {'en': 'your recent short story', 'cn': '你最近的短篇小说'},
-    'thanks':   {'en': 'my preparation for the speech contest', 'cn': '我为演讲比赛所做的准备'},
-    'congrats': {'en': 'the English speech contest', 'cn': '英语演讲比赛'},
+    'thanks':   {'en': 'my exchange semester', 'cn': '我的交换学期'},
+    'congrats': {'en': 'the school basketball tournament', 'cn': '校内篮球赛'},
     'apology':  {'en': 'the delay in returning your book', 'cn': '归还你的书延误了'},
     'complaint': {'en': 'the laptop I purchased', 'cn': '我购买的笔记本电脑'},
 }
@@ -226,17 +227,21 @@ LETTER_TOPIC_DEFS = {
 # 未列出的 token 仍走 func_defaults。课题卡/句池不受影响——此处只供整信渲染/复制。
 LETTER_DEFS = {
     'invite': {
-        'gain':    {'en': 'practise public speaking', 'cn': '练习公众演讲'},
-        'task':    {'en': 'watch other contestants', 'cn': '观摩其他选手'},
+        'gain':    {'en': 'enjoy a lively stage performance', 'cn': '欣赏生动的舞台表演'},
+        'task':    {'en': 'watch other performances', 'cn': '观摩其他剧目'},
         'benefit': {'en': 'build up your confidence', 'cn': '树立你的信心'},
     },
     'congrats': {
-        'achievement': {'en': 'the final round', 'cn': '决赛'},
+        'achievement': {'en': 'the championship game', 'cn': '冠军争夺赛'},
         'quality':     {'en': 'perseverance and talent', 'cn': '毅力与才华'},
     },
     'intro': {
         'audience': {'en': 'visitors', 'cn': '参观者'},
         'need':     {'en': 'learn about traditional culture', 'cn': '了解传统文化'},
+    },
+    'notice': {
+        # 通知面向全体学生，"回复我以便安排比赛"不成立；报名表才是合理动作。
+        'expect': {'en': 'submit your registration form', 'cn': '提交报名表'},
     },
 }
 
