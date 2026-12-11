@@ -66,7 +66,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
   const p2 = d.getElementById('sw_func_p2');
   const txt = p2 ? p2.textContent : '';
-  if (!txt.includes('Before starting your job search')) fail('三步法「前置准备」默认填词缺失');
+  if (!txt.includes('Before improving your English')) fail('三步法「前置准备」默认填词缺失');
   if (!txt.includes('This way, you can learn useful translation techniques')) fail('三步法「做法→效果」默认填词缺失');
   if (!txt.includes('建议·三步法')) fail('建议·三步法分组标题缺失');
   else pass('用户点名的建议三步法句与分组就位（已填默认词）');
@@ -79,7 +79,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (defs < 6) fail('逐句默认词不足: ' + defs);
   else if (!txt.includes('the university canteen offer more dishes')) fail('缺「重要性→建议」笔记原句');
   else if (!txt.includes('take an online course or seek professional guidance')) fail('缺「做法→效果」笔记原句');
-  else pass('笔记三条主力句（求职/食堂/网课）作为默认词填进模板');
+  else pass('笔记三条主力句（提高英语/食堂/网课）作为默认词填进模板');
 
   const fb = d.getElementById('swFuncBlock');
   if (!fb || fb.tagName !== 'SECTION') fail('功能句区不是默认展开的 section');

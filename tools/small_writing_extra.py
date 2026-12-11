@@ -827,11 +827,11 @@ NOTES_LINKER_FIX = (
 # 句子本身显示填好的词、可点替换；用户选过的词优先，逐句 def 再优先于这张表。
 # 只覆盖功能句卡里出现的 token（34 个），不碰整信背诵/24 句必背的 {{topic}} 逻辑。
 FUNC_DEFAULTS = {
-    'topic': {'en': 'the charity sale', 'cn': '义卖活动'},
+    'topic': {'en': 'this event', 'cn': '这次活动'},
     'task': {'en': 'take an online course', 'cn': '参加在线课程'},
     'goal': {'en': 'improve your translation skills', 'cn': '提高翻译技能'},
     'audience': {'en': 'students', 'cn': '学生'},
-    'action': {'en': 'starting your job search', 'cn': '开始求职'},
+    'action': {'en': 'improving your English', 'cn': '提高你的英语水平'},
     'result': {'en': 'make a wiser choice', 'cn': '做出更明智的选择'},
     'benefit': {'en': 'build up your confidence', 'cn': '建立信心'},
     'reason': {'en': 'a heavy workload', 'cn': '学业负担重'},
@@ -864,6 +864,7 @@ FUNC_DEFAULTS = {
     # 2026-12-02 补：蛋挞包新材料引入的槽位
     'item': {'en': 'a book about Chinese culture', 'cn': '一本关于中国文化的书'},
     'work': {'en': 'the classic Chinese novel The White Snake', 'cn': '中国经典小说《白蛇传》'},
+    'major': {'en': 'Computer Science', 'cn': '计算机科学'},
     # 2026-12-11 补：整信背诵 10 型引入的槽位（此前整信只显示空槽，填默认词后需有词可落）
     'detail': {'en': 'the subtle details', 'cn': '其中的微妙之处'},
     'join': {'en': 'take part in', 'cn': '参加'},
@@ -871,6 +872,7 @@ FUNC_DEFAULTS = {
     'achievement': {'en': 'the speech contest', 'cn': '演讲比赛'},
     'product': {'en': 'laptop', 'cn': '笔记本电脑'},
     'problem': {'en': 'battery life', 'cn': '电池续航'},
+    'social_issue': {'en': 'environmental pollution', 'cn': '环境污染'},
     'subject': {'en': 'a meaningful cause', 'cn': '一项有意义的事业'},
     'aspect1': {'en': 'the origin of the exhibits', 'cn': '展品的来历'},
     'gain1': {'en': 'broaden their horizons', 'cn': '开阔眼界'},
@@ -926,8 +928,8 @@ FUNC_CARDS = [
              {
               "name": "倡议书",
               "tip": "呼吁低碳 / 节约 · 背景影响 + 双动作号召，固定两句正文",
-              "en": "Dear fellow students,\nAs {{problem}} becomes increasingly severe, our daily lives are being affected. I would like to call on everyone to take action and make small changes starting today.",
-              "cn": "亲爱的同学们：\n随着{{problem}}日益严重，我们的日常生活正受到影响。我想号召大家行动起来，从今天做起。",
+              "en": "Dear fellow students,\nAs {{social_issue}} becomes increasingly severe, our daily lives are being affected. I would like to call on everyone to take action and make small changes starting today.",
+              "cn": "亲爱的同学们：\n随着{{social_issue}}日益严重，我们的日常生活正受到影响。我想号召大家行动起来，从今天做起。",
               "def": {
                "problem": {
                 "en": "environmental pollution",
@@ -1018,13 +1020,13 @@ FUNC_CARDS = [
             {'en': 'In response to your inquiry, I would be glad to share some details about {{topic}}.',
              'cn': '针对你的询问，我很乐意分享关于{{topic}}的一些细节。', 'tag': '询问回信', 'cat': '来信意图', 'freq': 2},
             {'en': 'I recently came across an announcement inviting suggestions on how to {{topic}}. I am therefore writing to offer several practical recommendations.', 'cn': '我最近看到一则征集关于如何{{topic}}的建议的通知。因此我写信提出几点切实可行的建议。',
-             'def': {'topic': {'en': 'organize a charity sale on campus', 'cn': '在校内组织一场义卖'}},
+             'def': {'topic': {'en': 'organize a campus reading event', 'cn': '在校内组织一场读书活动'}},
              'tag': '给机构建议', 'cat': '背景提要', 'freq': 2},
             {'en': 'Delighted to learn of your interest in {{topic}}. I would be happy to share some further details with you.', 'cn': '很高兴得知你对{{topic}}感兴趣。我很乐意与你分享更多细节。', 'tag': '介绍', 'cat': '背景提要', 'freq': 3},
             {'en': 'Our university is going to hold {{activity}}, and I would like to invite you to participate.', 'cn': '我们大学将举办{{activity}}，我想邀请你来参加。', 'tag': '通知邀请', 'cat': '通知概况+目的', 'freq': 2},
             {'en': 'Thank you for inviting me to {{task}}. I would be delighted to accept.', 'cn': '感谢你邀请我{{task}}。我很乐意接受。', 'tag': '接受邀请', 'cat': '背景提要', 'freq': 2},
             # 2.27 讲义 §2.1 原文补充（2026-12-11）：被动信背景提要——积极 / 消极 / 通用寒暄
-            {'en': 'Thanks for your email. I am very glad to hear that {{topic}}.', 'cn': '谢谢你的来信。很高兴得知{{topic}}。', 'tag': '积极背景', 'cat': '背景提要', 'freq': 3},
+            {'en': 'Thanks for your email. I am very glad to hear that you are interested in {{topic}}.', 'cn': '谢谢你的来信。很高兴得知你对{{topic}}感兴趣。', 'tag': '积极背景', 'cat': '背景提要', 'freq': 3},
             {'en': 'Thank you for sharing {{topic}} with me. I truly enjoyed it.', 'cn': '感谢你与我分享{{topic}}。我真的很喜欢。', 'tag': '积极背景', 'cat': '背景提要', 'freq': 3},
             {'en': 'I was delighted to receive your email about {{topic}}.', 'cn': '很高兴收到你关于{{topic}}的来信。', 'tag': '积极背景', 'cat': '背景提要', 'freq': 2},
             {'en': "I'm sorry to hear that {{topic}}.", 'cn': '得知{{topic}}，我很难过。', 'tag': '消极背景', 'cat': '背景提要', 'freq': 3},
@@ -1046,7 +1048,7 @@ FUNC_CARDS = [
             {'en': 'I would like to call on everyone to protect the environment.', 'cn': '我想号召大家保护环境。', 'tag': '呼吁', 'cat': '来信意图', 'freq': 2},
             {'en': 'I would like to reply to your email about {{topic}}.', 'cn': '我想回复你关于{{topic}}的来信。', 'tag': '回复', 'cat': '来信意图', 'freq': 2},
             # 2.27 讲义 §2.1 公务信函身份句（不可省，默认学生身份）
-            {'en': 'I am an undergraduate at a university, majoring in {{topic}}.', 'cn': '我是一名大学生，专业是{{topic}}。', 'tag': '学生身份', 'cat': '公务身份句', 'freq': 3},
+            {'en': 'I am an undergraduate at a university, majoring in {{major}}.', 'cn': '我是一名大学生，专业是{{major}}。', 'tag': '学生身份', 'cat': '公务身份句', 'freq': 3},
             {'en': 'I am a student from the department of {{topic}} at a university.', 'cn': '我是某大学{{topic}}系的学生。', 'tag': '学生身份', 'cat': '公务身份句', 'freq': 2},
             {'en': 'I am currently pursuing a degree in {{topic}} at a university.', 'cn': '我目前在大学攻读{{topic}}学位。', 'tag': '学生身份', 'cat': '公务身份句', 'freq': 2},
             {'en': "On behalf of the Students' Union, I would like to write to you.", 'cn': '我代表学生会给你写这封信。', 'tag': '学生会身份', 'cat': '公务身份句', 'freq': 2},
@@ -1166,16 +1168,16 @@ FUNC_CARDS = [
               "cn": "值得注意的一点是，先{{prep}}。这样你就能{{result}}，从而让{{action}}这件事更轻松。同样重要的是，为了{{goal}}，你可以{{task}}。这样你就能{{gain}}。最后，记录下自己的进度。这样你就能保持动力。",
               "def": {
                "action": {
-                "en": "starting your job search",
-                "cn": "开始求职"
+                "en": "improving your English",
+                "cn": "提高你的英语水平"
                },
                "prep": {
                 "en": "learning about the basics",
                 "cn": "了解基础知识"
                },
                "result": {
-                "en": "decide where you would like to work",
-                "cn": "决定想去哪里工作"
+                "en": "make steady progress",
+                "cn": "稳步进步"
                },
                "goal": {
                 "en": "improve your translation skills",
@@ -1276,9 +1278,9 @@ FUNC_CARDS = [
             # 同一 token 在不同句子词性不同（action 一动名词一动词原形），故必须逐句配。
             {'en': 'Before {{action}}, it is worth {{prep}}, so that {{result}}.',
              'cn': '在{{action}}之前，先{{prep}}是值得的，这样你就能{{result}}。',
-             'def': {'action': {'en': 'starting your job search', 'cn': '开始求职'},
-                     'prep': {'en': 'learning about different cities in China', 'cn': '了解中国不同城市'},
-                     'result': {'en': 'you can decide where you would like to work', 'cn': '决定想去哪里工作'}},
+             'def': {'action': {'en': 'improving your English', 'cn': '提高你的英语水平'},
+                     'prep': {'en': 'learning about the basics', 'cn': '了解基础知识'},
+                     'result': {'en': 'you can make steady progress', 'cn': '稳步进步'}},
              'tag': '前置准备', 'cat': '建议·三步法', 'freq': 3},
             {'en': 'One point worth noting is that {{noun}} is critical for {{audience}} to {{goal}}, so I suggest that {{person}} {{verb}}.',
              'cn': '值得注意的一点是，{{noun}}对{{audience}}{{goal}}至关重要，所以我建议{{person}}{{verb}}。',

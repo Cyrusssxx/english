@@ -39,19 +39,19 @@ const click = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: t
   if (/\{\{[a-z0-9_]+\}\}/.test(raw)) fail('功能句卡仍有空槽: ' + (raw.match(/\{\{[a-z0-9_]+\}\}/g) || []).slice(0, 4));
   else pass('功能句卡全部占位符已默认填词');
 
-  // 2. 逐句默认词优先于全局：第一句 action 用动名词（求职），不取全局同词
+  // 2. 逐句默认词优先于全局：第一句 action 用动名词（提高英语），与全局同词
   const firstEn = p2.querySelector('.wr-sent .wr-sent-en .wr-sent-txt').textContent;
-  if (!firstEn.startsWith('Before starting your job search')) fail('逐句默认词未生效: ' + firstEn.slice(0, 60));
-  if (firstEn.indexOf('starting your job search') < 0 || firstEn.indexOf('learning about different cities in China') < 0) {
+  if (!firstEn.startsWith('Before improving your English')) fail('逐句默认词未生效: ' + firstEn.slice(0, 60));
+  if (firstEn.indexOf('improving your English') < 0 || firstEn.indexOf('learning about the basics') < 0) {
     fail('笔记例句默认词未填进模板: ' + firstEn.slice(0, 80));
-  } else pass('逐句默认词填好（求职/了解城市/决定工作地点）');
+  } else pass('逐句默认词填好（提高英语/基础知识/稳步进步）');
 
   // 3. 默认词芯片带 is-default、保留 data-sw-token，可点
   const defChips = [...p2.querySelectorAll('.sw-fill-ph.is-default')];
   if (!defChips.length || defChips.some(c => !c.dataset.swToken)) fail('默认词芯片缺少 is-default 或 data-sw-token');
   else pass('默认词芯片 ' + defChips.length + ' 个，均可点替换');
   const actionChip = defChips.find(c => c.dataset.swToken === 'action');
-  if (!actionChip || actionChip.textContent !== 'starting your job search') fail('action 芯片未显示逐句默认词');
+  if (!actionChip || actionChip.textContent !== 'improving your English') fail('action 芯片未显示逐句默认词');
 
   // 4. 点默认词 → 弹窗「当前」显示默认词；选一条候选 → 用户词覆盖（is-filled）
   click(actionChip);
@@ -60,7 +60,7 @@ const click = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: t
   if (!pop) fail('点默认词未弹替换窗');
   else {
     const cur = pop.querySelector('.swt-cur').textContent;
-    if (!cur.includes('starting your job search')) fail('弹窗当前值不是默认词: ' + cur);
+    if (!cur.includes('improving your English')) fail('弹窗当前值不是默认词: ' + cur);
     else pass('弹窗当前显示默认词');
     const item = pop.querySelector('.swt-item');
     if (item) {
@@ -82,7 +82,7 @@ const click = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: t
     const pop2 = d.querySelector('.sw-topic-pop');
     if (pop2) { click(pop2.querySelector('.swt-clear')); await wait(80); }
     const back = d.querySelector('#sw_func_p2 [data-sw-token="action"]');
-    if (!back || back.textContent !== 'starting your job search') fail('恢复后未回到默认词: ' + (back && back.textContent));
+    if (!back || back.textContent !== 'improving your English') fail('恢复后未回到默认词: ' + (back && back.textContent));
     else pass('恢复后回到逐句默认词');
   }
 
