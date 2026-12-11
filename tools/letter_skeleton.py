@@ -33,7 +33,7 @@ import os
 SKELETON_LETTERS = {
     'advice': {
         'rows': [
-            ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
+            ['p1s1#0', 'I hope you are finding your studies rewarding.', '希望你近来学习顺利。'],
             ['p1s2#9', 'I would like to offer several suggestions on {{topic}}, which I hope may be of use to you.', '我想就{{topic}}提几点建议，希望能对你有用。'],
             ['p2s1#1', 'To put these ideas into concrete terms, the proposed measures are outlined below.', '为将这些想法落到实处，具体举措列述如下。'],
             ['p2_advice_s2#0', 'One point worth noting is that {{ving}} {{topic}} into practice could help you grasp {{detail}} better.', '值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。'],
@@ -43,14 +43,14 @@ SKELETON_LETTERS = {
             ['p3#2', 'Thank you for your time and attention, and I look forward to your positive response.', '感谢你的关注与时间，期待你的回复。'],
         ],
         'cn_paras': [
-            '希望收到此信时你一切安好。我想就{{topic}}提几点建议，希望能对你有用。',
+            '希望你近来学习顺利。我想就{{topic}}提几点建议，希望能对你有用。',
             '为将这些想法落到实处，具体举措列述如下。值得注意的一点是，把{{ving}}{{topic}}付诸实践能帮你更好地理解{{detail}}。同样重要的是，建议定期{{task}}，这样你就能稳步进步。最后，养成{{task}}的良好习惯，从长远来看必将带来实实在在的助益。',
             '如果你能在{{deadline}}之前考虑这些建议，我将不胜感激。感谢你的关注与时间，期待你的回复。',
         ],
     },
     'invite': {
         'rows': [
-            ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
+            ['p1s1#0', 'I hope this letter finds you in good spirits.', '希望你收到这封信时心情愉快。'],
             ['p1s2#6', 'It gives me great pleasure to invite you to {{topic}}.', '很高兴邀请你参加{{topic}}。'],
             ['p2s1#2', 'As for the planned event, the main arrangements are as follows.', '至于本次活动，具体安排如下。'],
             ['p2_invite_s2#0', 'One point worth noting is that I would be delighted to invite you to {{join}} {{topic}}, which will provide you with {{gain}}.', '值得注意的一点是，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。'],
@@ -60,7 +60,7 @@ SKELETON_LETTERS = {
             ['p3#0', 'I would appreciate it very much if you could confirm your attendance by {{deadline}}.', '如果你能在{{deadline}}之前确认能否出席，我将不胜感激。'],
         ],
         'cn_paras': [
-            '希望收到此信时你一切安好。很高兴邀请你参加{{topic}}。',
+            '希望你收到这封信时心情愉快。很高兴邀请你参加{{topic}}。',
             '至于本次活动，具体安排如下。值得注意的一点是，我非常高兴邀请你{{join}}{{topic}}，这将为你带来{{gain}}。同样重要的是，在{{topic}}期间{{task}}，你将能够{{gain}}，这会对你大有裨益。最后，你的莅临将使{{topic}}增色不少，也能让你充分享受{{benefit}}。',
             '我由衷期待你的日程安排允许你出席这场有意义的聚会。如果你能在{{deadline}}之前确认能否出席，我将不胜感激。',
         ],
@@ -84,7 +84,7 @@ SKELETON_LETTERS = {
     },
     'congrats': {
         'rows': [
-            ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
+            ['p1s1#0', 'I trust this message reaches you in high spirits.', '相信你读到这封信时正意气风发。'],
             ['p1s2#7', 'Please allow me to extend my warmest congratulations on your remarkable success.', '请允许我对你取得的骄人成绩致以最热烈的祝贺。'],
             ['p2s1#0', 'To be more specific, several aspects of this matter warrant your attention.', '具体而言，此事有几个方面值得你关注。'],
             ['p2_congrats_s2#0', 'One point worth noting is that your outstanding achievement in {{topic}} bears clear testimony to your exceptional {{quality}}.', '值得注意的一点是，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。'],
@@ -94,26 +94,26 @@ SKELETON_LETTERS = {
             ['p3#2', 'May you continue to achieve even greater distinctions in all your future pursuits.', '愿你在未来的各项追求中继续斩获更辉煌的成就。'],
         ],
         'cn_paras': [
-            '希望收到此信时你一切安好。请允许我对你取得的骄人成绩致以最热烈的祝贺。',
+            '相信你读到这封信时正意气风发。请允许我对你取得的骄人成绩致以最热烈的祝贺。',
             '具体而言，此事有几个方面值得你关注。值得注意的一点是，你在{{topic}}方面的优异成就充分见证了你过人的{{quality}}。同样重要的是，你在{{achievement}}上取得的里程碑不仅实至名归，也极大地鼓舞了我们所有人。最后，这一重大突破必将推动你在后续的进取之路上迈向更高峰。',
             '我衷心希望你能尽情庆祝这一成果，同时把握新的机遇。愿你在未来的各项追求中继续斩获更辉煌的成就。',
         ],
     },
     'apology': {
         'rows': [
-            ['p1s1#0', 'I hope this message finds you well.', '希望收到此信时你一切安好。'],
+            ['p1s1#0', 'I hope this finds you well.', '希望你一切都好。'],
             ['p1s2#3', 'Please accept my sincere apology for any inconvenience and trouble that {{topic}} has brought you.', '请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。'],
             ['p2s1#0', 'To provide you with a candid account, the circumstances are detailed as follows.', '为向你如实说明情况，具体缘由详陈如下。'],
             ['p2_apology_s2#0', 'One point worth noting is that the unforeseen complications regarding {{topic}} were primarily due to an oversight on my part.', '值得注意的一点是，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。'],
             ['p2_apology_s2#1', 'Equally importantly, you were subjected to {{impact}}, an outcome that was entirely contrary to my intentions.', '同样重要的是，你因此蒙受了{{impact}}，这完全有违我的本意。'],
             ['p2_apology_s3#0', 'Finally, although {{cause}} partly contributed to the delay, the primary accountability undoubtedly rests with me.', '最后，尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。'],
-            ['', 'I will take immediate and rigorous steps to ensure that such an error never recurs in the future.', '我将立即采取严密举措，确保今后绝不再发生类似差错。'],
+            ['', 'Please let me know how I can make it up to you.', '请告诉我该如何弥补。'],
             ['p3#2', 'I earnestly request your kind understanding, and I remain at your disposal for any necessary remedy.', '我由衷祈求你的谅解，并随时准备配合进行任何必要的补救。'],
         ],
         'cn_paras': [
-            '希望收到此信时你一切安好。请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。',
+            '希望你一切都好。请接受我为{{topic}}给你带来的不便和麻烦所作的诚挚道歉。',
             '为向你如实说明情况，具体缘由详陈如下。值得注意的一点是，关于{{topic}}出现的意外疏漏主要源自我的疏忽大意。同样重要的是，你因此蒙受了{{impact}}，这完全有违我的本意。最后，尽管{{cause}}在一定程度上导致了延误，但主要责任毫无疑问在我。',
-            '我将立即采取严密举措，确保今后绝不再发生类似差错。我由衷祈求你的谅解，并随时准备配合进行任何必要的补救。',
+            '请告诉我该如何弥补。我由衷祈求你的谅解，并随时准备配合进行任何必要的补救。',
         ],
     },
     'complaint': {
@@ -152,7 +152,7 @@ SKELETON_LETTERS = {
     },
     'notice': {
         'rows': [
-            ['p1s1#2', 'We greatly appreciate all students for sparing your precious time to pay attention to this notice.', '我们十分感谢全体同学抽出宝贵时间关注本通知。'],
+            ['p1s1#2', 'Please be informed of the following arrangements concerning {{topic}}.', '现将与{{topic}}有关的具体安排通知如下。'],
             ['p1s2#2', 'In order to further promote {{topic}}, our school has decided to issue the following notice.', '为进一步推动{{topic}}，学校决定发布以下通知。'],
             ['p2s1#2', 'As for the planned event, the main arrangements are as follows.', '现将本次活动的具体安排通知如下。'],
             ['p2_notice_s2#0', 'One point worth noting is that {{time}} has been designated as the official schedule for {{topic}}, and all {{audience}} are expected to be present punctually.', '值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。'],
@@ -162,7 +162,7 @@ SKELETON_LETTERS = {
             ['p3#5', 'Please review this notice with care and convey the relevant particulars to all individuals concerned.', '请仔细查阅本通知，并将有关详情转告给所有相关人员。'],
         ],
         'cn_paras': [
-            '我们十分感谢全体同学抽出宝贵时间关注本通知。为进一步推动{{topic}}，学校决定发布以下通知。',
+            '现将与{{topic}}有关的具体安排通知如下。为进一步推动{{topic}}，学校决定发布以下通知。',
             '现将本次活动的具体安排通知如下。值得注意的一点是，{{time}}已被指定为{{topic}}的正式时间，届时全体{{audience}}均须准时出席。同样重要的是，{{topic}}的核心议程将围绕{{content1}}、{{content2}}和{{content3}}展开，均与总体主题高度契合。最后，全体{{audience}}须严格遵守{{requirement}}，从而确保{{topic}}有序进行。',
             '请你{{expect}}，以便{{topic}}能够得到妥善安排。请仔细查阅本通知，并将有关详情转告给所有相关人员。',
         ],
@@ -220,6 +220,24 @@ LETTER_TOPIC_DEFS = {
     'congrats': {'en': 'the English speech contest', 'cn': '英语演讲比赛'},
     'apology':  {'en': 'the delay in returning your book', 'cn': '归还你的书延误了'},
     'complaint': {'en': 'the laptop I purchased', 'cn': '我购买的笔记本电脑'},
+}
+
+# 逐信默认词覆盖（2026-12-11「默认模板太僵硬」）：只覆盖与本型语境冲突的全局词，
+# 未列出的 token 仍走 func_defaults。课题卡/句池不受影响——此处只供整信渲染/复制。
+LETTER_DEFS = {
+    'invite': {
+        'gain':    {'en': 'practise public speaking', 'cn': '练习公众演讲'},
+        'task':    {'en': 'watch other contestants', 'cn': '观摩其他选手'},
+        'benefit': {'en': 'build up your confidence', 'cn': '树立你的信心'},
+    },
+    'congrats': {
+        'achievement': {'en': 'the final round', 'cn': '决赛'},
+        'quality':     {'en': 'perseverance and talent', 'cn': '毅力与才华'},
+    },
+    'intro': {
+        'audience': {'en': 'visitors', 'cn': '参观者'},
+        'need':     {'en': 'learn about traditional culture', 'cn': '了解传统文化'},
+    },
 }
 
 # ---------------------------------------------------------------- 场景范文（同一骨架）

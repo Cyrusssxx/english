@@ -58,8 +58,10 @@ const clickType = id => { const b = d.querySelector('#swTypeTabs [data-t="' + id
   clickType('invite');
   await wait(30);
   let s = d.getElementById('swLetter').textContent || '';
-  if (!/have a chance to learn useful translation techniques/.test(s)) fail('invite gain 默认词不是动词短语');
-  else pass('invite gain 默认词动词短语，接在 to 后通顺');
+  if (!/have a chance to practise public speaking/.test(s)) fail('invite gain 默认词不是演讲语境动词短语');
+  else pass('invite gain 默认词动词短语（演讲语境），接在 to 后通顺');
+  if (/translation techniques|take an online course/.test(s)) fail('invite 残留翻译技巧/网课错配');
+  else pass('invite 无翻译技巧/网课错配');
   if (!/help you build up your confidence/.test(s)) fail('invite benefit 默认词未接 help you');
   else pass('invite benefit 默认词跟在 help you 后（无 enjoy + 动词原形）');
   clickType('notice');

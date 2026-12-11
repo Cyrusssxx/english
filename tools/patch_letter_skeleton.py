@@ -64,6 +64,13 @@ def main():
             raise SystemExit('letters 缺类型 %s（topic_def）' % tid)
         data['letters'][tid]['topic_def'] = copy.deepcopy(tdef)
 
+    # ---- 1c. 逐信默认词覆盖（2026-12-11「默认模板太僵硬」）----
+    # 只覆盖与本型语境冲突的全局词（如 invite 的翻译技巧/网课、congrats 的重复话题）。
+    for tid, tdefs in SK.LETTER_DEFS.items():
+        if tid not in data['letters']:
+            raise SystemExit('letters 缺类型 %s（defs）' % tid)
+        data['letters'][tid]['defs'] = copy.deepcopy(tdefs)
+
     # ---- 2. 场景范文（variants）覆盖 ----
     for tid, vs in SK.SKELETON_VARIANTS.items():
         variants = copy.deepcopy(vs)

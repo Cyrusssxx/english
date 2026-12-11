@@ -16,20 +16,20 @@
 """
 P2_OVERRIDES = {
     'advice': [
-        ('One point worth noting is that you would do well to {{task}}. By doing so, you can grasp {{detail}} more clearly.',
-         '值得注意的一点是，你最好{{task}}。这样你就能更清楚地理解{{detail}}。'),
-        ('Equally importantly, it is advisable to {{task}} on a regular basis. This will help you make steady progress.',
-         '同样重要的是，建议定期{{task}}。这会帮你稳步进步。'),
-        ('Finally, you might as well stick to this habit for a month. You are bound to make remarkable progress.',
-         '最后，你不妨把这个习惯坚持一个月。你必将取得显著进步。'),
+        ('One point worth noting is that reading English articles daily can build up your vocabulary. By doing so, you grasp the key expressions faster.',
+         '值得注意的一点是，每天读英语文章能积累词汇。这样你能更快掌握关键表达。'),
+        ('Equally importantly, keeping a translation journal helps you notice your weak points. This will help you make steady progress.',
+         '同样重要的是，坚持写翻译日记能让你发现薄弱环节。这会帮你稳步进步。'),
+        ('Finally, you might as well ask your teacher for feedback. You will soon notice a real difference.',
+         '最后，你不妨请老师给些反馈。你很快就能看到实实在在的变化。'),
     ],
     'invite': [
-        ('One point worth noting is that I would be delighted to invite you to {{join}} {{topic}}. You will have a chance to {{gain}}.',
-         '值得注意的一点是，我很高兴邀请你{{join}}{{topic}}。你将有机会{{gain}}。'),
+        ('One point worth noting is that {{topic}} features speeches and a discussion. You will have a chance to {{gain}}.',
+         '值得注意的一点是，{{topic}}设有演讲和讨论环节。你将有机会{{gain}}。'),
         ('Equally importantly, you can {{task}} during the event. This will prove immensely beneficial to you.',
          '同样重要的是，你可以在活动中{{task}}。这会对你大有裨益。'),
-        ('Finally, your presence will enrich {{topic}}. This will help you {{benefit}} to the fullest.',
-         '最后，你的到来会让{{topic}}更加精彩。这也能帮你充分{{benefit}}。'),
+        ('Finally, your presence will enrich {{topic}}. This will help you {{benefit}}.',
+         '最后，你的到来会让{{topic}}更加精彩。这也能帮你{{benefit}}。'),
     ],
     'thanks': [
         ('One point worth noting is that I was deeply moved by your warm reception during my stay. It made me feel at home.',
@@ -64,8 +64,8 @@ P2_OVERRIDES = {
          '最后，如能尽快换货或全额退款，我将不胜感激。这样的处理能恢复我的信心。'),
     ],
     'intro': [
-        ('One point worth noting is that {{topic}} represents {{subject}}, a concept known for its {{feature}}. It stands out in many ways.',
-         '值得注意的一点是，{{topic}}代表{{subject}}，这是一个以{{feature}}著称的概念。它在很多方面都出众。'),
+        ('One point worth noting is that {{topic}} is a showcase of {{feature}}. It offers a close look at traditional crafts.',
+         '值得注意的一点是，{{topic}}是展示{{feature}}的窗口。它能让人近距离观赏传统工艺。'),
         ('Equally importantly, it covers {{aspect1}}, which enables {{audience}} to {{gain1}} efficiently. This makes it highly practical.',
          '同样重要的是，它涵盖{{aspect1}}，能让{{audience}}高效实现{{gain1}}。这使它非常实用。'),
         ('Finally, these features make {{topic}} an ideal choice for {{audience}}. It can fully meet your needs.',

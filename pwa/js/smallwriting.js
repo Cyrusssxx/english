@@ -383,11 +383,15 @@ function swTopicClose() { swFillClose(); }
 
 function swFillValue(tok) { return tok === 'topic' ? swTopic : swFills[tok]; }
 
-/** 当前整信类型的逐信默认词（topic_def 等），用于渲染/复制时把 {{topic}} 填成贴合本型的词。
+/** 当前整信类型的逐信默认词：topic_def（话题）+ defs（本型语境专属词，如 invite 的 gain）。
+    用于渲染/复制时把占位符填成贴合本型的词；未列出的 token 仍由 swFuncPh 走全局默认。
     只作兜底：用户点芯片选过的词（swTopic/swFills）始终优先。 */
 function swLetterDefs() {
     const L = SW && SW.letters && SW.letters[swType];
-    return (L && L.topic_def) ? { topic: L.topic_def } : null;
+    if (!L) return null;
+    const out = Object.assign({}, L.defs || {});
+    if (L.topic_def) out.topic = L.topic_def;
+    return Object.keys(out).length ? out : null;
 }
 
 /** 复制时把占位符嵌进去（英文填 en）：用户选词 > 逐信默认词 > 全局默认词 > 保留 {{token}}。
