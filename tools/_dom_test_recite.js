@@ -118,10 +118,31 @@ function wait(ms) { return new Promise(r => setTimeout(r, ms)); }
   // 括号注释已从 key 去掉（显示保留）
   const ai = [...ws].find(x => x.textContent.includes('artificial intelligence'));
   if (ai && /\(/.test(ai.dataset.w)) fail('词组 key 仍含括号'); else pass('词组 key 已去括号注释');
+  // 4a. 六大方面词库置顶：六大方面块 + 132 条 + 21 小类 tag + 无分号
+  const firstSec = d.querySelector('.rc-wg');
+  const sdData = parsed.groups[0];
+  const sd = firstSec && firstSec.id === 'rcG_sixdomains' ? firstSec : null;
+  if (!sd || sdData.id !== 'sixdomains') fail('六大方面词库未置顶: ' + (firstSec && firstSec.id));
+  else pass('六大方面词库置顶 (' + sdData.name + ')');
+  const sdBlocks = sd ? [...sd.querySelectorAll('.rc-hw-block')] : [];
+  const sdRows = sd ? sd.querySelectorAll('.rcw-row') : [];
+  if (sdBlocks.length !== 6 || sdData.blocks.length !== 6) fail('六大方面分块数 ' + sdBlocks.length);
+  else pass('六大方面分 6 块');
+  if (sdRows.length !== 132 || sdData.items.length !== 132) fail('六大方面词条数 ' + sdRows.length);
+  else pass('六大方面 132 条全渲染');
+  const sdEmpty = sdBlocks.find(b => !b.querySelector('.rcw-row'));
+  if (sdEmpty) fail('六大方面存在空块: ' + sdEmpty.querySelector('.rc-hw-title').textContent);
+  else pass('六大方面无空块');
+  const sdTags = sd ? [...sd.querySelectorAll('.rcw-row .rcw-tag')].map(x => x.textContent) : [];
+  if (sdTags.length !== 132 || new Set(sdTags).size !== 21) fail('六大方面小类 tag 数 ' + sdTags.length + '/' + new Set(sdTags).size);
+  else pass('六大方面 21 小类 tag 齐全');
+  if (sd && /；/.test(sd.textContent)) fail('六大方面残留分号');
+  else pass('六大方面无分号');
   // 4b. 押题话题分块渲染：5 块题材 + 高频词 chips + 26 题行不丢 + 紧跟主题词组
   const t26 = d.getElementById('rcG_topics26');
   const t26secs = [...d.querySelectorAll('.rc-wg')].map(s => s.id);
-  if (t26secs[1] !== 'rcG_topics26') fail('topics26 未紧跟主题词组: ' + t26secs.slice(0, 3));
+  const topicIdx = t26secs.indexOf('rcG_topic');
+  if (topicIdx < 0 || t26secs[topicIdx + 1] !== 'rcG_topics26') fail('topics26 未紧跟主题词组: ' + t26secs.slice(0, 4));
   else pass('topics26 紧跟主题词组');
   const blocks = t26 ? [...t26.querySelectorAll('.rc-hw-block')] : [];
   if (blocks.length !== 5) fail('押题分块数 ' + blocks.length + ' != 5');

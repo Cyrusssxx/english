@@ -500,10 +500,29 @@ for _g in groups:
     if _g['id'] != 'topics26':
         _g['items'] = rank_group(_g['id'], _g['items'])
 
+# 置顶：六大方面词库（原文全表）。真源 = tools/six_domains.json，来自讲义 docx 表1。
+# tag = 21 个小类（社会·发展…），sub = 六大方面（社会/自然/文化/个人/交流/科技）。
+try:
+    with open(os.path.join(os.path.dirname(__file__), 'six_domains.json'), encoding='utf-8') as f:
+        _six = json.load(f)
+except FileNotFoundError:
+    _six = None
+if _six:
+    _sd_items = [I(_it['en'], _it['cn'], tag=_it['aspect'], sub=_d['name'])
+                 for _d in _six['domains'] for _it in _d['items']]
+    groups.insert(0, {
+        'id': 'sixdomains',
+        'name': '六大方面词库 · 置顶',
+        'icon': '🧭',
+        'desc': '原文全表：社会/自然/文化/个人/交流/科技六大方面、21 小类、132 条。按小类看，英文可点查词。',
+        'blocks': [{'name': _d['name'], 'words': []} for _d in _six['domains']],
+        'items': _sd_items,
+    })
+
 data = {
     'meta': {
         'title': '写作词库速查',
-        'desc': '把大小作文模板、范文和押题里的高频词整理成一张速查表：主题词、加分短语、图表词、连接词、书信词、人名地名。英文可点查词。',
+        'desc': '把大小作文模板、范文和押题里的高频词整理成一张速查表：置顶六大方面词库（原文全表），再按主题词、加分短语、图表词、连接词、书信词、人名地名速查。英文可点查词。',
     },
     'groups': groups,
 }

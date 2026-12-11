@@ -1,9 +1,835 @@
 {
  "meta": {
   "title": "写作词库速查",
-  "desc": "把大小作文模板、范文和押题里的高频词整理成一张速查表：主题词、加分短语、图表词、连接词、书信词、人名地名。英文可点查词。"
+  "desc": "把大小作文模板、范文和押题里的高频词整理成一张速查表：置顶六大方面词库（原文全表），再按主题词、加分短语、图表词、连接词、书信词、人名地名速查。英文可点查词。"
  },
  "groups": [
+  {
+   "id": "sixdomains",
+   "name": "六大方面词库 · 置顶",
+   "icon": "🧭",
+   "desc": "原文全表：社会/自然/文化/个人/交流/科技六大方面、21 小类、132 条。按小类看，英文可点查词。",
+   "blocks": [
+    {
+     "name": "社会",
+     "words": []
+    },
+    {
+     "name": "自然",
+     "words": []
+    },
+    {
+     "name": "文化",
+     "words": []
+    },
+    {
+     "name": "个人",
+     "words": []
+    },
+    {
+     "name": "交流",
+     "words": []
+    },
+    {
+     "name": "科技",
+     "words": []
+    }
+   ],
+   "items": [
+    {
+     "en": "social progress/development/stability",
+     "cn": "社会进步/发展/稳定",
+     "tag": "社会·发展",
+     "sub": "社会"
+    },
+    {
+     "en": "sustained and healthy growth",
+     "cn": "持续健康发展",
+     "tag": "社会·发展",
+     "sub": "社会"
+    },
+    {
+     "en": "high-quality development",
+     "cn": "高质量发展",
+     "tag": "社会·发展",
+     "sub": "社会"
+    },
+    {
+     "en": "rapid economic growth",
+     "cn": "快速经济增长",
+     "tag": "社会·经济",
+     "sub": "社会"
+    },
+    {
+     "en": "economic prosperity",
+     "cn": "经济繁荣",
+     "tag": "社会·经济",
+     "sub": "社会"
+    },
+    {
+     "en": "disposable income",
+     "cn": "可支配收入",
+     "tag": "社会·经济",
+     "sub": "社会"
+    },
+    {
+     "en": "rural revitalization",
+     "cn": "农村振兴",
+     "tag": "社会·经济",
+     "sub": "社会"
+    },
+    {
+     "en": "employment promotion",
+     "cn": "促进就业",
+     "tag": "社会·经济",
+     "sub": "社会"
+    },
+    {
+     "en": "expand the market",
+     "cn": "开拓市场",
+     "tag": "社会·经济",
+     "sub": "社会"
+    },
+    {
+     "en": "promote consumption",
+     "cn": "促进消费",
+     "tag": "社会·经济",
+     "sub": "社会"
+    },
+    {
+     "en": "people’s livelihood",
+     "cn": "民生",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "public services",
+     "cn": "公共服务",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "public health security",
+     "cn": "公共卫生安全",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "infrastructure development",
+     "cn": "基础设施建设",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "social security system",
+     "cn": "社保体系",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "elderly care services",
+     "cn": "养老服务",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "basic medical insurance",
+     "cn": "基本医疗保险",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "bring convenience to people’s daily lives",
+     "cn": "给人们日常生活带来便利",
+     "tag": "社会·服务",
+     "sub": "社会"
+    },
+    {
+     "en": "social harmony",
+     "cn": "社会和谐",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "prosperity of the country",
+     "cn": "国家富强",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "happiness of the people",
+     "cn": "人民幸福",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "social cohesion",
+     "cn": "社会凝聚力",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "social justice",
+     "cn": "社会公正",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "common prosperity",
+     "cn": "共同富裕",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "education equity",
+     "cn": "教育公平",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "a sense of public morality",
+     "cn": "公德心",
+     "tag": "社会·和谐",
+     "sub": "社会"
+    },
+    {
+     "en": "sustainable development",
+     "cn": "可持续发展",
+     "tag": "自然·持续",
+     "sub": "自然"
+    },
+    {
+     "en": "green transformation",
+     "cn": "绿色转型",
+     "tag": "自然·持续",
+     "sub": "自然"
+    },
+    {
+     "en": "maintain natural ecological balance",
+     "cn": "维持自然生态平衡",
+     "tag": "自然·持续",
+     "sub": "自然"
+    },
+    {
+     "en": "natural resource conservation",
+     "cn": "自然资源保护",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "environmental awareness",
+     "cn": "环保意识",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "carbon emissions reduction",
+     "cn": "碳减排",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "green economy",
+     "cn": "绿色经济",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "green transportation",
+     "cn": "绿色出行",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "waste classification and recycling",
+     "cn": "垃圾分类与回收",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "improve ecological environment",
+     "cn": "改善生态环境",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "prevent pollution",
+     "cn": "预防污染",
+     "tag": "自然·保护",
+     "sub": "自然"
+    },
+    {
+     "en": "beautiful natural environment",
+     "cn": "优美的自然环境",
+     "tag": "自然·和谐",
+     "sub": "自然"
+    },
+    {
+     "en": "harmony between humanity and nature",
+     "cn": "人与自然和谐共生",
+     "tag": "自然·和谐",
+     "sub": "自然"
+    },
+    {
+     "en": "connection with nature",
+     "cn": "与自然的联结",
+     "tag": "自然·和谐",
+     "sub": "自然"
+    },
+    {
+     "en": "livable environment",
+     "cn": "宜居环境",
+     "tag": "自然·和谐",
+     "sub": "自然"
+    },
+    {
+     "en": "ecological balance",
+     "cn": "生态平衡",
+     "tag": "自然·和谐",
+     "sub": "自然"
+    },
+    {
+     "en": "outdoor recreation",
+     "cn": "户外休闲",
+     "tag": "自然·和谐",
+     "sub": "自然"
+    },
+    {
+     "en": "cultural protection",
+     "cn": "文化保护",
+     "tag": "文化·传承",
+     "sub": "文化"
+    },
+    {
+     "en": "digital preservation",
+     "cn": "数字化保护",
+     "tag": "文化·传承",
+     "sub": "文化"
+    },
+    {
+     "en": "inherit and develop traditional culture",
+     "cn": "继承和发扬传统文化",
+     "tag": "文化·传承",
+     "sub": "文化"
+    },
+    {
+     "en": "cultural exchange",
+     "cn": "文化交流",
+     "tag": "文化·交流",
+     "sub": "文化"
+    },
+    {
+     "en": "people-to-people exchange",
+     "cn": "人文交流",
+     "tag": "文化·交流",
+     "sub": "文化"
+    },
+    {
+     "en": "short video platforms",
+     "cn": "短视频平台",
+     "tag": "文化·交流",
+     "sub": "文化"
+    },
+    {
+     "en": "influencer marketing",
+     "cn": "网红营销",
+     "tag": "文化·交流",
+     "sub": "文化"
+    },
+    {
+     "en": "organize cultural exchange exhibitions",
+     "cn": "组织文化交流展览",
+     "tag": "文化·交流",
+     "sub": "文化"
+    },
+    {
+     "en": "enjoy and learn from historical sites",
+     "cn": "享受和学习历史古迹",
+     "tag": "文化·交流",
+     "sub": "文化"
+    },
+    {
+     "en": "study/understand/respect history",
+     "cn": "学习/了解/尊重历史",
+     "tag": "文化·交流",
+     "sub": "文化"
+    },
+    {
+     "en": "diversity and inclusion",
+     "cn": "多元化与包容性",
+     "tag": "文化·包容",
+     "sub": "文化"
+    },
+    {
+     "en": "open and inclusive attitude",
+     "cn": "开放和包容的态度",
+     "tag": "文化·包容",
+     "sub": "文化"
+    },
+    {
+     "en": "tolerance and mutual appreciation",
+     "cn": "宽容与相互欣赏",
+     "tag": "文化·包容",
+     "sub": "文化"
+    },
+    {
+     "en": "respect different customs",
+     "cn": "尊重不同的风俗",
+     "tag": "文化·包容",
+     "sub": "文化"
+    },
+    {
+     "en": "embrace cultural diversity",
+     "cn": "拥抱文化多样性",
+     "tag": "文化·包容",
+     "sub": "文化"
+    },
+    {
+     "en": "promotion of cultural diversity",
+     "cn": "促进文化多样性",
+     "tag": "文化·繁荣",
+     "sub": "文化"
+    },
+    {
+     "en": "cultural confidence",
+     "cn": "文化自信",
+     "tag": "文化·繁荣",
+     "sub": "文化"
+    },
+    {
+     "en": "cultural identity",
+     "cn": "文化认同",
+     "tag": "文化·繁荣",
+     "sub": "文化"
+    },
+    {
+     "en": "cultural soft power",
+     "cn": "文化软实力",
+     "tag": "文化·繁荣",
+     "sub": "文化"
+    },
+    {
+     "en": "cultural prosperity",
+     "cn": "文化繁荣",
+     "tag": "文化·繁荣",
+     "sub": "文化"
+    },
+    {
+     "en": "personal growth",
+     "cn": "个人成长",
+     "tag": "个人·成长",
+     "sub": "个人"
+    },
+    {
+     "en": "youth development",
+     "cn": "青年发展",
+     "tag": "个人·成长",
+     "sub": "个人"
+    },
+    {
+     "en": "all-round development",
+     "cn": "全面发展",
+     "tag": "个人·成长",
+     "sub": "个人"
+    },
+    {
+     "en": "self-improvement",
+     "cn": "自我提升",
+     "tag": "个人·成长",
+     "sub": "个人"
+    },
+    {
+     "en": "physical and mental health/well-being",
+     "cn": "身体和心理健康",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "healthy lifestyle",
+     "cn": "健康生活方式",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "quality of life",
+     "cn": "生活质量",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "psychological resilience",
+     "cn": "心理素质",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "self-protection awareness",
+     "cn": "自我保护意识",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "work-life balance",
+     "cn": "工作与生活平衡",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "relieve stress",
+     "cn": "缓解压力",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "alleviate difficulties",
+     "cn": "缓解困难",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "keep one’s mind sharp",
+     "cn": "保持思维敏锐",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "foster a positive and dynamic mindset",
+     "cn": "培养积极有活力的心态",
+     "tag": "个人·健康",
+     "sub": "个人"
+    },
+    {
+     "en": "knowledge/skill/ability",
+     "cn": "知识/技能/能力",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "lifelong education and learning",
+     "cn": "终身教育和学习",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "observational skills",
+     "cn": "观察力",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "hands-on ability/practical skills",
+     "cn": "动手能力",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "curiosity and exploration",
+     "cn": "好奇心与探索欲",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "expand our horizons",
+     "cn": "开拓眼界",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "enrich our experience",
+     "cn": "丰富经验",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "acquire knowledge/skill/ability",
+     "cn": "获得知识/技能/能力",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "boost self-confidence",
+     "cn": "提升自信",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "give full play to our advantages",
+     "cn": "发挥自身优势",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "embrace challenges",
+     "cn": "迎接挑战",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "develop critical thinking",
+     "cn": "培养批判性思维",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "improve problem-solving ability",
+     "cn": "提高解决问题能力",
+     "tag": "个人·学习",
+     "sub": "个人"
+    },
+    {
+     "en": "parent-child interaction/relationship",
+     "cn": "亲子互动/关系",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "family bonding",
+     "cn": "家庭纽带",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "emotional companionship",
+     "cn": "情感陪伴",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "personal goals and values",
+     "cn": "个人目标与价值",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "moral cultivation",
+     "cn": "道德修养",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "individual well-being",
+     "cn": "个人福祉",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "self-realization/self-fulfillment",
+     "cn": "自我实现",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "a sense of well-being/security/fulfillment",
+     "cn": "幸福感/安全感/获得感",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "enrich spiritual life",
+     "cn": "丰富精神生活",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "enhance individual well-being",
+     "cn": "提升个人福祉",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "realize one’s potential",
+     "cn": "实现个人潜能",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "contribute to society",
+     "cn": "回馈社会",
+     "tag": "个人·实现",
+     "sub": "个人"
+    },
+    {
+     "en": "effective communication",
+     "cn": "有效沟通",
+     "tag": "交流·沟通",
+     "sub": "交流"
+    },
+    {
+     "en": "the efficiency of communication",
+     "cn": "交流效率",
+     "tag": "交流·沟通",
+     "sub": "交流"
+    },
+    {
+     "en": "facilitate effective communication",
+     "cn": "促进有效沟通",
+     "tag": "交流·沟通",
+     "sub": "交流"
+    },
+    {
+     "en": "promote the efficiency of communication",
+     "cn": "提高交流效率",
+     "tag": "交流·沟通",
+     "sub": "交流"
+    },
+    {
+     "en": "information security",
+     "cn": "信息安全",
+     "tag": "交流·连接",
+     "sub": "交流"
+    },
+    {
+     "en": "privacy protection",
+     "cn": "隐私保护",
+     "tag": "交流·连接",
+     "sub": "交流"
+    },
+    {
+     "en": "bridge communication gaps",
+     "cn": "弥合沟通鸿沟",
+     "tag": "交流·连接",
+     "sub": "交流"
+    },
+    {
+     "en": "strengthen interpersonal ties",
+     "cn": "加强人际联系",
+     "tag": "交流·连接",
+     "sub": "交流"
+    },
+    {
+     "en": "establish communication bridges",
+     "cn": "建立沟通桥梁",
+     "tag": "交流·连接",
+     "sub": "交流"
+    },
+    {
+     "en": "collect/gather information",
+     "cn": "搜集信息",
+     "tag": "交流·连接",
+     "sub": "交流"
+    },
+    {
+     "en": "narrow/shorten the distance",
+     "cn": "缩短距离",
+     "tag": "交流·连接",
+     "sub": "交流"
+    },
+    {
+     "en": "facilitate information sharing",
+     "cn": "促进信息共享",
+     "tag": "交流·和谐",
+     "sub": "交流"
+    },
+    {
+     "en": "enhance mutual understanding",
+     "cn": "增进相互理解",
+     "tag": "交流·和谐",
+     "sub": "交流"
+    },
+    {
+     "en": "build consensus",
+     "cn": "建立共识",
+     "tag": "交流·和谐",
+     "sub": "交流"
+    },
+    {
+     "en": "collaborate for win-win outcomes",
+     "cn": "合作共赢",
+     "tag": "交流·和谐",
+     "sub": "交流"
+    },
+    {
+     "en": "deepen friendship/kinship",
+     "cn": "增进友谊/亲情",
+     "tag": "交流·和谐",
+     "sub": "交流"
+    },
+    {
+     "en": "drive social progress",
+     "cn": "推动社会进步",
+     "tag": "交流·和谐",
+     "sub": "交流"
+    },
+    {
+     "en": "reduce misunderstanding and prejudice",
+     "cn": "减少误解与偏见",
+     "tag": "交流·和谐",
+     "sub": "交流"
+    },
+    {
+     "en": "technological innovation",
+     "cn": "科技创新",
+     "tag": "科技·创新",
+     "sub": "科技"
+    },
+    {
+     "en": "innovation-driven development",
+     "cn": "创新驱动发展",
+     "tag": "科技·创新",
+     "sub": "科技"
+    },
+    {
+     "en": "enhance creativity and innovation",
+     "cn": "提升创造力与创新能力",
+     "tag": "科技·创新",
+     "sub": "科技"
+    },
+    {
+     "en": "digital transformation",
+     "cn": "数字化转型",
+     "tag": "科技·转型",
+     "sub": "科技"
+    },
+    {
+     "en": "industrial upgrading",
+     "cn": "产业升级",
+     "tag": "科技·转型",
+     "sub": "科技"
+    },
+    {
+     "en": "new quality productive forces",
+     "cn": "新质生产力",
+     "tag": "科技·转型",
+     "sub": "科技"
+    },
+    {
+     "en": "energy transition",
+     "cn": "能源转型",
+     "tag": "科技·转型",
+     "sub": "科技"
+    },
+    {
+     "en": "optimize the industrial structure",
+     "cn": "优化产业结构",
+     "tag": "科技·转型",
+     "sub": "科技"
+    },
+    {
+     "en": "artificial intelligence",
+     "cn": "人工智能",
+     "tag": "科技·赋能",
+     "sub": "科技"
+    },
+    {
+     "en": "intelligent/smart devices",
+     "cn": "智能设备",
+     "tag": "科技·赋能",
+     "sub": "科技"
+    },
+    {
+     "en": "high-end manufacturing",
+     "cn": "高端制造",
+     "tag": "科技·赋能",
+     "sub": "科技"
+    },
+    {
+     "en": "smart city construction",
+     "cn": "智慧城市建设",
+     "tag": "科技·赋能",
+     "sub": "科技"
+    }
+   ]
+  },
   {
    "id": "topic",
    "name": "主题词 · 押题高频",
