@@ -229,6 +229,12 @@ MECH = [
      '如今，人们评判 {{topic}} 的标准是它能为自己带来什么，而非他人的看法。'),
     (3, '数据回扣', 'The figure for {{item1}} climbed from {{num1}} to {{num2}}, which matches the overall trend.',
      '{{item1}} 从 {{num1}} 升到 {{num2}}，与整体趋势一致。'),
+    (3, '娱乐抽身',
+     'Another driving factor is that entertainment allows people to {{escape}} intense work or study.',
+     '另一个推动因素是，娱乐能让人{{escape}}紧张的工作或学习。'),
+    (3, '数据回扣·定性',
+     'Therefore, these data indicate that most young people choose {{mode1}} rather than {{mode2}}.',
+     '因此，这些数据表明，大多数年轻人选择{{mode1}}而非{{mode2}}。'),
     (2, '公共投入', 'Public spending on infrastructure has made {{topic}} far more widely available.',
      '基础设施方面的公共支出使 {{topic}} 更加普及。'),
     (2, '城市化', 'Cities have absorbed millions of new residents, and demand for {{topic}} has grown with them.',
@@ -365,6 +371,7 @@ MECH = [
 # 组顺序 = 展示顺序；组内仍按 fit 降序。tag → 组名，未列出的 tag 会在构建时断言报错。
 MECH_CAT = {
     # 万能逻辑：无槽，任何题都能接
+    '娱乐抽身': '社会与人口', '数据回扣·定性': '万能逻辑',
     '数据回扣': '万能逻辑', '递进': '万能逻辑', '转折': '万能逻辑', '条件': '万能逻辑',
     # 押题热点：2027 预测命中主题
     'AI 教育': '押题热点', '教育公平': '押题热点', '绿色出行': '押题热点', '文化新媒介': '押题热点',
