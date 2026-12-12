@@ -206,16 +206,21 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         fail('语气徽标与数据 side 不一致');
     else pass('每条句都标了语气（正 / 负 / 通用）');
 
-    /* ---------- 第二段：三条机制句各带一条「后续接句举例」 ---------- */
+    /* ---------- 第二段：三条机制句各带一条真实「接句」（英文 + 译文），不是说明文字 ---------- */
     const p2sec = TPL.sections.find(s => s.id === 'para2_why');
     const fw = (p2sec && p2sec.framework) || [];
     const needKeys = ['Primary among these is + 机制句 ①', 'Equally important, + 机制句 ②', '（可选）A further driver is + 机制句 ③'];
     const missEg = needKeys.filter(k => {
         const f = fw.find(x => x.en === k);
-        return !f || !/后续接句举例：/.test(f.cn || '') || !/[A-Za-z]{4}/.test(f.cn || '');
+        return !f || !f.follow || !/[A-Za-z]{6}/.test(f.follow.en || '') || !/[\u4e00-\u9fa5]/.test(f.follow.cn || '');
     });
-    if (missEg.length) fail('机制句缺后续接句举例: ' + missEg.join(' | '));
-    else pass('第二段三条机制句各带一条后续接句举例');
+    if (missEg.length) fail('机制句缺接句示例: ' + missEg.join(' | '));
+    else if (fw.some(x => /后续接句举例/.test(x.cn || ''))) fail('接句示例还塞在中文说明里');
+    else pass('第二段三条机制句各带一条真实接句（英文 + 译文）');
+    const folDom = card ? card.querySelectorAll('.wr-frame-follow') : [];
+    if (folDom.length !== 3) fail(`框架接句块 ${folDom.length} 个，应为 3`);
+    else if (![...folDom].every(x => /接句/.test(x.textContent) && /[A-Za-z]{6}/.test(x.textContent))) fail('接句块内容不全');
+    else pass('框架区渲染 3 个接句块（含 tag / 英文 / 译文）');
 
     /* ---------- 第三段负面版收尾句换成 With such steps in place ---------- */
     const negSec = TPL.sections.find(s => s.id === 'para3_negative');

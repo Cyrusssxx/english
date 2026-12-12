@@ -4730,6 +4730,10 @@ html.dark .wr-frame-title, html.dark .rc-frame-title { color: #5eead4; }
 .wr-frame-en { display: block; font-weight: 700; color: var(--text); }
 .wr-frame-trans { display: block; font-size: .85rem; color: var(--text); margin-top: 2px; }
 .wr-frame-cn { display: block; font-size: .85rem; color: var(--text-light); margin-top: 2px; white-space: pre-line; }
+.wr-frame-follow { display: block; margin-top: 8px; padding: 8px 11px; border-left: 3px solid var(--primary); background: var(--bg-2); border-radius: 0 8px 8px 0; }
+.wr-frame-follow-tag { display: inline-block; font-size: .72rem; font-weight: 700; color: var(--primary); margin-right: 6px; }
+.wr-frame-follow-en { display: block; font-family: var(--font-en); font-size: .92rem; line-height: 1.65; color: var(--text); }
+.wr-frame-follow-cn { display: block; font-size: .82rem; line-height: 1.6; color: var(--text-light); margin-top: 3px; }
 .rc-use { font-size: .8rem; color: var(--text-light); margin-top: 2px; }
 
 /* ===== 真题图表库 ===== */

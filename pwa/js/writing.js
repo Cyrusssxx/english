@@ -387,7 +387,7 @@ const WR_HL_COLORS = ['yellow', 'green', 'blue', 'pink'];
 const WR_HL_CN = { yellow: '黄色', green: '绿色', blue: '蓝色', pink: '粉色' };
 const WR_MK_SEL = '.wr-line, .wr-line-cn, .wr-sent-txt, .wr-sent-cn, .wr-note-inline, .wr-note, .wr-tips li, .apply-para, .ap-tpl-en, .ap-tpl-cn';
 /* 追加可高亮块：选句决策 / 数据描述语言 / 流程 / 错误清单——追加在注册表【尾部】，不插在卡片前，避免老高亮（按块序号存）错位 */
-const WR_MK_EXTRA_SEL = '.wr-decision-v, .wr-decision-k, .wr-dl-name, .wr-dl-words, .wr-dl-how, .wr-mist-v, .wr-mist-k, .wr-flow-body, .wr-flow-head, .wr-frame-en, .wr-frame-trans, .wr-frame-cn, .wr-demo, #wrChecklist li, #wrChartTable td, .wr-rule, .wr-desc';
+const WR_MK_EXTRA_SEL = '.wr-decision-v, .wr-decision-k, .wr-dl-name, .wr-dl-words, .wr-dl-how, .wr-mist-v, .wr-mist-k, .wr-flow-body, .wr-flow-head, .wr-frame-en, .wr-frame-trans, .wr-frame-cn, .wr-demo, #wrChecklist li, #wrChartTable td, .wr-rule, .wr-desc, .wr-frame-follow-en, .wr-frame-follow-cn';
 let wrMarks = [];        // 高亮 [{ c: 正文块序号, s: 起, e: 止, k: 颜色名 }]
 let wrAnnos = {};        // 行批注 { 正文块序号: 文本 }
 let wrHlBar = null;      // 划词浮条
@@ -888,7 +888,7 @@ function wrSectionCard(sec) {
         ? `<div class="wr-frame"><div class="wr-frame-title">🧩 第二段框架（${sec.framework.length} 步拼装 · 必背就这 ${sec.framework.length} 步）</div>${sec.framework.map((f, i) => `
             <div class="wr-frame-step"><span class="wr-frame-no">${i + 1}</span><span class="wr-frame-txt"><span${f.swap
                 ? ` class="wr-frame-en wr-swap" data-swap="${wrEscAttr(JSON.stringify(Object.assign({}, f.swap, { orig: f.en, cn: f.cn || '' })))}"`
-                : ' class="wr-frame-en"'}>${wrAnnotate(f.en)}</span>${f.trans ? `<span class="wr-frame-trans">${wrEsc(f.trans)}</span>` : ''}<span class="wr-frame-cn">${wrEsc(f.cn)}</span></span></div>`).join('')}</div>`
+                : ' class="wr-frame-en"'}>${wrAnnotate(f.en)}</span>${f.trans ? `<span class="wr-frame-trans">${wrEsc(f.trans)}</span>` : ''}<span class="wr-frame-cn">${wrEsc(f.cn)}</span>${f.follow ? `<span class="wr-frame-follow"><span class="wr-frame-follow-tag">接句</span><span class="wr-frame-follow-en">${wrAnnotate(f.follow.en)}</span><span class="wr-frame-follow-cn">${wrEsc(f.follow.cn)}</span></span>` : ''}</span></div>`).join('')}</div>`
         : '';
     const tailRows = (sec.alts ? `<div class="wr-alts">✎ 同义升级：${wrAlts(sec.alts)}</div>` : '')
         + (sec.linkers ? `<div class="wr-alts">✎ 高级衔接词：${wrLinkers(sec.linkers)}</div>` : '')

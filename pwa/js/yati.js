@@ -173,7 +173,8 @@ function ytMarkNums(html) {
    填槽＝每篇要换的数据和机制句。这里把骨架片段单独染色，句子剩下的成段实词
    自动判为填槽（浅琥珀），一眼能看出哪些字必须换掉。 */
 const YT_SKEL_SEGS = [
-    // 2026-12-12 按 PDF 重做骨架：静态引入 / To be specific / Notably / 开头末句总结
+    // 2026-12-12 按 PDF 重做骨架：静态引入 / To be specific（第三项后 respectively）/ 开头末句总结
+    // 原 «Notably … tops the list» 与 To be specific 句数据完全重复，已删句，勿再加回。
     /\bpresents the distribution of\b/i,
     /\bpresents job-choice factors\b/i,
     /\baccounting for the largest share\b/i,
@@ -182,8 +183,6 @@ const YT_SKEL_SEGS = [
     /\bis chosen by\b/i,
     /\bare chosen by\b/i,
     /\bmakes? up\b/i,
-    /\bNotably,/i,
-    /\btops? the list\b/i,
     /\bIt is apparent from the statistics that\b/i,
     /\bMeanwhile,/i,
     /\billustrates? the (?:sharp )?changes in\b/i,
