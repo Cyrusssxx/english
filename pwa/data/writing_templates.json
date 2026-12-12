@@ -17,6 +17,11 @@
     "mobile phone subscriptions / online shopping"
    ],
    [
+    "field",
+    "意义 / 影响的落点（某方面）",
+    "the job market / public health / daily life"
+   ],
+   [
     "item1 ~ item5",
     "图里要对比的第 1/2/3…个事物",
     "China / Japan / the US"
@@ -613,10 +618,6 @@
        "tips": "首项 takes the lead at，后两项用 followed by … and … at … respectively 合并，末项 comes last at 收尾；respectively 只跟后两项，别四项一起挂。",
        "alts": [
         {
-         "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-         "cn": "标准版：首项 takes the lead at，后两项 followed by … respectively，末项 comes last at。"
-        },
-        {
          "en": "Specifically, {{item1}} ranks first at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, whereas {{item4}} lags behind at {{percent4}}.",
          "cn": "换开头与末项动词：ranks first at / lags behind at，respectively 仍只跟后两项。"
         },
@@ -633,31 +634,31 @@
       {
        "idx": 2,
        "tag": "开头总结句 · 填槽池",
-       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。",
+       "tips": "总结句别重复百分比：把 {{phenomenon}} 换成一句社会现象；句式也能整句换",
        "alts": [
         {
-         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
-         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
+         "en": "Overall, the figures make one point unmistakable: {{phenomenon}}.",
+         "cn": "总体而言，这些数据清楚说明一点：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
-         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
+         "en": "What stands out most is that {{phenomenon}}.",
+         "cn": "最突出的是，{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
-         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+         "en": "Behind the numbers lies a clear signal: {{phenomenon}}.",
+         "cn": "数字背后有一个清晰信号：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
-         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+         "en": "Taken together, the figures leave little doubt that {{phenomenon}}.",
+         "cn": "综合来看，这些数据几乎不容置疑地表明：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
-         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+         "en": "Read as a whole, the numbers point to one simple fact: {{phenomenon}}.",
+         "cn": "整体来看，这些数字指向一个简单事实：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
-         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
+         "en": "The message is plain: {{phenomenon}}.",
+         "cn": "信息很明确：{{phenomenon}}。"
         }
        ]
       }
@@ -811,10 +812,6 @@
        "tips": "首项 takes the lead at，后两项用 followed by … and … at … respectively 合并，末项 comes last at 收尾；respectively 只跟后两项，别四项一起挂。",
        "alts": [
         {
-         "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-         "cn": "标准版：首项 takes the lead at，后两项 followed by … respectively，末项 comes last at。"
-        },
-        {
          "en": "Specifically, {{item1}} ranks first at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, whereas {{item4}} lags behind at {{percent4}}.",
          "cn": "换开头与末项动词：ranks first at / lags behind at，respectively 仍只跟后两项。"
         },
@@ -831,31 +828,31 @@
       {
        "idx": 2,
        "tag": "开头总结句 · 填槽池",
-       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。",
+       "tips": "总结句别重复百分比：把 {{phenomenon}} 换成一句社会现象；句式也能整句换",
        "alts": [
         {
-         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
-         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
+         "en": "Overall, the figures make one point unmistakable: {{phenomenon}}.",
+         "cn": "总体而言，这些数据清楚说明一点：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
-         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
+         "en": "What stands out most is that {{phenomenon}}.",
+         "cn": "最突出的是，{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
-         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+         "en": "Behind the numbers lies a clear signal: {{phenomenon}}.",
+         "cn": "数字背后有一个清晰信号：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
-         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+         "en": "Taken together, the figures leave little doubt that {{phenomenon}}.",
+         "cn": "综合来看，这些数据几乎不容置疑地表明：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
-         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+         "en": "Read as a whole, the numbers point to one simple fact: {{phenomenon}}.",
+         "cn": "整体来看，这些数字指向一个简单事实：{{phenomenon}}。"
         },
         {
-         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
-         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
+         "en": "The message is plain: {{phenomenon}}.",
+         "cn": "信息很明确：{{phenomenon}}。"
         }
        ]
       }
@@ -2743,8 +2740,8 @@
    "group": "大作文 · 第三段（总结建议）",
    "title": "第三段 · 立场 + 对策（三套骨架选一）",
    "subtitle": "正面 / 负面 / 双面三套骨架并列，下面一份句池三套通用",
-   "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}. With such steps in place, the gains should last rather than fade as attention shifts.",
-   "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+   "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}. With such steps in place, the gains should last rather than fade as attention shifts.",
+   "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
    "note": "主体按题挑：政府（2010/2014/2017/2022/2023）、学校（2013/2019/2024/2026）、家庭（2013/2016/2026）、企业平台（2011/2012/2018/2020/2022）、媒体（2016/2017/2020/2023）、个人（2015/2016/2021/2025）。挑 2 个主体各 1 句即可，不要 6 个都写。",
    "en_struct": [
     [
@@ -2753,15 +2750,15 @@
       "trans"
      ],
      [
-      ", the figures",
+      ", there is a growing consensus",
       "t"
      ],
      [
-      " offer",
-      "p"
+      " that {{topic}}",
+      "t"
      ],
      [
-      " an encouraging and welcome picture of {{topic}}",
+      " is of profound significance to {{field}}",
       "o"
      ],
      [
@@ -2822,6 +2819,7 @@
     "三套骨架按题目极性选一套，不要混用：趋势向好选①，问题要治选②，两面都成立（双面 / 现状分布）选③。",
     "骨架只给首尾两句，中间对策从句池挑 1~2 句，三套拼起来约 45~70 词。",
     "同一条 tag 在正/负两版里是两种语气（如「个人」正面写「选适合自己的」、负面写「管好自己的习惯」），按骨架极性挑。",
+    "首尾句里的 {{field}} 填「某方面」：经济、就业、教育、健康、环境、日常生活等，必须是名词短语，不要写 it / this。",
     "首尾句里的 {{topic}} 务必按题目替换；别留 this / it / a pattern 这类不指名对象的空话。"
    ],
    "sentences": [
@@ -2948,7 +2946,8 @@
    ],
    "priority": true,
    "alts": {
-    "an encouraging and welcome picture": "a favourable picture / a positive reading",
+    "there is a growing consensus": "it is now widely agreed",
+    "is of profound significance to": "matters a great deal to / carries real weight for",
     "should last": "are likely to last / should endure",
     "With such steps in place": "If these measures are sustained"
    },
@@ -2981,10 +2980,10 @@
    ],
    "skeletons": [
     {
-     "label": "① 正面版 · 趋势向好",
+     "label": "① 正面版 · 共识与意义",
      "years": "上升 / 普及类：2010 高数、2015 手机阅读、2017 博物馆、2023 老龄化",
-     "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}. With such steps in place, the gains should last rather than fade as attention shifts.",
-     "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+     "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}. With such steps in place, the gains should last rather than fade as attention shifts.",
+     "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
      "struct": [
       [
        [
@@ -2992,15 +2991,15 @@
         "trans"
        ],
        [
-        ", the figures",
+        ", there is a growing consensus",
         "t"
        ],
        [
-        " offer",
-        "p"
+        " that {{topic}}",
+        "t"
        ],
        [
-        " an encouraging and welcome picture of {{topic}}",
+        " is of profound significance to {{field}}",
         "o"
        ],
        [
@@ -3032,24 +3031,25 @@
       ]
      ],
      "alts": {
-      "an encouraging and welcome picture": "a favourable picture / a positive reading",
+      "there is a growing consensus": "it is now widely agreed",
+      "is of profound significance to": "matters a great deal to / carries real weight for",
       "should last": "are likely to last / should endure",
       "With such steps in place": "If these measures are sustained"
      },
-     "demo": "拼法：立场（{{topic}} 按题目填）→ 从句池挑 1~2 句对策 → 收束回扣对策。",
+     "demo": "拼法：立场（{{topic}} / {{field}} 按题目填）→ 从句池挑 1~2 句对策 → 收束回扣对策。",
      "sents_alt": [
       {
        "idx": 0,
        "tag": "第三段立场",
-       "tips": "正面题开场表态，后面必须接具体对策",
+       "tips": "正面题开场：先给共识，再点意义落点；{{field}} 填题目涉及的方面（就业 / 教育 / 健康 / 环境…），后面必须接具体对策",
        "alts": [
         {
-         "en": "Taken as a whole, the figures present {{topic}} in a favourable light.",
-         "cn": "总体来看，这些数据把 {{topic}} 呈现为积极的一面。"
+         "en": "On balance, a growing consensus holds that {{topic}} matters a great deal to {{field}}.",
+         "cn": "总的来说，越来越多的人认为，{{topic}} 对 {{field}} 至关重要。"
         },
         {
-         "en": "Overall, what the figures reveal about {{topic}} is encouraging.",
-         "cn": "总体而言，这些数据在 {{topic}} 上揭示的情况令人鼓舞。"
+         "en": "Overall, it is now widely agreed that {{topic}} carries profound significance for {{field}}.",
+         "cn": "总体来看，人们普遍认为，{{topic}} 对 {{field}} 具有深远意义。"
         }
        ]
       },

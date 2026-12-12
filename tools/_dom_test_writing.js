@@ -194,6 +194,17 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         fail('骨架顺序不对: ' + skelLabels.join(' | '));
     else pass('骨架顺序 = 正面 → 负面 → 双面');
 
+    // 正面版首句 = 「共识 + 意义」句式（2026-12-12 用户定），必须带 {{field}} 槽
+    const P3C_EN = 'On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.';
+    if (!p3.en.startsWith(P3C_EN)) fail('第三段正面版首句未换: ' + p3.en.slice(0, 80));
+    else if (!/growing consensus/.test(p3card.textContent) || !/profound significance/.test(p3card.textContent))
+        fail('第三段首句未渲染到页面');
+    else pass('第三段正面版首句 = 共识 + 意义（含 {{field}}）');
+    const phLegend = TPL.intro.placeholders.map(x => x[0]);
+    if (!phLegend.includes('field')) fail('占位符图例缺 field');
+    else if (!/field/.test(p3card.querySelectorAll('.wr-skel')[0].textContent)) fail('正面版骨架未渲染 field chip');
+    else pass('field 已进占位符图例并渲染为槽位 chip');
+
     // 句池只有一份（主卡），条数 = pool_all
     const p3groups = p3card ? p3card.querySelectorAll('.wr-pool-group') : [];
     const want3 = (p3.pool_groups || []).length;

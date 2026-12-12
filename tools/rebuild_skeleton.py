@@ -423,10 +423,10 @@ MECH_GROUPS = [
 
 # ══════════ 三、第三段：立场句 + 主体句池 + 收束句 ══════════
 P3_POS = [
-    sent('On balance, the figures offer an encouraging and welcome picture of {{topic}}.',
-         '总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。',
-         [[S('On balance', 'trans'), S(', the figures', 't'), S(' offer', 'p'),
-           S(' an encouraging and welcome picture of {{topic}}', 'o'), S('.', '')]]),
+    sent('On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.',
+         '总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。',
+         [[S('On balance', 'trans'), S(', there is a growing consensus', 't'), S(' that {{topic}}', 't'),
+           S(' is of profound significance to {{field}}', 'o'), S('.', '')]]),
     sent('With such steps in place, the gains should last rather than fade as attention shifts.',
          '有了这些举措，成效有望延续，而不至于随关注度转移而消退。',
          [[S('With such steps in place', 'trans'), S(', the gains', 't'), S(' should last', 'p'),
@@ -435,9 +435,9 @@ P3_POS = [
 
 # 第三段拼装框架（与 P2 同款）：立场 → 主体/对策 → 收束（用户反馈「第三段怪怪的」= 缺拼装视图 + trend 重复）
 P3_FW_POS = [
-    {'en': 'On balance, the figures offer an encouraging and welcome picture of {{topic}}.',
-     'trans': '总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。',
-     'cn': '立场句：先亮态度，{{topic}} 按题目替换，别留 this / it 这种空指代；正面题直接用。'},
+    {'en': 'On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.',
+     'trans': '总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。',
+     'cn': '立场句：先给共识再点意义落点，{{topic}} 按题目替换，{{field}} 填题目涉及的方面（就业 / 教育 / 健康 / 环境…），别留 this / it 这种空指代。'},
     {'en': 'To make the most of these gains, + 主体句 ①', 'trans': '要延续这些成效，……',
      'cn': '主体句：谁来做——政府 / 学校 / 家庭 / 企业 / 媒体 / 个人，按题目挑 1~2 个；衔接词自带目的感，不用再写 Also。'},
     {'en': 'With such steps in place, the gains should last rather than fade as attention shifts.',
@@ -688,12 +688,13 @@ def _p3_card(label, years, sents, alts, demo):
 
 
 P3_SKELS = [
-    _p3_card('① 正面版 · 趋势向好', '上升 / 普及类：2010 高数、2015 手机阅读、2017 博物馆、2023 老龄化',
+    _p3_card('① 正面版 · 共识与意义', '上升 / 普及类：2010 高数、2015 手机阅读、2017 博物馆、2023 老龄化',
              P3_POS,
-             {'an encouraging and welcome picture': 'a favourable picture / a positive reading',
+             {'there is a growing consensus': 'it is now widely agreed',
+              'is of profound significance to': 'matters a great deal to / carries real weight for',
               'should last': 'are likely to last / should endure',
               'With such steps in place': 'If these measures are sustained'},
-             '拼法：立场（{{topic}} 按题目填）→ 从句池挑 1~2 句对策 → 收束回扣对策。'),
+             '拼法：立场（{{topic}} / {{field}} 按题目填）→ 从句池挑 1~2 句对策 → 收束回扣对策。'),
     _p3_card('② 负面版 · 问题要治', '负面类：2012 员工满意度，或数据里出现低值项 / 负增长',
              P3_NEG,
              {'a real problem': 'a genuine concern / a clear weakness',
@@ -802,13 +803,13 @@ TPL_SWAPS = [
           'cn': '总体稳步上升，只是中途有过短暂回落。'},
      ]},
     # ── 第三段 · 正面版 ──
-    {'match': 'On balance, the figures offer an encouraging and welcome picture of {{topic}}',
-     'tag': '第三段立场', 'tips': '正面题开场表态，后面必须接具体对策',
+    {'match': 'On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}',
+     'tag': '第三段立场', 'tips': '正面题开场：先给共识，再点意义落点；{{field}} 填题目涉及的方面（就业 / 教育 / 健康 / 环境…），后面必须接具体对策',
      'alts': [
-         {'en': 'Taken as a whole, the figures present {{topic}} in a favourable light.',
-          'cn': '总体来看，这些数据把 {{topic}} 呈现为积极的一面。'},
-         {'en': 'Overall, what the figures reveal about {{topic}} is encouraging.',
-          'cn': '总体而言，这些数据在 {{topic}} 上揭示的情况令人鼓舞。'},
+         {'en': 'On balance, a growing consensus holds that {{topic}} matters a great deal to {{field}}.',
+          'cn': '总的来说，越来越多的人认为，{{topic}} 对 {{field}} 至关重要。'},
+         {'en': 'Overall, it is now widely agreed that {{topic}} carries profound significance for {{field}}.',
+          'cn': '总体来看，人们普遍认为，{{topic}} 对 {{field}} 具有深远意义。'},
      ]},
     {'match': 'With such steps in place, the gains should last rather than fade',
      'tag': '第三段收尾', 'tips': '收尾回扣已给的对策，不再凭空预测趋势',
@@ -1005,7 +1006,8 @@ def main():
     s['title'] = '第三段 · 立场 + 对策（三套骨架选一）'
     s['subtitle'] = '正面 / 负面 / 双面三套骨架并列，下面一份句池三套通用'
     set_skeleton(s, P3_POS)
-    s['alts'] = {'an encouraging and welcome picture': 'a favourable picture / a positive reading',
+    s['alts'] = {'there is a growing consensus': 'it is now widely agreed',
+                 'is of profound significance to': 'matters a great deal to / carries real weight for',
                  'should last': 'are likely to last / should endure',
                  'With such steps in place': 'If these measures are sustained'}
     s['linkers'] = P3_LINKERS
@@ -1017,6 +1019,7 @@ def main():
     s['tips'] = ['三套骨架按题目极性选一套，不要混用：趋势向好选①，问题要治选②，两面都成立（双面 / 现状分布）选③。',
                  '骨架只给首尾两句，中间对策从句池挑 1~2 句，三套拼起来约 45~70 词。',
                  '同一条 tag 在正/负两版里是两种语气（如「个人」正面写「选适合自己的」、负面写「管好自己的习惯」），按骨架极性挑。',
+                 '首尾句里的 {{field}} 填「某方面」：经济、就业、教育、健康、环境、日常生活等，必须是名词短语，不要写 it / this。',
                  '首尾句里的 {{topic}} 务必按题目替换；别留 this / it / a pattern 这类不指名对象的空话。']
     s = by_id['para3_negative']
     s['title'] = '第三段 · 负面版（立场 + 对策）'
