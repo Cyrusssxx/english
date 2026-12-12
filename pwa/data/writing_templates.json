@@ -60,6 +60,21 @@
     "xx",
     "中文行里图表类型的泛称",
     "该图表的类型（柱状 / 饼）"
+   ],
+   [
+    "year",
+    "图表对应的年份 / 调查",
+    "2017 / the survey"
+   ],
+   [
+    "phenomenon",
+    "图表反映的社会现象（不重复数据）",
+    "gifts remain the largest part of festival spending"
+   ],
+   [
+    "delta",
+    "首末值之差（一句话走势骨架用）",
+    "20.47 percentage points"
    ]
   ]
  },
@@ -1048,7 +1063,7 @@
    "skeletons": [
     {
      "label": "① 两条线（都在涨）",
-     "years": "2010 · 2011 · 2014 · 2017 · 2019 · 2022 · NO7",
+     "years": "2010 · 2017 · 2022 · NO7",
      "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
      "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
@@ -1872,6 +1887,150 @@
       "Meanwhile": "However / By contrast"
      },
      "demo": "The two pie charts above illustrate how the shares of online and offline ice cream sales changed from 2020 to 2021. To be specific, online sales accounted for 5% in 2020, while offline sales made up 95%. By 2021, the figures had shifted to 20% and 80% respectively.",
+     "sents_alt": [
+      {
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不要复述百分比。",
+       "alts": [
+        {
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
+        },
+        {
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
+        },
+        {
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "⑦ 一升一降（单图）",
+     "years": "2011 · 2014 · 2019",
+     "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. By contrast, {{item2}} fell from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。相比之下，{{item2}} 同期从 {{num3}} 降至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
+     "struct": [
+      [
+       [
+        "The {{chart}} chart above",
+        "t"
+       ],
+       [
+        " illustrates",
+        "p"
+       ],
+       [
+        " the changes in {{topic}}",
+        "o"
+       ],
+       [
+        " from {{time1}} to {{time2}}",
+        "o"
+       ],
+       [
+        ", during which ",
+        "trans"
+       ],
+       [
+        "{{item1}}",
+        "t"
+       ],
+       [
+        " rose most sharply",
+        "p"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "To be specific",
+        "trans"
+       ],
+       [
+        ", {{item1}}",
+        "t"
+       ],
+       [
+        " increased markedly",
+        "p"
+       ],
+       [
+        " from {{num1}} to {{num2}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "By contrast",
+        "trans"
+       ],
+       [
+        ", {{item2}}",
+        "t"
+       ],
+       [
+        " fell",
+        "p"
+       ],
+       [
+        " from {{num3}} to {{num4}}",
+        "o"
+       ],
+       [
+        " during the same period",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ]
+     ],
+     "alts": {
+      "illustrates the changes in": "shows the changes in / presents the changes in",
+      "increased markedly": "rose sharply / climbed significantly",
+      "Meanwhile": "However / By contrast",
+      "By contrast": "In contrast / Conversely"
+     },
+     "demo": "The bar chart above illustrates the changes in the market shares of Chinese, Japanese and American car brands from 2008 to 2009, during which Chinese brands rose most sharply. To be specific, Chinese brands increased markedly from 26% to 31%. By contrast, Japanese brands fell from 35% to 26% during the same period. It is apparent from the statistics that domestic brands are gaining ground at the expense of Japanese brands.",
      "sents_alt": [
       {
        "idx": 3,

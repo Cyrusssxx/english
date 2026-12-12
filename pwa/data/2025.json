@@ -4748,13 +4748,13 @@
    "directions": "Write an essay based on the chart below. In your essay, you should 1) describe and interpret the chart, and 2) give your comments. Write your answer in about 150 words on the ANSWER SHEET. (15 points)",
    "directions_cn": "根据下面的图表写一篇短文。在你的短文中，你应该1) 描述并解读图表，并2) 发表你的评论。你应在答题卡上写约150词的答案。（15分）",
    "apply": {
-    "apply_en": "The bar chart above clearly illustrates how the leisure activities of the elderly are distributed. Watching television takes the lead, accounting for 90.8%, followed by taking walks and planting flowers at 68.3% and 34.7% respectively, while playing chess comes last at 18.4%. The gap between the largest and the smallest is wide.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that longer life expectancy has changed how families plan for their later years. Equally important, as household incomes have grown, retirement life has moved from a luxury to an everyday necessity. A further driver is that people now judge retirement life by what it does for them rather than by what others think.\n\nOn balance, the figures offer an encouraging and welcome picture of leisure activity. Clear rules and steady funding matter more than one-off campaigns. Small habits matter: a little leisure activity every day adds up over a year. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该柱状图清晰地展示了老年人的休闲活动的分布情况。看电视遥遥领先，占90.8%；其后是散步和种花，分别占68.3%和34.7%；而下棋位居最后，占18.4%。最大项与最小项之间差距很大。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，寿命的延长改变了家庭对晚年的规划。同样重要的是，随着家庭收入提高，退休生活已从奢侈品变成日常必需。另一个推动因素是，如今，人们评判退休生活的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，这些数据展现出休闲活动令人鼓舞、值得欢迎的一面。明确的规则和持续投入，比一次性活动更重要。小习惯很重要：每天一点休闲活动，日积月累一年下来就不一样。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The bar chart above presents the distribution of the leisure activities of the elderly in the survey, with watching television accounting for the largest share. To be specific, watching television takes the lead at 90.8%, followed by taking walks and planting flowers at 68.3% and 34.7% respectively, while playing chess comes last at 18.4%. It is apparent from the statistics that watching television is the most popular leisure activity among the elderly.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that longer life expectancy has changed how families plan for their later years. Equally important, as household incomes have grown, retirement life has moved from a luxury to an everyday necessity. A further driver is that people now judge retirement life by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that leisure activity is of profound significance to quality of life in later years. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述柱状图呈现了本次调查中老年人休闲活动的分布，其中看电视占比最高。具体而言，看电视以 90.8% 位居首位，其后是散步和种花，分别占 68.3% 和 34.7%，而下棋则以 18.4% 位居末位。从这些数据可以明显看出，看电视是老年人最受欢迎的休闲活动。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，寿命的延长改变了家庭对晚年的规划。同样重要的是，随着家庭收入提高，退休生活已从奢侈品变成日常必需。另一个推动因素是，如今，人们评判退休生活的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，休闲活动对晚年生活质量具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "柱状图、占比分布（5 个事物 / 静态）→ 用**静态骨架**（各类别占比，没有时间变化）。注意这是**多选题**，各项占比之和 > 100%，**不能用「合计」类句子**。",
+     "静态图、占比分布 → 用**静态骨架**：presents … with item1 accounting for the largest share；To be specific 后 item1 takes the lead at … / 后两项 at … respectively / item4 comes last at …；末句 It is apparent from the statistics that + 社会现象。",
      "数据要点：watching television 占 90.8%；taking walks 占 68.3%；planting flowers 占 34.7%；playing chess 占 18.4%。数值与图逐个核对，别漏最大值。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「人口结构」「收入」「观念」；本段骨架 1 句 + 句池 3 句 ≈ 67 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 政府·长效 + 个人·习惯；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 大作文：某社区老年人主要日常休闲活动调查（柱形图）",
     "slot_phrases": [
@@ -4813,9 +4813,21 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "watching television is the most popular leisure activity among the elderly",
+      "cn": "看电视是老年人最受欢迎的休闲活动",
+      "para": "第一段"
+     },
+     {
       "name": "topic",
       "en": "the leisure activities of the elderly",
       "cn": "老年人的休闲活动",
+      "para": "第一段"
+     },
+     {
+      "name": "year",
+      "en": "the survey",
+      "cn": "本次调查中",
       "para": "第一段"
      },
      {
@@ -4823,6 +4835,12 @@
       "en": "retirement life",
       "cn": "退休生活",
       "para": "第二段"
+     },
+     {
+      "name": "field",
+      "en": "quality of life in later years",
+      "cn": "晚年生活质量",
+      "para": "第三段"
      },
      {
       "name": "topic",
@@ -4833,19 +4851,19 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+      "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+      "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
       "src": "静态图表第一段 · 模板第1句"
      },
      {
-      "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-      "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+      "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+      "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
       "src": "静态图表第一段 · 模板第2句"
      },
      {
-      "en": "The gap between the largest and the smallest is wide.",
-      "cn": "最大项与最小项之间差距很大。",
-      "src": "静态图表第一段 · 功能句3"
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "静态图表第一段 · 模板第3句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4868,19 +4886,9 @@
       "src": "第二段 · 原因（机制句池） · 功能句3"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-     },
-     {
-      "en": "Clear rules and steady funding matter more than one-off campaigns.",
-      "cn": "明确的规则和持续投入，比一次性活动更重要。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8"
-     },
-     {
-      "en": "Small habits matter: a little {{topic}} every day adds up over a year.",
-      "cn": "小习惯很重要：每天一点 {{topic}}，日积月累一年下来就不一样。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句11"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "With such steps in place, the gains should last rather than fade as attention shifts.",

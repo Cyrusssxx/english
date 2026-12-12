@@ -939,11 +939,14 @@ def main():
     #       这样 TPL_SWAPS 的 match 前缀与 sents_alt 注入全部零位移。
     _two = dict(DYN[1])                       # ① 两条都在涨（正文）
     _two['label'] = '① 两条线（都在涨）'
-    _two['years'] = '2010 · 2011 · 2014 · 2017 · 2019 · 2022 · NO7'
+    _two['years'] = '2010 · 2017 · 2022 · NO7'
     _one = dict(DYN[0])                       # ④ 一条线在走（正文）
     _one['label'] = '② 一条线在走'
     _one['years'] = '2013 · 2023'
-    _DYN_ORDER = [_two, _one]
+    _down = dict(DYN[2])                      # ② 一升一降（正文）：2011/2014/2019
+    _down['label'] = '⑦ 一升一降（单图）'
+    _down['years'] = '2011 · 2014 · 2019'
+    _DYN_ORDER = [_two, _one, _down]
     s['skeletons'] = _DYN_ORDER + DYN_SKELS_EXTRA
     # add_essay_skeletons: 双图 ⑤⑥ + 图画 section
     for _x in ESSAY_DYN_EXTRA:

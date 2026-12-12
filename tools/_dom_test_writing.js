@@ -169,6 +169,37 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     if (wordBad.length) fail('词数越界: ' + wordBad.join(','));
     else pass('17 篇词数全部落在 165~180');
 
+    /* ---------- 17 篇套用范文与最新图表/P3骨架对齐（2026-12-12） ---------- */
+    const staticYears = new Set(['2012','2015','2016','2018','2020','2021','2024','2025','2026']);
+    const p1Bad = [], p3Bad = [];
+    Object.keys(AP).forEach(y => {
+        const ps = String(AP[y].apply_en || '').split('\n\n');
+        const p1 = ps[0] || '', p3 = ps[2] || '';
+        if (staticYears.has(y)) {
+            if (!/presents the distribution of/.test(p1)) p1Bad.push(y + '(静态首句)');
+            else if (!/(?:takes|take) the lead at /.test(p1)) p1Bad.push(y + '(takes lead)');
+            else if (y === '2012') {
+                if (!/followed by .+ at [\d.]+%, while .+ comes last at /.test(p1)) p1Bad.push(y + '(三项 degrade)');
+            } else if (!/ and [\s\S]+ at [\s\S]+% and [\s\S]+% respectively, while /.test(p1)) p1Bad.push(y + '(respectively)');
+            if (!/(?:comes|come) last at /.test(p1)) p1Bad.push(y + '(comes last)');
+            if (!/It is apparent from the statistics that /.test(p1)) p1Bad.push(y + '(总结句)');
+        } else {
+            if (!/illustrates the changes in/.test(p1)) p1Bad.push(y + '(动态首句)');
+            else if (!/during which |during the same period/.test(p1)) p1Bad.push(y + '(走势)');
+            else if (!/It is apparent from the statistics that /.test(p1)) p1Bad.push(y + '(总结句)');
+            else if (['2011','2014','2019'].includes(y) && !/By contrast, .+ fell from /.test(p1)) p1Bad.push(y + '(一升一降)');
+        }
+        if (y === '2012') {
+            if (!/figures reveal a genuine problem with/.test(p3)) p3Bad.push(y + '(负面版首句)');
+        } else if (!/^On balance, there is a growing consensus that .+ is of profound significance to .+\./.test(p3)) {
+            p3Bad.push(y + '(共识句)');
+        }
+    });
+    if (p1Bad.length) fail('套用范文第一段未对齐骨架: ' + p1Bad.join(', '));
+    else pass('17 篇第一段全部按最新图表骨架 + 总结句');
+    if (p3Bad.length) fail('套用范文第三段首句未对齐: ' + p3Bad.join(', '));
+    else pass('16 篇 consensus 共识句 + 2012 负面版首句');
+
     /* ---------- 第三段：三套骨架并入一卡 + 一份共用句池 ---------- */
     const p3 = TPL.sections.find(s => s.id === 'para3_positive');
     const p3card = d.getElementById('para3_positive');

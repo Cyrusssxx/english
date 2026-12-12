@@ -3832,13 +3832,13 @@
     "template": "该思路适用于分析反映两个对象不同增量的图表。As is demonstrated in the diagram, from 年份 to 年份, ____ grew sharply from 数据 to 数据 in 地点. Contrastingly, during the same period, there was only a moderate increase (from 数据 to 数据) in 地点. Different performance was due to different ____. In ____, the number of ____ would be ____. Thanks to ____, an increasing number of ____ resulting in the take-off of ____. （分析对象1增长快速的原因）However, in ____, there was ____, leaving little room for growth.（分析对象2增长缓慢的原因）Since ____, the number ____ there will continue to grow at a fast rate; nevertheless, the growth will slow down as ____.（预测对象1的增长情况）In comparison, ____, so the growth of ____ is expected to remain stagnant unless ____.（预测对象2的增长情况）"
    },
    "apply": {
-    "apply_en": "The bar chart above clearly illustrates the changes in mobile-phone subscriptions from 2000 to 2008. During this period, subscriptions in developing countries rose sharply from 0.5 billion to 4 billion. By contrast, the figure for subscriptions in developed countries saw a modest increase, climbing from 0.7 billion to 1 billion over the same period. The two moved in the same direction, but not at the same pace.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that as household incomes have grown, mobile phone use has moved from a luxury to an everyday necessity. Equally important, online platforms and mobile payment have made mobile phone use quicker and easier to arrange. A further driver is that people now judge mobile phone use by what it does for them rather than by what others think.\n\nOn balance, the figures offer an encouraging and welcome picture of mobile phone use. Clear rules and steady funding matter more than one-off campaigns. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该柱状图清晰地展示了2000年到2008年期间手机用户数的变化。在此期间，发展中国家的手机用户数从5亿急剧增至40亿。相比之下，发达国家的手机用户数仅略有增加，从7亿攀升至10亿。两者方向一致，但速度不同。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着家庭收入提高，手机已从奢侈品变成日常必需。同样重要的是，线上平台和移动支付使手机变得更快、更方便。另一个推动因素是，如今，人们评判手机的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，这些数据展现出手机令人鼓舞、值得欢迎的一面。明确的规则和持续投入，比一次性活动更重要。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The bar chart above illustrates the changes in mobile-phone subscriptions from 2000 to 2008, during which subscriptions in developing countries rose most sharply. To be specific, subscriptions in developing countries increased markedly from 0.5 billion to 4 billion. Meanwhile, subscriptions in developed countries rose modestly from 0.7 billion to 1 billion during the same period. It is apparent from the statistics that mobile phone use has spread far more rapidly in developing countries.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that as household incomes have grown, mobile phone use has moved from a luxury to an everyday necessity. Equally important, online platforms and mobile payment have made mobile phone use quicker and easier to arrange. A further driver is that people now judge mobile phone use by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that mobile phone use is of profound significance to daily communication. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述柱状图展示了 2000 至 2008 年间手机用户量的变化，其中发展中国家的手机用户数上升最为显著。具体而言，发展中国家的手机用户数从 5 亿明显增至 40 亿。与此同时，发达国家的手机用户数同期仅从 7 亿小幅升至 10 亿。从这些数据可以明显看出，手机在发展中国家普及得快得多。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着家庭收入提高，手机已从奢侈品变成日常必需。同样重要的是，线上平台和移动支付使手机变得更快、更方便。另一个推动因素是，如今，人们评判手机的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，手机对日常通信具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "柱状图、都升，速度不同（2 个事物 / 动态）→ 用 **② 两条都在涨 骨架**（适用 2010 · 2017 · 2022）。",
+     "动态图 → 用**走势骨架**（都在涨 / 一升一降 / 一条线在走）+ 末句 It is apparent from the statistics that + 社会现象；先说变化最显著的一项，再给首末值，别逐年罗列。",
      "数据要点：subscriptions in developing countries 0.5 billion → 4 billion；subscriptions in developed countries 0.7 billion → 1 billion。只需要首末值 + 极值，不必逐年罗列；单位统一。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「收入」「便利」「观念」；本段骨架 1 句 + 句池 3 句 ≈ 72 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 政府·长效；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 图表作文：手机用户量增长情况对比",
     "slot_phrases": [
@@ -3885,6 +3885,12 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "mobile phone use has spread far more rapidly in developing countries",
+      "cn": "手机在发展中国家普及得快得多",
+      "para": "第一段"
+     },
+     {
       "name": "time1",
       "en": "2000",
       "cn": "2000 年",
@@ -3909,6 +3915,12 @@
       "para": "第二段"
      },
      {
+      "name": "field",
+      "en": "daily communication",
+      "cn": "日常通信",
+      "para": "第三段"
+     },
+     {
       "name": "topic",
       "en": "mobile phone use",
       "cn": "手机",
@@ -3917,24 +3929,24 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。",
-      "src": "动态图表第一段 · 模板第1句"
+      "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+      "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第1句"
      },
      {
-      "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-      "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-      "src": "动态图表第一段 · 模板第2句"
+      "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+      "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第2句"
      },
      {
-      "en": "By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-      "cn": "相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
-      "src": "动态图表第一段 · 模板第3句"
+      "en": "Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period.",
+      "cn": "与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第3句"
      },
      {
-      "en": "The two moved in the same direction, but not at the same pace.",
-      "cn": "两者方向一致，但速度不同。",
-      "src": "动态图表第一段 · 功能句1"
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第4句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -3957,14 +3969,9 @@
       "src": "第二段 · 原因（机制句池） · 功能句3"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-     },
-     {
-      "en": "Clear rules and steady funding matter more than one-off campaigns.",
-      "cn": "明确的规则和持续投入，比一次性活动更重要。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "With such steps in place, the gains should last rather than fade as attention shifts.",

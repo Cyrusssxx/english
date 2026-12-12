@@ -3,24 +3,24 @@
   "wc": 172,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第1句"
    },
    {
-    "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-    "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+    "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第2句"
    },
    {
-    "en": "By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-    "cn": "相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
-    "src": "动态图表第一段 · 模板第3句"
+    "en": "Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period.",
+    "cn": "与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第3句"
    },
    {
-    "en": "The two moved in the same direction, but not at the same pace.",
-    "cn": "两者方向一致，但速度不同。",
-    "src": "动态图表第一段 · 功能句1"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -43,14 +43,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Clear rules and steady funding matter more than one-off campaigns.",
-    "cn": "明确的规则和持续投入，比一次性活动更重要。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -102,6 +97,12 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "mobile phone use has spread far more rapidly in developing countries",
+    "cn": "手机在发展中国家普及得快得多",
+    "para": "第一段"
+   },
+   {
     "name": "time1",
     "en": "2000",
     "cn": "2000 年",
@@ -126,6 +127,12 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "daily communication",
+    "cn": "日常通信",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
     "en": "mobile phone use",
     "cn": "手机",
@@ -134,7 +141,7 @@
   ],
   "paras": [
    {
-    "wc": 61,
+    "wc": 67,
     "sents": [
      {
       "spans": [
@@ -148,7 +155,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the changes in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
@@ -167,45 +174,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "2008."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "该"
-       },
-       {
         "t": "s",
-        "x": "柱状"
+        "x": "2008, "
        },
        {
         "t": "t",
-        "x": "图清晰地展示了2000年到2008年期间"
-       },
-       {
-        "t": "s",
-        "x": "手机用户数"
-       },
-       {
-        "t": "t",
-        "x": "的变化。"
-       }
-      ],
-      "src": "动态图表第一段 · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.67,
-      "matched": 10,
-      "wc": 15,
-      "keys": [],
-      "cn": "该柱状图清晰地展示了2000年到2008年期间手机用户数的变化。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "During this period, "
+        "x": "during which "
        },
        {
         "t": "s",
@@ -213,7 +187,60 @@
        },
        {
         "t": "t",
-        "x": "rose sharply from "
+        "x": "rose most sharply."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "上述"
+       },
+       {
+        "t": "s",
+        "x": "柱状"
+       },
+       {
+        "t": "t",
+        "x": "图展示了 2000 至 "
+       },
+       {
+        "t": "s",
+        "x": "2008 年"
+       },
+       {
+        "t": "t",
+        "x": "间手机用户量的变化，其中"
+       },
+       {
+        "t": "s",
+        "x": "发展中国家的手机用户数"
+       },
+       {
+        "t": "t",
+        "x": "上升最为显著。"
+       }
+      ],
+      "src": "动态图表第一段 · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.61,
+      "matched": 14,
+      "wc": 23,
+      "keys": [],
+      "cn": "上述柱状图展示了 2000 至 2008 年间手机用户量的变化，其中发展中国家的手机用户数上升最为显著。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
+        "t": "s",
+        "x": "subscriptions in developing countries "
+       },
+       {
+        "t": "t",
+        "x": "increased markedly from "
        },
        {
         "t": "s",
@@ -231,7 +258,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，"
+        "x": "具体而言，"
        },
        {
         "t": "s",
@@ -239,7 +266,23 @@
        },
        {
         "t": "t",
-        "x": "从5亿急剧增至40亿。"
+        "x": "从 "
+       },
+       {
+        "t": "s",
+        "x": "5 亿"
+       },
+       {
+        "t": "t",
+        "x": "明显增至 "
+       },
+       {
+        "t": "s",
+        "x": "40 亿"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
       "src": "动态图表第一段 · 模板第2句",
@@ -248,13 +291,13 @@
       "matched": 7,
       "wc": 15,
       "keys": [],
-      "cn": "在此期间，发展中国家的手机用户数从5亿急剧增至40亿。"
+      "cn": "具体而言，发展中国家的手机用户数从 5 亿明显增至 40 亿。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "By contrast, the figure for "
+        "x": "Meanwhile, "
        },
        {
         "t": "s",
@@ -262,7 +305,7 @@
        },
        {
         "t": "t",
-        "x": "saw a modest increase, climbing from "
+        "x": "rose modestly from "
        },
        {
         "t": "s",
@@ -278,13 +321,13 @@
        },
        {
         "t": "t",
-        "x": "over the same period."
+        "x": "during the same period."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "相比之下，"
+        "x": "与此同时，"
        },
        {
         "t": "s",
@@ -292,39 +335,65 @@
        },
        {
         "t": "t",
-        "x": "仅略有增加，从7亿攀升至10亿。"
+        "x": "同期仅从 "
+       },
+       {
+        "t": "s",
+        "x": "7 亿"
+       },
+       {
+        "t": "t",
+        "x": "小幅升至 "
+       },
+       {
+        "t": "s",
+        "x": "10 亿"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
       "src": "动态图表第一段 · 模板第3句",
       "kind": "tpl",
-      "cov": 0.67,
-      "matched": 16,
-      "wc": 24,
+      "cov": 0.53,
+      "matched": 9,
+      "wc": 17,
       "keys": [],
-      "cn": "相比之下，发达国家的手机用户数仅略有增加，从7亿攀升至10亿。"
+      "cn": "与此同时，发达国家的手机用户数同期仅从 7 亿小幅升至 10 亿。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The two moved in the same direction, but not at the same pace."
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "mobile phone use has spread far more rapidly in developing countries."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "两者方向一致，但速度不同。"
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "手机在发展中国家普及得快得多"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "动态图表第一段 · 功能句1",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 13,
-      "wc": 13,
-      "keys": [
-       "The two moved in the same direction, but not at the same pace."
-      ],
-      "cn": "两者方向一致，但速度不同。"
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.39,
+      "matched": 7,
+      "wc": 18,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，手机在发展中国家普及得快得多。"
      }
     ]
    },
@@ -480,23 +549,31 @@
     ]
    },
    {
-    "wc": 39,
+    "wc": 33,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "mobile phone use "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "mobile phone use."
+        "x": "daily communication."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -504,39 +581,24 @@
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "日常通信"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.79,
-      "matched": 11,
-      "wc": 14,
+      "cov": 0.72,
+      "matched": 13,
+      "wc": 18,
       "keys": [],
-      "cn": "总的来说，这些数据展现出手机令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Clear rules and steady funding matter more than one-off campaigns."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "明确的规则和持续投入，比一次性活动更重要。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "Clear rules and steady funding matter more than one-off campaigns."
-      ],
-      "cn": "明确的规则和持续投入，比一次性活动更重要。"
+      "cn": "总的来说，越来越多的人认同，手机对日常通信具有深远的意义。"
      },
      {
       "spans": [
@@ -566,22 +628,27 @@
   ]
  },
  "2011": {
-  "wc": 175,
+  "wc": 179,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the sharp contrast in {{topic}} between {{item1}} and {{item2}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 在 {{item1}} 与 {{item2}} 之间的鲜明反差。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第1句"
    },
    {
-    "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-    "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+    "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第2句"
    },
    {
-    "en": "By contrast, the figure for {{item2}} saw a steady decline, falling from {{num3}} to {{num4}}.",
-    "cn": "相比之下，{{item2}} 则稳步下降，从 {{num3}} 降至 {{num4}}。",
-    "src": "动态图表第一段 · 模板第3句"
+    "en": "By contrast, {{item2}} fell from {{num3}} to {{num4}} during the same period.",
+    "cn": "相比之下，{{item2}} 同期从 {{num3}} 降至 {{num4}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第3句"
+   },
+   {
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -604,14 +671,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句12"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Companies could make {{topic}} cheaper and easier to use, so that it reaches more people.",
-    "cn": "企业可以让 {{topic}} 更低价、更便捷，从而让更多人能够使用。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句5"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Clear rules and steady funding matter more than one-off campaigns.",
@@ -668,6 +730,12 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "domestic brands are gaining ground at the expense of Japanese brands",
+    "cn": "国产品牌正在侵蚀日系品牌的市场份额",
+    "para": "第一段"
+   },
+   {
     "name": "time1",
     "en": "2008",
     "cn": "2008 年",
@@ -692,15 +760,21 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "urban travel",
+    "cn": "城市出行",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
-    "en": "domestic car brands",
-    "cn": "国产汽车品牌",
+    "en": "the domestic car market's rising share",
+    "cn": "国产品牌市场份额的上升",
     "para": "第三段"
    }
   ],
   "paras": [
    {
-    "wc": 51,
+    "wc": 65,
     "sents": [
      {
       "spans": [
@@ -714,19 +788,11 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the sharp contrast in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
-        "x": "the market shares of Chinese, Japanese "
-       },
-       {
-        "t": "t",
-        "x": "and "
-       },
-       {
-        "t": "s",
-        "x": "American car brands between Chinese brands and Japanese brands "
+        "x": "the market shares of Chinese, Japanese and American car brands "
        },
        {
         "t": "t",
@@ -741,61 +807,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "2009."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "该"
-       },
-       {
         "t": "s",
-        "x": "柱状"
+        "x": "2009, "
        },
        {
         "t": "t",
-        "x": "图清晰地展示了2008年到2009年期间"
-       },
-       {
-        "t": "s",
-        "x": "国产、日系与美系汽车品牌的市场份额"
-       },
-       {
-        "t": "t",
-        "x": "在"
-       },
-       {
-        "t": "s",
-        "x": "国产品牌"
-       },
-       {
-        "t": "t",
-        "x": "与"
-       },
-       {
-        "t": "s",
-        "x": "日系品牌"
-       },
-       {
-        "t": "t",
-        "x": "之间的鲜明反差。"
-       }
-      ],
-      "src": "动态图表第一段 · ③ 一升一降 第1句",
-      "kind": "tpl",
-      "cov": 0.4,
-      "matched": 12,
-      "wc": 30,
-      "keys": [],
-      "cn": "该柱状图清晰地展示了2008年到2009年期间国产、日系与美系汽车品牌的市场份额在国产品牌与日系品牌之间的鲜明反差。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "During this period, "
+        "x": "during which "
        },
        {
         "t": "s",
@@ -803,7 +820,60 @@
        },
        {
         "t": "t",
-        "x": "rose sharply from "
+        "x": "rose most sharply."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "上述"
+       },
+       {
+        "t": "s",
+        "x": "柱状"
+       },
+       {
+        "t": "t",
+        "x": "图展示了 2008 至 "
+       },
+       {
+        "t": "s",
+        "x": "2009 年"
+       },
+       {
+        "t": "t",
+        "x": "间国产、日系与美系汽车品牌市场份额的变化，其中"
+       },
+       {
+        "t": "s",
+        "x": "国产品牌"
+       },
+       {
+        "t": "t",
+        "x": "的上升最为显著。"
+       }
+      ],
+      "src": "动态图表第一段 · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.48,
+      "matched": 14,
+      "wc": 29,
+      "keys": [],
+      "cn": "上述柱状图展示了 2008 至 2009 年间国产、日系与美系汽车品牌市场份额的变化，其中国产品牌的上升最为显著。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
+        "t": "s",
+        "x": "Chinese brands "
+       },
+       {
+        "t": "t",
+        "x": "increased markedly from "
        },
        {
         "t": "s",
@@ -821,7 +891,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，"
+        "x": "具体而言，"
        },
        {
         "t": "s",
@@ -829,7 +899,7 @@
        },
        {
         "t": "t",
-        "x": "从"
+        "x": "从 "
        },
        {
         "t": "s",
@@ -837,7 +907,7 @@
        },
        {
         "t": "t",
-        "x": "急剧增至"
+        "x": " 明显增至 "
        },
        {
         "t": "s",
@@ -854,13 +924,13 @@
       "matched": 7,
       "wc": 11,
       "keys": [],
-      "cn": "在此期间，国产品牌从26%急剧增至31%。"
+      "cn": "具体而言，国产品牌从 26% 明显增至 31%。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "By contrast, the figure for "
+        "x": "By contrast, "
        },
        {
         "t": "s",
@@ -868,7 +938,7 @@
        },
        {
         "t": "t",
-        "x": "saw a steady decline, falling from "
+        "x": "fell from "
        },
        {
         "t": "s",
@@ -879,8 +949,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "26%."
+        "t": "s",
+        "x": "26% "
+       },
+       {
+        "t": "t",
+        "x": "during the same period."
        }
       ],
       "spans_cn": [
@@ -894,7 +968,7 @@
        },
        {
         "t": "t",
-        "x": "则稳步下降，从"
+        "x": "同期从 "
        },
        {
         "t": "s",
@@ -902,7 +976,7 @@
        },
        {
         "t": "t",
-        "x": "降至"
+        "x": " 降至 "
        },
        {
         "t": "s",
@@ -913,13 +987,46 @@
         "x": "。"
        }
       ],
-      "src": "动态图表第一段 · ③ 一升一降 第3句",
+      "src": "动态图表第一段 · ⑦ 一升一降（单图） 第3句",
       "kind": "tpl",
-      "cov": 0.75,
-      "matched": 12,
-      "wc": 16,
+      "cov": 0.69,
+      "matched": 9,
+      "wc": 13,
       "keys": [],
-      "cn": "相比之下，日系品牌则稳步下降，从35%降至26%。"
+      "cn": "相比之下，日系品牌同期从 35% 降至 26%。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "domestic brands are gaining ground at the expense of Japanese brands."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "国产品牌正在侵蚀日系品牌的市场份额"
+       },
+       {
+        "t": "t",
+        "x": "。"
+       }
+      ],
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.39,
+      "matched": 7,
+      "wc": 18,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，国产品牌正在侵蚀日系品牌的市场份额。"
      }
     ]
    },
@@ -1023,7 +1130,7 @@
         "x": "更加普及。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句5",
+      "src": "第二段 · 原因（机制句池） · 功能句7",
       "kind": "func",
       "cov": 0.71,
       "matched": 10,
@@ -1048,7 +1155,7 @@
         "x": "另一个推动因素是，国产品牌缩小了质量差距，消费者不再愿意为外国品牌支付溢价。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句12",
+      "src": "第二段 · 原因（机制句池） · 功能句14",
       "kind": "func",
       "cov": 0.77,
       "matched": 17,
@@ -1061,77 +1168,56 @@
     ]
    },
    {
-    "wc": 56,
+    "wc": 46,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "the domestic car market's rising share "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "domestic car brands."
+        "x": "urban travel."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
-        "x": "国产汽车品牌"
+        "x": "国产品牌市场份额的上升"
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "城市出行"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.79,
-      "matched": 11,
-      "wc": 14,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出国产汽车品牌令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Companies can make "
-       },
-       {
-        "t": "s",
-        "x": "domestic car brands "
-       },
-       {
-        "t": "t",
-        "x": "cheaper and easier to use, so that they reach more people."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "企业可以让"
-       },
-       {
-        "t": "s",
-        "x": "国产汽车品牌"
-       },
-       {
-        "t": "t",
-        "x": "更低价、更便捷，从而让更多人能够使用。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句5",
-      "kind": "func",
-      "cov": 0.76,
+      "cov": 0.62,
       "matched": 13,
-      "wc": 17,
+      "wc": 21,
       "keys": [],
-      "cn": "企业可以让国产汽车品牌更低价、更便捷，从而让更多人能够使用。"
+      "cn": "总的来说，越来越多的人认同，国产品牌市场份额的上升对城市出行具有深远的意义。"
      },
      {
       "spans": [
@@ -1184,22 +1270,22 @@
   ]
  },
  "2012": {
-  "wc": 177,
+  "wc": 178,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "The figure varies sharply from group to group: it stands at {{percent1}} for {{item1}}, but falls to just {{percent3}} for {{item3}}.",
-    "cn": "组与组之间差别悬殊：{{item1}} 高达 {{percent1}}，而 {{item3}} 只有 {{percent3}}。",
-    "src": "静态图表第一段 · 功能句4"
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
+    "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "The gap between the largest and the smallest is wide.",
-    "cn": "最大项与最小项之间差距很大。",
-    "src": "静态图表第一段 · 功能句3"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -1291,9 +1377,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "experienced staff are far less satisfied than their colleagues",
+    "cn": "资深员工的不满意程度远高于其他同事",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "employee dissatisfaction",
     "cn": "员工的不满意比例",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -1311,7 +1409,7 @@
   ],
   "paras": [
    {
-    "wc": 44,
+    "wc": 61,
     "sents": [
      {
       "spans": [
@@ -1325,7 +1423,7 @@
        },
        {
         "t": "t",
-        "x": "above clearly illustrates how "
+        "x": "above presents the distribution of "
        },
        {
         "t": "s",
@@ -1333,78 +1431,102 @@
        },
        {
         "t": "t",
-        "x": "is distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "the 41-to-50 age group "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上表呈现了"
        },
        {
         "t": "s",
-        "x": "表格"
+        "x": "本次调查中"
        },
        {
         "t": "t",
-        "x": "清晰地展示了"
-       },
-       {
-        "t": "s",
-        "x": "员工的不满意比例"
-       },
-       {
-        "t": "t",
-        "x": "的分布情况。"
+        "x": "员工不满意比例的分布，其中 41 至 50 岁组占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.7,
-      "matched": 7,
-      "wc": 10,
+      "cov": 0.59,
+      "matched": 13,
+      "wc": 22,
       "keys": [],
-      "cn": "该表格清晰地展示了员工的不满意比例的分布情况。"
+      "cn": "上表呈现了本次调查中员工不满意比例的分布，其中 41 至 50 岁组占比最高。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The figure varies sharply from group to group: it stands at "
+        "x": "To be specific, "
        },
        {
         "t": "s",
-        "x": "64% "
+        "x": "that group "
        },
        {
         "t": "t",
-        "x": "for "
+        "x": "takes the lead at "
        },
        {
         "t": "s",
-        "x": "the 41-to-50 age group, "
+        "x": "64%, "
        },
        {
         "t": "t",
-        "x": "but falls to just "
+        "x": "followed by "
        },
        {
         "t": "s",
-        "x": "10% "
+        "x": "those aged 40 or younger "
        },
        {
         "t": "t",
-        "x": "for "
+        "x": "at "
+       },
+       {
+        "t": "s",
+        "x": "33.3%, "
+       },
+       {
+        "t": "t",
+        "x": "while "
+       },
+       {
+        "t": "s",
+        "x": "the group over 50 "
+       },
+       {
+        "t": "t",
+        "x": "comes last at "
        },
        {
         "t": "o",
-        "x": "the group over 50."
+        "x": "10%."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "组与组之间差别悬殊：41~50岁组高达"
+        "x": "具体而言，该组以 "
        },
        {
         "t": "s",
@@ -1412,7 +1534,31 @@
        },
        {
         "t": "t",
-        "x": "，而50岁以上组只有"
+        "x": " 位居首位，其后是 "
+       },
+       {
+        "t": "s",
+        "x": "40 岁及以下组"
+       },
+       {
+        "t": "t",
+        "x": "，占 "
+       },
+       {
+        "t": "s",
+        "x": "33.3%"
+       },
+       {
+        "t": "t",
+        "x": "，而 "
+       },
+       {
+        "t": "s",
+        "x": "50 岁以上组"
+       },
+       {
+        "t": "t",
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -1420,39 +1566,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
-      "src": "静态图表第一段 · 功能句4",
-      "kind": "func",
-      "cov": 0.63,
-      "matched": 17,
-      "wc": 27,
+      "src": "静态图表第一段 · 模板第2句",
+      "kind": "tpl",
+      "cov": 0.5,
+      "matched": 14,
+      "wc": 28,
       "keys": [],
-      "cn": "组与组之间差别悬殊：41~50岁组高达64%，而50岁以上组只有10%。"
+      "cn": "具体而言，该组以 64% 位居首位，其后是 40 岁及以下组，占 33.3%，而 50 岁以上组则以 10% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The gap between the largest and the smallest is wide."
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "experienced staff are far less satisfied than their colleagues."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "最大项与最小项之间差距很大。"
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "资深员工的不满意程度远高于其他同事"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句3",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "The gap between the largest and the smallest is wide."
-      ],
-      "cn": "最大项与最小项之间差距很大。"
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.44,
+      "matched": 7,
+      "wc": 16,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，资深员工的不满意程度远高于其他同事。"
      }
     ]
    },
@@ -1499,7 +1655,7 @@
         "x": "其中首要的一条是，工作时间变长，人们更看重仅有的空闲时间。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句8",
+      "src": "第二段 · 原因（机制句池） · 功能句10",
       "kind": "func",
       "cov": 0.72,
       "matched": 13,
@@ -1526,7 +1682,7 @@
         "x": "同样重要的是，如今的年轻人比父辈换工作频繁得多，「忠诚」的意义也随之改变。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句13",
+      "src": "第二段 · 原因（机制句池） · 功能句15",
       "kind": "func",
       "cov": 0.88,
       "matched": 15,
@@ -1580,7 +1736,7 @@
     ]
    },
    {
-    "wc": 66,
+    "wc": 50,
     "sents": [
      {
       "spans": [
@@ -1614,29 +1770,6 @@
       "wc": 11,
       "keys": [],
       "cn": "总的来说，这些数据表明员工满意度确实存在问题。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Employers ought to find out why experienced staff are the least satisfied, not just look at the overall figure."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "雇主应弄清为什么资深员工最不满意，而不是只看总体数字。"
-       }
-      ],
-      "src": "第三段 · 负面版（立场 + 对策） · 功能句7",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 18,
-      "wc": 18,
-      "keys": [
-       "Employers ought to find out why experienced staff are the least satisfied, not just look at the overall figure."
-      ],
-      "cn": "雇主应弄清为什么资深员工最不满意，而不是只看总体数字。"
      },
      {
       "spans": [
@@ -1700,8 +1833,8 @@
       "src": "第三段 · 立场 + 对策（三套骨架选一） · ② 负面版 · 问题要治 第2句",
       "kind": "tpl",
       "cov": 1.0,
-      "matched": 9,
-      "wc": 9,
+      "matched": 11,
+      "wc": 11,
       "keys": [
        "With such steps in place, the problem is solved for good."
       ],
@@ -1712,22 +1845,27 @@
   ]
  },
  "2013": {
-  "wc": 178,
+  "wc": 171,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which it rose steadily.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其间该数据稳步上升。",
+    "src": "动态图表第一段 · ② 一条线在走 第1句"
    },
    {
-    "en": "During this period, it rose steadily from {{num1}} to {{num2}}, without any noticeable fall.",
-    "cn": "在此期间，它从 {{num1}} 稳步升至 {{num2}}，始终没有明显回落。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, the figure climbed gradually from {{num1}} to {{num2}}, showing an increase of {{delta}}.",
+    "cn": "具体而言，该数据从 {{num1}} 逐步升至 {{num2}}，增幅为 {{delta}}。",
+    "src": "动态图表第一段 · ② 一条线在走 第2句"
    },
    {
-    "en": "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration.",
-    "cn": "前半段稳步上升，最后几年明显加速。",
-    "src": "动态图表第一段 · 功能句3"
+    "en": "The rise was modest at first and became marked in the later years.",
+    "cn": "前段增长温和，后几年才明显加快。",
+    "src": "动态图表第一段 · ② 一条线在走 第3句"
+   },
+   {
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ② 一条线在走 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -1750,19 +1888,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Schools could build {{topic}} into daily routines instead of treating it as an extra.",
-    "cn": "学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3"
-   },
-   {
-    "en": "Families matter most: children copy what adults do far more than what they are told.",
-    "cn": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句4"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -1775,6 +1903,12 @@
     "name": "chart",
     "en": "bar",
     "cn": "柱状",
+    "para": "第一段"
+   },
+   {
+    "name": "delta",
+    "en": "20.47 percentage points",
+    "cn": "20.47 个百分点",
     "para": "第一段"
    },
    {
@@ -1799,6 +1933,12 @@
     "name": "num3",
     "en": "71.93%",
     "cn": "",
+    "para": "第一段"
+   },
+   {
+    "name": "phenomenon",
+    "en": "part-time work has become a normal part of student life",
+    "cn": "兼职已成为大学生活的常规部分",
     "para": "第一段"
    },
    {
@@ -1832,6 +1972,12 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "students' career preparation",
+    "cn": "学生的职业准备",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
     "en": "part-time work",
     "cn": "兼职",
@@ -1840,7 +1986,7 @@
   ],
   "paras": [
    {
-    "wc": 56,
+    "wc": 74,
     "sents": [
      {
       "spans": [
@@ -1854,7 +2000,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the changes in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
@@ -1873,14 +2019,18 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "the final year."
+        "t": "s",
+        "x": "the final year, "
+       },
+       {
+        "t": "t",
+        "x": "during which it rose steadily."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -1888,7 +2038,7 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图展示了"
        },
        {
         "t": "s",
@@ -1896,7 +2046,7 @@
        },
        {
         "t": "t",
-        "x": "到"
+        "x": "至"
        },
        {
         "t": "s",
@@ -1912,22 +2062,22 @@
        },
        {
         "t": "t",
-        "x": "的变化。"
+        "x": "的变化，其间该数据稳步上升。"
        }
       ],
-      "src": "动态图表第一段 · 模板第1句",
+      "src": "动态图表第一段 · ② 一条线在走 第1句",
       "kind": "tpl",
-      "cov": 0.4,
-      "matched": 10,
-      "wc": 25,
+      "cov": 0.48,
+      "matched": 14,
+      "wc": 29,
       "keys": [],
-      "cn": "该柱状图清晰地展示了大一到大四期间大学生兼职比例的变化。"
+      "cn": "上述柱状图展示了大一至大四期间大学生兼职比例的变化，其间该数据稳步上升。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "During this period, it rose steadily from "
+        "x": "To be specific, the figure climbed gradually from "
        },
        {
         "t": "s",
@@ -1943,13 +2093,17 @@
        },
        {
         "t": "t",
-        "x": "without any noticeable fall."
+        "x": "showing an increase of "
+       },
+       {
+        "t": "o",
+        "x": "20.47 percentage points."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，它从"
+        "x": "具体而言，该比例从 "
        },
        {
         "t": "s",
@@ -1957,7 +2111,7 @@
        },
        {
         "t": "t",
-        "x": "稳步升至"
+        "x": " 逐步升至 "
        },
        {
         "t": "s",
@@ -1965,39 +2119,80 @@
        },
        {
         "t": "t",
-        "x": "，始终没有明显回落。"
+        "x": "，增幅为 "
+       },
+       {
+        "t": "s",
+        "x": "20.47 个百分点"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "动态图表第一段 · ① 一条线在走 第2句",
+      "src": "动态图表第一段 · ② 一条线在走 第2句",
       "kind": "tpl",
-      "cov": 0.86,
-      "matched": 12,
-      "wc": 14,
+      "cov": 0.72,
+      "matched": 13,
+      "wc": 18,
       "keys": [],
-      "cn": "在此期间，它从67.77%稳步升至88.24%，始终没有明显回落。"
+      "cn": "具体而言，该比例从 67.77% 逐步升至 88.24%，增幅为 20.47 个百分点。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration."
+        "x": "The rise was modest at first and became marked in the later years."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "前半段稳步上升，最后几年明显加速。"
+        "x": "前几年增长温和，后几年才明显加快。"
        }
       ],
-      "src": "动态图表第一段 · 功能句3",
-      "kind": "func",
+      "src": "动态图表第一段 · ② 一条线在走 第3句",
+      "kind": "tpl",
       "cov": 1.0,
-      "matched": 19,
-      "wc": 19,
+      "matched": 13,
+      "wc": 13,
       "keys": [
-       "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration."
+       "The rise was modest at first and became marked in the later years."
       ],
-      "cn": "前半段稳步上升，最后几年明显加速。"
+      "cn": "前几年增长温和，后几年才明显加快。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "part-time work has become a normal part of student life."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "兼职已成为大学生活的常规部分"
+       },
+       {
+        "t": "t",
+        "x": "。"
+       }
+      ],
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.41,
+      "matched": 7,
+      "wc": 17,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，兼职已成为大学生活的常规部分。"
      }
     ]
    },
@@ -2060,7 +2255,7 @@
         "x": "视为常规活动的一部分，而非可选的附加内容。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句9",
+      "src": "第二段 · 原因（机制句池） · 功能句11",
       "kind": "func",
       "cov": 0.65,
       "matched": 13,
@@ -2085,7 +2280,7 @@
         "x": "同样重要的是，如今用人单位既看重成绩，也看重经验。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句14",
+      "src": "第二段 · 原因（机制句池） · 功能句16",
       "kind": "func",
       "cov": 0.83,
       "matched": 10,
@@ -2139,46 +2334,13 @@
     ]
    },
    {
-    "wc": 58,
+    "wc": 33,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "part-time work."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "兼职"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出兼职令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Schools can build "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -2186,13 +2348,17 @@
        },
        {
         "t": "t",
-        "x": "into daily routines instead of treating it as an extra."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "students' career preparation."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "学校可以把"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -2200,39 +2366,24 @@
        },
        {
         "t": "t",
-        "x": "融入日常安排，而非当作额外的任务。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "学生的职业准备"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3",
-      "kind": "func",
-      "cov": 0.87,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.72,
       "matched": 13,
-      "wc": 15,
+      "wc": 18,
       "keys": [],
-      "cn": "学校可以把兼职融入日常安排，而非当作额外的任务。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Families matter most: children copy what adults do far more than what they are told."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句4",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 15,
-      "wc": 15,
-      "keys": [
-       "Families matter most: children copy what adults do far more than what they are told."
-      ],
-      "cn": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。"
+      "cn": "总的来说，越来越多的人认同，兼职对学生的职业准备具有深远的意义。"
      },
      {
       "spans": [
@@ -2265,19 +2416,24 @@
   "wc": 180,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the sharp contrast in {{topic}} between {{item1}} and {{item2}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 在 {{item1}} 与 {{item2}} 之间的鲜明反差。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第1句"
    },
    {
-    "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-    "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+    "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第2句"
    },
    {
-    "en": "By contrast, the figure for {{item2}} saw a steady decline, falling from {{num3}} to {{num4}}.",
-    "cn": "相比之下，{{item2}} 则稳步下降，从 {{num3}} 降至 {{num4}}。",
-    "src": "动态图表第一段 · 模板第3句"
+    "en": "By contrast, {{item2}} fell from {{num3}} to {{num4}} during the same period.",
+    "cn": "相比之下，{{item2}} 同期从 {{num3}} 降至 {{num4}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第3句"
+   },
+   {
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -2300,14 +2456,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Government could fund public facilities so that {{topic}} is not limited to those who can pay.",
-    "cn": "政府可以为公共设施提供资金，使 {{topic}} 不再局限于那些有支付能力的人。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句2"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Clear rules and steady funding matter more than one-off campaigns.",
@@ -2364,6 +2515,12 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "the urban population is rising while the rural population is falling",
+    "cn": "城镇人口持续增长，而乡村人口不断减少",
+    "para": "第一段"
+   },
+   {
     "name": "time1",
     "en": "1990",
     "cn": "1990 年",
@@ -2388,6 +2545,12 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "urban life",
+    "cn": "城市生活",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
     "en": "city living",
     "cn": "城市生活",
@@ -2396,7 +2559,7 @@
   ],
   "paras": [
    {
-    "wc": 54,
+    "wc": 67,
     "sents": [
      {
       "spans": [
@@ -2410,19 +2573,11 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the sharp contrast in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
-        "x": "the urban "
-       },
-       {
-        "t": "t",
-        "x": "and "
-       },
-       {
-        "t": "s",
-        "x": "rural population between the urban population and the rural population "
+        "x": "the urban and rural population "
        },
        {
         "t": "t",
@@ -2437,61 +2592,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "2010."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "该"
-       },
-       {
         "t": "s",
-        "x": "柱状"
+        "x": "2010, "
        },
        {
         "t": "t",
-        "x": "图清晰地展示了1990年到2010年期间"
-       },
-       {
-        "t": "s",
-        "x": "城乡人口"
-       },
-       {
-        "t": "t",
-        "x": "在"
-       },
-       {
-        "t": "s",
-        "x": "城镇人口"
-       },
-       {
-        "t": "t",
-        "x": "与"
-       },
-       {
-        "t": "s",
-        "x": "乡村人口"
-       },
-       {
-        "t": "t",
-        "x": "之间的鲜明反差。"
-       }
-      ],
-      "src": "动态图表第一段 · ③ 一升一降 第1句",
-      "kind": "tpl",
-      "cov": 0.44,
-      "matched": 12,
-      "wc": 27,
-      "keys": [],
-      "cn": "该柱状图清晰地展示了1990年到2010年期间城乡人口在城镇人口与乡村人口之间的鲜明反差。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "During this period, "
+        "x": "during which "
        },
        {
         "t": "s",
@@ -2499,7 +2605,68 @@
        },
        {
         "t": "t",
-        "x": "rose sharply from "
+        "x": "rose most sharply."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "上述"
+       },
+       {
+        "t": "s",
+        "x": "柱状"
+       },
+       {
+        "t": "t",
+        "x": "图展示了 1990 至 "
+       },
+       {
+        "t": "s",
+        "x": "2010 年"
+       },
+       {
+        "t": "t",
+        "x": "间"
+       },
+       {
+        "t": "s",
+        "x": "城乡人口"
+       },
+       {
+        "t": "t",
+        "x": "的变化，其中"
+       },
+       {
+        "t": "s",
+        "x": "城镇人口"
+       },
+       {
+        "t": "t",
+        "x": "的上升最为显著。"
+       }
+      ],
+      "src": "动态图表第一段 · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.56,
+      "matched": 14,
+      "wc": 25,
+      "keys": [],
+      "cn": "上述柱状图展示了 1990 至 2010 年间城乡人口的变化，其中城镇人口的上升最为显著。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
+        "t": "s",
+        "x": "the urban population "
+       },
+       {
+        "t": "t",
+        "x": "increased markedly from "
        },
        {
         "t": "s",
@@ -2517,7 +2684,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，"
+        "x": "具体而言，"
        },
        {
         "t": "s",
@@ -2525,7 +2692,23 @@
        },
        {
         "t": "t",
-        "x": "从3亿急剧增至6.66亿。"
+        "x": "从 "
+       },
+       {
+        "t": "s",
+        "x": "3 亿"
+       },
+       {
+        "t": "t",
+        "x": "明显增至 "
+       },
+       {
+        "t": "s",
+        "x": "6.66 亿"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
       "src": "动态图表第一段 · 模板第2句",
@@ -2534,13 +2717,13 @@
       "matched": 7,
       "wc": 14,
       "keys": [],
-      "cn": "在此期间，城镇人口从3亿急剧增至6.66亿。"
+      "cn": "具体而言，城镇人口从 3 亿明显增至 6.66 亿。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "By contrast, the figure for "
+        "x": "By contrast, "
        },
        {
         "t": "s",
@@ -2548,7 +2731,7 @@
        },
        {
         "t": "t",
-        "x": "saw a steady decline, falling from "
+        "x": "fell from "
        },
        {
         "t": "s",
@@ -2559,8 +2742,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "674 million."
+        "t": "s",
+        "x": "674 million "
+       },
+       {
+        "t": "t",
+        "x": "during the same period."
        }
       ],
       "spans_cn": [
@@ -2574,16 +2761,65 @@
        },
        {
         "t": "t",
-        "x": "则稳步下降，从8.34亿降至6.74亿。"
+        "x": "同期从 "
+       },
+       {
+        "t": "s",
+        "x": "8.34 亿"
+       },
+       {
+        "t": "t",
+        "x": "降至 "
+       },
+       {
+        "t": "s",
+        "x": "6.74 亿"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "动态图表第一段 · ③ 一升一降 第3句",
+      "src": "动态图表第一段 · ⑦ 一升一降（单图） 第3句",
       "kind": "tpl",
-      "cov": 0.63,
-      "matched": 12,
-      "wc": 19,
+      "cov": 0.56,
+      "matched": 9,
+      "wc": 16,
       "keys": [],
-      "cn": "相比之下，乡村人口则稳步下降，从8.34亿降至6.74亿。"
+      "cn": "相比之下，乡村人口同期从 8.34 亿降至 6.74 亿。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "the urban population is rising while the rural population is falling."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "城镇人口持续增长，而乡村人口不断减少"
+       },
+       {
+        "t": "t",
+        "x": "。"
+       }
+      ],
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.39,
+      "matched": 7,
+      "wc": 18,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，城镇人口持续增长，而乡村人口不断减少。"
      }
     ]
    },
@@ -2646,7 +2882,7 @@
         "x": "的需求也随之增长。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句6",
+      "src": "第二段 · 原因（机制句池） · 功能句8",
       "kind": "func",
       "cov": 0.67,
       "matched": 14,
@@ -2739,46 +2975,13 @@
     ]
    },
    {
-    "wc": 55,
+    "wc": 42,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "city living."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "城市生活"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出城市生活令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Government can fund public facilities so that "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -2786,13 +2989,17 @@
        },
        {
         "t": "t",
-        "x": "is not limited to those who can pay."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "urban life."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "政府可以为公共设施提供资金，使"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -2800,16 +3007,24 @@
        },
        {
         "t": "t",
-        "x": "不再局限于那些有支付能力的人。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "城市生活"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句2",
-      "kind": "func",
-      "cov": 0.88,
-      "matched": 15,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.76,
+      "matched": 13,
       "wc": 17,
       "keys": [],
-      "cn": "政府可以为公共设施提供资金，使城市生活不再局限于那些有支付能力的人。"
+      "cn": "总的来说，越来越多的人认同，城市生活对城市生活具有深远的意义。"
      },
      {
       "spans": [
@@ -2862,22 +3077,22 @@
   ]
  },
  "2015": {
-  "wc": 171,
+  "wc": 167,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "Taken together, the three largest items make up {{percent total}}.",
-    "cn": "前三项加起来占 {{percent total}}。",
-    "src": "静态图表第一段 · 功能句1"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -2900,19 +3115,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句10"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Individuals are advised to choose what fits their own situation rather than follow the crowd.",
-    "cn": "个人应按自身情况选择，而不是随大流。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7"
-   },
-   {
-    "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
-    "cn": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -2952,12 +3157,6 @@
     "para": "第一段"
    },
    {
-    "name": "percent total",
-    "en": "80%",
-    "cn": "80%",
-    "para": "第一段"
-   },
-   {
     "name": "percent1",
     "en": "40%",
     "cn": "40%",
@@ -2982,9 +3181,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "gifts remain the largest part of festival spending",
+    "cn": "礼物仍是节日花销的最大部分",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "Spring Festival spending",
     "cn": "春节假期花销",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -2992,6 +3203,12 @@
     "en": "New Year gifts",
     "cn": "新年礼物",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "family life",
+    "cn": "家庭生活",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -3002,7 +3219,7 @@
   ],
   "paras": [
    {
-    "wc": 46,
+    "wc": 68,
     "sents": [
      {
       "spans": [
@@ -3016,7 +3233,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -3024,13 +3241,29 @@
        },
        {
         "t": "t",
-        "x": "is distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "gifts for family and friends "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -3038,34 +3271,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了"
        },
        {
         "t": "s",
-        "x": "春节假期花销"
+        "x": "本次调查中春节假期花销"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "给亲友买礼物"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.67,
-      "matched": 8,
-      "wc": 12,
+      "cov": 0.56,
+      "matched": 14,
+      "wc": 25,
       "keys": [],
-      "cn": "该饼状图清晰地展示了春节假期花销的分布情况。"
+      "cn": "上述饼状图呈现了本次调查中春节假期花销的分布，其中给亲友买礼物占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Gifts for family and friends "
+        "x": "gifts for family and friends "
        },
        {
         "t": "t",
-        "x": "take the lead, accounting for "
+        "x": "take the lead at "
        },
        {
         "t": "s",
@@ -3122,12 +3367,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "给亲友买礼物"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -3135,7 +3384,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -3151,7 +3400,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -3159,7 +3408,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -3167,7 +3416,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -3175,7 +3424,7 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -3183,49 +3432,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
       "src": "静态图表第一段 · 模板第2句",
       "kind": "tpl",
-      "cov": 0.5,
-      "matched": 15,
-      "wc": 30,
+      "cov": 0.53,
+      "matched": 17,
+      "wc": 32,
       "keys": [],
-      "cn": "给亲友买礼物遥遥领先，占40%；其后是与亲友聚餐和出行，分别占20%和20%；而其他花销位居最后，占20%。"
+      "cn": "具体而言，给亲友买礼物以 40% 位居首位，其后是与亲友聚餐和出行，分别占 20% 和 20%，而其他花销则以 20% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Taken together, the three largest items make up "
+        "x": "It is apparent from the statistics that "
        },
        {
         "t": "o",
-        "x": "80%."
+        "x": "gifts remain the largest part of festival spending."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "前三项加起来占"
+        "x": "从这些数据可以明显看出，"
        },
        {
         "t": "s",
-        "x": "80%"
+        "x": "礼物仍是节日花销的最大部分"
        },
        {
         "t": "t",
         "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句1",
-      "kind": "func",
-      "cov": 0.89,
-      "matched": 8,
-      "wc": 9,
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.47,
+      "matched": 7,
+      "wc": 15,
       "keys": [],
-      "cn": "前三项加起来占80%。"
+      "cn": "从这些数据可以明显看出，礼物仍是节日花销的最大部分。"
      }
     ]
    },
@@ -3354,7 +3603,7 @@
         "x": "另一个推动因素是，只有当人们找到新的方式来传承旧传统时，它们才能得以延续。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句10",
+      "src": "第二段 · 原因（机制句池） · 功能句12",
       "kind": "func",
       "cov": 0.72,
       "matched": 13,
@@ -3367,69 +3616,13 @@
     ]
    },
    {
-    "wc": 58,
+    "wc": 32,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "festival spending."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "节日花销"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出节日花销令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Individuals are advised to choose what fits their own situation rather than follow the crowd."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "个人应按自身情况选择，而不是随大流。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 13,
-      "wc": 13,
-      "keys": [
-       "Individuals are advised to choose what fits their own situation rather than follow the crowd."
-      ],
-      "cn": "个人应按自身情况选择，而不是随大流。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "What matters most is whether families and schools treat "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -3437,13 +3630,17 @@
        },
        {
         "t": "t",
-        "x": "as a normal part of life."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "family life."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "最关键的是，家庭和学校能否把"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -3451,16 +3648,24 @@
        },
        {
         "t": "t",
-        "x": "当作日常生活的一部分。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "家庭生活"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1",
-      "kind": "func",
-      "cov": 0.88,
-      "matched": 15,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.76,
+      "matched": 13,
       "wc": 17,
       "keys": [],
-      "cn": "最关键的是，家庭和学校能否把节日花销当作日常生活的一部分。"
+      "cn": "总的来说，越来越多的人认同，节日花销对家庭生活具有深远的意义。"
      },
      {
       "spans": [
@@ -3490,22 +3695,22 @@
   ]
  },
  "2016": {
-  "wc": 177,
+  "wc": 172,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "Taken together, the three largest items make up {{percent total}}.",
-    "cn": "前三项加起来占 {{percent total}}。",
-    "src": "静态图表第一段 · 功能句1"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -3528,24 +3733,14 @@
     "src": "第二段 · 原因（机制句池） · 功能句2"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Media ought to report on {{topic}} honestly, without exaggerating its benefits or its risks.",
     "cn": "媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。",
     "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6"
-   },
-   {
-    "en": "Individuals are advised to choose what fits their own situation rather than follow the crowd.",
-    "cn": "个人应按自身情况选择，而不是随大流。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7"
-   },
-   {
-    "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
-    "cn": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -3585,12 +3780,6 @@
     "para": "第一段"
    },
    {
-    "name": "percent total",
-    "en": "85%",
-    "cn": "85%",
-    "para": "第一段"
-   },
-   {
     "name": "percent1",
     "en": "37%",
     "cn": "37%",
@@ -3615,9 +3804,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "students mainly travel for enjoyment and relief",
+    "cn": "学生旅游主要是为了愉悦和放松",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "the purposes of travel",
     "cn": "旅游目的",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -3625,6 +3826,12 @@
     "en": "travelling",
     "cn": "旅游",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "personal well-being",
+    "cn": "个人身心健康",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -3635,7 +3842,7 @@
   ],
   "paras": [
    {
-    "wc": 45,
+    "wc": 64,
     "sents": [
      {
       "spans": [
@@ -3649,7 +3856,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -3657,13 +3864,29 @@
        },
        {
         "t": "t",
-        "x": "are distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "appreciating the scenery "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -3671,34 +3894,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了"
        },
        {
         "t": "s",
-        "x": "旅游目的"
+        "x": "本次调查中旅游目的"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "欣赏风景"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.62,
-      "matched": 8,
-      "wc": 13,
+      "cov": 0.58,
+      "matched": 14,
+      "wc": 24,
       "keys": [],
-      "cn": "该饼状图清晰地展示了旅游目的的分布情况。"
+      "cn": "上述饼状图呈现了本次调查中旅游目的的分布，其中欣赏风景占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Appreciating the scenery "
+        "x": "appreciating the scenery "
        },
        {
         "t": "t",
-        "x": "takes the lead, accounting for "
+        "x": "takes the lead at "
        },
        {
         "t": "s",
@@ -3755,12 +3990,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "欣赏风景"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -3768,7 +4007,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -3784,7 +4023,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -3792,7 +4031,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -3800,7 +4039,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -3808,7 +4047,7 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -3816,49 +4055,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
       "src": "静态图表第一段 · 模板第2句",
       "kind": "tpl",
-      "cov": 0.54,
-      "matched": 15,
-      "wc": 28,
+      "cov": 0.57,
+      "matched": 17,
+      "wc": 30,
       "keys": [],
-      "cn": "欣赏风景遥遥领先，占37%；其后是缓解压力和其他目的，分别占33%和15%；而锻炼独立性位居最后，占6%。"
+      "cn": "具体而言，欣赏风景以 37% 位居首位，其后是缓解压力和其他目的，分别占 33% 和 15%，而锻炼独立性则以 6% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Taken together, the three largest items make up "
+        "x": "It is apparent from the statistics that "
        },
        {
         "t": "o",
-        "x": "85%."
+        "x": "students mainly travel for enjoyment and relief."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "前三项加起来占"
+        "x": "从这些数据可以明显看出，"
        },
        {
         "t": "s",
-        "x": "85%"
+        "x": "学生旅游主要是为了愉悦和放松"
        },
        {
         "t": "t",
         "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句1",
-      "kind": "func",
-      "cov": 0.89,
-      "matched": 8,
-      "wc": 9,
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.5,
+      "matched": 7,
+      "wc": 14,
       "keys": [],
-      "cn": "前三项加起来占85%。"
+      "cn": "从这些数据可以明显看出，学生旅游主要是为了愉悦和放松。"
      }
     ]
    },
@@ -3946,7 +4185,7 @@
         "x": "同样重要的是，工作时间变长，人们更看重仅有的空闲时间。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句8",
+      "src": "第二段 · 原因（机制句池） · 功能句10",
       "kind": "func",
       "cov": 0.87,
       "matched": 13,
@@ -4000,23 +4239,31 @@
     ]
    },
    {
-    "wc": 69,
+    "wc": 45,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "travelling "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "travelling."
+        "x": "personal well-being."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -4024,22 +4271,30 @@
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "个人身心健康"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.92,
-      "matched": 11,
-      "wc": 12,
+      "cov": 0.81,
+      "matched": 13,
+      "wc": 16,
       "keys": [],
-      "cn": "总的来说，这些数据展现出旅游令人鼓舞、值得欢迎的一面。"
+      "cn": "总的来说，越来越多的人认同，旅游对个人身心健康具有深远的意义。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Media should report on "
+        "x": "Media ought to report on "
        },
        {
         "t": "s",
@@ -4066,71 +4321,11 @@
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6",
       "kind": "func",
-      "cov": 0.92,
-      "matched": 12,
-      "wc": 13,
+      "cov": 0.93,
+      "matched": 13,
+      "wc": 14,
       "keys": [],
       "cn": "媒体应如实报道旅游，既不夸大好处，也不夸大风险。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Individuals are advised to choose what fits their own situation rather than follow the crowd."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "个人应按自身情况选择，而不是随大流。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 13,
-      "wc": 13,
-      "keys": [
-       "Individuals are advised to choose what fits their own situation rather than follow the crowd."
-      ],
-      "cn": "个人应按自身情况选择，而不是随大流。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "What matters most is whether families and schools treat "
-       },
-       {
-        "t": "s",
-        "x": "travelling "
-       },
-       {
-        "t": "t",
-        "x": "as a normal part of life."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "最关键的是，家庭和学校能否把"
-       },
-       {
-        "t": "s",
-        "x": "旅游"
-       },
-       {
-        "t": "t",
-        "x": "当作日常生活的一部分。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1",
-      "kind": "func",
-      "cov": 0.94,
-      "matched": 15,
-      "wc": 16,
-      "keys": [],
-      "cn": "最关键的是，家庭和学校能否把旅游当作日常生活的一部分。"
      },
      {
       "spans": [
@@ -4160,22 +4355,27 @@
   ]
  },
  "2017": {
-  "wc": 169,
+  "wc": 172,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第1句"
    },
    {
-    "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-    "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+    "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第2句"
    },
    {
-    "en": "By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-    "cn": "相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
-    "src": "动态图表第一段 · 模板第3句"
+    "en": "Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period.",
+    "cn": "与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第3句"
+   },
+   {
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4198,14 +4398,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Government could fund public facilities so that {{topic}} is not limited to those who can pay.",
-    "cn": "政府可以为公共设施提供资金，使 {{topic}} 不再局限于那些有支付能力的人。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句2"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Documentaries and short videos could demonstrate how {{topic}} works in real life.",
@@ -4262,6 +4457,12 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "museum visits have grown much faster than museum numbers",
+    "cn": "参观人数的增长远快于博物馆数量的增长",
+    "para": "第一段"
+   },
+   {
     "name": "time1",
     "en": "2013",
     "cn": "2013 年",
@@ -4286,6 +4487,12 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "public cultural life",
+    "cn": "公共文化生活",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
     "en": "museum visiting",
     "cn": "参观博物馆",
@@ -4294,7 +4501,7 @@
   ],
   "paras": [
    {
-    "wc": 47,
+    "wc": 62,
     "sents": [
      {
       "spans": [
@@ -4308,7 +4515,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the changes in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
@@ -4327,45 +4534,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "2015."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "该"
-       },
-       {
         "t": "s",
-        "x": "折线"
+        "x": "2015, "
        },
        {
         "t": "t",
-        "x": "图清晰地展示了2013年到2015年期间"
-       },
-       {
-        "t": "s",
-        "x": "博物馆数量与参观人数"
-       },
-       {
-        "t": "t",
-        "x": "的变化。"
-       }
-      ],
-      "src": "动态图表第一段 · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.5,
-      "matched": 10,
-      "wc": 20,
-      "keys": [],
-      "cn": "该折线图清晰地展示了2013年到2015年期间博物馆数量与参观人数的变化。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "During this period, "
+        "x": "during which "
        },
        {
         "t": "s",
@@ -4373,7 +4547,68 @@
        },
        {
         "t": "t",
-        "x": "rose sharply from "
+        "x": "rose most sharply."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "上述"
+       },
+       {
+        "t": "s",
+        "x": "折线"
+       },
+       {
+        "t": "t",
+        "x": "图展示了 2013 至 "
+       },
+       {
+        "t": "s",
+        "x": "2015 年"
+       },
+       {
+        "t": "t",
+        "x": "间"
+       },
+       {
+        "t": "s",
+        "x": "博物馆数量与参观人数"
+       },
+       {
+        "t": "t",
+        "x": "的变化，其中"
+       },
+       {
+        "t": "s",
+        "x": "参观人数"
+       },
+       {
+        "t": "t",
+        "x": "的上升最为显著。"
+       }
+      ],
+      "src": "动态图表第一段 · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.54,
+      "matched": 14,
+      "wc": 26,
+      "keys": [],
+      "cn": "上述折线图展示了 2013 至 2015 年间博物馆数量与参观人数的变化，其中参观人数的上升最为显著。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
+        "t": "s",
+        "x": "visitor numbers "
+       },
+       {
+        "t": "t",
+        "x": "increased markedly from "
        },
        {
         "t": "s",
@@ -4391,7 +4626,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，"
+        "x": "具体而言，"
        },
        {
         "t": "s",
@@ -4399,7 +4634,23 @@
        },
        {
         "t": "t",
-        "x": "从6.4亿急剧增至7.8亿。"
+        "x": "从 "
+       },
+       {
+        "t": "s",
+        "x": "6.4 亿"
+       },
+       {
+        "t": "t",
+        "x": "明显增至 "
+       },
+       {
+        "t": "s",
+        "x": "7.8 亿"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
       "src": "动态图表第一段 · 模板第2句",
@@ -4408,13 +4659,13 @@
       "matched": 7,
       "wc": 13,
       "keys": [],
-      "cn": "在此期间，参观人数从6.4亿急剧增至7.8亿。"
+      "cn": "具体而言，参观人数从 6.4 亿明显增至 7.8 亿。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "By contrast, the figure for "
+        "x": "Meanwhile, "
        },
        {
         "t": "s",
@@ -4422,7 +4673,7 @@
        },
        {
         "t": "t",
-        "x": "saw a modest increase, climbing from "
+        "x": "rose modestly from "
        },
        {
         "t": "s",
@@ -4438,13 +4689,13 @@
        },
        {
         "t": "t",
-        "x": "over the same period."
+        "x": "during the same period."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "相比之下，"
+        "x": "与此同时，"
        },
        {
         "t": "s",
@@ -4452,16 +4703,65 @@
        },
        {
         "t": "t",
-        "x": "仅略有增加，从4165家攀升至4692家。"
+        "x": "同期仅从 "
+       },
+       {
+        "t": "s",
+        "x": "4165 家"
+       },
+       {
+        "t": "t",
+        "x": "小幅升至 "
+       },
+       {
+        "t": "s",
+        "x": "4692 家"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
       "src": "动态图表第一段 · 模板第3句",
       "kind": "tpl",
-      "cov": 0.73,
-      "matched": 16,
-      "wc": 22,
+      "cov": 0.6,
+      "matched": 9,
+      "wc": 15,
       "keys": [],
-      "cn": "相比之下，博物馆数量仅略有增加，从4165家攀升至4692家。"
+      "cn": "与此同时，博物馆数量同期仅从 4165 家小幅升至 4692 家。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "museum visits have grown much faster than museum numbers."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "参观人数的增长远快于博物馆数量的增长"
+       },
+       {
+        "t": "t",
+        "x": "。"
+       }
+      ],
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.44,
+      "matched": 7,
+      "wc": 16,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，参观人数的增长远快于博物馆数量的增长。"
      }
     ]
    },
@@ -4524,7 +4824,7 @@
         "x": "更加普及。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句5",
+      "src": "第二段 · 原因（机制句池） · 功能句7",
       "kind": "func",
       "cov": 0.59,
       "matched": 10,
@@ -4549,7 +4849,7 @@
         "x": "同样重要的是，只有当人们找到新的方式来传承旧传统时，它们才能得以延续。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句10",
+      "src": "第二段 · 原因（机制句池） · 功能句12",
       "kind": "func",
       "cov": 0.87,
       "matched": 13,
@@ -4603,46 +4903,13 @@
     ]
    },
    {
-    "wc": 58,
+    "wc": 46,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "museum visiting."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "参观博物馆"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出参观博物馆令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Government can fund public facilities so that "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -4650,13 +4917,17 @@
        },
        {
         "t": "t",
-        "x": "is not limited to those who can pay."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "public cultural life."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "政府可以为公共设施提供资金，使"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -4664,22 +4935,30 @@
        },
        {
         "t": "t",
-        "x": "不再局限于那些有支付能力的人。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "公共文化生活"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句2",
-      "kind": "func",
-      "cov": 0.88,
-      "matched": 15,
-      "wc": 17,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.72,
+      "matched": 13,
+      "wc": 18,
       "keys": [],
-      "cn": "政府可以为公共设施提供资金，使参观博物馆不再局限于那些有支付能力的人。"
+      "cn": "总的来说，越来越多的人认同，参观博物馆对公共文化生活具有深远的意义。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Documentaries and short videos can show how "
+        "x": "Documentaries and short videos could demonstrate how "
        },
        {
         "t": "s",
@@ -4740,22 +5019,22 @@
   ]
  },
  "2018": {
-  "wc": 179,
+  "wc": 168,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "Taken together, the three largest items make up {{percent total}}.",
-    "cn": "前三项加起来占 {{percent total}}。",
-    "src": "静态图表第一段 · 功能句1"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4778,19 +5057,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句2"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Companies could make {{topic}} cheaper and easier to use, so that it reaches more people.",
-    "cn": "企业可以让 {{topic}} 更低价、更便捷，从而让更多人能够使用。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句5"
-   },
-   {
-    "en": "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible.",
-    "cn": "平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句9"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -4830,12 +5099,6 @@
     "para": "第一段"
    },
    {
-    "name": "percent total",
-    "en": "86.9%",
-    "cn": "86.9%",
-    "para": "第一段"
-   },
-   {
     "name": "percent1",
     "en": "36.3%",
     "cn": "36.3%",
@@ -4860,9 +5123,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "distinctive features matter most when people choose a restaurant",
+    "cn": "人们选择餐厅时最看重特色",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "the factors consumers weigh when choosing a restaurant",
     "cn": "消费者选择餐厅时考虑的因素",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "2017",
+    "cn": "2017 年",
     "para": "第一段"
    },
    {
@@ -4870,6 +5145,12 @@
     "en": "dining out",
     "cn": "外出就餐",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "people's daily choices",
+    "cn": "人们的日常选择",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -4880,7 +5161,7 @@
   ],
   "paras": [
    {
-    "wc": 48,
+    "wc": 66,
     "sents": [
      {
       "spans": [
@@ -4894,7 +5175,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -4902,13 +5183,29 @@
        },
        {
         "t": "t",
-        "x": "are distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "2017, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "distinctive features "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -4916,34 +5213,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了 "
        },
        {
         "t": "s",
-        "x": "消费者选择餐厅时考虑的因素"
+        "x": "2017 年"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "消费者选择餐厅时考虑因素的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "餐厅特色"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.47,
-      "matched": 8,
-      "wc": 17,
+      "cov": 0.54,
+      "matched": 14,
+      "wc": 26,
       "keys": [],
-      "cn": "该饼状图清晰地展示了消费者选择餐厅时考虑的因素的分布情况。"
+      "cn": "上述饼状图呈现了 2017 年消费者选择餐厅时考虑因素的分布，其中餐厅特色占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Distinctive features "
+        "x": "distinctive features "
        },
        {
         "t": "t",
-        "x": "take the lead, accounting for "
+        "x": "take the lead at "
        },
        {
         "t": "s",
@@ -5000,12 +5309,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "餐厅特色"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -5013,7 +5326,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -5029,7 +5342,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -5037,7 +5350,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -5045,7 +5358,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -5053,7 +5366,7 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -5061,49 +5374,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
       "src": "静态图表第一段 · 模板第2句",
       "kind": "tpl",
-      "cov": 0.56,
-      "matched": 15,
-      "wc": 27,
+      "cov": 0.59,
+      "matched": 17,
+      "wc": 29,
       "keys": [],
-      "cn": "餐厅特色遥遥领先，占36.3%；其后是服务和就餐环境，分别占26.8%和23.8%；而其他因素位居最后，占4.7%。"
+      "cn": "具体而言，餐厅特色以 36.3% 位居首位，其后是服务和就餐环境，分别占 26.8% 和 23.8%，而其他因素则以 4.7% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Taken together, the three largest items make up "
+        "x": "It is apparent from the statistics that "
        },
        {
         "t": "o",
-        "x": "86.9%."
+        "x": "distinctive features matter most when people choose a restaurant."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "前三项加起来占"
+        "x": "从这些数据可以明显看出，"
        },
        {
         "t": "s",
-        "x": "86.9%"
+        "x": "人们选择餐厅时最看重特色"
        },
        {
         "t": "t",
         "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句1",
-      "kind": "func",
-      "cov": 0.89,
-      "matched": 8,
-      "wc": 9,
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.44,
+      "matched": 7,
+      "wc": 16,
       "keys": [],
-      "cn": "前三项加起来占86.9%。"
+      "cn": "从这些数据可以明显看出，人们选择餐厅时最看重特色。"
      }
     ]
    },
@@ -5259,46 +5572,13 @@
     ]
    },
    {
-    "wc": 62,
+    "wc": 33,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "dining out."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "外出就餐"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出外出就餐令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Companies can make "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -5306,13 +5586,17 @@
        },
        {
         "t": "t",
-        "x": "cheaper and easier to use, so that it reaches more people."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "people's daily choices."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "企业可以让"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -5320,39 +5604,24 @@
        },
        {
         "t": "t",
-        "x": "更低价、更便捷，从而让更多人能够使用。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句5",
-      "kind": "func",
-      "cov": 0.88,
-      "matched": 14,
-      "wc": 16,
-      "keys": [],
-      "cn": "企业可以让外出就餐更低价、更便捷，从而让更多人能够使用。"
-     },
-     {
-      "spans": [
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "人们的日常选择"
+       },
        {
         "t": "t",
-        "x": "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible."
+        "x": "具有深远的意义。"
        }
       ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句9",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 18,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.72,
+      "matched": 13,
       "wc": 18,
-      "keys": [
-       "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible."
-      ],
-      "cn": "平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。"
+      "keys": [],
+      "cn": "总的来说，越来越多的人认同，外出就餐对人们的日常选择具有深远的意义。"
      },
      {
       "spans": [
@@ -5382,22 +5651,27 @@
   ]
  },
  "2019": {
-  "wc": 177,
+  "wc": 175,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the sharp contrast in {{topic}} between {{item1}} and {{item2}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 在 {{item1}} 与 {{item2}} 之间的鲜明反差。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第1句"
    },
    {
-    "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-    "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+    "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第2句"
    },
    {
-    "en": "By contrast, the figure for {{item2}} saw a steady decline, falling from {{num3}} to {{num4}}.",
-    "cn": "相比之下，{{item2}} 则稳步下降，从 {{num3}} 降至 {{num4}}。",
-    "src": "动态图表第一段 · 模板第3句"
+    "en": "By contrast, {{item2}} fell from {{num3}} to {{num4}} during the same period.",
+    "cn": "相比之下，{{item2}} 同期从 {{num3}} 降至 {{num4}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第3句"
+   },
+   {
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ⑦ 一升一降（单图） 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -5420,19 +5694,14 @@
     "src": "第二段 · 原因（机制句池） · 功能句13"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Schools could build {{topic}} into daily routines instead of treating it as an extra.",
     "cn": "学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。",
     "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3"
-   },
-   {
-    "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
-    "cn": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -5484,6 +5753,12 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "more graduates are choosing further study over immediate employment",
+    "cn": "越来越多毕业生选择升学而非直接就业",
+    "para": "第一段"
+   },
+   {
     "name": "time1",
     "en": "2013",
     "cn": "2013 年",
@@ -5508,6 +5783,12 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "graduates' future",
+    "cn": "毕业生的未来发展",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
     "en": "career planning",
     "cn": "职业规划",
@@ -5516,7 +5797,7 @@
   ],
   "paras": [
    {
-    "wc": 55,
+    "wc": 66,
     "sents": [
      {
       "spans": [
@@ -5530,7 +5811,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the sharp contrast in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
@@ -5538,72 +5819,23 @@
        },
        {
         "t": "t",
-        "x": "between "
+        "x": "from "
        },
        {
         "t": "s",
-        "x": "the share going on "
+        "x": "2013 "
        },
        {
         "t": "t",
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "further study and the employment share from 2013 to 2018."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "该"
-       },
-       {
         "t": "s",
-        "x": "柱状"
+        "x": "2018, "
        },
        {
         "t": "t",
-        "x": "图清晰地展示了2013年到2018年期间"
-       },
-       {
-        "t": "s",
-        "x": "毕业生去向"
-       },
-       {
-        "t": "t",
-        "x": "在"
-       },
-       {
-        "t": "s",
-        "x": "升学比例"
-       },
-       {
-        "t": "t",
-        "x": "与"
-       },
-       {
-        "t": "s",
-        "x": "就业比例"
-       },
-       {
-        "t": "t",
-        "x": "之间的鲜明反差。"
-       }
-      ],
-      "src": "动态图表第一段 · ③ 一升一降 第1句",
-      "kind": "tpl",
-      "cov": 0.39,
-      "matched": 11,
-      "wc": 28,
-      "keys": [],
-      "cn": "该柱状图清晰地展示了2013年到2018年期间毕业生去向在升学比例与就业比例之间的鲜明反差。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "During this period, "
+        "x": "during which "
        },
        {
         "t": "s",
@@ -5611,7 +5843,68 @@
        },
        {
         "t": "t",
-        "x": "rose sharply from "
+        "x": "rose most sharply."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "上述"
+       },
+       {
+        "t": "s",
+        "x": "柱状"
+       },
+       {
+        "t": "t",
+        "x": "图展示了 2013 至 "
+       },
+       {
+        "t": "s",
+        "x": "2018 年"
+       },
+       {
+        "t": "t",
+        "x": "间"
+       },
+       {
+        "t": "s",
+        "x": "毕业生去向"
+       },
+       {
+        "t": "t",
+        "x": "的变化，其中"
+       },
+       {
+        "t": "s",
+        "x": "升学比例"
+       },
+       {
+        "t": "t",
+        "x": "的上升最为显著。"
+       }
+      ],
+      "src": "动态图表第一段 · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.54,
+      "matched": 14,
+      "wc": 26,
+      "keys": [],
+      "cn": "上述柱状图展示了 2013 至 2018 年间毕业生去向的变化，其中升学比例的上升最为显著。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
+        "t": "s",
+        "x": "the share going on to further study "
+       },
+       {
+        "t": "t",
+        "x": "increased markedly from "
        },
        {
         "t": "s",
@@ -5629,7 +5922,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，"
+        "x": "具体而言，"
        },
        {
         "t": "s",
@@ -5637,7 +5930,7 @@
        },
        {
         "t": "t",
-        "x": "从"
+        "x": "从 "
        },
        {
         "t": "s",
@@ -5645,7 +5938,7 @@
        },
        {
         "t": "t",
-        "x": "急剧增至"
+        "x": " 明显增至 "
        },
        {
         "t": "s",
@@ -5662,13 +5955,13 @@
       "matched": 7,
       "wc": 16,
       "keys": [],
-      "cn": "在此期间，升学比例从26.3%急剧增至34.0%。"
+      "cn": "具体而言，升学比例从 26.3% 明显增至 34.0%。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "By contrast, the figure for "
+        "x": "By contrast, "
        },
        {
         "t": "s",
@@ -5676,7 +5969,7 @@
        },
        {
         "t": "t",
-        "x": "saw a steady decline, falling from "
+        "x": "fell from "
        },
        {
         "t": "s",
@@ -5687,8 +5980,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "60.7%."
+        "t": "s",
+        "x": "60.7% "
+       },
+       {
+        "t": "t",
+        "x": "during the same period."
        }
       ],
       "spans_cn": [
@@ -5702,7 +5999,7 @@
        },
        {
         "t": "t",
-        "x": "则稳步下降，从"
+        "x": "同期从 "
        },
        {
         "t": "s",
@@ -5710,7 +6007,7 @@
        },
        {
         "t": "t",
-        "x": "降至"
+        "x": " 降至 "
        },
        {
         "t": "s",
@@ -5721,13 +6018,46 @@
         "x": "。"
        }
       ],
-      "src": "动态图表第一段 · ③ 一升一降 第3句",
+      "src": "动态图表第一段 · ⑦ 一升一降（单图） 第3句",
       "kind": "tpl",
-      "cov": 0.71,
-      "matched": 12,
-      "wc": 17,
+      "cov": 0.64,
+      "matched": 9,
+      "wc": 14,
       "keys": [],
-      "cn": "相比之下，就业比例则稳步下降，从68.1%降至60.7%。"
+      "cn": "相比之下，就业比例同期从 68.1% 降至 60.7%。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "more graduates are choosing further study over immediate employment."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "越来越多毕业生选择升学而非直接就业"
+       },
+       {
+        "t": "t",
+        "x": "。"
+       }
+      ],
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.44,
+      "matched": 7,
+      "wc": 16,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，越来越多毕业生选择升学而非直接就业。"
      }
     ]
    },
@@ -5790,7 +6120,7 @@
         "x": "视为常规活动的一部分，而非可选的附加内容。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句9",
+      "src": "第二段 · 原因（机制句池） · 功能句11",
       "kind": "func",
       "cov": 0.65,
       "matched": 13,
@@ -5815,7 +6145,7 @@
         "x": "同样重要的是，如今用人单位既看重成绩，也看重经验。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句14",
+      "src": "第二段 · 原因（机制句池） · 功能句16",
       "kind": "func",
       "cov": 0.83,
       "matched": 10,
@@ -5842,7 +6172,7 @@
         "x": "另一个推动因素是，如今的年轻人比父辈换工作频繁得多，「忠诚」的意义也随之改变。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句13",
+      "src": "第二段 · 原因（机制句池） · 功能句15",
       "kind": "func",
       "cov": 0.75,
       "matched": 15,
@@ -5855,23 +6185,31 @@
     ]
    },
    {
-    "wc": 60,
+    "wc": 47,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "career planning "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "career planning."
+        "x": "graduates' future."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -5879,22 +6217,30 @@
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "毕业生的未来发展"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
+      "cov": 0.76,
+      "matched": 13,
+      "wc": 17,
       "keys": [],
-      "cn": "总的来说，这些数据展现出职业规划令人鼓舞、值得欢迎的一面。"
+      "cn": "总的来说，越来越多的人认同，职业规划对毕业生的未来发展具有深远的意义。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Schools can build "
+        "x": "Schools could build "
        },
        {
         "t": "s",
@@ -5931,43 +6277,6 @@
       "spans": [
        {
         "t": "t",
-        "x": "What matters most is whether families and schools treat "
-       },
-       {
-        "t": "s",
-        "x": "career planning "
-       },
-       {
-        "t": "t",
-        "x": "as a normal part of life."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "最关键的是，家庭和学校能否把"
-       },
-       {
-        "t": "s",
-        "x": "职业规划"
-       },
-       {
-        "t": "t",
-        "x": "当作日常生活的一部分。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1",
-      "kind": "func",
-      "cov": 0.88,
-      "matched": 15,
-      "wc": 17,
-      "keys": [],
-      "cn": "最关键的是，家庭和学校能否把职业规划当作日常生活的一部分。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
         "x": "With such steps in place, the gains should last rather than fade as attention shifts."
        }
       ],
@@ -5992,22 +6301,22 @@
   ]
  },
  "2020": {
-  "wc": 167,
+  "wc": 180,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "Taken together, the three largest items make up {{percent total}}.",
-    "cn": "前三项加起来占 {{percent total}}。",
-    "src": "静态图表第一段 · 功能句1"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -6025,14 +6334,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Media ought to report on {{topic}} honestly, without exaggerating its benefits or its risks.",
-    "cn": "媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible.",
@@ -6082,12 +6386,6 @@
     "para": "第一段"
    },
    {
-    "name": "percent total",
-    "en": "97.8%",
-    "cn": "97.8%",
-    "para": "第一段"
-   },
-   {
     "name": "percent1",
     "en": "59.5%",
     "cn": "59.5%",
@@ -6112,9 +6410,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "gaining knowledge is the main purpose of mobile reading",
+    "cn": "获取知识是手机阅读的主要目的",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "the purposes of mobile reading",
     "cn": "手机阅读目的",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -6122,6 +6432,12 @@
     "en": "mobile reading",
     "cn": "手机阅读",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "lifelong learning",
+    "cn": "终身学习",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -6132,7 +6448,7 @@
   ],
   "paras": [
    {
-    "wc": 46,
+    "wc": 67,
     "sents": [
      {
       "spans": [
@@ -6146,7 +6462,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -6154,13 +6470,29 @@
        },
        {
         "t": "t",
-        "x": "are distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "reading for knowledge "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -6168,34 +6500,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了"
        },
        {
         "t": "s",
-        "x": "手机阅读目的"
+        "x": "本次调查中手机阅读目的"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "获取知识"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.57,
-      "matched": 8,
-      "wc": 14,
+      "cov": 0.56,
+      "matched": 14,
+      "wc": 25,
       "keys": [],
-      "cn": "该饼状图清晰地展示了手机阅读目的的分布情况。"
+      "cn": "上述饼状图呈现了本次调查中手机阅读目的的分布，其中获取知识占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Reading for knowledge "
+        "x": "reading for knowledge "
        },
        {
         "t": "t",
-        "x": "takes the lead, accounting for "
+        "x": "takes the lead at "
        },
        {
         "t": "s",
@@ -6252,12 +6596,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "获取知识"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -6265,7 +6613,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -6281,7 +6629,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -6289,7 +6637,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -6297,7 +6645,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -6305,7 +6653,7 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -6313,49 +6661,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
       "src": "静态图表第一段 · 模板第2句",
       "kind": "tpl",
-      "cov": 0.54,
-      "matched": 15,
-      "wc": 28,
+      "cov": 0.57,
+      "matched": 17,
+      "wc": 30,
       "keys": [],
-      "cn": "获取知识遥遥领先，占59.5%；其后是消磨时间和获取信息，分别占21.3%和17.0%；而其他目的位居最后，占2.2%。"
+      "cn": "具体而言，获取知识以 59.5% 位居首位，其后是消磨时间和获取信息，分别占 21.3% 和 17.0%，而其他目的则以 2.2% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Taken together, the three largest items make up "
+        "x": "It is apparent from the statistics that "
        },
        {
         "t": "o",
-        "x": "97.8%."
+        "x": "gaining knowledge is the main purpose of mobile reading."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "前三项加起来占"
+        "x": "从这些数据可以明显看出，"
        },
        {
         "t": "s",
-        "x": "97.8%"
+        "x": "获取知识是手机阅读的主要目的"
        },
        {
         "t": "t",
         "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句1",
-      "kind": "func",
-      "cov": 0.89,
-      "matched": 8,
-      "wc": 9,
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.44,
+      "matched": 7,
+      "wc": 16,
       "keys": [],
-      "cn": "前三项加起来占97.8%。"
+      "cn": "从这些数据可以明显看出，获取知识是手机阅读的主要目的。"
      }
     ]
    },
@@ -6402,7 +6750,7 @@
         "x": "其中首要的一条是，工作时间变长，人们更看重仅有的空闲时间。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句8",
+      "src": "第二段 · 原因（机制句池） · 功能句10",
       "kind": "func",
       "cov": 0.72,
       "matched": 13,
@@ -6456,46 +6804,13 @@
     ]
    },
    {
-    "wc": 74,
+    "wc": 66,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "mobile reading."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "手机阅读"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出手机阅读令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Media should report on "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -6503,13 +6818,17 @@
        },
        {
         "t": "t",
-        "x": "honestly, without exaggerating its benefits or its risks."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "lifelong learning."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "媒体应如实报道"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -6517,22 +6836,38 @@
        },
        {
         "t": "t",
-        "x": "，既不夸大好处，也不夸大风险。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "终身学习"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6",
-      "kind": "func",
-      "cov": 0.86,
-      "matched": 12,
-      "wc": 14,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.76,
+      "matched": 13,
+      "wc": 17,
       "keys": [],
-      "cn": "媒体应如实报道手机阅读，既不夸大好处，也不夸大风险。"
+      "cn": "总的来说，越来越多的人认同，手机阅读对终身学习具有深远的意义。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible."
+        "x": "Platforms "
+       },
+       {
+        "t": "o",
+        "x": "are supposed "
+       },
+       {
+        "t": "t",
+        "x": "to design simple, honest services instead of ones that hold users’ attention for as long as possible."
        }
       ],
       "spans_cn": [
@@ -6543,9 +6878,9 @@
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句9",
       "kind": "func",
-      "cov": 1.0,
+      "cov": 0.9,
       "matched": 18,
-      "wc": 18,
+      "wc": 20,
       "keys": [
        "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible."
       ],
@@ -6616,22 +6951,22 @@
   ]
  },
  "2021": {
-  "wc": 166,
+  "wc": 177,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "The gap between the largest and the smallest is wide.",
-    "cn": "最大项与最小项之间差距很大。",
-    "src": "静态图表第一段 · 功能句3"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -6654,14 +6989,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Individuals are advised to choose what fits their own situation rather than follow the crowd.",
-    "cn": "个人应按自身情况选择，而不是随大流。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Small habits matter: a little {{topic}} every day adds up over a year.",
@@ -6730,9 +7060,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "most residents prefer to exercise on their own",
+    "cn": "多数居民更愿意独自锻炼",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "the ways residents take exercise",
     "cn": "居民的锻炼方式",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -6740,6 +7082,12 @@
     "en": "exercising",
     "cn": "锻炼",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "people's physical health",
+    "cn": "人们的身体健康",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -6750,7 +7098,7 @@
   ],
   "paras": [
    {
-    "wc": 51,
+    "wc": 70,
     "sents": [
      {
       "spans": [
@@ -6764,7 +7112,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -6772,13 +7120,29 @@
        },
        {
         "t": "t",
-        "x": "are distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "exercising on one's own "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -6786,34 +7150,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了"
        },
        {
         "t": "s",
-        "x": "居民的锻炼方式"
+        "x": "本次调查中"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "居民锻炼方式的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "独自锻炼"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.57,
-      "matched": 8,
-      "wc": 14,
+      "cov": 0.54,
+      "matched": 14,
+      "wc": 26,
       "keys": [],
-      "cn": "该柱状图清晰地展示了居民的锻炼方式的分布情况。"
+      "cn": "上述柱状图呈现了本次调查中居民锻炼方式的分布，其中独自锻炼占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Exercising on one's own "
+        "x": "exercising on one's own "
        },
        {
         "t": "t",
-        "x": "takes the lead, accounting for "
+        "x": "takes the lead at "
        },
        {
         "t": "s",
@@ -6870,12 +7246,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "独自锻炼"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -6883,7 +7263,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -6899,7 +7279,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -6907,7 +7287,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -6915,7 +7295,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -6923,47 +7303,49 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 15.8% 位居末位。"
+       }
+      ],
+      "src": "静态图表第一段 · 模板第2句",
+      "kind": "tpl",
+      "cov": 0.52,
+      "matched": 17,
+      "wc": 33,
+      "keys": [],
+      "cn": "具体而言，独自锻炼以 54.3% 位居首位，其后是与朋友一起和与家人一起，分别占 47.7% 和 23.9%，而团队项目则以 15.8% 位居末位。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "most residents prefer to exercise on their own."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "从这些数据可以明显看出，"
        },
        {
         "t": "s",
-        "x": "16%"
+        "x": "多数居民更愿意独自锻炼"
        },
        {
         "t": "t",
         "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 模板第2句",
+      "src": "静态图表第一段 · 模板第3句",
       "kind": "tpl",
-      "cov": 0.48,
-      "matched": 15,
-      "wc": 31,
+      "cov": 0.47,
+      "matched": 7,
+      "wc": 15,
       "keys": [],
-      "cn": "独自锻炼遥遥领先，占54.3%；其后是与朋友一起和与家人一起，分别占47.7%和23.9%；而团队项目位居最后，占16%。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "The gap between the largest and the smallest is wide."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "最大项与最小项之间差距很大。"
-       }
-      ],
-      "src": "静态图表第一段 · 功能句3",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "The gap between the largest and the smallest is wide."
-      ],
-      "cn": "最大项与最小项之间差距很大。"
+      "cn": "从这些数据可以明显看出，多数居民更愿意独自锻炼。"
      }
     ]
    },
@@ -7026,7 +7408,7 @@
         "x": "从爱好变成了切实的需求。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句7",
+      "src": "第二段 · 原因（机制句池） · 功能句9",
       "kind": "func",
       "cov": 0.67,
       "matched": 12,
@@ -7067,7 +7449,7 @@
         "x": "更加普及。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句5",
+      "src": "第二段 · 原因（机制句池） · 功能句7",
       "kind": "func",
       "cov": 0.77,
       "matched": 10,
@@ -7119,23 +7501,31 @@
     ]
    },
    {
-    "wc": 53,
+    "wc": 45,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "exercise "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "exercise."
+        "x": "people's physical health."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -7143,39 +7533,24 @@
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "人们的身体健康"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.92,
-      "matched": 11,
-      "wc": 12,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出运动令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Individuals are advised to choose what fits their own situation rather than follow the crowd."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "个人应按自身情况选择，而不是随大流。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7",
-      "kind": "func",
-      "cov": 1.0,
+      "cov": 0.76,
       "matched": 13,
-      "wc": 13,
-      "keys": [
-       "Individuals are advised to choose what fits their own situation rather than follow the crowd."
-      ],
-      "cn": "个人应按自身情况选择，而不是随大流。"
+      "wc": 17,
+      "keys": [],
+      "cn": "总的来说，越来越多的人认同，运动对人们的身体健康具有深远的意义。"
      },
      {
       "spans": [
@@ -7242,27 +7617,27 @@
   ]
  },
  "2022": {
-  "wc": 165,
+  "wc": 179,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第1句"
    },
    {
-    "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-    "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+    "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第2句"
    },
    {
-    "en": "By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-    "cn": "相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
-    "src": "动态图表第一段 · 模板第3句"
+    "en": "Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period.",
+    "cn": "与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第3句"
    },
    {
-    "en": "The gap between the two widened over the period.",
-    "cn": "两者的差距在这一时期拉大了。",
-    "src": "动态图表第一段 · 功能句2"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ① 两条线（都在涨） 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -7285,9 +7660,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句6"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Clear rules and steady funding matter more than one-off campaigns.",
@@ -7344,6 +7719,12 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "rural express delivery has become an increasing share of the national total",
+    "cn": "农村快递业务在全国总量中的比重不断上升",
+    "para": "第一段"
+   },
+   {
     "name": "time1",
     "en": "2018",
     "cn": "2018 年",
@@ -7368,6 +7749,12 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "rural commerce",
+    "cn": "乡村商业",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
     "en": "online shopping",
     "cn": "网购",
@@ -7376,7 +7763,7 @@
   ],
   "paras": [
    {
-    "wc": 60,
+    "wc": 70,
     "sents": [
      {
       "spans": [
@@ -7390,7 +7777,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the changes in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
@@ -7409,45 +7796,12 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "2020."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "该"
-       },
-       {
         "t": "s",
-        "x": "柱状"
+        "x": "2020, "
        },
        {
         "t": "t",
-        "x": "图清晰地展示了2018年到2020年期间"
-       },
-       {
-        "t": "s",
-        "x": "快递业务量"
-       },
-       {
-        "t": "t",
-        "x": "的变化。"
-       }
-      ],
-      "src": "动态图表第一段 · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.62,
-      "matched": 10,
-      "wc": 16,
-      "keys": [],
-      "cn": "该柱状图清晰地展示了2018年到2020年期间快递业务量的变化。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "During this period, "
+        "x": "during which "
        },
        {
         "t": "s",
@@ -7455,7 +7809,68 @@
        },
        {
         "t": "t",
-        "x": "rose sharply from "
+        "x": "rose most sharply."
+       }
+      ],
+      "spans_cn": [
+       {
+        "t": "t",
+        "x": "上述"
+       },
+       {
+        "t": "s",
+        "x": "柱状"
+       },
+       {
+        "t": "t",
+        "x": "图展示了 2018 至 "
+       },
+       {
+        "t": "s",
+        "x": "2020 年"
+       },
+       {
+        "t": "t",
+        "x": "间"
+       },
+       {
+        "t": "s",
+        "x": "快递业务量"
+       },
+       {
+        "t": "t",
+        "x": "的变化，其中"
+       },
+       {
+        "t": "s",
+        "x": "农村快递量"
+       },
+       {
+        "t": "t",
+        "x": "的上升最为显著。"
+       }
+      ],
+      "src": "动态图表第一段 · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.61,
+      "matched": 14,
+      "wc": 23,
+      "keys": [],
+      "cn": "上述柱状图展示了 2018 至 2020 年间快递业务量的变化，其中农村快递量的上升最为显著。"
+     },
+     {
+      "spans": [
+       {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
+        "t": "s",
+        "x": "the rural figure "
+       },
+       {
+        "t": "t",
+        "x": "increased markedly from "
        },
        {
         "t": "s",
@@ -7473,7 +7888,7 @@
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，"
+        "x": "具体而言，"
        },
        {
         "t": "s",
@@ -7481,7 +7896,23 @@
        },
        {
         "t": "t",
-        "x": "从120亿件急剧增至300亿件。"
+        "x": "从 "
+       },
+       {
+        "t": "s",
+        "x": "120 亿件"
+       },
+       {
+        "t": "t",
+        "x": "明显增至 "
+       },
+       {
+        "t": "s",
+        "x": "300 亿件"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
       "src": "动态图表第一段 · 模板第2句",
@@ -7490,13 +7921,13 @@
       "matched": 7,
       "wc": 16,
       "keys": [],
-      "cn": "在此期间，农村快递量从120亿件急剧增至300亿件。"
+      "cn": "具体而言，农村快递量从 120 亿件明显增至 300 亿件。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "By contrast, the figure for "
+        "x": "Meanwhile, "
        },
        {
         "t": "s",
@@ -7504,7 +7935,7 @@
        },
        {
         "t": "t",
-        "x": "saw a modest increase, climbing from "
+        "x": "rose modestly from "
        },
        {
         "t": "s",
@@ -7520,13 +7951,13 @@
        },
        {
         "t": "t",
-        "x": "over the same period."
+        "x": "during the same period."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "相比之下，"
+        "x": "与此同时，"
        },
        {
         "t": "s",
@@ -7534,39 +7965,65 @@
        },
        {
         "t": "t",
-        "x": "仅略有增加，从510亿件攀升至830亿件。"
+        "x": "同期仅从 "
+       },
+       {
+        "t": "s",
+        "x": "510 亿件"
+       },
+       {
+        "t": "t",
+        "x": "小幅升至 "
+       },
+       {
+        "t": "s",
+        "x": "830 亿件"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
       "src": "动态图表第一段 · 模板第3句",
       "kind": "tpl",
-      "cov": 0.64,
-      "matched": 16,
-      "wc": 25,
+      "cov": 0.5,
+      "matched": 9,
+      "wc": 18,
       "keys": [],
-      "cn": "相比之下，全国总量仅略有增加，从510亿件攀升至830亿件。"
+      "cn": "与此同时，全国总量同期仅从 510 亿件小幅升至 830 亿件。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The gap between the two widened over the period."
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "rural express delivery has become an increasing share of the national total."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "两者的差距在这一时期拉大了。"
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "农村快递业务在全国总量中的比重不断上升"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "动态图表第一段 · 功能句2",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 9,
-      "wc": 9,
-      "keys": [
-       "The gap between the two widened over the period."
-      ],
-      "cn": "两者的差距在这一时期拉大了。"
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.37,
+      "matched": 7,
+      "wc": 19,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，农村快递业务在全国总量中的比重不断上升。"
      }
     ]
    },
@@ -7629,7 +8086,7 @@
         "x": "从少数人的特权变成日常生活的一部分。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句16",
+      "src": "第二段 · 原因（机制句池） · 功能句18",
       "kind": "func",
       "cov": 0.65,
       "matched": 13,
@@ -7711,7 +8168,7 @@
         "x": "的需求也随之增长。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句6",
+      "src": "第二段 · 原因（机制句池） · 功能句8",
       "kind": "func",
       "cov": 0.67,
       "matched": 14,
@@ -7722,23 +8179,31 @@
     ]
    },
    {
-    "wc": 38,
+    "wc": 42,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "online shopping "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "online shopping."
+        "x": "rural commerce."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -7746,16 +8211,24 @@
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "乡村商业"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
+      "cov": 0.76,
+      "matched": 13,
+      "wc": 17,
       "keys": [],
-      "cn": "总的来说，这些数据展现出网购令人鼓舞、值得欢迎的一面。"
+      "cn": "总的来说，越来越多的人认同，网购对乡村商业具有深远的意义。"
      },
      {
       "spans": [
@@ -7808,27 +8281,27 @@
   ]
  },
  "2023": {
-  "wc": 168,
+  "wc": 173,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。",
-    "src": "动态图表第一段 · 模板第1句"
+    "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which it rose steadily.",
+    "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其间该数据稳步上升。",
+    "src": "动态图表第一段 · ② 一条线在走 第1句"
    },
    {
-    "en": "During this period, it rose steadily from {{num1}} to {{num2}}, without any noticeable fall.",
-    "cn": "在此期间，它从 {{num1}} 稳步升至 {{num2}}，始终没有明显回落。",
-    "src": "动态图表第一段 · 模板第2句"
+    "en": "To be specific, the figure climbed gradually from {{num1}} to {{num2}}, showing an increase of {{delta}}.",
+    "cn": "具体而言，该数据从 {{num1}} 逐步升至 {{num2}}，增幅为 {{delta}}。",
+    "src": "动态图表第一段 · ② 一条线在走 第2句"
    },
    {
-    "en": "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration.",
-    "cn": "前半段稳步上升，最后几年明显加速。",
-    "src": "动态图表第一段 · 功能句3"
+    "en": "The rise was modest at first and became marked in the later years.",
+    "cn": "前段增长温和，后几年才明显加快。",
+    "src": "动态图表第一段 · ② 一条线在走 第3句"
    },
    {
-    "en": "The figure more than doubled over the period.",
-    "cn": "这一数字在该时期翻了一倍多。",
-    "src": "动态图表第一段 · 功能句6"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "动态图表第一段 · ② 一条线在走 第4句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -7846,19 +8319,14 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "Media ought to report on {{topic}} honestly, without exaggerating its benefits or its risks.",
     "cn": "媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。",
     "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6"
-   },
-   {
-    "en": "Clear rules and steady funding matter more than one-off campaigns.",
-    "cn": "明确的规则和持续投入，比一次性活动更重要。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8"
    },
    {
     "en": "Individuals are advised to choose what fits their own situation rather than follow the crowd.",
@@ -7876,6 +8344,12 @@
     "name": "chart",
     "en": "line",
     "cn": "折线",
+    "para": "第一段"
+   },
+   {
+    "name": "delta",
+    "en": "16.60 percentage points",
+    "cn": "16.60 个百分点",
     "para": "第一段"
    },
    {
@@ -7900,6 +8374,12 @@
     "name": "num3",
     "en": "10.25%",
     "cn": "",
+    "para": "第一段"
+   },
+   {
+    "name": "phenomenon",
+    "en": "health literacy has improved markedly over the period",
+    "cn": "居民健康素养水平在这一时期显著提升",
     "para": "第一段"
    },
    {
@@ -7933,6 +8413,12 @@
     "para": "第二段"
    },
    {
+    "name": "field",
+    "en": "public health",
+    "cn": "公共健康",
+    "para": "第三段"
+   },
+   {
     "name": "topic",
     "en": "health literacy",
     "cn": "健康素养",
@@ -7941,7 +8427,7 @@
   ],
   "paras": [
    {
-    "wc": 57,
+    "wc": 65,
     "sents": [
      {
       "spans": [
@@ -7955,7 +8441,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates the changes in "
+        "x": "chart above illustrates the changes in "
        },
        {
         "t": "s",
@@ -7974,14 +8460,18 @@
         "x": "to "
        },
        {
-        "t": "o",
-        "x": "2021."
+        "t": "s",
+        "x": "2021, "
+       },
+       {
+        "t": "t",
+        "x": "during which it rose steadily."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -7989,7 +8479,15 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了2012年到2021年期间"
+        "x": "图展示了 2012 至 "
+       },
+       {
+        "t": "s",
+        "x": "2021 年"
+       },
+       {
+        "t": "t",
+        "x": "间"
        },
        {
         "t": "s",
@@ -7997,22 +8495,22 @@
        },
        {
         "t": "t",
-        "x": "的变化。"
+        "x": "的变化，其间该数据稳步上升。"
        }
       ],
-      "src": "动态图表第一段 · 模板第1句",
+      "src": "动态图表第一段 · ② 一条线在走 第1句",
       "kind": "tpl",
-      "cov": 0.5,
-      "matched": 10,
-      "wc": 20,
+      "cov": 0.58,
+      "matched": 14,
+      "wc": 24,
       "keys": [],
-      "cn": "该折线图清晰地展示了2012年到2021年期间居民健康素养水平的变化。"
+      "cn": "上述折线图展示了 2012 至 2021 年间居民健康素养水平的变化，其间该数据稳步上升。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "During this period, it rose steadily from "
+        "x": "To be specific, the figure climbed gradually from "
        },
        {
         "t": "s",
@@ -8028,13 +8526,17 @@
        },
        {
         "t": "t",
-        "x": "without any noticeable fall."
+        "x": "showing an increase of "
+       },
+       {
+        "t": "o",
+        "x": "16.60 percentage points."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "在此期间，它从"
+        "x": "具体而言，该比例从 "
        },
        {
         "t": "s",
@@ -8042,7 +8544,7 @@
        },
        {
         "t": "t",
-        "x": "稳步升至"
+        "x": " 逐步升至 "
        },
        {
         "t": "s",
@@ -8050,62 +8552,80 @@
        },
        {
         "t": "t",
-        "x": "，始终没有明显回落。"
+        "x": "，增幅为 "
+       },
+       {
+        "t": "s",
+        "x": "16.60 个百分点"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "动态图表第一段 · ① 一条线在走 第2句",
+      "src": "动态图表第一段 · ② 一条线在走 第2句",
       "kind": "tpl",
-      "cov": 0.86,
-      "matched": 12,
-      "wc": 14,
+      "cov": 0.72,
+      "matched": 13,
+      "wc": 18,
       "keys": [],
-      "cn": "在此期间，它从8.80%稳步升至25.40%，始终没有明显回落。"
+      "cn": "具体而言，该比例从 8.80% 逐步升至 25.40%，增幅为 16.60 个百分点。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration."
+        "x": "The rise was modest at first and became marked in the later years."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "前半段稳步上升，最后几年明显加速。"
+        "x": "前几年增长温和，后几年才明显加快。"
        }
       ],
-      "src": "动态图表第一段 · 功能句3",
-      "kind": "func",
+      "src": "动态图表第一段 · ② 一条线在走 第3句",
+      "kind": "tpl",
       "cov": 1.0,
-      "matched": 19,
-      "wc": 19,
+      "matched": 13,
+      "wc": 13,
       "keys": [
-       "The first half of the period saw a steady rise, while the last few years brought a sharp acceleration."
+       "The rise was modest at first and became marked in the later years."
       ],
-      "cn": "前半段稳步上升，最后几年明显加速。"
+      "cn": "前几年增长温和，后几年才明显加快。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The figure more than doubled over the period."
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "health literacy has improved markedly over the period."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "这一数字在该时期翻了一倍多。"
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "居民健康素养水平在这一时期显著提升"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "动态图表第一段 · 功能句6",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 8,
-      "wc": 8,
-      "keys": [
-       "The figure more than doubled over the period."
-      ],
-      "cn": "这一数字在该时期翻了一倍多。"
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.47,
+      "matched": 7,
+      "wc": 15,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，居民健康素养水平在这一时期显著提升。"
      }
     ]
    },
@@ -8168,7 +8688,7 @@
         "x": "更加普及。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句5",
+      "src": "第二段 · 原因（机制句池） · 功能句7",
       "kind": "func",
       "cov": 0.59,
       "matched": 10,
@@ -8220,23 +8740,31 @@
     ]
    },
    {
-    "wc": 65,
+    "wc": 62,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "health literacy "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "health literacy."
+        "x": "public health."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -8244,22 +8772,30 @@
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "公共健康"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
+      "cov": 0.76,
+      "matched": 13,
+      "wc": 17,
       "keys": [],
-      "cn": "总的来说，这些数据展现出健康素养令人鼓舞、值得欢迎的一面。"
+      "cn": "总的来说，越来越多的人认同，健康素养对公共健康具有深远的意义。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "Media should report on "
+        "x": "Media ought to report on "
        },
        {
         "t": "s",
@@ -8286,9 +8822,9 @@
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6",
       "kind": "func",
-      "cov": 0.86,
-      "matched": 12,
-      "wc": 14,
+      "cov": 0.87,
+      "matched": 13,
+      "wc": 15,
       "keys": [],
       "cn": "媒体应如实报道健康素养，既不夸大好处，也不夸大风险。"
      },
@@ -8296,30 +8832,15 @@
       "spans": [
        {
         "t": "t",
-        "x": "Clear rules and steady funding matter more than one-off campaigns."
-       }
-      ],
-      "spans_cn": [
+        "x": "Individuals "
+       },
+       {
+        "t": "o",
+        "x": "are advised "
+       },
        {
         "t": "t",
-        "x": "明确的规则和持续投入，比一次性活动更重要。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "Clear rules and steady funding matter more than one-off campaigns."
-      ],
-      "cn": "明确的规则和持续投入，比一次性活动更重要。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Individuals are advised to choose what fits their own situation rather than follow the crowd."
+        "x": "to choose what fits their own situation rather than follow the crowd."
        }
       ],
       "spans_cn": [
@@ -8330,9 +8851,9 @@
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7",
       "kind": "func",
-      "cov": 1.0,
+      "cov": 0.87,
       "matched": 13,
-      "wc": 13,
+      "wc": 15,
       "keys": [
        "Individuals are advised to choose what fits their own situation rather than follow the crowd."
       ],
@@ -8366,22 +8887,22 @@
   ]
  },
  "2024": {
-  "wc": 176,
+  "wc": 167,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "The gap between the largest and the smallest is wide.",
-    "cn": "最大项与最小项之间差距很大。",
-    "src": "静态图表第一段 · 功能句3"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -8404,19 +8925,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Schools could build {{topic}} into daily routines instead of treating it as an extra.",
-    "cn": "学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3"
-   },
-   {
-    "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
-    "cn": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -8480,9 +8991,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "students value knowledge and practical skills most in labour practice",
+    "cn": "学生最看重劳动实践中的知识和实用技能",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "labour practice course gains",
     "cn": "劳动实践课的收获",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -8490,6 +9013,12 @@
     "en": "labour practice courses",
     "cn": "劳动实践课",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "employability",
+    "cn": "就业能力",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -8500,7 +9029,7 @@
   ],
   "paras": [
    {
-    "wc": 50,
+    "wc": 70,
     "sents": [
      {
       "spans": [
@@ -8514,7 +9043,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -8522,13 +9051,29 @@
        },
        {
         "t": "t",
-        "x": "are distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "gaining relevant knowledge "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -8536,34 +9081,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了"
        },
        {
         "t": "s",
-        "x": "劳动实践课的收获"
+        "x": "本次调查中"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "劳动实践课收获的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "获得相关知识"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.62,
-      "matched": 8,
-      "wc": 13,
+      "cov": 0.58,
+      "matched": 14,
+      "wc": 24,
       "keys": [],
-      "cn": "该柱状图清晰地展示了劳动实践课的收获的分布情况。"
+      "cn": "上述柱状图呈现了本次调查中劳动实践课收获的分布，其中获得相关知识占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Gaining relevant knowledge "
+        "x": "gaining relevant knowledge "
        },
        {
         "t": "t",
-        "x": "takes the lead, accounting for "
+        "x": "takes the lead at "
        },
        {
         "t": "s",
@@ -8620,12 +9177,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "获得相关知识"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -8633,7 +9194,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -8649,7 +9210,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -8657,7 +9218,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -8665,7 +9226,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -8673,7 +9234,7 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -8681,39 +9242,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
       "src": "静态图表第一段 · 模板第2句",
       "kind": "tpl",
-      "cov": 0.48,
-      "matched": 15,
-      "wc": 31,
+      "cov": 0.52,
+      "matched": 17,
+      "wc": 33,
       "keys": [],
-      "cn": "获得相关知识遥遥领先，占91.3%；其后是提高实践能力和获得愉悦心情，分别占84.8%和54.4%；而增强合作能力位居最后，占32.6%。"
+      "cn": "具体而言，获得相关知识以 91.3% 位居首位，其后是提高实践能力和获得愉悦心情，分别占 84.8% 和 54.4%，而增强合作能力则以 32.6% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The gap between the largest and the smallest is wide."
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "students value knowledge and practical skills most in labour practice."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "最大项与最小项之间差距很大。"
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "学生最看重劳动实践中的知识和实用技能"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句3",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "The gap between the largest and the smallest is wide."
-      ],
-      "cn": "最大项与最小项之间差距很大。"
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.41,
+      "matched": 7,
+      "wc": 17,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，学生最看重劳动实践中的知识和实用技能。"
      }
     ]
    },
@@ -8776,7 +9347,7 @@
         "x": "视为常规活动的一部分，而非可选的附加内容。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句9",
+      "src": "第二段 · 原因（机制句池） · 功能句11",
       "kind": "func",
       "cov": 0.62,
       "matched": 13,
@@ -8801,7 +9372,7 @@
         "x": "同样重要的是，如今用人单位既看重成绩，也看重经验。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句14",
+      "src": "第二段 · 原因（机制句池） · 功能句16",
       "kind": "func",
       "cov": 0.83,
       "matched": 10,
@@ -8855,23 +9426,31 @@
     ]
    },
    {
-    "wc": 60,
+    "wc": 31,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
+        "x": "On balance, there is a growing consensus that "
+       },
+       {
+        "t": "s",
+        "x": "practical training "
+       },
+       {
+        "t": "t",
+        "x": "is of profound significance to "
        },
        {
         "t": "o",
-        "x": "practical training."
+        "x": "employability."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "总的来说，这些数据展现出"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -8879,90 +9458,24 @@
        },
        {
         "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "就业能力"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
       "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出实践训练令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Schools can build "
-       },
-       {
-        "t": "s",
-        "x": "practical training "
-       },
-       {
-        "t": "t",
-        "x": "into daily routines instead of treating it as an extra."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "学校可以把"
-       },
-       {
-        "t": "s",
-        "x": "实践训练"
-       },
-       {
-        "t": "t",
-        "x": "融入日常安排，而非当作额外的任务。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3",
-      "kind": "func",
-      "cov": 0.87,
+      "cov": 0.81,
       "matched": 13,
-      "wc": 15,
+      "wc": 16,
       "keys": [],
-      "cn": "学校可以把实践训练融入日常安排，而非当作额外的任务。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "What matters most is whether families and schools treat "
-       },
-       {
-        "t": "s",
-        "x": "practical training "
-       },
-       {
-        "t": "t",
-        "x": "as a normal part of life."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "最关键的是，家庭和学校能否把"
-       },
-       {
-        "t": "s",
-        "x": "实践训练"
-       },
-       {
-        "t": "t",
-        "x": "当作日常生活的一部分。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1",
-      "kind": "func",
-      "cov": 0.88,
-      "matched": 15,
-      "wc": 17,
-      "keys": [],
-      "cn": "最关键的是，家庭和学校能否把实践训练当作日常生活的一部分。"
+      "cn": "总的来说，越来越多的人认同，实践训练对就业能力具有深远的意义。"
      },
      {
       "spans": [
@@ -8992,22 +9505,22 @@
   ]
  },
  "2025": {
-  "wc": 167,
+  "wc": 171,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "The gap between the largest and the smallest is wide.",
-    "cn": "最大项与最小项之间差距很大。",
-    "src": "静态图表第一段 · 功能句3"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -9030,19 +9543,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Clear rules and steady funding matter more than one-off campaigns.",
-    "cn": "明确的规则和持续投入，比一次性活动更重要。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8"
-   },
-   {
-    "en": "Small habits matter: a little {{topic}} every day adds up over a year.",
-    "cn": "小习惯很重要：每天一点 {{topic}}，日积月累一年下来就不一样。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句11"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -9106,9 +9609,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "watching television is the most popular leisure activity among the elderly",
+    "cn": "看电视是老年人最受欢迎的休闲活动",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "the leisure activities of the elderly",
     "cn": "老年人的休闲活动",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -9116,6 +9631,12 @@
     "en": "retirement life",
     "cn": "退休生活",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "quality of life in later years",
+    "cn": "晚年生活质量",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -9126,7 +9647,7 @@
   ],
   "paras": [
    {
-    "wc": 48,
+    "wc": 68,
     "sents": [
      {
       "spans": [
@@ -9140,7 +9661,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -9148,13 +9669,29 @@
        },
        {
         "t": "t",
-        "x": "are distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "watching television "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -9162,34 +9699,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了"
        },
        {
         "t": "s",
-        "x": "老年人的休闲活动"
+        "x": "本次调查中"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "老年人休闲活动的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "看电视"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.53,
-      "matched": 8,
-      "wc": 15,
+      "cov": 0.56,
+      "matched": 14,
+      "wc": 25,
       "keys": [],
-      "cn": "该柱状图清晰地展示了老年人的休闲活动的分布情况。"
+      "cn": "上述柱状图呈现了本次调查中老年人休闲活动的分布，其中看电视占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Watching television "
+        "x": "watching television "
        },
        {
         "t": "t",
-        "x": "takes the lead, accounting for "
+        "x": "takes the lead at "
        },
        {
         "t": "s",
@@ -9246,12 +9795,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "看电视"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -9259,7 +9812,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -9275,7 +9828,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -9283,7 +9836,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -9291,7 +9844,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -9299,7 +9852,7 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -9307,39 +9860,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
       "src": "静态图表第一段 · 模板第2句",
       "kind": "tpl",
-      "cov": 0.56,
-      "matched": 15,
-      "wc": 27,
+      "cov": 0.59,
+      "matched": 17,
+      "wc": 29,
       "keys": [],
-      "cn": "看电视遥遥领先，占90.8%；其后是散步和种花，分别占68.3%和34.7%；而下棋位居最后，占18.4%。"
+      "cn": "具体而言，看电视以 90.8% 位居首位，其后是散步和种花，分别占 68.3% 和 34.7%，而下棋则以 18.4% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The gap between the largest and the smallest is wide."
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "watching television is the most popular leisure activity among the elderly."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "最大项与最小项之间差距很大。"
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "看电视是老年人最受欢迎的休闲活动"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句3",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "The gap between the largest and the smallest is wide."
-      ],
-      "cn": "最大项与最小项之间差距很大。"
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.39,
+      "matched": 7,
+      "wc": 18,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，看电视是老年人最受欢迎的休闲活动。"
      }
     ]
    },
@@ -9386,7 +9949,7 @@
         "x": "其中首要的一条是，寿命的延长改变了家庭对晚年的规划。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句11",
+      "src": "第二段 · 原因（机制句池） · 功能句13",
       "kind": "func",
       "cov": 0.71,
       "matched": 12,
@@ -9481,69 +10044,13 @@
     ]
    },
    {
-    "wc": 52,
+    "wc": 36,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "leisure activity."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "休闲活动"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出休闲活动令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Clear rules and steady funding matter more than one-off campaigns."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "明确的规则和持续投入，比一次性活动更重要。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句8",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "Clear rules and steady funding matter more than one-off campaigns."
-      ],
-      "cn": "明确的规则和持续投入，比一次性活动更重要。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Small habits matter: a little "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -9551,13 +10058,17 @@
        },
        {
         "t": "t",
-        "x": "every day adds up over a year."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "quality of life in later years."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "小习惯很重要：每天一点"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -9565,16 +10076,24 @@
        },
        {
         "t": "t",
-        "x": "，日积月累一年下来就不一样。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "晚年生活质量"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句11",
-      "kind": "func",
-      "cov": 0.86,
-      "matched": 12,
-      "wc": 14,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.62,
+      "matched": 13,
+      "wc": 21,
       "keys": [],
-      "cn": "小习惯很重要：每天一点休闲活动，日积月累一年下来就不一样。"
+      "cn": "总的来说，越来越多的人认同，休闲活动对晚年生活质量具有深远的意义。"
      },
      {
       "spans": [
@@ -9604,22 +10123,22 @@
   ]
  },
  "2026": {
-  "wc": 176,
+  "wc": 168,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-    "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-    "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
    {
-    "en": "The gap between the largest and the smallest is wide.",
-    "cn": "最大项与最小项之间差距很大。",
-    "src": "静态图表第一段 · 功能句3"
+    "en": "It is apparent from the statistics that {{phenomenon}}.",
+    "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+    "src": "静态图表第一段 · 模板第3句"
    },
    {
     "en": "This phenomenon can be attributed to a combination of factors.",
@@ -9642,19 +10161,9 @@
     "src": "第二段 · 原因（机制句池） · 功能句3"
    },
    {
-    "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-    "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-   },
-   {
-    "en": "Families matter most: children copy what adults do far more than what they are told.",
-    "cn": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句4"
-   },
-   {
-    "en": "Schools could build {{topic}} into daily routines instead of treating it as an extra.",
-    "cn": "学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。",
-    "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3"
+    "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+    "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+    "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
    },
    {
     "en": "With such steps in place, the gains should last rather than fade as attention shifts.",
@@ -9718,9 +10227,21 @@
     "para": "第一段"
    },
    {
+    "name": "phenomenon",
+    "en": "children value curiosity and observation most in outdoor activities",
+    "cn": "儿童最看重户外活动中的好奇心和观察力",
+    "para": "第一段"
+   },
+   {
     "name": "topic",
     "en": "the perceived benefits of outdoor activities for children",
     "cn": "儿童户外活动的益处",
+    "para": "第一段"
+   },
+   {
+    "name": "year",
+    "en": "the survey",
+    "cn": "本次调查中",
     "para": "第一段"
    },
    {
@@ -9728,6 +10249,12 @@
     "en": "outdoor activity",
     "cn": "户外活动",
     "para": "第二段"
+   },
+   {
+    "name": "field",
+    "en": "children's development",
+    "cn": "儿童成长",
+    "para": "第三段"
    },
    {
     "name": "topic",
@@ -9738,7 +10265,7 @@
   ],
   "paras": [
    {
-    "wc": 53,
+    "wc": 71,
     "sents": [
      {
       "spans": [
@@ -9752,7 +10279,7 @@
        },
        {
         "t": "t",
-        "x": "chart above clearly illustrates how "
+        "x": "chart above presents the distribution of "
        },
        {
         "t": "s",
@@ -9760,13 +10287,29 @@
        },
        {
         "t": "t",
-        "x": "are distributed."
+        "x": "in "
+       },
+       {
+        "t": "s",
+        "x": "the survey, "
+       },
+       {
+        "t": "t",
+        "x": "with "
+       },
+       {
+        "t": "s",
+        "x": "satisfying curiosity "
+       },
+       {
+        "t": "t",
+        "x": "accounting for the largest share."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "该"
+        "x": "上述"
        },
        {
         "t": "s",
@@ -9774,34 +10317,46 @@
        },
        {
         "t": "t",
-        "x": "图清晰地展示了"
+        "x": "图呈现了"
        },
        {
         "t": "s",
-        "x": "儿童户外活动的益处"
+        "x": "本次调查中"
        },
        {
         "t": "t",
-        "x": "的分布情况。"
+        "x": "儿童户外活动益处的分布，其中"
+       },
+       {
+        "t": "s",
+        "x": "满足好奇心"
+       },
+       {
+        "t": "t",
+        "x": "占比最高。"
        }
       ],
       "src": "静态图表第一段 · 模板第1句",
       "kind": "tpl",
-      "cov": 0.47,
-      "matched": 8,
-      "wc": 17,
+      "cov": 0.52,
+      "matched": 14,
+      "wc": 27,
       "keys": [],
-      "cn": "该柱状图清晰地展示了儿童户外活动的益处的分布情况。"
+      "cn": "上述柱状图呈现了本次调查中儿童户外活动益处的分布，其中满足好奇心占比最高。"
      },
      {
       "spans": [
        {
+        "t": "t",
+        "x": "To be specific, "
+       },
+       {
         "t": "s",
-        "x": "Satisfying curiosity "
+        "x": "satisfying curiosity "
        },
        {
         "t": "t",
-        "x": "takes the lead, accounting for "
+        "x": "takes the lead at "
        },
        {
         "t": "s",
@@ -9858,12 +10413,16 @@
       ],
       "spans_cn": [
        {
+        "t": "t",
+        "x": "具体而言，"
+       },
+       {
         "t": "s",
         "x": "满足好奇心"
        },
        {
         "t": "t",
-        "x": "遥遥领先，占"
+        "x": "以 "
        },
        {
         "t": "s",
@@ -9871,7 +10430,7 @@
        },
        {
         "t": "t",
-        "x": "；其后是"
+        "x": " 位居首位，其后是"
        },
        {
         "t": "s",
@@ -9887,7 +10446,7 @@
        },
        {
         "t": "t",
-        "x": "，分别占"
+        "x": "，分别占 "
        },
        {
         "t": "s",
@@ -9895,7 +10454,7 @@
        },
        {
         "t": "t",
-        "x": "和"
+        "x": " 和 "
        },
        {
         "t": "s",
@@ -9903,7 +10462,7 @@
        },
        {
         "t": "t",
-        "x": "；而"
+        "x": "，而"
        },
        {
         "t": "s",
@@ -9911,7 +10470,7 @@
        },
        {
         "t": "t",
-        "x": "位居最后，占"
+        "x": "则以 "
        },
        {
         "t": "s",
@@ -9919,39 +10478,49 @@
        },
        {
         "t": "t",
-        "x": "。"
+        "x": " 位居末位。"
        }
       ],
       "src": "静态图表第一段 · 模板第2句",
       "kind": "tpl",
-      "cov": 0.5,
-      "matched": 15,
-      "wc": 30,
+      "cov": 0.53,
+      "matched": 17,
+      "wc": 32,
       "keys": [],
-      "cn": "满足好奇心遥遥领先，占54.6%；其后是促进观察力和强身健体，分别占54.5%和33.2%；而增强亲子互动位居最后，占31.2%。"
+      "cn": "具体而言，满足好奇心以 54.6% 位居首位，其后是促进观察力和强身健体，分别占 54.5% 和 33.2%，而增强亲子互动则以 31.2% 位居末位。"
      },
      {
       "spans": [
        {
         "t": "t",
-        "x": "The gap between the largest and the smallest is wide."
+        "x": "It is apparent from the statistics that "
+       },
+       {
+        "t": "o",
+        "x": "children value curiosity and observation most in outdoor activities."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "最大项与最小项之间差距很大。"
+        "x": "从这些数据可以明显看出，"
+       },
+       {
+        "t": "s",
+        "x": "儿童最看重户外活动中的好奇心和观察力"
+       },
+       {
+        "t": "t",
+        "x": "。"
        }
       ],
-      "src": "静态图表第一段 · 功能句3",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 10,
-      "wc": 10,
-      "keys": [
-       "The gap between the largest and the smallest is wide."
-      ],
-      "cn": "最大项与最小项之间差距很大。"
+      "src": "静态图表第一段 · 模板第3句",
+      "kind": "tpl",
+      "cov": 0.44,
+      "matched": 7,
+      "wc": 16,
+      "keys": [],
+      "cn": "从这些数据可以明显看出，儿童最看重户外活动中的好奇心和观察力。"
      }
     ]
    },
@@ -10014,7 +10583,7 @@
         "x": "从爱好变成了切实的需求。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句7",
+      "src": "第二段 · 原因（机制句池） · 功能句9",
       "kind": "func",
       "cov": 0.63,
       "matched": 12,
@@ -10055,7 +10624,7 @@
         "x": "更加普及。"
        }
       ],
-      "src": "第二段 · 原因（机制句池） · 功能句5",
+      "src": "第二段 · 原因（机制句池） · 功能句7",
       "kind": "func",
       "cov": 0.71,
       "matched": 10,
@@ -10107,69 +10676,13 @@
     ]
    },
    {
-    "wc": 58,
+    "wc": 32,
     "sents": [
      {
       "spans": [
        {
         "t": "t",
-        "x": "On balance, the figures offer an encouraging and welcome picture of "
-       },
-       {
-        "t": "o",
-        "x": "outdoor activity."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "总的来说，这些数据展现出"
-       },
-       {
-        "t": "s",
-        "x": "户外活动"
-       },
-       {
-        "t": "t",
-        "x": "令人鼓舞、值得欢迎的一面。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
-      "kind": "tpl",
-      "cov": 0.85,
-      "matched": 11,
-      "wc": 13,
-      "keys": [],
-      "cn": "总的来说，这些数据展现出户外活动令人鼓舞、值得欢迎的一面。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Families matter most: children copy what adults do far more than what they are told."
-       }
-      ],
-      "spans_cn": [
-       {
-        "t": "t",
-        "x": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。"
-       }
-      ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句4",
-      "kind": "func",
-      "cov": 1.0,
-      "matched": 15,
-      "wc": 15,
-      "keys": [
-       "Families matter most: children copy what adults do far more than what they are told."
-      ],
-      "cn": "家庭的作用最为关键：孩子模仿的是大人的行动，而非说教。"
-     },
-     {
-      "spans": [
-       {
-        "t": "t",
-        "x": "Schools can build "
+        "x": "On balance, there is a growing consensus that "
        },
        {
         "t": "s",
@@ -10177,13 +10690,17 @@
        },
        {
         "t": "t",
-        "x": "into daily routines instead of treating it as an extra."
+        "x": "is of profound significance to "
+       },
+       {
+        "t": "o",
+        "x": "children's development."
        }
       ],
       "spans_cn": [
        {
         "t": "t",
-        "x": "学校可以把"
+        "x": "总的来说，越来越多的人认同，"
        },
        {
         "t": "s",
@@ -10191,16 +10708,24 @@
        },
        {
         "t": "t",
-        "x": "融入日常安排，而非当作额外的任务。"
+        "x": "对"
+       },
+       {
+        "t": "s",
+        "x": "儿童成长"
+       },
+       {
+        "t": "t",
+        "x": "具有深远的意义。"
        }
       ],
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3",
-      "kind": "func",
-      "cov": 0.87,
+      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句",
+      "kind": "tpl",
+      "cov": 0.76,
       "matched": 13,
-      "wc": 15,
+      "wc": 17,
       "keys": [],
-      "cn": "学校可以把户外活动融入日常安排，而非当作额外的任务。"
+      "cn": "总的来说，越来越多的人认同，户外活动对儿童成长具有深远的意义。"
      },
      {
       "spans": [

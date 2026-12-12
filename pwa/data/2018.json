@@ -4558,13 +4558,13 @@
     "template": "该思路适用于关于\"选择/关注因素/原因等\"的占比分析，如：高校学生创业的原因调查、人们选择定居城市的考虑因素等。\nFrom the information given in the pie chart, we can see the survey on 图表主题. Those 对象1 account for 数据1, the biggest among all of the factors, while 对象2 makes up only 数据2.\nMultiple factors underlie the phenomenon reflected in the chart. The most important factor to be considered is the fact that 原因1, which has a significant effect on 对象. In the second place, 原因2.\nIn view of the discussion above, it is no surprise to see such phenomenon in the current context of 背景. And there is reason to believe that this trend will continue in the years to come.\n模板注释：第二段分析现象背后的两方面原因；第三段发表对于图中现象/趋势的总体看法，并对未来情形作出判断。"
    },
    "apply": {
-    "apply_en": "The pie chart above clearly illustrates how the factors consumers weigh when choosing a restaurant are distributed. Distinctive features take the lead, accounting for 36.3%, followed by service and the dining environment at 26.8% and 23.8% respectively, while other factors come last at 4.7%. Taken together, the three largest items make up 86.9%.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that as household incomes have grown, dining out has moved from a luxury to an everyday necessity. Equally important, people now judge dining out by what it does for them rather than by what others think. A further driver is that online platforms and mobile payment have made dining out quicker and easier to arrange.\n\nOn balance, the figures offer an encouraging and welcome picture of dining out. Companies could make dining out cheaper and easier to use, so it reaches more people. Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该饼状图清晰地展示了消费者选择餐厅时考虑的因素的分布情况。餐厅特色遥遥领先，占36.3%；其后是服务和就餐环境，分别占26.8%和23.8%；而其他因素位居最后，占4.7%。前三项加起来占86.9%。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着家庭收入提高，外出就餐已从奢侈品变成日常必需。同样重要的是，如今，人们评判外出就餐的标准是它能为自己带来什么，而非他人的看法。另一个推动因素是，线上平台和移动支付使外出就餐变得更快、更方便。\n\n总的来说，这些数据展现出外出就餐令人鼓舞、值得欢迎的一面。企业可以让外出就餐更低价、更便捷，从而让更多人能够使用。平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The pie chart above presents the distribution of the factors consumers weigh when choosing a restaurant in 2017, with distinctive features accounting for the largest share. To be specific, distinctive features take the lead at 36.3%, followed by service and the dining environment at 26.8% and 23.8% respectively, while other factors come last at 4.7%. It is apparent from the statistics that distinctive features matter most when people choose a restaurant.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that as household incomes have grown, dining out has moved from a luxury to an everyday necessity. Equally important, people now judge dining out by what it does for them rather than by what others think. A further driver is that online platforms and mobile payment have made dining out quicker and easier to arrange.\n\nOn balance, there is a growing consensus that dining out is of profound significance to people's daily choices. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述饼状图呈现了 2017 年消费者选择餐厅时考虑因素的分布，其中餐厅特色占比最高。具体而言，餐厅特色以 36.3% 位居首位，其后是服务和就餐环境，分别占 26.8% 和 23.8%，而其他因素则以 4.7% 位居末位。从这些数据可以明显看出，人们选择餐厅时最看重特色。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着家庭收入提高，外出就餐已从奢侈品变成日常必需。同样重要的是，如今，人们评判外出就餐的标准是它能为自己带来什么，而非他人的看法。另一个推动因素是，线上平台和移动支付使外出就餐变得更快、更方便。\n\n总的来说，越来越多的人认同，外出就餐对人们的日常选择具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "饼图、占比分布（5 个事物 / 静态）→ 用**静态骨架**（各类别占比，没有时间变化）。",
+     "静态图、占比分布 → 用**静态骨架**：presents … with item1 accounting for the largest share；To be specific 后 item1 takes the lead at … / 后两项 at … respectively / item4 comes last at …；末句 It is apparent from the statistics that + 社会现象。",
      "数据要点：distinctive features 占 36.3%；service 占 26.8%；the dining environment 占 23.8%；other factors 占 4.7%。只需要首末值 + 极值，不必逐年罗列；单位统一。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「收入」「观念」「便利」；本段骨架 1 句 + 句池 3 句 ≈ 69 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 企业/平台 + 平台·设计；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 大作文：2017年某市消费者选择餐厅时的关注因素饼状图",
     "slot_phrases": [
@@ -4599,12 +4599,6 @@
       "para": "第一段"
      },
      {
-      "name": "percent total",
-      "en": "86.9%",
-      "cn": "86.9%",
-      "para": "第一段"
-     },
-     {
       "name": "percent1",
       "en": "36.3%",
       "cn": "36.3%",
@@ -4629,9 +4623,21 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "distinctive features matter most when people choose a restaurant",
+      "cn": "人们选择餐厅时最看重特色",
+      "para": "第一段"
+     },
+     {
       "name": "topic",
       "en": "the factors consumers weigh when choosing a restaurant",
       "cn": "消费者选择餐厅时考虑的因素",
+      "para": "第一段"
+     },
+     {
+      "name": "year",
+      "en": "2017",
+      "cn": "2017 年",
       "para": "第一段"
      },
      {
@@ -4639,6 +4645,12 @@
       "en": "dining out",
       "cn": "外出就餐",
       "para": "第二段"
+     },
+     {
+      "name": "field",
+      "en": "people's daily choices",
+      "cn": "人们的日常选择",
+      "para": "第三段"
      },
      {
       "name": "topic",
@@ -4649,19 +4661,19 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+      "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+      "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
       "src": "静态图表第一段 · 模板第1句"
      },
      {
-      "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-      "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+      "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+      "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
       "src": "静态图表第一段 · 模板第2句"
      },
      {
-      "en": "Taken together, the three largest items make up {{percent total}}.",
-      "cn": "前三项加起来占 {{percent total}}。",
-      "src": "静态图表第一段 · 功能句1"
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "静态图表第一段 · 模板第3句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4684,19 +4696,9 @@
       "src": "第二段 · 原因（机制句池） · 功能句2"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-     },
-     {
-      "en": "Companies could make {{topic}} cheaper and easier to use, so that it reaches more people.",
-      "cn": "企业可以让 {{topic}} 更低价、更便捷，从而让更多人能够使用。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句5"
-     },
-     {
-      "en": "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible.",
-      "cn": "平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句9"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "With such steps in place, the gains should last rather than fade as attention shifts.",

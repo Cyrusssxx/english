@@ -4416,13 +4416,13 @@
     "template": "当图表体现某现象并要求对其解读和评论时，可以参照该思路，如：解读手机使用功能图表。This pie chart, simple yet illuminating, illustrates（概括图表描绘的内容）. As is reflected by the chart,（具体说明图表数据体现的情况）. The survey reveals that（概括说明图表数据体现的情况、突出重点）. On the one hand,（对重点一进行阐释）. On the other hand,（对重点二进行阐释）. In my opinion, though it's natural... they should（对图表情况予以评论）.（对评论引出部分予以详细阐述、完善论证）."
    },
    "apply": {
-    "apply_en": "The pie chart above clearly illustrates how the purposes of travel are distributed. Appreciating the scenery takes the lead, accounting for 37%, followed by relieving pressure and other aims at 33% and 15% respectively, while fostering independence comes last at 6%. Taken together, the three largest items make up 85%.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that as household incomes have grown, travelling has moved from a luxury to an everyday necessity. Equally important, longer working hours have made people value the little free time they have. A further driver is that online platforms and mobile payment have made travelling quicker and easier to arrange.\n\nOn balance, the figures offer an encouraging and welcome picture of travelling. Media ought to report on travelling honestly, without exaggerating its benefits or its risks. Individuals are advised to choose what fits their own situation rather than follow the crowd. What matters most is whether families and schools treat travelling as a normal part of life. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该饼状图清晰地展示了旅游目的的分布情况。欣赏风景遥遥领先，占37%；其后是缓解压力和其他目的，分别占33%和15%；而锻炼独立性位居最后，占6%。前三项加起来占85%。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着家庭收入提高，旅游已从奢侈品变成日常必需。同样重要的是，工作时间变长，人们更看重仅有的空闲时间。另一个推动因素是，线上平台和移动支付使旅游变得更快、更方便。\n\n总的来说，这些数据展现出旅游令人鼓舞、值得欢迎的一面。媒体应如实报道旅游，既不夸大好处，也不夸大风险。个人应按自身情况选择，而不是随大流。最关键的是，家庭和学校能否把旅游当作日常生活的一部分。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The pie chart above presents the distribution of the purposes of travel in the survey, with appreciating the scenery accounting for the largest share. To be specific, appreciating the scenery takes the lead at 37%, followed by relieving pressure and other aims at 33% and 15% respectively, while fostering independence comes last at 6%. It is apparent from the statistics that students mainly travel for enjoyment and relief.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that as household incomes have grown, travelling has moved from a luxury to an everyday necessity. Equally important, longer working hours have made people value the little free time they have. A further driver is that online platforms and mobile payment have made travelling quicker and easier to arrange.\n\nOn balance, there is a growing consensus that travelling is of profound significance to personal well-being. Media ought to report on travelling honestly, without exaggerating its benefits or its risks. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述饼状图呈现了本次调查中旅游目的的分布，其中欣赏风景占比最高。具体而言，欣赏风景以 37% 位居首位，其后是缓解压力和其他目的，分别占 33% 和 15%，而锻炼独立性则以 6% 位居末位。从这些数据可以明显看出，学生旅游主要是为了愉悦和放松。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着家庭收入提高，旅游已从奢侈品变成日常必需。同样重要的是，工作时间变长，人们更看重仅有的空闲时间。另一个推动因素是，线上平台和移动支付使旅游变得更快、更方便。\n\n总的来说，越来越多的人认同，旅游对个人身心健康具有深远的意义。媒体应如实报道旅游，既不夸大好处，也不夸大风险。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "饼图、占比分布（5 个事物 / 静态）→ 用**静态骨架**（各类别占比，没有时间变化）。",
+     "静态图、占比分布 → 用**静态骨架**：presents … with item1 accounting for the largest share；To be specific 后 item1 takes the lead at … / 后两项 at … respectively / item4 comes last at …；末句 It is apparent from the statistics that + 社会现象。",
      "数据要点：appreciating the scenery 占 37%；relieving pressure 占 33%；other aims 占 15%；fostering independence 占 6%。只需要首末值 + 极值，不必逐年罗列；单位统一。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「收入」「职场时间」「便利」；本段骨架 1 句 + 句池 3 句 ≈ 63 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 媒体 + 个人 + 观念；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 大作文：高校学生旅游目的调查饼图",
     "slot_phrases": [
@@ -4457,12 +4457,6 @@
       "para": "第一段"
      },
      {
-      "name": "percent total",
-      "en": "85%",
-      "cn": "85%",
-      "para": "第一段"
-     },
-     {
       "name": "percent1",
       "en": "37%",
       "cn": "37%",
@@ -4487,9 +4481,21 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "students mainly travel for enjoyment and relief",
+      "cn": "学生旅游主要是为了愉悦和放松",
+      "para": "第一段"
+     },
+     {
       "name": "topic",
       "en": "the purposes of travel",
       "cn": "旅游目的",
+      "para": "第一段"
+     },
+     {
+      "name": "year",
+      "en": "the survey",
+      "cn": "本次调查中",
       "para": "第一段"
      },
      {
@@ -4497,6 +4503,12 @@
       "en": "travelling",
       "cn": "旅游",
       "para": "第二段"
+     },
+     {
+      "name": "field",
+      "en": "personal well-being",
+      "cn": "个人身心健康",
+      "para": "第三段"
      },
      {
       "name": "topic",
@@ -4507,19 +4519,19 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+      "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+      "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
       "src": "静态图表第一段 · 模板第1句"
      },
      {
-      "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-      "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+      "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+      "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
       "src": "静态图表第一段 · 模板第2句"
      },
      {
-      "en": "Taken together, the three largest items make up {{percent total}}.",
-      "cn": "前三项加起来占 {{percent total}}。",
-      "src": "静态图表第一段 · 功能句1"
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "静态图表第一段 · 模板第3句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4542,24 +4554,14 @@
       "src": "第二段 · 原因（机制句池） · 功能句2"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "Media ought to report on {{topic}} honestly, without exaggerating its benefits or its risks.",
       "cn": "媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。",
       "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6"
-     },
-     {
-      "en": "Individuals are advised to choose what fits their own situation rather than follow the crowd.",
-      "cn": "个人应按自身情况选择，而不是随大流。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句7"
-     },
-     {
-      "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
-      "cn": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1"
      },
      {
       "en": "With such steps in place, the gains should last rather than fade as attention shifts.",

@@ -18,8 +18,8 @@
      3
     ],
     [
-     "f",
-     1
+     "t",
+     4
     ]
    ]
   ],
@@ -71,7 +71,8 @@
    "time1": "2000",
    "time2": "2008",
    "chart": "bar",
-   "topic": "mobile-phone subscriptions"
+   "topic": "mobile-phone subscriptions",
+   "phenomenon": "mobile phone use has spread far more rapidly in developing countries"
   },
   "slots_p1_cn": {
    "item1": "发展中国家的手机用户数",
@@ -83,7 +84,8 @@
    "time1": "2000 年",
    "time2": "2008 年",
    "chart": "柱状",
-   "topic": "手机用户数"
+   "topic": "手机用户数",
+   "phenomenon": "手机在发展中国家普及得快得多"
   },
   "slots_p2": {
    "topic": "mobile phone use"
@@ -92,10 +94,12 @@
    "topic": "手机"
   },
   "slots_p3": {
-   "topic": "mobile phone use"
+   "topic": "mobile phone use",
+   "field": "daily communication"
   },
   "slots_p3_cn": {
-   "topic": "手机"
+   "topic": "手机",
+   "field": "日常通信"
   },
   "pl": []
  },
@@ -116,6 +120,10 @@
     [
      "t",
      3
+    ],
+    [
+     "t",
+     4
     ]
    ]
   ],
@@ -152,10 +160,6 @@
      5
     ],
     [
-     "f",
-     8
-    ],
-    [
      "t",
      2
     ]
@@ -171,7 +175,8 @@
    "time1": "2008",
    "time2": "2009",
    "chart": "bar",
-   "topic": "the market shares of Chinese, Japanese and American car brands"
+   "topic": "the market shares of Chinese, Japanese and American car brands",
+   "phenomenon": "domestic brands are gaining ground at the expense of Japanese brands"
   },
   "slots_p1_cn": {
    "item1": "国产品牌",
@@ -183,7 +188,8 @@
    "time1": "2008 年",
    "time2": "2009 年",
    "chart": "柱状",
-   "topic": "国产、日系与美系汽车品牌的市场份额"
+   "topic": "国产、日系与美系汽车品牌的市场份额",
+   "phenomenon": "国产品牌正在侵蚀日系品牌的市场份额"
   },
   "slots_p2": {
    "topic": "car ownership"
@@ -192,10 +198,12 @@
    "topic": "汽车保有量"
   },
   "slots_p3": {
-   "topic": "domestic car brands"
+   "topic": "the domestic car market's rising share",
+   "field": "urban travel"
   },
   "slots_p3_cn": {
-   "topic": "国产汽车品牌"
+   "topic": "国产品牌市场份额的上升",
+   "field": "城市出行"
   },
   "pl": [
    "domestic car brands"
@@ -212,11 +220,11 @@
      1
     ],
     [
-     "f",
-     4
+     "t",
+     2
     ],
     [
-     "f",
+     "t",
      3
     ]
    ]
@@ -255,10 +263,6 @@
     ],
     [
      "f",
-     8
-    ],
-    [
-     "f",
      6
     ],
     [
@@ -275,7 +279,9 @@
    "item3": "the group over 50",
    "percent3": "10%",
    "chart": "table",
-   "topic": "employee dissatisfaction"
+   "topic": "employee dissatisfaction",
+   "phenomenon": "experienced staff are far less satisfied than their colleagues",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "41~50 岁组",
@@ -285,7 +291,9 @@
    "item3": "50 岁以上组",
    "percent3": "10%",
    "chart": "表格",
-   "topic": "员工的不满意比例"
+   "topic": "员工的不满意比例",
+   "phenomenon": "资深员工的不满意程度远高于其他同事",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "job satisfaction"
@@ -316,8 +324,12 @@
      2
     ],
     [
-     "f",
+     "t",
      3
+    ],
+    [
+     "t",
+     4
     ]
    ]
   ],
@@ -354,10 +366,6 @@
      3
     ],
     [
-     "f",
-     4
-    ],
-    [
      "t",
      2
     ]
@@ -372,7 +380,9 @@
    "time3": "the third year",
    "num3": "71.93%",
    "chart": "bar",
-   "topic": "the proportion of college students taking part-time jobs"
+   "topic": "the proportion of college students taking part-time jobs",
+   "phenomenon": "part-time work has become a normal part of student life",
+   "delta": "20.47 percentage points"
   },
   "slots_p1_cn": {
    "item1": "大学生兼职比例",
@@ -381,7 +391,9 @@
    "time1": "大一",
    "time2": "大四",
    "chart": "柱状",
-   "topic": "大学生兼职比例"
+   "topic": "大学生兼职比例",
+   "phenomenon": "兼职已成为大学生活的常规部分",
+   "delta": "20.47 个百分点"
   },
   "slots_p2": {
    "topic": "part-time work"
@@ -390,10 +402,12 @@
    "topic": "兼职"
   },
   "slots_p3": {
-   "topic": "part-time work"
+   "topic": "part-time work",
+   "field": "students' career preparation"
   },
   "slots_p3_cn": {
-   "topic": "兼职"
+   "topic": "兼职",
+   "field": "学生的职业准备"
   },
   "pl": []
  },
@@ -414,6 +428,10 @@
     [
      "t",
      3
+    ],
+    [
+     "t",
+     4
     ]
    ]
   ],
@@ -450,10 +468,6 @@
      2
     ],
     [
-     "f",
-     8
-    ],
-    [
      "t",
      2
     ]
@@ -469,7 +483,8 @@
    "time1": "1990",
    "time2": "2010",
    "chart": "bar",
-   "topic": "the urban and rural population"
+   "topic": "the urban and rural population",
+   "phenomenon": "the urban population is rising while the rural population is falling"
   },
   "slots_p1_cn": {
    "item1": "城镇人口",
@@ -481,7 +496,8 @@
    "time1": "1990 年",
    "time2": "2010 年",
    "chart": "柱状",
-   "topic": "城乡人口"
+   "topic": "城乡人口",
+   "phenomenon": "城镇人口持续增长，而乡村人口不断减少"
   },
   "slots_p2": {
    "topic": "city living"
@@ -490,10 +506,12 @@
    "topic": "城市生活"
   },
   "slots_p3": {
-   "topic": "city living"
+   "topic": "city living",
+   "field": "urban life"
   },
   "slots_p3_cn": {
-   "topic": "城市生活"
+   "topic": "城市生活",
+   "field": "城市生活"
   },
   "pl": []
  },
@@ -512,8 +530,8 @@
      2
     ],
     [
-     "f",
-     1
+     "t",
+     3
     ]
    ]
   ],
@@ -550,10 +568,6 @@
      7
     ],
     [
-     "f",
-     1
-    ],
-    [
      "t",
      2
     ]
@@ -568,9 +582,10 @@
    "percent3": "20%",
    "item4": "other spending",
    "percent4": "20%",
-   "percent total": "80%",
    "chart": "pie",
-   "topic": "Spring Festival spending"
+   "topic": "Spring Festival spending",
+   "phenomenon": "gifts remain the largest part of festival spending",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "给亲友买礼物",
@@ -581,9 +596,10 @@
    "percent3": "20%",
    "item4": "其他花销",
    "percent4": "20%",
-   "percent total": "80%",
    "chart": "饼状",
-   "topic": "春节假期花销"
+   "topic": "春节假期花销",
+   "phenomenon": "礼物仍是节日花销的最大部分",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "New Year gifts"
@@ -592,10 +608,12 @@
    "topic": "新年礼物"
   },
   "slots_p3": {
-   "topic": "festival spending"
+   "topic": "festival spending",
+   "field": "family life"
   },
   "slots_p3_cn": {
-   "topic": "节日花销"
+   "topic": "节日花销",
+   "field": "家庭生活"
   },
   "pl": [
    "New Year gifts",
@@ -617,8 +635,8 @@
      2
     ],
     [
-     "f",
-     1
+     "t",
+     3
     ]
    ]
   ],
@@ -659,10 +677,6 @@
      7
     ],
     [
-     "f",
-     1
-    ],
-    [
      "t",
      2
     ]
@@ -677,9 +691,10 @@
    "percent3": "15%",
    "item4": "fostering independence",
    "percent4": "6%",
-   "percent total": "85%",
    "chart": "pie",
-   "topic": "the purposes of travel"
+   "topic": "the purposes of travel",
+   "phenomenon": "students mainly travel for enjoyment and relief",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "欣赏风景",
@@ -690,9 +705,10 @@
    "percent3": "15%",
    "item4": "锻炼独立性",
    "percent4": "6%",
-   "percent total": "85%",
    "chart": "饼状",
-   "topic": "旅游目的"
+   "topic": "旅游目的",
+   "phenomenon": "学生旅游主要是为了愉悦和放松",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "travelling"
@@ -701,10 +717,12 @@
    "topic": "旅游"
   },
   "slots_p3": {
-   "topic": "travelling"
+   "topic": "travelling",
+   "field": "personal well-being"
   },
   "slots_p3_cn": {
-   "topic": "旅游"
+   "topic": "旅游",
+   "field": "个人身心健康"
   },
   "pl": [
    "the purposes of travel"
@@ -727,6 +745,10 @@
     [
      "t",
      3
+    ],
+    [
+     "t",
+     4
     ]
    ]
   ],
@@ -763,10 +785,6 @@
      2
     ],
     [
-     "f",
-     10
-    ],
-    [
      "t",
      2
     ]
@@ -782,7 +800,8 @@
    "time1": "2013",
    "time2": "2015",
    "chart": "line",
-   "topic": "the number of museums and museum visitors"
+   "topic": "the number of museums and museum visitors",
+   "phenomenon": "museum visits have grown much faster than museum numbers"
   },
   "slots_p1_cn": {
    "item1": "参观人数",
@@ -794,7 +813,8 @@
    "time1": "2013 年",
    "time2": "2015 年",
    "chart": "折线",
-   "topic": "博物馆数量与参观人数"
+   "topic": "博物馆数量与参观人数",
+   "phenomenon": "参观人数的增长远快于博物馆数量的增长"
   },
   "slots_p2": {
    "topic": "museum visiting"
@@ -803,10 +823,12 @@
    "topic": "参观博物馆"
   },
   "slots_p3": {
-   "topic": "museum visiting"
+   "topic": "museum visiting",
+   "field": "public cultural life"
   },
   "slots_p3_cn": {
-   "topic": "参观博物馆"
+   "topic": "参观博物馆",
+   "field": "公共文化生活"
   },
   "pl": []
  },
@@ -825,8 +847,8 @@
      2
     ],
     [
-     "f",
-     1
+     "t",
+     3
     ]
    ]
   ],
@@ -863,10 +885,6 @@
      5
     ],
     [
-     "f",
-     9
-    ],
-    [
      "t",
      2
     ]
@@ -881,9 +899,10 @@
    "percent3": "23.8%",
    "item4": "other factors",
    "percent4": "4.7%",
-   "percent total": "86.9%",
    "chart": "pie",
-   "topic": "the factors consumers weigh when choosing a restaurant"
+   "topic": "the factors consumers weigh when choosing a restaurant",
+   "phenomenon": "distinctive features matter most when people choose a restaurant",
+   "year": "2017"
   },
   "slots_p1_cn": {
    "item1": "餐厅特色",
@@ -894,9 +913,10 @@
    "percent3": "23.8%",
    "item4": "其他因素",
    "percent4": "4.7%",
-   "percent total": "86.9%",
    "chart": "饼状",
-   "topic": "消费者选择餐厅时考虑的因素"
+   "topic": "消费者选择餐厅时考虑的因素",
+   "phenomenon": "人们选择餐厅时最看重特色",
+   "year": "2017 年"
   },
   "slots_p2": {
    "topic": "dining out"
@@ -905,10 +925,12 @@
    "topic": "外出就餐"
   },
   "slots_p3": {
-   "topic": "dining out"
+   "topic": "dining out",
+   "field": "people's daily choices"
   },
   "slots_p3_cn": {
-   "topic": "外出就餐"
+   "topic": "外出就餐",
+   "field": "人们的日常选择"
   },
   "pl": [
    "distinctive features",
@@ -933,6 +955,10 @@
     [
      "t",
      3
+    ],
+    [
+     "t",
+     4
     ]
    ]
   ],
@@ -988,7 +1014,8 @@
    "time1": "2013",
    "time2": "2018",
    "chart": "bar",
-   "topic": "graduates' destinations"
+   "topic": "graduates' destinations",
+   "phenomenon": "more graduates are choosing further study over immediate employment"
   },
   "slots_p1_cn": {
    "item1": "升学比例",
@@ -1000,7 +1027,8 @@
    "time1": "2013 年",
    "time2": "2018 年",
    "chart": "柱状",
-   "topic": "毕业生去向"
+   "topic": "毕业生去向",
+   "phenomenon": "越来越多毕业生选择升学而非直接就业"
   },
   "slots_p2": {
    "topic": "career planning"
@@ -1009,10 +1037,12 @@
    "topic": "职业规划"
   },
   "slots_p3": {
-   "topic": "career planning"
+   "topic": "career planning",
+   "field": "graduates' future"
   },
   "slots_p3_cn": {
-   "topic": "职业规划"
+   "topic": "职业规划",
+   "field": "毕业生的未来发展"
   },
   "pl": []
  },
@@ -1031,8 +1061,8 @@
      2
     ],
     [
-     "f",
-     1
+     "t",
+     3
     ]
    ]
   ],
@@ -1066,10 +1096,6 @@
     ],
     [
      "f",
-     9
-    ],
-    [
-     "f",
      11
     ],
     [
@@ -1087,9 +1113,10 @@
    "percent3": "17.0%",
    "item4": "other purposes",
    "percent4": "2.2%",
-   "percent total": "97.8%",
    "chart": "pie",
-   "topic": "the purposes of mobile reading"
+   "topic": "the purposes of mobile reading",
+   "phenomenon": "gaining knowledge is the main purpose of mobile reading",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "获取知识",
@@ -1100,9 +1127,10 @@
    "percent3": "17.0%",
    "item4": "其他目的",
    "percent4": "2.2%",
-   "percent total": "97.8%",
    "chart": "饼状",
-   "topic": "手机阅读目的"
+   "topic": "手机阅读目的",
+   "phenomenon": "获取知识是手机阅读的主要目的",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "mobile reading"
@@ -1111,10 +1139,12 @@
    "topic": "手机阅读"
   },
   "slots_p3": {
-   "topic": "mobile reading"
+   "topic": "mobile reading",
+   "field": "lifelong learning"
   },
   "slots_p3_cn": {
-   "topic": "手机阅读"
+   "topic": "手机阅读",
+   "field": "终身学习"
   },
   "pl": [
    "other purposes",
@@ -1136,7 +1166,7 @@
      2
     ],
     [
-     "f",
+     "t",
      3
     ]
    ]
@@ -1174,10 +1204,6 @@
      7
     ],
     [
-     "f",
-     11
-    ],
-    [
      "t",
      2
     ]
@@ -1193,7 +1219,9 @@
    "item4": "team sports",
    "percent4": "15.8%",
    "chart": "bar",
-   "topic": "the ways residents take exercise"
+   "topic": "the ways residents take exercise",
+   "phenomenon": "most residents prefer to exercise on their own",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "独自锻炼",
@@ -1205,7 +1233,9 @@
    "item4": "团队项目",
    "percent4": "16%",
    "chart": "柱状",
-   "topic": "居民的锻炼方式"
+   "topic": "居民的锻炼方式",
+   "phenomenon": "多数居民更愿意独自锻炼",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "exercising"
@@ -1214,10 +1244,12 @@
    "topic": "锻炼"
   },
   "slots_p3": {
-   "topic": "exercise"
+   "topic": "exercise",
+   "field": "people's physical health"
   },
   "slots_p3_cn": {
-   "topic": "运动"
+   "topic": "运动",
+   "field": "人们的身体健康"
   },
   "pl": [
    "team sports",
@@ -1243,8 +1275,8 @@
      3
     ],
     [
-     "f",
-     2
+     "t",
+     4
     ]
    ]
   ],
@@ -1296,7 +1328,8 @@
    "time1": "2018",
    "time2": "2020",
    "chart": "bar",
-   "topic": "express delivery volume"
+   "topic": "express delivery volume",
+   "phenomenon": "rural express delivery has become an increasing share of the national total"
   },
   "slots_p1_cn": {
    "item1": "农村快递量",
@@ -1308,7 +1341,8 @@
    "time1": "2018 年",
    "time2": "2020 年",
    "chart": "柱状",
-   "topic": "快递业务量"
+   "topic": "快递业务量",
+   "phenomenon": "农村快递业务在全国总量中的比重不断上升"
   },
   "slots_p2": {
    "topic": "online shopping"
@@ -1317,10 +1351,12 @@
    "topic": "网购"
   },
   "slots_p3": {
-   "topic": "online shopping"
+   "topic": "online shopping",
+   "field": "rural commerce"
   },
   "slots_p3_cn": {
-   "topic": "网购"
+   "topic": "网购",
+   "field": "乡村商业"
   },
   "pl": []
  },
@@ -1339,12 +1375,12 @@
      2
     ],
     [
-     "f",
+     "t",
      3
     ],
     [
-     "f",
-     6
+     "t",
+     4
     ]
    ]
   ],
@@ -1381,10 +1417,6 @@
      8
     ],
     [
-     "f",
-     7
-    ],
-    [
      "t",
      2
     ]
@@ -1399,7 +1431,9 @@
    "time3": "2015",
    "num3": "10.25%",
    "chart": "line",
-   "topic": "the health literacy rate of Chinese residents"
+   "topic": "the health literacy rate of Chinese residents",
+   "phenomenon": "health literacy has improved markedly over the period",
+   "delta": "16.60 percentage points"
   },
   "slots_p1_cn": {
    "item1": "居民健康素养水平",
@@ -1408,7 +1442,9 @@
    "time1": "2012 年",
    "time2": "2021 年",
    "chart": "折线",
-   "topic": "居民健康素养水平"
+   "topic": "居民健康素养水平",
+   "phenomenon": "居民健康素养水平在这一时期显著提升",
+   "delta": "16.60 个百分点"
   },
   "slots_p2": {
    "topic": "health literacy"
@@ -1417,10 +1453,12 @@
    "topic": "健康素养"
   },
   "slots_p3": {
-   "topic": "health literacy"
+   "topic": "health literacy",
+   "field": "public health"
   },
   "slots_p3_cn": {
-   "topic": "健康素养"
+   "topic": "健康素养",
+   "field": "公共健康"
   },
   "pl": []
  },
@@ -1439,7 +1477,7 @@
      2
     ],
     [
-     "f",
+     "t",
      3
     ]
    ]
@@ -1477,10 +1515,6 @@
      3
     ],
     [
-     "f",
-     1
-    ],
-    [
      "t",
      2
     ]
@@ -1496,7 +1530,9 @@
    "item4": "enhancing cooperative ability",
    "percent4": "32.6%",
    "chart": "bar",
-   "topic": "labour practice course gains"
+   "topic": "labour practice course gains",
+   "phenomenon": "students value knowledge and practical skills most in labour practice",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "获得相关知识",
@@ -1508,7 +1544,9 @@
    "item4": "增强合作能力",
    "percent4": "32.6%",
    "chart": "柱状",
-   "topic": "劳动实践课的收获"
+   "topic": "劳动实践课的收获",
+   "phenomenon": "学生最看重劳动实践中的知识和实用技能",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "labour practice courses"
@@ -1517,10 +1555,12 @@
    "topic": "劳动实践课"
   },
   "slots_p3": {
-   "topic": "practical training"
+   "topic": "practical training",
+   "field": "employability"
   },
   "slots_p3_cn": {
-   "topic": "实践训练"
+   "topic": "实践训练",
+   "field": "就业能力"
   },
   "pl": [
    "labour practice course gains",
@@ -1542,7 +1582,7 @@
      2
     ],
     [
-     "f",
+     "t",
      3
     ]
    ]
@@ -1580,10 +1620,6 @@
      8
     ],
     [
-     "f",
-     11
-    ],
-    [
      "t",
      2
     ]
@@ -1599,7 +1635,9 @@
    "item4": "playing chess",
    "percent4": "18.4%",
    "chart": "bar",
-   "topic": "the leisure activities of the elderly"
+   "topic": "the leisure activities of the elderly",
+   "phenomenon": "watching television is the most popular leisure activity among the elderly",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "看电视",
@@ -1611,7 +1649,9 @@
    "item4": "下棋",
    "percent4": "18.4%",
    "chart": "柱状",
-   "topic": "老年人的休闲活动"
+   "topic": "老年人的休闲活动",
+   "phenomenon": "看电视是老年人最受欢迎的休闲活动",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "retirement life"
@@ -1620,10 +1660,12 @@
    "topic": "退休生活"
   },
   "slots_p3": {
-   "topic": "leisure activity"
+   "topic": "leisure activity",
+   "field": "quality of life in later years"
   },
   "slots_p3_cn": {
-   "topic": "休闲活动"
+   "topic": "休闲活动",
+   "field": "晚年生活质量"
   },
   "pl": [
    "the leisure activities of the elderly"
@@ -1644,7 +1686,7 @@
      2
     ],
     [
-     "f",
+     "t",
      3
     ]
    ]
@@ -1682,10 +1724,6 @@
      4
     ],
     [
-     "f",
-     3
-    ],
-    [
      "t",
      2
     ]
@@ -1701,7 +1739,9 @@
    "item4": "strengthening parent-child interaction",
    "percent4": "31.2%",
    "chart": "bar",
-   "topic": "the perceived benefits of outdoor activities for children"
+   "topic": "the perceived benefits of outdoor activities for children",
+   "phenomenon": "children value curiosity and observation most in outdoor activities",
+   "year": "the survey"
   },
   "slots_p1_cn": {
    "item1": "满足好奇心",
@@ -1713,7 +1753,9 @@
    "item4": "增强亲子互动",
    "percent4": "31.2%",
    "chart": "柱状",
-   "topic": "儿童户外活动的益处"
+   "topic": "儿童户外活动的益处",
+   "phenomenon": "儿童最看重户外活动中的好奇心和观察力",
+   "year": "本次调查中"
   },
   "slots_p2": {
    "topic": "outdoor activity"
@@ -1722,10 +1764,12 @@
    "topic": "户外活动"
   },
   "slots_p3": {
-   "topic": "outdoor activity"
+   "topic": "outdoor activity",
+   "field": "children's development"
   },
   "slots_p3_cn": {
-   "topic": "户外活动"
+   "topic": "户外活动",
+   "field": "儿童成长"
   },
   "pl": [
    "the perceived benefits of outdoor activities for children"

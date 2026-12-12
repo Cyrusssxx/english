@@ -4625,13 +4625,13 @@
     "template": "该思路适用于对正向变化趋势进行评价和分析，如\"发达国家手机订阅量发展\"、\"在线教育增长\"等。\nThe above chart illustrates that 描述图表变化.\nFrom my perspective, the above phenomenon will inevitably benefit both individuals and our society in the following aspects. To begin with, through 方式, people are entrusted with an opportunity to improve their 能力, thus living a more fulfilling life wherever they are. In addition, from a long-term vision, the change which is closely related to/caused by 原因, constitutes the engine of development, which indicates a promising future for 对象.\nHowever, while maintaining the development of 对象, we should also realize the risk of 风险, thus making joint efforts to 建议. Only by 总结性建议, can we yield a fruitful result of 成果.\n模板注释：第二段着眼变化带来的机遇，从\"个人\"与\"社会\"两个方面进行分析；第三段指出须规避风险，并给出具体建议。"
    },
    "apply": {
-    "apply_en": "The line chart above clearly illustrates the changes in the number of museums and museum visitors from 2013 to 2015. During this period, visitor numbers rose sharply from 640 million to 780 million. By contrast, the figure for museum numbers saw a modest increase, climbing from 4,165 to 4,692 over the same period.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that public spending on infrastructure has made museum visiting far more widely available. Equally important, old traditions survive only when people find new ways to pass them on. A further driver is that people now judge museum visiting by what it does for them rather than by what others think.\n\nOn balance, the figures offer an encouraging and welcome picture of museum visiting. Government could fund public facilities so that museum visiting is not limited to those who can pay. Documentaries and short videos could demonstrate how museum visiting works in real life. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该折线图清晰地展示了2013年到2015年期间博物馆数量与参观人数的变化。在此期间，参观人数从6.4亿急剧增至7.8亿。相比之下，博物馆数量仅略有增加，从4165家攀升至4692家。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，基础设施方面的公共支出使参观博物馆更加普及。同样重要的是，只有当人们找到新的方式来传承旧传统时，它们才能得以延续。另一个推动因素是，如今，人们评判参观博物馆的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，这些数据展现出参观博物馆令人鼓舞、值得欢迎的一面。政府可以为公共设施提供资金，使参观博物馆不再局限于那些有支付能力的人。纪录片和短视频可以展示参观博物馆在现实生活中的运作方式。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The line chart above illustrates the changes in the number of museums and museum visitors from 2013 to 2015, during which visitor numbers rose most sharply. To be specific, visitor numbers increased markedly from 640 million to 780 million. Meanwhile, museum numbers rose modestly from 4,165 to 4,692 during the same period. It is apparent from the statistics that museum visits have grown much faster than museum numbers.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that public spending on infrastructure has made museum visiting far more widely available. Equally important, old traditions survive only when people find new ways to pass them on. A further driver is that people now judge museum visiting by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that museum visiting is of profound significance to public cultural life. Documentaries and short videos could demonstrate how museum visiting works in real life. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述折线图展示了 2013 至 2015 年间博物馆数量与参观人数的变化，其中参观人数的上升最为显著。具体而言，参观人数从 6.4 亿明显增至 7.8 亿。与此同时，博物馆数量同期仅从 4165 家小幅升至 4692 家。从这些数据可以明显看出，参观人数的增长远快于博物馆数量的增长。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，基础设施方面的公共支出使参观博物馆更加普及。同样重要的是，只有当人们找到新的方式来传承旧传统时，它们才能得以延续。另一个推动因素是，如今，人们评判参观博物馆的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，参观博物馆对公共文化生活具有深远的意义。纪录片和短视频可以展示参观博物馆在现实生活中的运作方式。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "折线图、都升（2 个事物 / 动态）→ 用 **② 两条都在涨 骨架**（适用 2010 · 2017 · 2022）。",
+     "动态图 → 用**走势骨架**（都在涨 / 一升一降 / 一条线在走）+ 末句 It is apparent from the statistics that + 社会现象；先说变化最显著的一项，再给首末值，别逐年罗列。",
      "数据要点：visitor numbers 640 million → 780 million；museum numbers 4,165 → 4,692。只需要首末值 + 极值，不必逐年罗列；单位统一。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「公共投入」「文化传承」「观念」；本段骨架 1 句 + 句池 3 句 ≈ 64 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 政府 + 媒体·展示；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 大作文：2013-2015年博物馆数量与参观人数折线图",
     "slot_phrases": [
@@ -4678,6 +4678,12 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "museum visits have grown much faster than museum numbers",
+      "cn": "参观人数的增长远快于博物馆数量的增长",
+      "para": "第一段"
+     },
+     {
       "name": "time1",
       "en": "2013",
       "cn": "2013 年",
@@ -4702,6 +4708,12 @@
       "para": "第二段"
      },
      {
+      "name": "field",
+      "en": "public cultural life",
+      "cn": "公共文化生活",
+      "para": "第三段"
+     },
+     {
       "name": "topic",
       "en": "museum visiting",
       "cn": "参观博物馆",
@@ -4710,19 +4722,24 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。",
-      "src": "动态图表第一段 · 模板第1句"
+      "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+      "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第1句"
      },
      {
-      "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-      "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-      "src": "动态图表第一段 · 模板第2句"
+      "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+      "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第2句"
      },
      {
-      "en": "By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-      "cn": "相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
-      "src": "动态图表第一段 · 模板第3句"
+      "en": "Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period.",
+      "cn": "与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第3句"
+     },
+     {
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "动态图表第一段 · ① 两条线（都在涨） 第4句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4745,14 +4762,9 @@
       "src": "第二段 · 原因（机制句池） · 功能句3"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-     },
-     {
-      "en": "Government could fund public facilities so that {{topic}} is not limited to those who can pay.",
-      "cn": "政府可以为公共设施提供资金，使 {{topic}} 不再局限于那些有支付能力的人。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句2"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "Documentaries and short videos could demonstrate how {{topic}} works in real life.",

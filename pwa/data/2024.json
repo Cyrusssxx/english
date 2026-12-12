@@ -3886,13 +3886,13 @@
    "directions": "Write an essay based on the chart below. In your essay, you should 1) describe and interpret the chart, and 2) give your comments. Write your answer in about 150 words on the ANSWER SHEET. (15 points)",
    "directions_cn": "根据下面的图表写一篇短文。在你的短文中，你应该1) 描述并解读图表，并2) 发表你的评论。你应在答题卡上写约150词的答案。（15分）",
    "apply": {
-    "apply_en": "The bar chart above clearly illustrates how labour practice course gains are distributed. Gaining relevant knowledge takes the lead, accounting for 91.3%, followed by improving practical ability and obtaining cheerful moods at 84.8% and 54.4% respectively, while enhancing cooperative ability comes last at 32.6%. The gap between the largest and the smallest is wide.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that schools now treat labour practice courses as part of the routine rather than an optional extra. Equally important, employers now look for experience as much as for grades. A further driver is that people now judge labour practice courses by what it does for them rather than by what others think.\n\nOn balance, the figures offer an encouraging and welcome picture of practical training. Schools could build practical training into daily routines instead of treating it as an extra. What matters most is whether families and schools treat practical training as a normal part of life. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该柱状图清晰地展示了劳动实践课的收获的分布情况。获得相关知识遥遥领先，占91.3%；其后是提高实践能力和获得愉悦心情，分别占84.8%和54.4%；而增强合作能力位居最后，占32.6%。最大项与最小项之间差距很大。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，学校现在将劳动实践课视为常规活动的一部分，而非可选的附加内容。同样重要的是，如今用人单位既看重成绩，也看重经验。另一个推动因素是，如今，人们评判劳动实践课的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，这些数据展现出实践训练令人鼓舞、值得欢迎的一面。学校可以把实践训练融入日常安排，而非当作额外的任务。最关键的是，家庭和学校能否把实践训练当作日常生活的一部分。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The bar chart above presents the distribution of labour practice course gains in the survey, with gaining relevant knowledge accounting for the largest share. To be specific, gaining relevant knowledge takes the lead at 91.3%, followed by improving practical ability and obtaining cheerful moods at 84.8% and 54.4% respectively, while enhancing cooperative ability comes last at 32.6%. It is apparent from the statistics that students value knowledge and practical skills most in labour practice.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that schools now treat labour practice courses as part of the routine rather than an optional extra. Equally important, employers now look for experience as much as for grades. A further driver is that people now judge labour practice courses by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that practical training is of profound significance to employability. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述柱状图呈现了本次调查中劳动实践课收获的分布，其中获得相关知识占比最高。具体而言，获得相关知识以 91.3% 位居首位，其后是提高实践能力和获得愉悦心情，分别占 84.8% 和 54.4%，而增强合作能力则以 32.6% 位居末位。从这些数据可以明显看出，学生最看重劳动实践中的知识和实用技能。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，学校现在将劳动实践课视为常规活动的一部分，而非可选的附加内容。同样重要的是，如今用人单位既看重成绩，也看重经验。另一个推动因素是，如今，人们评判劳动实践课的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，实践训练对就业能力具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "柱状图、占比分布（4 个事物 / 静态）→ 用**静态骨架**（各类别占比，没有时间变化）。注意这是**多选题**，各项占比之和 > 100%，**不能用「合计」类句子**。",
+     "静态图、占比分布 → 用**静态骨架**：presents … with item1 accounting for the largest share；To be specific 后 item1 takes the lead at … / 后两项 at … respectively / item4 comes last at …；末句 It is apparent from the statistics that + 社会现象。",
      "数据要点：gaining relevant knowledge 占 91.3%；improving practical ability 占 84.8%；obtaining cheerful moods 占 54.4%；enhancing cooperative ability 占 32.6%。数值与图逐个核对，别漏最大值。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「学校」「就业门槛」「观念」；本段骨架 1 句 + 句池 3 句 ≈ 66 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 学校 + 观念；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 大作文：某高校劳动实践课学生主要收获调查（柱状图）",
     "slot_phrases": [
@@ -3951,9 +3951,21 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "students value knowledge and practical skills most in labour practice",
+      "cn": "学生最看重劳动实践中的知识和实用技能",
+      "para": "第一段"
+     },
+     {
       "name": "topic",
       "en": "labour practice course gains",
       "cn": "劳动实践课的收获",
+      "para": "第一段"
+     },
+     {
+      "name": "year",
+      "en": "the survey",
+      "cn": "本次调查中",
       "para": "第一段"
      },
      {
@@ -3961,6 +3973,12 @@
       "en": "labour practice courses",
       "cn": "劳动实践课",
       "para": "第二段"
+     },
+     {
+      "name": "field",
+      "en": "employability",
+      "cn": "就业能力",
+      "para": "第三段"
      },
      {
       "name": "topic",
@@ -3971,19 +3989,19 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+      "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+      "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
       "src": "静态图表第一段 · 模板第1句"
      },
      {
-      "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-      "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+      "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+      "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
       "src": "静态图表第一段 · 模板第2句"
      },
      {
-      "en": "The gap between the largest and the smallest is wide.",
-      "cn": "最大项与最小项之间差距很大。",
-      "src": "静态图表第一段 · 功能句3"
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "静态图表第一段 · 模板第3句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4006,19 +4024,9 @@
       "src": "第二段 · 原因（机制句池） · 功能句3"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-     },
-     {
-      "en": "Schools could build {{topic}} into daily routines instead of treating it as an extra.",
-      "cn": "学校可以把 {{topic}} 融入日常安排，而非当作额外的任务。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句3"
-     },
-     {
-      "en": "What matters most is whether families and schools treat {{topic}} as a normal part of life.",
-      "cn": "最关键的是，家庭和学校能否把 {{topic}} 当作日常生活的一部分。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句1"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "With such steps in place, the gains should last rather than fade as attention shifts.",

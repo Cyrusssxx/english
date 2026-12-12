@@ -4594,13 +4594,13 @@
     "template": "当数量关系呈此消彼长趋势，且具有积极意义又隐藏着问题时，可以采用该思路。From 时间 to 时间, while moderate increase occurred in total ____, ____ experienced a dramatic shift. ____ increased considerably from 数据 to 数据; contrastingly ____ declined from 数据 to 数据. ____ largely because of the joint effects of ____（过渡，引出原因）.（具体分析原因1）Meanwhile,（具体分析原因2）. ____ is a sure indication of ____ achievement. However, we should not ignore the inability of ____ to ____ due to ____（具体阐释问题）. In this sense, we cannot be superficially satisfied with the optimistic figure, but should endeavor to ____."
    },
    "apply": {
-    "apply_en": "The bar chart above clearly illustrates the sharp contrast in the urban and rural population between the urban population and the rural population from 1990 to 2010. During this period, the urban population rose sharply from 300 million to 666 million. By contrast, the figure for the rural population saw a steady decline, falling from 834 million to 674 million.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that cities have absorbed millions of new residents, and demand for city living has grown with them. Equally important, as household incomes have grown, city living has moved from a luxury to an everyday necessity. A further driver is that people now judge city living by what it does for them rather than by what others think.\n\nOn balance, the figures offer an encouraging and welcome picture of city living. Government could fund public facilities so that city living is not limited to those who can pay. Clear rules and steady funding matter more than one-off campaigns. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该柱状图清晰地展示了1990年到2010年期间城乡人口在城镇人口与乡村人口之间的鲜明反差。在此期间，城镇人口从3亿急剧增至6.66亿。相比之下，乡村人口则稳步下降，从8.34亿降至6.74亿。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着城市吸纳了大量新居民，城市生活的需求也随之增长。同样重要的是，随着家庭收入提高，城市生活已从奢侈品变成日常必需。另一个推动因素是，如今，人们评判城市生活的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，这些数据展现出城市生活令人鼓舞、值得欢迎的一面。政府可以为公共设施提供资金，使城市生活不再局限于那些有支付能力的人。明确的规则和持续投入，比一次性活动更重要。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The bar chart above illustrates the changes in the urban and rural population from 1990 to 2010, during which the urban population rose most sharply. To be specific, the urban population increased markedly from 300 million to 666 million. By contrast, the rural population fell from 834 million to 674 million during the same period. It is apparent from the statistics that the urban population is rising while the rural population is falling.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that cities have absorbed millions of new residents, and demand for city living has grown with them. Equally important, as household incomes have grown, city living has moved from a luxury to an everyday necessity. A further driver is that people now judge city living by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that city living is of profound significance to urban life. Clear rules and steady funding matter more than one-off campaigns. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述柱状图展示了 1990 至 2010 年间城乡人口的变化，其中城镇人口的上升最为显著。具体而言，城镇人口从 3 亿明显增至 6.66 亿。相比之下，乡村人口同期从 8.34 亿降至 6.74 亿。从这些数据可以明显看出，城镇人口持续增长，而乡村人口不断减少。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，随着城市吸纳了大量新居民，城市生活的需求也随之增长。同样重要的是，随着家庭收入提高，城市生活已从奢侈品变成日常必需。另一个推动因素是，如今，人们评判城市生活的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，城市生活对城市生活具有深远的意义。明确的规则和持续投入，比一次性活动更重要。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "柱状图、一升一降（2 个事物 / 动态）→ 用 **③ 一升一降 骨架**（适用 2011 · 2014 · 2019）。",
+     "动态图 → 用**走势骨架**（都在涨 / 一升一降 / 一条线在走）+ 末句 It is apparent from the statistics that + 社会现象；先说变化最显著的一项，再给首末值，别逐年罗列。",
      "数据要点：the urban population 300 million → 666 million；the rural population 834 million → 674 million。只需要首末值 + 极值，不必逐年罗列；单位统一。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「城市化」「收入」「观念」；本段骨架 1 句 + 句池 3 句 ≈ 71 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 政府 + 政府·长效；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 大作文：城市与乡村人口的变化",
     "slot_phrases": [
@@ -4647,6 +4647,12 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "the urban population is rising while the rural population is falling",
+      "cn": "城镇人口持续增长，而乡村人口不断减少",
+      "para": "第一段"
+     },
+     {
       "name": "time1",
       "en": "1990",
       "cn": "1990 年",
@@ -4671,6 +4677,12 @@
       "para": "第二段"
      },
      {
+      "name": "field",
+      "en": "urban life",
+      "cn": "城市生活",
+      "para": "第三段"
+     },
+     {
       "name": "topic",
       "en": "city living",
       "cn": "城市生活",
@@ -4679,19 +4691,24 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates the sharp contrast in {{topic}} between {{item1}} and {{item2}} from {{time1}} to {{time2}}.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 在 {{item1}} 与 {{item2}} 之间的鲜明反差。",
-      "src": "动态图表第一段 · 模板第1句"
+      "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply.",
+      "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。",
+      "src": "动态图表第一段 · ⑦ 一升一降（单图） 第1句"
      },
      {
-      "en": "During this period, {{item1}} rose sharply from {{num1}} to {{num2}}.",
-      "cn": "在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。",
-      "src": "动态图表第一段 · 模板第2句"
+      "en": "To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}.",
+      "cn": "具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。",
+      "src": "动态图表第一段 · ⑦ 一升一降（单图） 第2句"
      },
      {
-      "en": "By contrast, the figure for {{item2}} saw a steady decline, falling from {{num3}} to {{num4}}.",
-      "cn": "相比之下，{{item2}} 则稳步下降，从 {{num3}} 降至 {{num4}}。",
-      "src": "动态图表第一段 · 模板第3句"
+      "en": "By contrast, {{item2}} fell from {{num3}} to {{num4}} during the same period.",
+      "cn": "相比之下，{{item2}} 同期从 {{num3}} 降至 {{num4}}。",
+      "src": "动态图表第一段 · ⑦ 一升一降（单图） 第3句"
+     },
+     {
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "动态图表第一段 · ⑦ 一升一降（单图） 第4句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -4714,14 +4731,9 @@
       "src": "第二段 · 原因（机制句池） · 功能句3"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-     },
-     {
-      "en": "Government could fund public facilities so that {{topic}} is not limited to those who can pay.",
-      "cn": "政府可以为公共设施提供资金，使 {{topic}} 不再局限于那些有支付能力的人。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句2"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "Clear rules and steady funding matter more than one-off campaigns.",

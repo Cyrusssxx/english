@@ -4995,13 +4995,13 @@
     "template": "该模板适用于“多因素同时比较”的饼状图，涉及“某群体做某事的目的（以正面为主）”，用于反映某种积极趋势。模板注释：该模板第一段①句介绍调查主题，②至④句按照“占比降序”罗列数据。第二段①句点明图表反映的趋势并给出一大理由（与占比最大的因素关联），②句针对占比排在中上游的因素展开阐述，③句提及占比较少的因素。第三段积极评价这一趋势并简要说明理由。此外，该模板稍作调整还可适用于“列举做某事的原因”（如首段用why替换what for、on account of替换for the purpose of、because替换so that）或“反映负面现象的主题”（如末段用a shame that they替换a delight to see them、potential harm替换direct benefits、is detrimental to替换goes a long way to）。I ① The above chart provides answers as to what ________ for. ② Most striking of all, ________ % make this choice for the purpose of ________. ③ Another crucial factor is ________, according to ________ % of respondents. ④ There are also ________ % (and ________ % respectively) deciding to ________ so that they can ________ (or ________). II ① The survey indicates the trend of ________, which occurs as expected and will continue, considering that ________. ② It is noteworthy that some ________ have little intention of ________ but ________. ③ On top of that, ________ still matter(s) to a handful of them. III ① All in all, it is a delight to see them ________. ② Doing so not only results in direct benefits to themselves, but goes a long way to (doing) ________."
    },
    "apply": {
-    "apply_en": "The pie chart above clearly illustrates how the purposes of mobile reading are distributed. Reading for knowledge takes the lead, accounting for 59.5%, followed by killing time and obtaining information at 21.3% and 17.0% respectively, while other purposes come last at 2.2%. Taken together, the three largest items make up 97.8%.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that longer working hours have made people value the little free time they have. Equally important, people now judge mobile reading by what it does for them rather than by what others think.\n\nOn balance, the figures offer an encouraging and welcome picture of mobile reading. Media ought to report on mobile reading honestly, without exaggerating its benefits or its risks. Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible. Small habits matter: a little mobile reading every day adds up over a year. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "该饼状图清晰地展示了手机阅读目的的分布情况。获取知识遥遥领先，占59.5%；其后是消磨时间和获取信息，分别占21.3%和17.0%；而其他目的位居最后，占2.2%。前三项加起来占97.8%。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，工作时间变长，人们更看重仅有的空闲时间。同样重要的是，如今，人们评判手机阅读的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，这些数据展现出手机阅读令人鼓舞、值得欢迎的一面。媒体应如实报道手机阅读，既不夸大好处，也不夸大风险。平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。小习惯很重要：每天一点手机阅读，日积月累一年下来就不一样。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The pie chart above presents the distribution of the purposes of mobile reading in the survey, with reading for knowledge accounting for the largest share. To be specific, reading for knowledge takes the lead at 59.5%, followed by killing time and obtaining information at 21.3% and 17.0% respectively, while other purposes come last at 2.2%. It is apparent from the statistics that gaining knowledge is the main purpose of mobile reading.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that longer working hours have made people value the little free time they have. Equally important, people now judge mobile reading by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that mobile reading is of profound significance to lifelong learning. Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible. Small habits matter: a little mobile reading every day adds up over a year. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述饼状图呈现了本次调查中手机阅读目的的分布，其中获取知识占比最高。具体而言，获取知识以 59.5% 位居首位，其后是消磨时间和获取信息，分别占 21.3% 和 17.0%，而其他目的则以 2.2% 位居末位。从这些数据可以明显看出，获取知识是手机阅读的主要目的。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，工作时间变长，人们更看重仅有的空闲时间。同样重要的是，如今，人们评判手机阅读的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，手机阅读对终身学习具有深远的意义。平台应设计简单、真诚的服务，而非想方设法让用户长时间停留。小习惯很重要：每天一点手机阅读，日积月累一年下来就不一样。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "饼图、占比分布（4 个事物 / 静态）→ 用**静态骨架**（各类别占比，没有时间变化）。",
+     "静态图、占比分布 → 用**静态骨架**：presents … with item1 accounting for the largest share；To be specific 后 item1 takes the lead at … / 后两项 at … respectively / item4 comes last at …；末句 It is apparent from the statistics that + 社会现象。",
      "数据要点：reading for knowledge 占 59.5%；killing time 占 21.3%；obtaining information 占 17.0%；other purposes 占 2.2%。只需要首末值 + 极值，不必逐年罗列；单位统一。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「职场时间」「观念」；本段骨架 1 句 + 句池 2 句 ≈ 47 词。",
-     "第三段用 **正面版**（继续向好）：主体 = 媒体 + 平台·设计 + 个人·习惯；**只挑 2 个主体**，不要六个都写。"
+     "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
     ],
     "title": "Part B 大作文：某高校学生手机阅读目的调查",
     "slot_phrases": [
@@ -5036,12 +5036,6 @@
       "para": "第一段"
      },
      {
-      "name": "percent total",
-      "en": "97.8%",
-      "cn": "97.8%",
-      "para": "第一段"
-     },
-     {
       "name": "percent1",
       "en": "59.5%",
       "cn": "59.5%",
@@ -5066,9 +5060,21 @@
       "para": "第一段"
      },
      {
+      "name": "phenomenon",
+      "en": "gaining knowledge is the main purpose of mobile reading",
+      "cn": "获取知识是手机阅读的主要目的",
+      "para": "第一段"
+     },
+     {
       "name": "topic",
       "en": "the purposes of mobile reading",
       "cn": "手机阅读目的",
+      "para": "第一段"
+     },
+     {
+      "name": "year",
+      "en": "the survey",
+      "cn": "本次调查中",
       "para": "第一段"
      },
      {
@@ -5076,6 +5082,12 @@
       "en": "mobile reading",
       "cn": "手机阅读",
       "para": "第二段"
+     },
+     {
+      "name": "field",
+      "en": "lifelong learning",
+      "cn": "终身学习",
+      "para": "第三段"
      },
      {
       "name": "topic",
@@ -5086,19 +5098,19 @@
     ],
     "key_phrases": [
      {
-      "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed.",
-      "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。",
+      "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+      "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
       "src": "静态图表第一段 · 模板第1句"
      },
      {
-      "en": "{{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-      "cn": "{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+      "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+      "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
       "src": "静态图表第一段 · 模板第2句"
      },
      {
-      "en": "Taken together, the three largest items make up {{percent total}}.",
-      "cn": "前三项加起来占 {{percent total}}。",
-      "src": "静态图表第一段 · 功能句1"
+      "en": "It is apparent from the statistics that {{phenomenon}}.",
+      "cn": "从这些数据可以明显看出，{{phenomenon}}。",
+      "src": "静态图表第一段 · 模板第3句"
      },
      {
       "en": "This phenomenon can be attributed to a combination of factors.",
@@ -5116,14 +5128,9 @@
       "src": "第二段 · 原因（机制句池） · 功能句3"
      },
      {
-      "en": "On balance, the figures offer an encouraging and welcome picture of {{topic}}.",
-      "cn": "总的来说，这些数据展现出 {{topic}} 令人鼓舞、值得欢迎的一面。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 模板第1句"
-     },
-     {
-      "en": "Media ought to report on {{topic}} honestly, without exaggerating its benefits or its risks.",
-      "cn": "媒体应如实报道 {{topic}}，既不夸大好处，也不夸大风险。",
-      "src": "第三段 · 立场 + 对策（三套骨架选一） · 功能句6"
+      "en": "On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.",
+      "cn": "总的来说，越来越多的人认同，{{topic}} 对 {{field}} 具有深远的意义。",
+      "src": "第三段 · ① 正面版 · 共识与意义 · 模板第1句"
      },
      {
       "en": "Platforms are supposed to design simple, honest services instead of ones that hold users’ attention for as long as possible.",
