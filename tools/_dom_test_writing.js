@@ -206,6 +206,29 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         fail('语气徽标与数据 side 不一致');
     else pass('每条句都标了语气（正 / 负 / 通用）');
 
+    /* ---------- 第二段：三条机制句各带一条「后续接句举例」 ---------- */
+    const p2sec = TPL.sections.find(s => s.id === 'para2_why');
+    const fw = (p2sec && p2sec.framework) || [];
+    const needKeys = ['Primary among these is + 机制句 ①', 'Equally important, + 机制句 ②', '（可选）A further driver is + 机制句 ③'];
+    const missEg = needKeys.filter(k => {
+        const f = fw.find(x => x.en === k);
+        return !f || !/后续接句举例：/.test(f.cn || '') || !/[A-Za-z]{4}/.test(f.cn || '');
+    });
+    if (missEg.length) fail('机制句缺后续接句举例: ' + missEg.join(' | '));
+    else pass('第二段三条机制句各带一条后续接句举例');
+
+    /* ---------- 第三段负面版收尾句换成 With such steps in place ---------- */
+    const negSec = TPL.sections.find(s => s.id === 'para3_negative');
+    const negEn = (negSec && negSec.en) || '';
+    if (!/With such steps in place, the problem is solved for good\./.test(negEn)) fail('第三段负面版收尾句未替换: ' + negEn);
+    else if (/Such measures would address/.test(JSON.stringify(TPL))) fail('模板库仍有 Such measures 旧句');
+    else pass('第三段负面版收尾 = With such steps in place, the problem is solved for good.');
+    // struct 末句须与 en 末句逐字一致（高亮不错位）
+    const negStruct = (negSec && (negSec.en_struct || negSec.struct)) || [];
+    const lastStruct = negStruct.length ? negStruct[negStruct.length - 1].map(x => x[0]).join('') : '';
+    if (lastStruct !== 'With such steps in place, the problem is solved for good.') fail('第三段负面版 struct 末句与 en 不一致: ' + lastStruct);
+    else pass('第三段负面版 struct 高亮与正文对齐');
+
     console.log(ok ? '\nWRITING ALL PASS' : '\nWRITING FAIL');
     process.exit(ok ? 0 : 1);
 })();

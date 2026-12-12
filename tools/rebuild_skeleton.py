@@ -443,8 +443,8 @@ P3_FW_NEG = [
      'cn': '立场句：负面题直接用，{{topic}} 按题目替换。'},
     {'en': 'To address this problem, + 对策句 ①', 'trans': '要解决这一问题，……',
      'cn': '对策句：谁来管——政府 / 学校 / 家庭 / 平台 / 个人，挑 1~2 个主体给对策。'},
-    {'en': 'Such measures would address the problem at its source.',
-     'trans': '这类举措能从根源上解决问题。',
+    {'en': 'With such steps in place, the problem is solved for good.',
+     'trans': '有了这些举措，问题就能得到彻底解决。',
      'cn': '收束句：回扣已给的对策。别再写「若不采取措施会恶化」——对策都给了，那样说自相矛盾。'},
 ]
 # 双面版拼装框架：承认两面 → 正负句池任选 → 条件性判断收束
@@ -463,10 +463,10 @@ P3_NEG = [
          '总的来说，这些数据表明 {{topic}} 确实存在问题。',
          [[S('On balance', 'trans'), S(', the figures', 't'), S(' reveal', 'p'),
            S(' a genuine problem with {{topic}}', 'o'), S('.', '')]]),
-    sent('Such measures would address the problem at its source.',
-         '这类举措能从根源上解决问题。',
-         [[S('Such measures', 't'), S(' would address', 'p'),
-           S(' the problem at its source', 'o'), S('.', '')]]),
+    sent('With such steps in place, the problem is solved for good.',
+         '有了这些举措，问题就能得到彻底解决。',
+         [[S('With such steps in place', 'trans'), S(', the problem is solved', 'p'),
+           S(' for good', 'o'), S('.', '')]]),
 ]
 
 # ── 第三档：双面版（2026-11-20 追加，2026-11-21 重写）──
@@ -507,11 +507,11 @@ P2_FRAMEWORK = [
     {'en': 'This phenomenon can be attributed to a combination of factors.', 'trans': '这一现象可归因于多种因素的综合作用。',
      'cn': '通用开头句：不承诺条数，17 年任何图表都成立；想点明条数再换 two / three / several major factors（见下方同义升级，须与正文条数一致）。'},
     {'en': 'Primary among these is + 机制句 ①', 'trans': '其中，首要的一条是……',
-     'cn': '第 1 条：高级衔接词开头，接句池里最有力的原因（押题句 / 观念 / 收入…）。不挂 which：主句已重，尾巴容易复述数据；要具体化就用 allowing / enabling + 具体动作。'},
+     'cn': '第 1 条：高级衔接词开头，接句池里最有力的原因（押题句 / 观念 / 收入…）。不挂 which：主句已重，尾巴容易复述数据；要具体化就用 allowing / enabling + 具体动作。\n后续接句举例：For instance, as household incomes have grown, mobile phone use has moved from a luxury to an everyday necessity, allowing people in remote areas to stay connected at low cost.（先给机制，再用 For instance 落一个具体场景，allowing 引出下游结果；不复述图表数字。）'},
     {'en': 'Equally important, + 机制句 ②', 'trans': '同样重要的是，……',
-     'cn': '第 2 条：换个衔接词、换个角度；which 只挂这一条（..., which has lowered the threshold for ...）。尾巴必须是新信息或下游结果，不复述图表数据、不同义重复。'},
+     'cn': '第 2 条：换个衔接词、换个角度；which 只挂这一条（..., which has lowered the threshold for ...）。尾巴必须是新信息或下游结果，不复述图表数据、不同义重复。\n后续接句举例：Equally important, online platforms and mobile payment have made the service quicker and easier to arrange, which has lowered the threshold for first-time users.（第二句挂 which 补新信息；尾巴写「门槛降低」这类下游结果，不复述数据。）'},
     {'en': '（可选）A further driver is + 机制句 ③', 'trans': '（可选）另一个推动因素是……',
-     'cn': '第 3 条想写就写（17 年的适配方案全是 3~4 条候选，写 3 条最稳）；短机制句收尾即可，不再加 which。'},
+     'cn': '第 3 条想写就写（17 年的适配方案全是 3~4 条候选，写 3 条最稳）；短机制句收尾即可，不再加 which。\n后续接句举例：A further driver is that people now judge the item by what it does for them rather than by what others think; as a result, demand keeps growing even when prices rise.（第三句短收尾即可，用分号接 as a result 给结果，不再挂 which。）'},
 ]
 
 # 句池适配年数（fit）：该 tag 在 tools/apply_plan.py 的 17 年方案里被实际引用的年份数——
@@ -690,7 +690,7 @@ P3_SKELS = [
     _p3_card('② 负面版 · 问题要治', '负面类：2012 员工满意度，或数据里出现低值项 / 负增长',
              P3_NEG,
              {'a real problem': 'a genuine concern / a clear weakness',
-              'at its source': 'at the root / where it begins'},
+              'for good': 'for good / once and for all'},
              '拼法：立场 → 挑 1~2 句对策 → 收束回扣对策；不再预测「会恶化」。'),
     _p3_card('③ 双面版 · 利弊并陈', '双面题 / 现状分布题：老龄化、择业因素、线上线下占比',
              P3_MID,
@@ -820,8 +820,8 @@ TPL_SWAPS = [
          {'en': 'Taken as a whole, the figures point to a problem in {{topic}} that cannot be ignored.',
           'cn': '总体来看，这些数据指向 {{topic}} 中一个不容忽视的问题。'},
      ]},
-    {'match': 'Such measures would address the problem at its source',
-     'tag': '第三段收尾', 'tips': '收尾回扣对策，说的是「能除根」而不是「会变好」',
+    {'match': 'With such steps in place, the problem is solved for good',
+     'tag': '第三段收尾', 'tips': '收尾回扣对策，说的是「彻底解决」而不是「会变好」',
      'alts': [
          {'en': 'Measures of this kind would tackle the problem where it begins.',
           'cn': '这类措施会在问题产生的源头加以解决。'},
