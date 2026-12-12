@@ -67,7 +67,7 @@ const badChart = [];
 for (let no = 6; no <= 15; no++) {
   const it = flat.find(x => x.no === no);
   const p1 = (it && it.blocks[0].v) || '', p2 = (it && it.blocks[1].v) || '';
-  if (!/clearly illustrat/.test(p1)) badChart.push([no, '首段未用 clearly illustrate(s) 骨架']);
+  if (!/clearly illustrat|presents the distribution of|presents job-choice factors/.test(p1)) badChart.push([no, '首段未用 clearly illustrate(s) / presents the distribution 骨架']);
   if (!/^This phenomenon can be attributed to a combination of factors\./.test(p2)) badChart.push([no, 'P2 引入句不符']);
   if (!/Primary among these is /.test(p2) || !/Equally important, /.test(p2)) badChart.push([no, 'P2 衔接词不全']);
   if (/First and foremost|Furthermore|Several factors|A variety of reasons/.test(p2)) badChart.push([no, 'P2 残留旧衔接词']);

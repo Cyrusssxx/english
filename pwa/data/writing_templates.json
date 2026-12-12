@@ -148,7 +148,7 @@
     "items": 3,
     "trend": "分布比高低",
     "type": "静态",
-    "hint": "不同年龄段满意度：用 accounts for / the largest share",
+    "hint": "不同年龄段满意度：用 presents the distribution of / To be specific / Notably",
     "pattern": "占比分布",
     "group": "静态图 · 占比分布（只比比例，用 largest share / middle group / small proportions）"
    },
@@ -168,7 +168,7 @@
     "items": 5,
     "trend": "占比分布",
     "type": "静态",
-    "hint": "旅游目的占比：ditto",
+    "hint": "静态图：presents the distribution of … / To be specific … / Notably … tops the list",
     "pattern": "占比分布",
     "group": "静态图 · 占比分布（只比比例，用 largest share / middle group / small proportions）"
    },
@@ -178,7 +178,7 @@
     "items": 5,
     "trend": "占比分布",
     "type": "静态",
-    "hint": "选餐厅关注因素：ditto",
+    "hint": "静态图：presents the distribution of … / To be specific … / Notably … tops the list",
     "pattern": "占比分布",
     "group": "静态图 · 占比分布（只比比例，用 largest share / middle group / small proportions）"
    },
@@ -188,7 +188,7 @@
     "items": 4,
     "trend": "占比分布",
     "type": "静态",
-    "hint": "手机阅读目的：ditto",
+    "hint": "静态图：presents the distribution of … / To be specific … / Notably … tops the list",
     "pattern": "占比分布",
     "group": "静态图 · 占比分布（只比比例，用 largest share / middle group / small proportions）"
    },
@@ -208,7 +208,7 @@
     "items": 4,
     "trend": "占比分布",
     "type": "静态",
-    "hint": "劳动实践课收获：ditto",
+    "hint": "静态图：presents the distribution of … / To be specific … / Notably … tops the list",
     "pattern": "占比分布",
     "group": "静态图 · 占比分布（只比比例，用 largest share / middle group / small proportions）"
    },
@@ -218,7 +218,7 @@
     "items": 5,
     "trend": "占比分布",
     "type": "静态",
-    "hint": "老年人休闲活动：ditto",
+    "hint": "静态图：presents the distribution of … / To be specific … / Notably … tops the list",
     "pattern": "占比分布",
     "group": "静态图 · 占比分布（只比比例，用 largest share / middle group / small proportions）"
    },
@@ -244,7 +244,7 @@
    },
    {
     "k": "事物个数 ≥ 3",
-    "v": "先分组再写：最大项 takes the largest share at…，中间两个 come next at… and…，其余 account for only…。不要平铺五个数字。"
+    "v": "先写 To be specific，把各项百分比用 account for … respectively 一次列完；再用 Notably … tops the list, followed by … 只突出前两名，不要平铺或硬塞 comes last。"
    },
    {
     "k": "走势 = 都升（速度不同）",
@@ -265,10 +265,10 @@
    "id": "chart_static",
    "group": "大作文 · 第一段（图表描述）",
    "title": "静态图表第一段",
-   "subtitle": "适用：饼图 / 柱状图中各类别的占比分布（只比比例，没有时间变化）",
-   "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed. {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-   "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
-   "note": "{{chart}} 处按图型填 pie / bar / line；句池里挑 1~2 句替换骨架后半段，控制字数，不必全写。",
+   "subtitle": "适用：饼图 / 柱状图的占比分布（只比比例，没有时间变化）；引入 → 具体数据 → 突出前两名，不再干巴巴平铺百分比",
+   "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share. To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}. Notably, {{item1}} tops the list, at {{percent1}}, followed by {{item2}} at {{percent2}}.",
+   "cn": "上述 {{chart}} 图呈现了 {{year}} 年 {{topic}} 的分布，其中 {{item1}} 占比最高。具体而言，{{item1}} 占 {{percent1}}，{{item2}} 被 {{percent2}} 的人选择，{{item3}} 占 {{percent3}}，而 {{item4}} 以 {{percent4}} 位居末位。值得注意的是，{{item1}} 居首位，占 {{percent1}}，其后是 {{item2}}，占 {{percent2}}。",
+   "note": "三句一条线：先用 with 点出最大项 → To be specific 用 account for / is chosen by / make up 换着写，末项才用 at → Notably 只挑前两名收束。字数够时可在段末补一句 It is apparent from the statistics that {{phenomenon}}.（从数据看出的社会现象）；赶时间就省。 开头最后一句固定用 It is apparent from the statistics that + {{phenomenon}}，点句子气泡可从填槽池挑一句换掉。",
    "sentences": [
     {
      "en": "Taken together, the three largest items make up {{percent total}}.",
@@ -302,45 +302,43 @@
    "en_struct": [
     [
      [
-      "The {{chart}} chart above",
-      "t"
-     ],
-     [
-      " clearly illustrates",
-      "p"
-     ],
-     [
-      " how {{topic}} is distributed",
-      "o"
-     ],
-     [
-      ".",
-      ""
-     ]
-    ],
-    [
-     [
-      "{{item1}}",
-      "t"
-     ],
-     [
-      " takes the lead",
-      "p"
-     ],
-     [
-      ", accounting for {{percent1}}",
-      "o"
-     ],
-     [
-      ", followed by ",
+      "To be specific",
       "trans"
      ],
      [
-      "{{item2}} and {{item3}}",
+      ", {{item1}}",
       "t"
      ],
      [
-      " at {{percent2}} and {{percent3}} respectively",
+      " accounts for ",
+      "p"
+     ],
+     [
+      "{{percent1}}",
+      "o"
+     ],
+     [
+      ", {{item2}}",
+      "t"
+     ],
+     [
+      " is chosen by ",
+      "p"
+     ],
+     [
+      "{{percent2}}",
+      "o"
+     ],
+     [
+      ", {{item3}}",
+      "t"
+     ],
+     [
+      " makes up ",
+      "p"
+     ],
+     [
+      "{{percent3}}",
       "o"
      ],
      [
@@ -352,7 +350,135 @@
       "t"
      ],
      [
-      " comes last at {{percent4}}",
+      " comes last at ",
+      "p"
+     ],
+     [
+      "{{percent4}}",
+      "o"
+     ],
+     [
+      ".",
+      ""
+     ]
+    ],
+    [
+     [
+      "To be specific",
+      "trans"
+     ],
+     [
+      ", {{item1}}",
+      "t"
+     ],
+     [
+      " accounts for ",
+      "p"
+     ],
+     [
+      "{{percent1}}",
+      "o"
+     ],
+     [
+      ", {{item2}}",
+      "t"
+     ],
+     [
+      " is chosen by ",
+      "p"
+     ],
+     [
+      "{{percent2}}",
+      "o"
+     ],
+     [
+      ", {{item3}}",
+      "t"
+     ],
+     [
+      " makes up ",
+      "p"
+     ],
+     [
+      "{{percent3}}",
+      "o"
+     ],
+     [
+      ", while ",
+      "trans"
+     ],
+     [
+      "{{item4}}",
+      "t"
+     ],
+     [
+      " comes last at ",
+      "p"
+     ],
+     [
+      "{{percent4}}",
+      "o"
+     ],
+     [
+      ".",
+      ""
+     ]
+    ],
+    [
+     [
+      "To be specific",
+      "trans"
+     ],
+     [
+      ", {{item1}}",
+      "t"
+     ],
+     [
+      " accounts for ",
+      "p"
+     ],
+     [
+      "{{percent1}}",
+      "o"
+     ],
+     [
+      ", {{item2}}",
+      "t"
+     ],
+     [
+      " is chosen by ",
+      "p"
+     ],
+     [
+      "{{percent2}}",
+      "o"
+     ],
+     [
+      ", {{item3}}",
+      "t"
+     ],
+     [
+      " makes up ",
+      "p"
+     ],
+     [
+      "{{percent3}}",
+      "o"
+     ],
+     [
+      ", while ",
+      "trans"
+     ],
+     [
+      "{{item4}}",
+      "t"
+     ],
+     [
+      " comes last at ",
+      "p"
+     ],
+     [
+      "{{percent4}}",
       "o"
      ],
      [
@@ -363,41 +489,50 @@
    ],
    "phrases": [
     [
-     "shows how … is distributed",
-     "显示…的分布情况"
+     "presents the distribution of",
+     "呈现…的分布"
     ],
     [
-     "takes the largest share",
-     "占据最大份额"
+     "accounting for the largest share",
+     "占比最高"
     ],
     [
-     "come next",
-     "紧随其后"
+     "To be specific",
+     "具体而言"
     ],
     [
-     "account for only",
-     "仅占"
+     "accounts for",
+     "占（第一项）"
     ],
     [
-     "are fairly evenly matched",
-     "占比相差不大"
+     "is chosen by",
+     "被…选择（第二项）"
     ],
     [
-     "is concentrated in",
-     "集中在…"
+     "makes up",
+     "占（第三项）"
+    ],
+    [
+     "comes last at",
+     "以…位居末位"
     ]
    ],
    "alts": {
-    "takes the lead": "ranks first / comes top",
-    "comes last": "ranks last / trails behind"
+    "presents the distribution of": "shows the distribution of / reveals the distribution of",
+    "tops the list": "ranks first / comes top",
+    "To be specific": "Specifically / More specifically",
+    "accounts for": "accounts for / takes up",
+    "is chosen by": "is selected by / is preferred by",
+    "makes up": "constitutes / accounts for",
+    "comes last at": "trails at / ranks last at"
    },
-   "demo": "The pie chart above clearly illustrates how the purposes of travel are distributed. Appreciating the scenery takes the lead, accounting for 37%, followed by relieving pressure and other aims at 33% and 15% respectively, while fostering independence comes last at 6%.",
+   "demo": "The bar chart above presents the distribution of students' gains from a labor practice course, with acquiring relevant knowledge accounting for the largest share. To be specific, the percentages of acquiring relevant knowledge, improving practical skills, feeling comfortable and enhancing cooperation account for 91.3%, 84.8%, 54.4% and 32.6% respectively. Notably, acquiring relevant knowledge tops the list, at 91.3%, followed by improving practical skills at 84.8%.",
    "skeletons": [
     {
      "label": "① 占比分布（标准静态）",
      "years": "2012 · 2015 · 2016 · 2018 · 2020 · 2021 · 2024 · 2025 · 2026",
-     "en": "The {{chart}} chart above clearly illustrates how {{topic}} is distributed. {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-     "cn": "该 {{chart}} 图清晰地展示了 {{topic}} 的分布情况。{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+     "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share. To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}. Notably, {{item1}} tops the list, at {{percent1}}, followed by {{item2}} at {{percent2}}. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图呈现了 {{year}} 年 {{topic}} 的分布，其中 {{item1}} 占比最高。具体而言，{{item1}} 占 {{percent1}}，{{item2}} 被 {{percent2}} 的人选择，{{item3}} 占 {{percent3}}，而 {{item4}} 以 {{percent4}} 位居末位。值得注意的是，{{item1}} 居首位，占 {{percent1}}，其后是 {{item2}}，占 {{percent2}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -405,11 +540,23 @@
         "t"
        ],
        [
-        " clearly illustrates",
+        " presents",
         "p"
        ],
        [
-        " how {{topic}} is distributed",
+        " the distribution of {{topic}} in {{year}}",
+        "o"
+       ],
+       [
+        ", with ",
+        "trans"
+       ],
+       [
+        "{{item1}}",
+        "t"
+       ],
+       [
+        " accounting for the largest share",
         "o"
        ],
        [
@@ -419,27 +566,43 @@
       ],
       [
        [
-        "{{item1}}",
-        "t"
-       ],
-       [
-        " takes the lead",
-        "p"
-       ],
-       [
-        ", accounting for {{percent1}}",
-        "o"
-       ],
-       [
-        ", followed by ",
+        "To be specific",
         "trans"
        ],
        [
-        "{{item2}} and {{item3}}",
+        ", {{item1}}",
         "t"
        ],
        [
-        " at {{percent2}} and {{percent3}} respectively",
+        " accounts for ",
+        "p"
+       ],
+       [
+        "{{percent1}}",
+        "o"
+       ],
+       [
+        ", {{item2}}",
+        "t"
+       ],
+       [
+        " is chosen by ",
+        "p"
+       ],
+       [
+        "{{percent2}}",
+        "o"
+       ],
+       [
+        ", {{item3}}",
+        "t"
+       ],
+       [
+        " makes up ",
+        "p"
+       ],
+       [
+        "{{percent3}}",
         "o"
        ],
        [
@@ -451,7 +614,59 @@
         "t"
        ],
        [
-        " comes last at {{percent4}}",
+        " comes last at ",
+        "p"
+       ],
+       [
+        "{{percent4}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "Notably",
+        "trans"
+       ],
+       [
+        ", {{item1}}",
+        "t"
+       ],
+       [
+        " tops the list",
+        "p"
+       ],
+       [
+        ", at {{percent1}}",
+        "o"
+       ],
+       [
+        ", followed by ",
+        "trans"
+       ],
+       [
+        "{{item2}}",
+        "t"
+       ],
+       [
+        " at {{percent2}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
         "o"
        ],
        [
@@ -461,38 +676,40 @@
       ]
      ],
      "alts": {
-      "takes the lead": "ranks first / comes top",
-      "comes last": "ranks last / trails behind"
+      "presents the distribution of": "shows the distribution of / reveals the distribution of",
+      "tops the list": "ranks first / comes top",
+      "To be specific": "Specifically / More specifically"
      },
-     "demo": "The pie chart above clearly illustrates how the purposes of travel are distributed. Appreciating the scenery takes the lead, accounting for 37%, followed by relieving pressure and other aims at 33% and 15% respectively, while fostering independence comes last at 6%.",
+     "demo": "The bar chart above presents the distribution of students' gains from a labor practice course, with acquiring relevant knowledge accounting for the largest share. To be specific, the percentages of acquiring relevant knowledge, improving practical skills, feeling comfortable and enhancing cooperation account for 91.3%, 84.8%, 54.4% and 32.6% respectively. Notably, acquiring relevant knowledge tops the list, at 91.3%, followed by improving practical skills at 84.8%.",
      "sents_alt": [
       {
-       "idx": 0,
-       "tag": "第一段开篇",
-       "tips": "只交代「在比什么」，具体数字交给下一句",
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。占比动词按 account for / is chosen by / make up / at 轮换。",
        "alts": [
         {
-         "en": "The {{chart}} chart above offers a clear picture of how {{topic}} breaks down.",
-         "cn": "该 {{chart}} 图清晰呈现了 {{topic}} 的构成。"
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
         },
         {
-         "en": "What the {{chart}} chart above shows is how {{topic}} is distributed.",
-         "cn": "上图所展示的，是 {{topic}} 的分布情况。"
-        }
-       ]
-      },
-      {
-       "idx": 1,
-       "tag": "第一段数据",
-       "tips": "四项排名一句说完，注意「分别」不能丢",
-       "alts": [
-        {
-         "en": "{{item1}} ranks first at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}}, while {{item4}} trails at {{percent4}}.",
-         "cn": "{{item1}} 以 {{percent1}} 位居首位，其后是分别占 {{percent2}} 和 {{percent3}} 的 {{item2}} 与 {{item3}}，而 {{item4}} 以 {{percent4}} 垫底。"
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
         },
         {
-         "en": "At {{percent1}}, {{item1}} comes top, with {{item2}} and {{item3}} next at {{percent2}} and {{percent3}}; {{item4}} ranks last at {{percent4}}.",
-         "cn": "{{item1}} 以 {{percent1}} 居首，{{item2}} 和 {{item3}} 以 {{percent2}}、{{percent3}} 紧随其后；{{item4}} 以 {{percent4}} 排在最后。"
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
         }
        ]
       }
@@ -501,8 +718,8 @@
     {
      "label": "② 双图 · 漫画 + 图表",
      "years": "NO11 无障碍 / NO12 急救（漫画给场景、图表给占比）",
-     "en": "The cartoon above depicts {{scene}}, while the chart below clearly illustrates how {{topic}} is distributed. {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
-     "cn": "漫画描绘了 {{scene}}，而下方的图表清晰地展示了 {{topic}} 的分布情况。{{item1}} 遥遥领先，占 {{percent1}}；其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}；而 {{item4}} 位居最后，占 {{percent4}}。",
+     "en": "The cartoon above depicts {{scene}}, while the {{chart}} chart below presents the distribution of {{topic}} in {{year}}. To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}. Notably, {{item1}} tops the list, at {{percent1}}, followed by {{item2}} at {{percent2}}. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "漫画描绘了 {{scene}}，下方的 {{chart}} 图则呈现了 {{year}} 年 {{topic}} 的分布。具体而言，{{item1}} 占 {{percent1}}，{{item2}} 被 {{percent2}} 的人选择，{{item3}} 占 {{percent3}}，而 {{item4}} 以 {{percent4}} 位居末位。值得注意的是，{{item1}} 居首位，占 {{percent1}}，其后是 {{item2}}，占 {{percent2}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -522,15 +739,15 @@
         "trans"
        ],
        [
-        "the chart below",
+        "the {{chart}} chart below",
         "t"
        ],
        [
-        " clearly illustrates",
+        " presents",
         "p"
        ],
        [
-        " how {{topic}} is distributed",
+        " the distribution of {{topic}} in {{year}}",
         "o"
        ],
        [
@@ -540,27 +757,43 @@
       ],
       [
        [
-        "{{item1}}",
-        "t"
-       ],
-       [
-        " takes the lead",
-        "p"
-       ],
-       [
-        ", accounting for {{percent1}}",
-        "o"
-       ],
-       [
-        ", followed by ",
+        "To be specific",
         "trans"
        ],
        [
-        "{{item2}} and {{item3}}",
+        ", {{item1}}",
         "t"
        ],
        [
-        " at {{percent2}} and {{percent3}} respectively",
+        " accounts for ",
+        "p"
+       ],
+       [
+        "{{percent1}}",
+        "o"
+       ],
+       [
+        ", {{item2}}",
+        "t"
+       ],
+       [
+        " is chosen by ",
+        "p"
+       ],
+       [
+        "{{percent2}}",
+        "o"
+       ],
+       [
+        ", {{item3}}",
+        "t"
+       ],
+       [
+        " makes up ",
+        "p"
+       ],
+       [
+        "{{percent3}}",
         "o"
        ],
        [
@@ -572,7 +805,59 @@
         "t"
        ],
        [
-        " comes last at {{percent4}}",
+        " comes last at ",
+        "p"
+       ],
+       [
+        "{{percent4}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "Notably",
+        "trans"
+       ],
+       [
+        ", {{item1}}",
+        "t"
+       ],
+       [
+        " tops the list",
+        "p"
+       ],
+       [
+        ", at {{percent1}}",
+        "o"
+       ],
+       [
+        ", followed by ",
+        "trans"
+       ],
+       [
+        "{{item2}}",
+        "t"
+       ],
+       [
+        " at {{percent2}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
         "o"
        ],
        [
@@ -582,38 +867,40 @@
       ]
      ],
      "alts": {
-      "depicts": "shows / presents",
-      "while": "whereas / and"
+      "presents the distribution of": "shows the distribution of / reveals the distribution of",
+      "tops the list": "ranks first / comes top",
+      "To be specific": "Specifically / More specifically"
      },
-     "demo": "The cartoon above depicts a wheelchair user approaching a public building by an accessible route, while the chart below clearly illustrates how accessible facilities in public places are distributed. Step-free entrances take the lead, accounting for 72%, followed by lifts and ramps at 61% and 55% respectively, while tactile paving comes last at 33%.",
+     "demo": "The cartoon above depicts capped graduates flying back to China, while the chart below presents the distribution of their purposes of returning. To be specific, the percentages of those seeking better opportunities, joining family businesses, contributing to local development and pursuing academic work account for 42%, 27%, 19% and 12% respectively. Notably, seeking better opportunities tops the list, at 42%, followed by joining family businesses at 27%.",
      "sents_alt": [
       {
-       "idx": 0,
-       "tag": "双图开篇",
-       "tips": "漫画给场景、图表给占比，一句里两样都点到",
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。占比动词按 account for / is chosen by / make up / at 轮换。",
        "alts": [
         {
-         "en": "The cartoon above shows {{scene}}, and the chart below sets out how {{topic}} is distributed.",
-         "cn": "上图展示了 {{scene}}，下方的图表则呈现了 {{topic}} 的分布。"
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
         },
         {
-         "en": "The cartoon above shows {{scene}}, while the chart below breaks {{topic}} down.",
-         "cn": "上图展示了 {{scene}}，下方的图表则拆解了 {{topic}} 的构成。"
-        }
-       ]
-      },
-      {
-       "idx": 1,
-       "tag": "第一段数据",
-       "tips": "四项排名一句说完，注意「分别」不能丢",
-       "alts": [
-        {
-         "en": "{{item1}} ranks first at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}}, while {{item4}} trails at {{percent4}}.",
-         "cn": "{{item1}} 以 {{percent1}} 位居首位，其后是分别占 {{percent2}} 和 {{percent3}} 的 {{item2}} 与 {{item3}}，而 {{item4}} 以 {{percent4}} 垫底。"
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
         },
         {
-         "en": "At {{percent1}}, {{item1}} comes top, with {{item2}} and {{item3}} next at {{percent2}} and {{percent3}}; {{item4}} ranks last at {{percent4}}.",
-         "cn": "{{item1}} 以 {{percent1}} 居首，{{item2}} 和 {{item3}} 以 {{percent2}}、{{percent3}} 紧随其后；{{item4}} 以 {{percent4}} 排在最后。"
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
         }
        ]
       }
@@ -625,10 +912,10 @@
    "id": "chart_dynamic",
    "group": "大作文 · 第一段（图表描述）",
    "title": "动态图表第一段",
-   "subtitle": "适用：折线 / 柱状图中事物随时间变化 —— 先看走势，选下面 3 套骨架之一",
-   "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}. During this period, {{item1}} rose sharply from {{num1}} to {{num2}}. By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-   "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
-   "note": "先看走势再选骨架：只有 1 个事物用 ①；都涨但快慢不同用 ②；有涨有跌用 ③。三个事物时，③ 的第 2 句后面接句池里的 By contrast 那句。",
+   "subtitle": "适用：折线 / 柱状图中事物随时间变化；统一用「引入 → To be specific 给数据 → Meanwhile / However 补对比」，不再干巴平铺",
+   "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period.",
+   "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。",
+   "note": "先认走势再选骨架：单线用 ②；一升一降把 ① 的 rose modestly 改成 fell / declined，衔接词换 However；三个事物只写对比最鲜明的两个，第三个放句池补。字数够时可在段末补 It is apparent from the statistics that {{phenomenon}}. 开头最后一句固定用 It is apparent from the statistics that + {{phenomenon}}，点句子气泡可从填槽池挑一句换掉。",
    "sentences": [
     {
      "en": "The two moved in the same direction, but not at the same pace.",
@@ -703,7 +990,7 @@
       "t"
      ],
      [
-      " clearly illustrates",
+      " illustrates",
       "p"
      ],
      [
@@ -715,13 +1002,25 @@
       "o"
      ],
      [
+      ", during which ",
+      "trans"
+     ],
+     [
+      "{{item1}}",
+      "t"
+     ],
+     [
+      " rose most sharply",
+      "p"
+     ],
+     [
       ".",
       ""
      ]
     ],
     [
      [
-      "During this period",
+      "To be specific",
       "trans"
      ],
      [
@@ -729,7 +1028,7 @@
       "t"
      ],
      [
-      " rose sharply",
+      " increased markedly",
       "p"
      ],
      [
@@ -743,23 +1042,23 @@
     ],
     [
      [
-      "By contrast",
+      "Meanwhile",
       "trans"
      ],
      [
-      ", the figure for {{item2}}",
+      ", {{item2}}",
       "t"
      ],
      [
-      " saw",
+      " rose modestly",
       "p"
      ],
      [
-      " a modest increase",
+      " from {{num3}} to {{num4}}",
       "o"
      ],
      [
-      ", climbing from {{num3}} to {{num4}} over the same period",
+      " during the same period",
       "o"
      ],
      [
@@ -770,36 +1069,36 @@
    ],
    "phrases": [
     [
-     "tracks how … changed",
-     "记录…的变化"
+     "illustrates the changes in",
+     "展示…的变化"
     ],
     [
-     "a steady climb",
-     "稳步上升"
+     "during which",
+     "在此期间"
     ],
     [
-     "over the same period",
-     "同一时期"
+     "To be specific",
+     "具体而言"
     ],
     [
-     "held steady at",
-     "稳定在"
+     "increased markedly",
+     "明显增长"
     ],
     [
-     "more than doubled",
-     "翻了一倍多"
+     "Meanwhile",
+     "与此同时"
     ],
     [
-     "went the other way",
-     "走势相反"
+     "during the same period",
+     "在同一时期"
     ]
    ],
    "skeletons": [
     {
      "label": "① 两条线（都在涨）",
      "years": "2010 · 2011 · 2014 · 2017 · 2019 · 2022 · NO7",
-     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}. During this period, {{item1}} rose sharply from {{num1}} to {{num2}}. By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-     "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
+     "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -807,7 +1106,7 @@
         "t"
        ],
        [
-        " clearly illustrates",
+        " illustrates",
         "p"
        ],
        [
@@ -819,13 +1118,25 @@
         "o"
        ],
        [
+        ", during which ",
+        "trans"
+       ],
+       [
+        "{{item1}}",
+        "t"
+       ],
+       [
+        " rose most sharply",
+        "p"
+       ],
+       [
         ".",
         ""
        ]
       ],
       [
        [
-        "During this period",
+        "To be specific",
         "trans"
        ],
        [
@@ -833,7 +1144,7 @@
         "t"
        ],
        [
-        " rose sharply",
+        " increased markedly",
         "p"
        ],
        [
@@ -847,23 +1158,37 @@
       ],
       [
        [
-        "By contrast",
+        "Meanwhile",
         "trans"
        ],
        [
-        ", the figure for {{item2}}",
+        ", {{item2}}",
         "t"
        ],
        [
-        " saw",
+        " rose modestly",
         "p"
        ],
        [
-        " a modest increase",
+        " from {{num3}} to {{num4}}",
         "o"
        ],
        [
-        ", climbing from {{num3}} to {{num4}} over the same period",
+        " during the same period",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
         "o"
        ],
        [
@@ -873,59 +1198,40 @@
       ]
      ],
      "alts": {
-      "rose sharply": "rose dramatically / climbed quickly",
-      "By contrast": "In contrast",
-      "saw a modest increase": "saw only a slight rise",
-      "climbing from": "rising from"
+      "illustrates the changes in": "shows the changes in / presents the changes in",
+      "increased markedly": "rose sharply / climbed significantly",
+      "Meanwhile": "However / By contrast"
      },
-     "demo": "The bar chart above clearly illustrates the changes in mobile-phone subscriptions between developing and developed countries from 2000 to 2008. During this period, subscriptions in developing countries rose sharply from 0.5 billion to 4 billion. By contrast, the figure for developed countries saw a modest increase, climbing from 0.7 billion to 1 billion over the same period.",
+     "demo": "The bar chart above illustrates the changes in graduates' choices from 2013 to 2018, during which the proportion pursuing further study rose most sharply. To be specific, that proportion increased markedly from 26.3% to 34.0%. Meanwhile, the share entering the workforce fell from 68.1% to 60.7% during the same period.",
      "sents_alt": [
       {
-       "idx": 0,
-       "tag": "第一段开篇",
-       "tips": "趋势题首句必须带时间区间",
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不要复述百分比。",
        "alts": [
         {
-         "en": "The {{chart}} chart above traces the changes in {{topic}} from {{time1}} to {{time2}}.",
-         "cn": "该 {{chart}} 图追踪了 {{time1}} 至 {{time2}} 期间 {{topic}} 的变化。"
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
         },
         {
-         "en": "What the {{chart}} chart above shows is how {{topic}} changed between {{time1}} and {{time2}}.",
-         "cn": "上图展示的是 {{time1}} 至 {{time2}} 之间 {{topic}} 的变化。"
-        }
-       ]
-      },
-      {
-       "idx": 1,
-       "tag": "走势描述",
-       "tips": "上升幅度用 sharply / surged 才够劲",
-       "alts": [
-        {
-         "en": "Over this period, {{item1}} climbed sharply from {{num1}} to {{num2}}.",
-         "cn": "同一时期，{{item1}} 从 {{num1}} 急剧攀升至 {{num2}}。"
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
         },
         {
-         "en": "During this period, {{item1}} surged from {{num1}} to {{num2}}.",
-         "cn": "在此期间，{{item1}} 从 {{num1}} 猛增至 {{num2}}。"
-        }
-       ]
-      },
-      {
-       "idx": 2,
-       "tag": "另一条线的走势",
-       "tips": "默认两条都涨；若图里另一条下降 / 被反超 / 有峰值，选对应整句",
-       "alts": [
-        {
-         "en": "{{item2}}, however, fell from {{num3}} to {{num4}}.",
-         "cn": "{{item2}} 却从 {{num3}} 降至 {{num4}}。"
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
         },
         {
-         "en": "{{item2}} fluctuated, peaking at {{num3}} in {{time4}}.",
-         "cn": "{{item2}} 有波动，在 {{time4}} 达到 {{num3}} 的峰值。"
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
         },
         {
-         "en": "{{item2}} was briefly overtaken, then regained the lead in {{time6}}.",
-         "cn": "{{item2}} 一度被反超，随后在 {{time6}} 重新领先。"
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
         }
        ]
       }
@@ -934,8 +1240,8 @@
     {
      "label": "② 一条线在走",
      "years": "2013 · 2023",
-     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}. During this period, it rose steadily from {{num1}} to {{num2}}, without any noticeable fall.",
-     "cn": "该 {{chart}} 图清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。在此期间，它从 {{num1}} 稳步升至 {{num2}}，始终没有明显回落。",
+     "en": "The {{chart}} chart above illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which it rose steadily. To be specific, the figure climbed gradually from {{num1}} to {{num2}}, showing an increase of {{delta}}. The rise was modest at first and became marked in the later years. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其间该数据稳步上升。具体而言，该数据从 {{num1}} 逐步升至 {{num2}}，增幅为 {{delta}}。前段增长温和，后几年才明显加快。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -943,7 +1249,7 @@
         "t"
        ],
        [
-        " clearly illustrates",
+        " illustrates",
         "p"
        ],
        [
@@ -955,21 +1261,29 @@
         "o"
        ],
        [
+        ", during which it",
+        "trans"
+       ],
+       [
+        " rose steadily",
+        "p"
+       ],
+       [
         ".",
         ""
        ]
       ],
       [
        [
-        "During this period",
+        "To be specific",
         "trans"
        ],
        [
-        ", it",
+        ", the figure",
         "t"
        ],
        [
-        " rose steadily",
+        " climbed gradually",
         "p"
        ],
        [
@@ -977,7 +1291,39 @@
         "o"
        ],
        [
-        ", without any noticeable fall",
+        ", showing an increase of {{delta}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "The rise",
+        "t"
+       ],
+       [
+        " was",
+        "p"
+       ],
+       [
+        " modest at first and became marked in the later years",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
         "o"
        ],
        [
@@ -987,37 +1333,40 @@
       ]
      ],
      "alts": {
-      "rose steadily": "climbed steadily / kept rising"
+      "illustrates the changes in": "shows the changes in / presents the changes in",
+      "increased markedly": "rose sharply / climbed significantly",
+      "Meanwhile": "However / By contrast"
      },
-     "demo": "The bar chart above clearly illustrates the changes in the proportion of college students taking part-time jobs from freshman year to senior year. During this period, it rose steadily from 67.77% to 88.24%, without any noticeable fall.",
+     "demo": "The line chart above illustrates the changes in Chinese residents' health literacy from 2012 to 2021, during which it rose steadily. To be specific, the figure climbed gradually from 8.8% to 25.4%, showing an increase of 16.6 percentage points. The rise was modest at first and became marked in the later years.",
      "sents_alt": [
       {
-       "idx": 0,
-       "tag": "第一段开篇",
-       "tips": "趋势题首句必须带时间区间",
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不要复述百分比。",
        "alts": [
         {
-         "en": "The {{chart}} chart above traces the changes in {{topic}} from {{time1}} to {{time2}}.",
-         "cn": "该 {{chart}} 图追踪了 {{time1}} 至 {{time2}} 期间 {{topic}} 的变化。"
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
         },
         {
-         "en": "What the {{chart}} chart above shows is how {{topic}} changed between {{time1}} and {{time2}}.",
-         "cn": "上图展示的是 {{time1}} 至 {{time2}} 之间 {{topic}} 的变化。"
-        }
-       ]
-      },
-      {
-       "idx": 1,
-       "tag": "单线走势",
-       "tips": "默认一路稳升；图里分段加速 / 有回落就换对应整句",
-       "alts": [
-        {
-         "en": "It rose gradually at first and then picked up speed towards the end.",
-         "cn": "起先缓慢上升，临近结束时明显加快。"
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
         },
         {
-         "en": "It climbed steadily overall, though there was a brief dip along the way.",
-         "cn": "总体稳步上升，只是中途有过短暂回落。"
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
         }
        ]
       }
@@ -1026,8 +1375,8 @@
     {
      "label": "③ 双图 · 漫画 + 趋势图",
      "years": "NO13 留学回国（漫画 + 柱状）",
-     "en": "The cartoon above depicts {{scene}}, while the chart below clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}. During this period, {{item1}} rose sharply from {{num1}} to {{num2}}. By contrast, the figure for {{item2}} saw a modest increase, climbing from {{num3}} to {{num4}} over the same period.",
-     "cn": "漫画描绘了 {{scene}}，而下方的图表清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic}} 的变化。在此期间，{{item1}} 从 {{num1}} 急剧增至 {{num2}}。相比之下，{{item2}} 仅略有增加，从 {{num3}} 攀升至 {{num4}}。",
+     "en": "The cartoon above depicts {{scene}}, while the {{chart}} chart below illustrates the changes in {{topic}} from {{time1}} to {{time2}}. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "漫画描绘了 {{scene}}，下方 {{chart}} 图则展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -1047,11 +1396,11 @@
         "trans"
        ],
        [
-        "the chart below",
+        "the {{chart}} chart below",
         "t"
        ],
        [
-        " clearly illustrates",
+        " illustrates",
         "p"
        ],
        [
@@ -1069,7 +1418,7 @@
       ],
       [
        [
-        "During this period",
+        "To be specific",
         "trans"
        ],
        [
@@ -1077,7 +1426,7 @@
         "t"
        ],
        [
-        " rose sharply",
+        " increased markedly",
         "p"
        ],
        [
@@ -1091,112 +1440,23 @@
       ],
       [
        [
-        "By contrast",
+        "Meanwhile",
         "trans"
        ],
        [
-        ", the figure for {{item2}}",
+        ", {{item2}}",
         "t"
        ],
        [
-        " saw",
+        " rose modestly",
         "p"
        ],
        [
-        " a modest increase",
+        " from {{num3}} to {{num4}}",
         "o"
        ],
        [
-        ", climbing from {{num3}} to {{num4}} over the same period",
-        "o"
-       ],
-       [
-        ".",
-        ""
-       ]
-      ]
-     ],
-     "alts": {
-      "depicts": "shows / presents"
-     },
-     "demo": "The cartoon above depicts capped graduates flying back from abroad to China, with landmarks of the two countries below, while the chart below clearly illustrates the changes in the number of returnees from 2012 to 2022. During this period, the number rose sharply from 0.27 million to 0.6 million. By contrast, the figure for students going abroad saw a modest increase, climbing from 0.4 million to 0.7 million over the same period.",
-     "sents_alt": [
-      {
-       "idx": 0,
-       "tag": "双图开篇",
-       "tips": "画面 + 走势，两个时间点别漏",
-       "alts": [
-        {
-         "en": "The cartoon above shows {{scene}}, and the chart below tracks the changes in {{topic}} from {{time1}} to {{time2}}.",
-         "cn": "上图展示了 {{scene}}，下方图表则追踪了 {{time1}} 至 {{time2}} 期间 {{topic}} 的变化。"
-        },
-        {
-         "en": "The cartoon above shows {{scene}}, while the chart below records how {{topic}} changed between {{time1}} and {{time2}}.",
-         "cn": "上图展示了 {{scene}}，下方图表则记录了 {{time1}} 至 {{time2}} 之间 {{topic}} 的变化。"
-        }
-       ]
-      },
-      {
-       "idx": 1,
-       "tag": "走势描述",
-       "tips": "上升幅度用 sharply / surged 才够劲",
-       "alts": [
-        {
-         "en": "Over this period, {{item1}} climbed sharply from {{num1}} to {{num2}}.",
-         "cn": "同一时期，{{item1}} 从 {{num1}} 急剧攀升至 {{num2}}。"
-        },
-        {
-         "en": "During this period, {{item1}} surged from {{num1}} to {{num2}}.",
-         "cn": "在此期间，{{item1}} 从 {{num1}} 猛增至 {{num2}}。"
-        }
-       ]
-      },
-      {
-       "idx": 2,
-       "tag": "另一条线的走势",
-       "tips": "默认两条都涨；若图里另一条下降 / 被反超 / 有峰值，选对应整句",
-       "alts": [
-        {
-         "en": "{{item2}}, however, fell from {{num3}} to {{num4}}.",
-         "cn": "{{item2}} 却从 {{num3}} 降至 {{num4}}。"
-        },
-        {
-         "en": "{{item2}} fluctuated, peaking at {{num3}} in {{time4}}.",
-         "cn": "{{item2}} 有波动，在 {{time4}} 达到 {{num3}} 的峰值。"
-        },
-        {
-         "en": "{{item2}} was briefly overtaken, then regained the lead in {{time6}}.",
-         "cn": "{{item2}} 一度被反超，随后在 {{time6}} 重新领先。"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "label": "④ 双图 · 两张图表并列",
-     "years": "NO14 平均寿命 + 老龄化（折线 + 饼图）",
-     "en": "The two charts above clearly illustrate the changes in {{topic1}} and {{topic2}} respectively from {{time1}} to {{time2}}. During this period, {{topic1}} climbed steadily from {{num1}} to {{num2}}, while the proportion of {{topic2}} rose to {{percent1}}.",
-     "cn": "上述两张图分别清晰地展示了 {{time1}} 到 {{time2}} 期间 {{topic1}} 与 {{topic2}} 的变化。在此期间，{{topic1}} 从 {{num1}} 稳步升至 {{num2}}，而 {{topic2}} 的比重升至 {{percent1}}。",
-     "struct": [
-      [
-       [
-        "The two charts above",
-        "t"
-       ],
-       [
-        " clearly illustrate",
-        "p"
-       ],
-       [
-        " the changes in {{topic1}} and {{topic2}}",
-        "o"
-       ],
-       [
-        " respectively",
-        "o"
-       ],
-       [
-        " from {{time1}} to {{time2}}",
+        " during the same period",
         "o"
        ],
        [
@@ -1206,11 +1466,106 @@
       ],
       [
        [
-        "During this period",
+        "It is apparent from the statistics that ",
         "trans"
        ],
        [
-        ", {{topic1}}",
+        "{{phenomenon}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ]
+     ],
+     "alts": {
+      "illustrates the changes in": "shows the changes in / presents the changes in",
+      "increased markedly": "rose sharply / climbed significantly",
+      "Meanwhile": "However / By contrast"
+     },
+     "demo": "The cartoon above depicts capped graduates flying back to China, while the chart below illustrates the changes in their numbers from 2010 to 2019. To be specific, the annual number of returnees increased markedly from 134,800 to 600,000. Meanwhile, the figure for students going abroad rose modestly from 0.4 million to 0.7 million during the same period.",
+     "sents_alt": [
+      {
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不要复述百分比。",
+       "alts": [
+        {
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
+        },
+        {
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
+        },
+        {
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "④ 双图 · 两张图表并列",
+     "years": "NO14 平均寿命 + 老龄化（折线 + 饼图）",
+     "en": "The two charts above present {{topic1}} and {{topic2}}: the first shows {{detail1}}, while the second presents {{detail2}}. To be specific, {{item1}} climbed steadily from {{num1}} to {{num2}}, while the figure for {{item2}} rose to {{percent1}}. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "以上两图呈现了 {{topic1}} 与 {{topic2}}：第一幅显示 {{detail1}}，第二幅呈现 {{detail2}}。具体而言，{{item1}} 从 {{num1}} 稳步升至 {{num2}}，而 {{item2}} 的数值升至 {{percent1}}。从这些数据可以明显看出，{{phenomenon}}。",
+     "struct": [
+      [
+       [
+        "The two charts above",
+        "t"
+       ],
+       [
+        " present",
+        "p"
+       ],
+       [
+        " {{topic1}} and {{topic2}}",
+        "o"
+       ],
+       [
+        ": the first shows ",
+        "trans"
+       ],
+       [
+        "{{detail1}}",
+        "o"
+       ],
+       [
+        ", while the second presents ",
+        "trans"
+       ],
+       [
+        "{{detail2}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "To be specific",
+        "trans"
+       ],
+       [
+        ", {{item1}}",
         "t"
        ],
        [
@@ -1226,7 +1581,7 @@
         "trans"
        ],
        [
-        "the proportion of {{topic2}}",
+        "the figure for {{item2}}",
         "t"
        ],
        [
@@ -1241,25 +1596,57 @@
         ".",
         ""
        ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
       ]
      ],
      "alts": {
-      "climbed steadily": "rose steadily / kept rising"
+      "illustrates the changes in": "shows the changes in / presents the changes in",
+      "increased markedly": "rose sharply / climbed significantly",
+      "Meanwhile": "However / By contrast"
      },
-     "demo": "The two charts above clearly illustrate the changes in average life expectancy and the proportion of the elderly population in China from 2010 to 2023. During this period, average life expectancy climbed steadily from 74.8 to 78.6, while the proportion of the population aged 65 and over rose to 15.4%.",
+     "demo": "The two charts above present life expectancy and population aging in China: the first shows the years of life expectancy, while the second presents the share of people aged 60 and above. To be specific, average life expectancy climbed steadily from 72.54 years to 79 years, while the figure for people aged 60 and above rose to 22%. It is apparent from the statistics that the population is aging quickly.",
      "sents_alt": [
       {
-       "idx": 0,
-       "tag": "双图开篇",
-       "tips": "两张图两个主题，respectively 不能丢",
+       "idx": 2,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不要复述百分比。",
        "alts": [
         {
-         "en": "The two charts above track the changes in {{topic1}} and {{topic2}} respectively from {{time1}} to {{time2}}.",
-         "cn": "上述两张图分别追踪了 {{time1}} 至 {{time2}} 期间 {{topic1}} 与 {{topic2}} 的变化。"
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
         },
         {
-         "en": "What the two charts above reveal is how {{topic1}} and {{topic2}} each changed from {{time1}} to {{time2}}.",
-         "cn": "两张图展示的是 {{time1}} 至 {{time2}} 期间 {{topic1}} 与 {{topic2}} 各自的变化。"
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
+        },
+        {
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
         }
        ]
       }
@@ -1268,8 +1655,8 @@
     {
      "label": "⑤ 双图 · 趋势 + 原因分布",
      "years": "NO28 消费方式 / NO38 全民健身（左图走势 + 右图原因占比）",
-     "en": "The two charts above clearly illustrate how {{topic}} changed and what lay behind the shift. During this period, {{item1}} rose from {{num1}} to {{num2}}, while {{item2}} fell from {{num3}} to {{num4}}. Among the reasons for {{item1}}, {{reason1}} ranks first at {{percent1}}, followed by {{reason2}} at {{percent2}}.",
-     "cn": "以上两幅图表清晰展示了 {{topic}} 的变化及其背后的原因。在此期间，{{item1}} 从 {{num1}} 升至 {{num2}}，而 {{item2}} 从 {{num3}} 降至 {{num4}}。在 {{item1}} 的原因中，{{reason1}} 以 {{percent1}} 位居首位，其次是 {{reason2}}，占 {{percent2}}。",
+     "en": "The two charts above illustrate how {{topic}} changed and what lay behind the shift. To be specific, {{item1}} rose from {{num1}} to {{num2}}, while {{item2}} fell from {{num3}} to {{num4}}. Notably, {{reason1}} ranks first at {{percent1}}, followed by {{reason2}} at {{percent2}}. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "以上两图展示了 {{topic}} 的变化及其背后的原因。具体而言，{{item1}} 从 {{num1}} 升至 {{num2}}，而 {{item2}} 从 {{num3}} 降至 {{num4}}。值得注意的是，{{reason1}} 以 {{percent1}} 位居首位，其后是 {{reason2}}，占 {{percent2}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -1277,7 +1664,7 @@
         "t"
        ],
        [
-        " clearly illustrate",
+        " illustrate",
         "p"
        ],
        [
@@ -1295,7 +1682,7 @@
       ],
       [
        [
-        "During this period",
+        "To be specific",
         "trans"
        ],
        [
@@ -1333,7 +1720,7 @@
       ],
       [
        [
-        "Among the reasons for {{item1}}",
+        "Notably",
         "trans"
        ],
        [
@@ -1345,7 +1732,7 @@
         "p"
        ],
        [
-        ", at {{percent1}}",
+        " at {{percent1}}",
         "o"
        ],
        [
@@ -1364,19 +1751,67 @@
         ".",
         ""
        ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
       ]
      ],
      "alts": {
-      "clearly illustrate": "show / present",
-      "what lay behind the shift": "the reasons for this change"
+      "illustrates the changes in": "shows the changes in / presents the changes in",
+      "increased markedly": "rose sharply / climbed significantly",
+      "Meanwhile": "However / By contrast"
      },
-     "demo": ""
+     "demo": "The two charts above illustrate how residents' shopping preferences changed and what lay behind the shift. To be specific, online shopping rose from 38% to 74%, while offline shopping fell from 62% to 26%. Notably, convenience ranks first at 45%, followed by lower prices at 27%.",
+     "sents_alt": [
+      {
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不要复述百分比。",
+       "alts": [
+        {
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
+        },
+        {
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
+        },
+        {
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
+        }
+       ]
+      }
+     ]
     },
     {
      "label": "⑥ 双图 · 两饼图占比变化",
      "years": "NO15 冰激凌线上/线下（两张饼图、同一指标跨两年）",
-     "en": "The two pie charts above clearly illustrate how the shares of {{item1}} and {{item2}} changed from {{time1}} to {{time2}}. In {{time1}}, {{item1}} accounted for {{percent1}} while {{item2}} made up {{percent2}}. By {{time2}}, the figures had shifted to {{percent3}} and {{percent4}} respectively.",
-     "cn": "以上两张饼图清晰展示了 {{time1}} 至 {{time2}} 年间 {{item1}} 与 {{item2}} 占比的变化。{{time1}} 年，{{item1}} 占 {{percent1}}，{{item2}} 占 {{percent2}}。到 {{time2}} 年，两者分别变为 {{percent3}} 和 {{percent4}}。",
+     "en": "The two pie charts above illustrate how the shares of {{item1}} and {{item2}} changed from {{time1}} to {{time2}}. To be specific, {{item1}} accounted for {{percent1}} in {{time1}}, while {{item2}} made up {{percent2}}. By {{time2}}, the figures had shifted to {{percent3}} and {{percent4}} respectively. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "以上两张饼图展示了 {{time1}} 至 {{time2}} 年间 {{item1}} 与 {{item2}} 占比的变化。具体而言，{{time1}} 年 {{item1}} 占 {{percent1}}，而 {{item2}} 占 {{percent2}}。到 {{time2}} 年，两者分别变为 {{percent3}} 和 {{percent4}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -1384,7 +1819,7 @@
         "t"
        ],
        [
-        " clearly illustrate",
+        " illustrate",
         "p"
        ],
        [
@@ -1402,7 +1837,7 @@
       ],
       [
        [
-        "In {{time1}}",
+        "To be specific",
         "trans"
        ],
        [
@@ -1418,7 +1853,11 @@
         "o"
        ],
        [
-        " while ",
+        " in {{time1}}",
+        "o"
+       ],
+       [
+        ", while ",
         "trans"
        ],
        [
@@ -1434,7 +1873,7 @@
         "o"
        ],
        [
-        ";",
+        ".",
         ""
        ]
       ],
@@ -1448,11 +1887,25 @@
         "t"
        ],
        [
-        " had shifted",
+        " had shifted to",
         "p"
        ],
        [
-        " to {{percent3}} and {{percent4}} respectively",
+        " {{percent3}} and {{percent4}} respectively",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
         "o"
        ],
        [
@@ -1462,12 +1915,52 @@
       ]
      ],
      "alts": {
-      "clearly illustrate": "show / present",
-      "had shifted to": "had changed to"
+      "illustrates the changes in": "shows the changes in / presents the changes in",
+      "increased markedly": "rose sharply / climbed significantly",
+      "Meanwhile": "However / By contrast"
      },
-     "demo": ""
+     "demo": "The two pie charts above illustrate how the shares of online and offline ice cream sales changed from 2020 to 2021. To be specific, online sales accounted for 5% in 2020, while offline sales made up 95%. By 2021, the figures had shifted to 20% and 80% respectively.",
+     "sents_alt": [
+      {
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不要复述百分比。",
+       "alts": [
+        {
+         "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
+         "cn": "从这些数据可以明显看出，旅游既能带来观光的乐趣，也能帮助人们逃离压力。"
+        },
+        {
+         "en": "It is apparent from the statistics that most respondents favor active options over passive ones.",
+         "cn": "从这些数据可以明显看出，多数受访者更青睐主动方式而非被动方式。"
+        },
+        {
+         "en": "It is apparent from the statistics that the leading item owes its position to practical benefits.",
+         "cn": "从这些数据可以明显看出，位居首位的项目胜在实用价值。"
+        },
+        {
+         "en": "It is apparent from the statistics that the gap between the top and the bottom remains striking.",
+         "cn": "从这些数据可以明显看出，最高项与最低项之间的差距依然显著。"
+        },
+        {
+         "en": "It is apparent from the statistics that the pattern reflects a clear shift in people's priorities.",
+         "cn": "从这些数据可以明显看出，这一格局反映出人们重心的明显转移。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend is likely to continue in the years ahead.",
+         "cn": "从这些数据可以明显看出，这一走势在未来几年仍可能延续。"
+        }
+       ]
+      }
+     ]
     }
-   ]
+   ],
+   "alts": {
+    "illustrates the changes in": "shows the changes in / presents the changes in",
+    "increased markedly": "rose sharply / climbed significantly",
+    "Meanwhile": "However / By contrast"
+   },
+   "demo": "The bar chart above illustrates the changes in graduates' choices from 2013 to 2018, during which the proportion pursuing further study rose most sharply. To be specific, that proportion increased markedly from 26.3% to 34.0%. Meanwhile, the share entering the workforce fell from 68.1% to 60.7% during the same period."
   },
   {
    "id": "cartoon",

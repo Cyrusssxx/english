@@ -23,11 +23,11 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates the changes in the proportion of Chinese citizens aged 18 to 69 who met the national standard for scientific literacy from 2022 to 2025. It rose steadily from 12.93% in 2022 to 14.14% in 2023, reached 15.37% in 2024 and stood at 16.74% in 2025.",
+       "v": "The bar chart above clearly illustrates the changes in the proportion of Chinese citizens aged 18 to 69 who met the national standard for scientific literacy from 2022 to 2025. To be specific, the share rose gradually from 12.93% in 2022 to 16.74% in 2025, showing an increase of 3.81 percentage points. The increase was modest at first and became marked in the later years. It is apparent from the statistics that scientific literacy is improving steadily among Chinese adults.",
        "sents": [
         {
          "en": "The bar chart above clearly illustrates the changes in the proportion of Chinese citizens aged 18 to 69 who met the national standard for scientific literacy from 2022 to 2025.",
-         "cn": "上述柱状图清晰地展示了 18 至 69 岁中国公民达到国家科学素质标准的比例从 2022 年到 2025 年的变化。",
+         "cn": "上述柱状图清晰地展示了18至69岁中国公民达到国家科学素质标准的比例从2022年到2025年的变化。",
          "swap": {
           "tag": "第一段·图表引入",
           "tips": "同一段数据的另一种说法，不丢 2022–2025 时间范围",
@@ -40,8 +40,16 @@
          }
         },
         {
-         "en": "It rose steadily from 12.93% in 2022 to 14.14% in 2023, reached 15.37% in 2024 and stood at 16.74% in 2025.",
-         "cn": "这一比例从 2022 年的 12.93% 稳步升至 2023 年的 14.14%，2024 年达到 15.37%，2025 年为 16.74%。"
+         "en": "To be specific, the share rose gradually from 12.93% in 2022 to 16.74% in 2025, showing an increase of 3.81 percentage points.",
+         "cn": "具体而言，该比例从2022年的12.93%逐步升至2025年的16.74%，提高了3.81个百分点。"
+        },
+        {
+         "en": "The increase was modest at first and became marked in the later years.",
+         "cn": "前段增幅温和，后几年才明显加快。"
+        },
+        {
+         "en": "It is apparent from the statistics that scientific literacy is improving steadily among Chinese adults.",
+         "cn": "从这些数据可以明显看出，中国成年人的科学素养正在稳步提升。"
         }
        ]
       },
@@ -116,19 +124,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The pie chart above clearly illustrates how residents' everyday environmental habits are distributed. Waste sorting ranks first at 40%, and bringing reusable bags accounts for 30%. Saving water and electricity makes up 20%, while using public transport comes last at 10%.",
+       "v": "The pie chart above presents the distribution of residents' everyday environmental habits, with waste sorting accounting for the largest share. To be specific, waste sorting accounts for 40%, bringing reusable bags is chosen by 30%, saving water and electricity makes up 20%, while using public transport comes last at 10%. Notably, waste sorting tops the list, at 40%, followed by bringing reusable bags at 30%. It is apparent from the statistics that environmental habits are taking root in daily life.",
        "sents": [
         {
-         "en": "The pie chart above clearly illustrates how residents' everyday environmental habits are distributed.",
-         "cn": "上面的饼图清晰展示了居民的日常环保行为是如何分布的。"
+         "en": "The pie chart above presents the distribution of residents' everyday environmental habits, with waste sorting accounting for the largest share.",
+         "cn": "上面的饼图呈现了居民日常环保行为的分布，其中垃圾分类占比最高。"
         },
         {
-         "en": "Waste sorting ranks first at 40%, and bringing reusable bags accounts for 30%.",
-         "cn": "垃圾分类以40%位居首位，自带购物袋占30%。"
+         "en": "To be specific, waste sorting accounts for 40%, bringing reusable bags is chosen by 30%, saving water and electricity makes up 20%, while using public transport comes last at 10%.",
+         "cn": "具体而言，垃圾分类占40%，自带购物袋被30%的人选择，节约水电占20%，而使用公共交通以10%位居末位。"
         },
         {
-         "en": "Saving water and electricity makes up 20%, while using public transport comes last at 10%.",
-         "cn": "节约水电占20%，使用公共交通以10%位居最后。"
+         "en": "Notably, waste sorting tops the list, at 40%, followed by bringing reusable bags at 30%.",
+         "cn": "值得注意的是，垃圾分类居首位，占40%，其后是自带购物袋，占30%。"
+        },
+        {
+         "en": "It is apparent from the statistics that environmental habits are taking root in daily life.",
+         "cn": "从这些数据可以明显看出，环保习惯正在日常生活中扎根。"
         }
        ]
       },
@@ -309,19 +321,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates how residents deal with unused items at home. Selling them online ranks first at 38%, followed by giving them to others at 27%. Approximately 22% simply store the items, while the remaining 13% throw them away.",
+       "v": "The bar chart above presents the distribution of the ways residents deal with unused items at home, with selling them online accounting for the largest share. To be specific, selling online accounts for 38%, giving them away is chosen by 27%, storing them makes up 22%, while discarding them comes last at 13%. Notably, selling them online tops the list, at 38%, followed by giving them to others at 27%. It is apparent from the statistics that most residents give unused items a second life.",
        "sents": [
         {
-         "en": "The bar chart above clearly illustrates how residents deal with unused items at home.",
-         "cn": "上面的柱状图清晰展示了居民如何处理家中的闲置物品。"
+         "en": "The bar chart above presents the distribution of the ways residents deal with unused items at home, with selling them online accounting for the largest share.",
+         "cn": "上面的柱状图呈现了居民处理家中闲置物品方式的分布，其中网上转卖占比最高。"
         },
         {
-         "en": "Selling them online ranks first at 38%, followed by giving them to others at 27%.",
-         "cn": "网上转卖以38%位居首位，其次是送给他人，占27%。"
+         "en": "To be specific, selling online accounts for 38%, giving them away is chosen by 27%, storing them makes up 22%, while discarding them comes last at 13%.",
+         "cn": "具体而言，网上转卖占38%，送给他人被27%的人选择，存放起来占22%，而丢弃以13%位居末位。"
         },
         {
-         "en": "Approximately 22% simply store the items, while the remaining 13% throw them away.",
-         "cn": "约22%只是把物品存放起来，其余13%则直接丢弃。"
+         "en": "Notably, selling them online tops the list, at 38%, followed by giving them to others at 27%.",
+         "cn": "值得注意的是，网上转卖居首位，占38%，其后是送给他人，占27%。"
+        },
+        {
+         "en": "It is apparent from the statistics that most residents give unused items a second life.",
+         "cn": "从这些数据可以明显看出，多数居民更愿意让闲置物品二次利用。"
         }
        ]
       },
@@ -506,19 +522,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates the changes in the proportion of residents taking regular exercise from 2013 to 2025. During this period, the figure rose steadily from 20% to 49%, without any noticeable fall. The increase accelerated significantly after 2019, when the rate climbed from 23% to 39% within four years.",
+       "v": "The bar chart above clearly illustrates the changes in the proportion of residents taking regular exercise from 2013 to 2025. To be specific, the figure climbed gradually from 20% in 2013 to 49% in 2025, showing an increase of 29 percentage points. The rise was modest at first and became marked after 2019. It is apparent from the statistics that regular exercise has become routine for many residents.",
        "sents": [
         {
          "en": "The bar chart above clearly illustrates the changes in the proportion of residents taking regular exercise from 2013 to 2025.",
-         "cn": "上面的柱状图清晰展示了 2013 年至 2025 年间经常参加体育锻炼的居民比例的变化。"
+         "cn": "上面的柱状图清晰展示了2013年至2025年间经常参加体育锻炼的居民比例的变化。"
         },
         {
-         "en": "During this period, the figure rose steadily from 20% to 49%, without any noticeable fall.",
-         "cn": "在此期间，该比例从 20% 稳步升至 49%，没有明显回落。"
+         "en": "To be specific, the figure climbed gradually from 20% in 2013 to 49% in 2025, showing an increase of 29 percentage points.",
+         "cn": "具体而言，该比例从2013年的20%逐步升至2025年的49%，提高了29个百分点。"
         },
         {
-         "en": "The increase accelerated significantly after 2019, when the rate climbed from 23% to 39% within four years.",
-         "cn": "2019 年之后增幅明显加快，短短四年间从 23% 攀升至 39%。"
+         "en": "The rise was modest at first and became marked after 2019.",
+         "cn": "前段增长温和，2019年之后才明显加快。"
+        },
+        {
+         "en": "It is apparent from the statistics that regular exercise has become routine for many residents.",
+         "cn": "从这些数据可以明显看出，经常锻炼已成为许多居民的常态。"
         }
        ]
       },
@@ -596,19 +616,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates the changes in the number of convenience stores in China from 2015 to 2023. During this period, the total rose from approximately 90,000 to 320,000. Growth was relatively modest up to 2019, while the years thereafter brought a sharp acceleration, indicating the expansion of this retail sector.",
+       "v": "The bar chart above clearly illustrates the changes in the number of convenience stores in China from 2015 to 2023. To be specific, the number rose gradually from about 90,000 in 2015 to 320,000 in 2023, showing an increase of roughly 230,000. The rise was modest at first and became marked after 2019. It is apparent from the statistics that convenience stores are expanding nationwide.",
        "sents": [
         {
          "en": "The bar chart above clearly illustrates the changes in the number of convenience stores in China from 2015 to 2023.",
          "cn": "该柱状图清晰地展示了2015年至2023年中国便利店门店数量的变化。"
         },
         {
-         "en": "During this period, the total rose from approximately 90,000 to 320,000.",
-         "cn": "在此期间，总数从约9万家增长到约32万家。"
+         "en": "To be specific, the number rose gradually from about 90,000 in 2015 to 320,000 in 2023, showing an increase of roughly 230,000.",
+         "cn": "具体而言，门店数量从2015年的约9万家逐步增至2023年的约32万家，增加约23万家。"
         },
         {
-         "en": "Growth was relatively modest up to 2019, while the years thereafter brought a sharp acceleration, indicating the expansion of this retail sector.",
-         "cn": "2019年之前增长较为温和，此后几年则明显加快，表明这一零售业正在扩张。"
+         "en": "The rise was modest at first and became marked after 2019.",
+         "cn": "前段增长温和，2019年之后才明显加快。"
+        },
+        {
+         "en": "It is apparent from the statistics that convenience stores are expanding nationwide.",
+         "cn": "从这些数据可以明显看出，便利店正在全国扩张。"
         }
        ]
       },
@@ -802,19 +826,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates how the purposes of continuing education among working adults are distributed. Improving current job skills takes the lead, accounting for 65%, followed by learning about new fields and developing personal interests at 48% and 37% respectively, while obtaining qualifications comes last at 26%. Respondents could select more than one purpose.",
+       "v": "The bar chart above presents the distribution of the purposes of continuing education among working adults, with improving current job skills accounting for the largest share. To be specific, skill improvement accounts for 65%, learning new fields is chosen by 48%, personal interests make up 37%, while qualifications come last at 26%. Notably, improving current job skills tops the list, at 65%, followed by learning about new fields at 48%. It is apparent from the statistics that working adults often have multiple purposes.",
        "sents": [
         {
-         "en": "The bar chart above clearly illustrates how the purposes of continuing education among working adults are distributed.",
-         "cn": "该柱状图清晰地展示了在职成人参加继续教育的目的分布。"
+         "en": "The bar chart above presents the distribution of the purposes of continuing education among working adults, with improving current job skills accounting for the largest share.",
+         "cn": "该柱状图呈现了在职成人参加继续教育目的的分布，其中提升现有工作技能占比最高。"
         },
         {
-         "en": "Improving current job skills takes the lead, accounting for 65%, followed by learning about new fields and developing personal interests at 48% and 37% respectively, while obtaining qualifications comes last at 26%.",
-         "cn": "提升现有工作技能遥遥领先，占65%；其后是学习新领域和发展个人兴趣，分别占48%和37%；而获得资格证书位居最后，占26%。"
+         "en": "To be specific, skill improvement accounts for 65%, learning new fields is chosen by 48%, personal interests make up 37%, while qualifications come last at 26%.",
+         "cn": "具体而言，技能提升占65%，学习新领域被48%的人选择，个人兴趣占37%，而资格证书以26%位居末位。"
         },
         {
-         "en": "Respondents could select more than one purpose.",
-         "cn": "受访者可以选择不止一个目的。"
+         "en": "Notably, improving current job skills tops the list, at 65%, followed by learning about new fields at 48%.",
+         "cn": "值得注意的是，提升工作技能居首位，占65%，其后是学习新领域，占48%。"
+        },
+        {
+         "en": "It is apparent from the statistics that working adults often have multiple purposes.",
+         "cn": "从这些数据可以明显看出，在职成人往往有多重目的。"
         }
        ]
       },
@@ -998,23 +1026,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates the changes in daily transport choices in a city from 2015 to 2021. During this period, the proportion of residents choosing buses fell from just over 50% to under 30%. By contrast, the figure for ride-hailing services and shared bicycles rose to approximately a quarter each. Private cars and other forms of transport recorded smaller declines.",
+       "v": "The bar chart above clearly illustrates the changes in daily transport choices in a city from 2015 to 2021. To be specific, bus use fell from over 50% to under 30%. Meanwhile, the figure for ride-hailing services and shared bicycles rose to about a quarter each during the same period. It is apparent from the statistics that travel choices are more diverse.",
        "sents": [
         {
          "en": "The bar chart above clearly illustrates the changes in daily transport choices in a city from 2015 to 2021.",
          "cn": "该柱状图清晰地展示了2015年至2021年某市居民日常出行方式的变化。"
         },
         {
-         "en": "During this period, the proportion of residents choosing buses fell from just over 50% to under 30%.",
-         "cn": "在此期间，选择公交出行的居民比例从略高于50%下降到不足30%。"
+         "en": "To be specific, bus use fell from over 50% to under 30%.",
+         "cn": "具体而言，公交出行比例从50%以上降至不足30%。"
         },
         {
-         "en": "By contrast, the figure for ride-hailing services and shared bicycles rose to approximately a quarter each.",
-         "cn": "相比之下，网约车和共享单车的占比均上升到约四分之一。"
+         "en": "Meanwhile, the figure for ride-hailing services and shared bicycles rose to about a quarter each during the same period.",
+         "cn": "与此同时，网约车和共享单车的占比同期均升至约四分之一。"
         },
         {
-         "en": "Private cars and other forms of transport recorded smaller declines.",
-         "cn": "私家车和其他交通方式出现了较小的下降。"
+         "en": "It is apparent from the statistics that travel choices are more diverse.",
+         "cn": "从这些数据可以明显看出，出行方式更加多元。"
         }
        ]
       },
@@ -1195,23 +1223,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates how young people deal with stress in daily life. Exercise ranks first at 56%, followed by talking with friends at 44%. Entertainment is chosen by 38%, while 20% prefer to spend time alone. Respondents could choose more than one way to relax.",
+       "v": "The bar chart above presents the distribution of the ways young people deal with stress, with exercise accounting for the largest share. To be specific, exercise accounts for 56%, talking with friends is chosen by 44%, entertainment makes up 38%, while spending time alone comes last at 20%. Notably, exercise tops the list, at 56%, followed by talking with friends at 44%. It is apparent from the statistics that most young people turn to active ways of coping with stress.",
        "sents": [
         {
-         "en": "The bar chart above clearly illustrates how young people deal with stress in daily life.",
-         "cn": "上面的柱状图清晰展示了年轻人如何应对日常生活中的压力。"
+         "en": "The bar chart above presents the distribution of the ways young people deal with stress, with exercise accounting for the largest share.",
+         "cn": "上面的柱状图呈现了年轻人应对压力方式的分布，其中运动占比最高。"
         },
         {
-         "en": "Exercise ranks first at 56%, followed by talking with friends at 44%.",
-         "cn": "运动以56%位居首位，其次是和朋友倾诉，占44%。"
+         "en": "To be specific, exercise accounts for 56%, talking with friends is chosen by 44%, entertainment makes up 38%, while spending time alone comes last at 20%.",
+         "cn": "具体而言，运动占56%，和朋友倾诉被44%的人选择，娱乐占38%，而独处以20%位居末位。"
         },
         {
-         "en": "Entertainment is chosen by 38%, while 20% prefer to spend time alone.",
-         "cn": "38%的人选择娱乐，而20%的人更愿意独处。"
+         "en": "Notably, exercise tops the list, at 56%, followed by talking with friends at 44%.",
+         "cn": "值得注意的是，运动居首位，占56%，其后是和朋友倾诉，占44%。"
         },
         {
-         "en": "Respondents could choose more than one way to relax.",
-         "cn": "受访者可以选择不止一种放松方式。"
+         "en": "It is apparent from the statistics that most young people turn to active ways of coping with stress.",
+         "cn": "从这些数据可以明显看出，多数年轻人倾向于用主动方式缓解压力。"
         }
        ]
       },
@@ -1392,19 +1420,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates how college students spend their spare time. Academic study takes the largest share at 40%, followed by social activities at 25%. Entertainment accounts for 22%, while part-time work makes up the remaining 13%.",
+       "v": "The bar chart above presents the distribution of college students' spare time, with academic study accounting for the largest share. To be specific, academic study accounts for 40%, social activities are chosen by 25%, entertainment makes up 22%, while part-time work comes last at 13%. Notably, academic study tops the list, at 40%, followed by social activities at 25%. It is apparent from the statistics that study still dominates students' spare time.",
        "sents": [
         {
-         "en": "The bar chart above clearly illustrates how college students spend their spare time.",
-         "cn": "上面的柱状图清晰展示了大学生如何度过课余时间。"
+         "en": "The bar chart above presents the distribution of college students' spare time, with academic study accounting for the largest share.",
+         "cn": "上面的柱状图呈现了大学生课余时间的分布，其中学业占比最高。"
         },
         {
-         "en": "Academic study takes the largest share at 40%, followed by social activities at 25%.",
-         "cn": "学业占比最大，为40%，其次是社交活动，占25%。"
+         "en": "To be specific, academic study accounts for 40%, social activities are chosen by 25%, entertainment makes up 22%, while part-time work comes last at 13%.",
+         "cn": "具体而言，学业占40%，社交活动被25%的人选择，娱乐占22%，而兼职以13%位居末位。"
         },
         {
-         "en": "Entertainment accounts for 22%, while part-time work makes up the remaining 13%.",
-         "cn": "娱乐占22%，兼职则占其余的13%。"
+         "en": "Notably, academic study tops the list, at 40%, followed by social activities at 25%.",
+         "cn": "值得注意的是，学业居首位，占40%，其后是社交活动，占25%。"
+        },
+        {
+         "en": "It is apparent from the statistics that study still dominates students' spare time.",
+         "cn": "从这些数据可以明显看出，学习仍主导着大学生的课余时间。"
         }
        ]
       },
@@ -1580,23 +1612,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The table above clearly illustrates the changes in fuel and new energy vehicle sales from January to June 2025. During this period, sales of new energy vehicles rose from 0.79 to 1.12 million, despite a dip in April shared by both types. The figure for fuel vehicles fluctuated, peaking at 1.33 million in March, but slumped to 1.04 million in April. New energy vehicles overtook fuel vehicles in May, but the latter regained the lead in June.",
+       "v": "The table above clearly illustrates the changes in fuel and new energy vehicle sales from January to June 2025. To be specific, sales of new energy vehicles increased markedly from 0.79 to 1.12 million, despite a dip shared by both types in April. Meanwhile, the figure for fuel vehicles rose modestly from 1.05 to 1.18 million during the same period, though it fluctuated, peaking at 1.33 million in March. It is apparent from the statistics that new energy vehicles overtook fuel vehicles in May, but the latter regained the lead in June.",
        "sents": [
         {
          "en": "The table above clearly illustrates the changes in fuel and new energy vehicle sales from January to June 2025.",
          "cn": "上表清晰地展示了2025年1月至6月燃油车与新能源汽车销量的变化。"
         },
         {
-         "en": "During this period, sales of new energy vehicles rose from 0.79 to 1.12 million, despite a dip in April shared by both types.",
-         "cn": "在此期间，新能源汽车销量从79万辆升至112万辆，尽管4月两类车销量均有所回落。"
+         "en": "To be specific, sales of new energy vehicles increased markedly from 0.79 to 1.12 million, despite a dip shared by both types in April.",
+         "cn": "具体而言，新能源汽车销量从79万辆明显升至112万辆，尽管4月两类车销量均出现回落。"
         },
         {
-         "en": "The figure for fuel vehicles fluctuated, peaking at 1.33 million in March, but slumped to 1.04 million in April.",
-         "cn": "相比之下，燃油车销量有所波动，3月达到133万辆的峰值，但4月骤降至104万辆。"
+         "en": "Meanwhile, the figure for fuel vehicles rose modestly from 1.05 to 1.18 million during the same period, though it fluctuated, peaking at 1.33 million in March.",
+         "cn": "与此同时，燃油车销量同期小幅升至118万辆，但有波动，3月达到133万辆的峰值。"
         },
         {
-         "en": "New energy vehicles overtook fuel vehicles in May, but the latter regained the lead in June.",
-         "cn": "5月新能源汽车销量反超燃油车，但6月后者重新领先。"
+         "en": "It is apparent from the statistics that new energy vehicles overtook fuel vehicles in May, but the latter regained the lead in June.",
+         "cn": "从这些数据可以明显看出，新能源汽车5月实现反超，但6月燃油车重新领先。"
         }
        ]
       },
@@ -1722,19 +1754,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The bar chart above clearly illustrates how the factors considered by university students when choosing a job are distributed. Personal development prospects and salary and benefits rank first and second, at 65% and 53% respectively. Company reputation and personal interests are mentioned by 31% and 22% respectively, while the working environment comes last at 9%.",
+       "v": "The bar chart presents job-choice factors among students, with personal development accounting for the largest share. To be specific, personal development accounts for 65%, salary is chosen by 53%, reputation and interests make up 31% and 22%, while work environment comes last at 9%. Notably, personal development tops the list, followed by salary at 53%. It is apparent that career growth matters most.",
        "sents": [
         {
-         "en": "The bar chart above clearly illustrates how the factors considered by university students when choosing a job are distributed.",
-         "cn": "该柱状图清晰地展示了某高校学生在择业时考虑的各项因素的分布。"
+         "en": "The bar chart presents job-choice factors among students, with personal development accounting for the largest share.",
+         "cn": "该柱状图呈现了大学生择业因素的分布，其中个人发展前景占比最高。"
         },
         {
-         "en": "Personal development prospects and salary and benefits rank first and second, at 65% and 53% respectively.",
-         "cn": "个人发展前景以65%位居首位，其次是薪酬，占53%。"
+         "en": "To be specific, personal development accounts for 65%, salary is chosen by 53%, reputation and interests make up 31% and 22%, while work environment comes last at 9%.",
+         "cn": "具体而言，个人发展占65%，薪酬被53%的人选择，声誉和兴趣分别占31%和22%，而工作环境以9%位居末位。"
         },
         {
-         "en": "Company reputation and personal interests are mentioned by 31% and 22% respectively, while the working environment comes last at 9%.",
-         "cn": "公司声誉和个人兴趣分别被31%和22%的人提到，工作环境排在最后，占9%。"
+         "en": "Notably, personal development tops the list, followed by salary at 53%.",
+         "cn": "值得注意的是，个人发展居首位，其后是薪酬，占53%。"
+        },
+        {
+         "en": "It is apparent that career growth matters most.",
+         "cn": "显然，职业成长最受重视。"
         }
        ]
       },
@@ -4223,19 +4259,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The cartoon above depicts a student thinking as an AI robot offers an answer, while the chart below clearly illustrates how college students use AI in learning. Among those surveyed, 42% think independently before seeking help and 29% verify AI-generated content. The remaining 21% use answers directly, while 8% rarely use AI.",
+       "v": "The cartoon above depicts a student thinking as an AI robot offers an answer, while the chart below presents the distribution of the ways college students use AI in learning. To be specific, independent thinking accounts for 42%, verifying AI content is chosen by 29%, using answers directly makes up 21%, while rarely using AI comes last at 8%. Notably, independent thinking tops the list, at 42%, followed by verifying AI-generated content at 29%. It is apparent from the statistics that most students use AI as an aid rather than a replacement.",
        "sents": [
         {
-         "en": "The cartoon above depicts a student thinking as an AI robot offers an answer, while the chart below clearly illustrates how college students use AI in learning.",
-         "cn": "上图描绘了一名学生正在思考，人工智能机器人递上答案，下图则清晰地展示了大学生在学习中使用人工智能的情况。"
+         "en": "The cartoon above depicts a student thinking as an AI robot offers an answer, while the chart below presents the distribution of the ways college students use AI in learning.",
+         "cn": "上图描绘了一名学生正在思考，人工智能机器人递上答案，下图则呈现了大学生在学习中使用人工智能方式的分布。"
         },
         {
-         "en": "Among those surveyed, 42% think independently before seeking help and 29% verify AI-generated content.",
-         "cn": "受访者中，42%先独立思考再求助，29%在使用后主动核验内容。"
+         "en": "To be specific, independent thinking accounts for 42%, verifying AI content is chosen by 29%, using answers directly makes up 21%, while rarely using AI comes last at 8%.",
+         "cn": "具体而言，独立思考占42%，核验人工智能内容被29%的人选择，直接采用答案占21%，而很少使用人工智能以8%位居末位。"
         },
         {
-         "en": "The remaining 21% use answers directly, while 8% rarely use AI.",
-         "cn": "其余21%直接采用生成的答案，8%很少使用人工智能。"
+         "en": "Notably, independent thinking tops the list, at 42%, followed by verifying AI-generated content at 29%.",
+         "cn": "值得注意的是，独立思考居首位，占42%，其后是核验人工智能生成内容，占29%。"
+        },
+        {
+         "en": "It is apparent from the statistics that most students use AI as an aid rather than a replacement.",
+         "cn": "从这些数据可以明显看出，多数学生把人工智能当作辅助而非替代。"
         }
        ]
       },
@@ -4300,15 +4340,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The cartoon above depicts a young man watching Chinese opera on a tablet and remarking how convenient it has become, while the chart below clearly illustrates how people learn about traditional culture. Online platforms account for 60%, followed by books and periodicals at 25%, while offline activities make up 15%.",
+       "v": "The cartoon above depicts a young man watching Chinese opera on a tablet and remarking how convenient it has become, while the chart below presents the distribution of the ways people learn about traditional culture. To be specific, online platforms account for 60%, books and periodicals are chosen by 25%, while offline activities come last at 15%. Notably, online platforms top the list, at 60%, followed by books and periodicals at 25%. It is apparent from the statistics that digital access has become the main route to culture.",
        "sents": [
         {
-         "en": "The cartoon above depicts a young man watching Chinese opera on a tablet and remarking how convenient it has become, while the chart below clearly illustrates how people learn about traditional culture.",
-         "cn": "上图描绘了一名年轻人正在平板电脑上观看京剧，感叹如今十分方便，下图则清晰地展示了人们了解传统文化的方式。"
+         "en": "The cartoon above depicts a young man watching Chinese opera on a tablet and remarking how convenient it has become, while the chart below presents the distribution of the ways people learn about traditional culture.",
+         "cn": "上图描绘了一名年轻人正在平板电脑上观看京剧，感叹如今十分方便，下图则呈现了人们了解传统文化方式的分布。"
         },
         {
-         "en": "Online platforms account for 60%, followed by books and periodicals at 25%, while offline activities make up 15%.",
-         "cn": "网络平台占60%，其次是书籍报刊，占25%，线下活动占15%。"
+         "en": "To be specific, online platforms account for 60%, books and periodicals are chosen by 25%, while offline activities come last at 15%.",
+         "cn": "具体而言，网络平台占60%，书籍报刊被25%的人选择，而线下活动以15%位居末位。"
+        },
+        {
+         "en": "Notably, online platforms top the list, at 60%, followed by books and periodicals at 25%.",
+         "cn": "值得注意的是，网络平台居首位，占60%，其后是书籍报刊，占25%。"
+        },
+        {
+         "en": "It is apparent from the statistics that digital access has become the main route to culture.",
+         "cn": "从这些数据可以明显看出，数字化渠道已成为接触文化的主要途径。"
         }
        ]
       },
@@ -4373,19 +4421,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The cartoon above depicts a young man reading on a tablet and an elderly man enjoying a printed book in a library, while the chart below clearly illustrates how reading preferences vary across age groups. Electronic reading falls from 72% among 18-to-29-year-olds to 58%, 41% and 24% in older groups. Printed books rise from 28% to 42%, 59% and 76% over the same groups.",
+       "v": "The cartoon above depicts a young man reading on a tablet and an elderly man enjoying a printed book in a library, while the chart below illustrates the changes in reading preferences across four age groups. To be specific, electronic reading fell from 72% among 18-to-29-year-olds to 24% among the oldest group. Meanwhile, printed books rose from 28% to 76% over the same groups. It is apparent from the statistics that reading habits shift markedly with age.",
        "sents": [
         {
-         "en": "The cartoon above depicts a young man reading on a tablet and an elderly man enjoying a printed book in a library, while the chart below clearly illustrates how reading preferences vary across age groups.",
-         "cn": "上图描绘了一名年轻人在图书馆用平板电脑阅读，一位老人则读着纸质书，下图则清晰地展示了不同年龄群体的阅读偏好。"
+         "en": "The cartoon above depicts a young man reading on a tablet and an elderly man enjoying a printed book in a library, while the chart below illustrates the changes in reading preferences across four age groups.",
+         "cn": "上图描绘了一名年轻人在图书馆用平板电脑阅读、一位老人读着纸质书，下图则展示了四个年龄组阅读偏好的变化。"
         },
         {
-         "en": "Electronic reading falls from 72% among 18-to-29-year-olds to 58%, 41% and 24% in older groups.",
-         "cn": "电子阅读从18—29岁人群的72%下降到更高年龄组的58%、41%和24%。"
+         "en": "To be specific, electronic reading fell from 72% among 18-to-29-year-olds to 24% among the oldest group.",
+         "cn": "具体而言，电子阅读从18—29岁人群的72%降至最高年龄组的24%。"
         },
         {
-         "en": "Printed books rise from 28% to 42%, 59% and 76% over the same groups.",
-         "cn": "纸质阅读在同一批年龄组中从28%上升到42%、59%和76%。"
+         "en": "Meanwhile, printed books rose from 28% to 76% over the same groups.",
+         "cn": "与此同时，纸质阅读在同一批年龄组中从28%升至76%。"
+        },
+        {
+         "en": "It is apparent from the statistics that reading habits shift markedly with age.",
+         "cn": "从这些数据可以明显看出，阅读习惯随年龄明显变化。"
         }
        ]
       },
@@ -4450,19 +4502,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The cartoon above depicts a wheelchair user approaching a public building by an accessible route, while the chart above clearly illustrates the changes in accessibility from 2021 to 2025. During this period, the proportion of public places with accessible routes in a city rose steadily from 56% to 85%. Together, the two images highlight progress toward a more inclusive society.",
+       "v": "The cartoon above depicts a wheelchair user approaching a public building by an accessible route, while the chart above clearly illustrates the changes in accessibility from 2021 to 2025. To be specific, the figure rose from 56% in 2021 to 85% in 2025, an increase of 29 points. The rise was steady across the four years, without any noticeable fall. Together, the two images highlight a more inclusive society.",
        "sents": [
         {
          "en": "The cartoon above depicts a wheelchair user approaching a public building by an accessible route, while the chart above clearly illustrates the changes in accessibility from 2021 to 2025.",
          "cn": "上图描绘了一名轮椅使用者正沿无障碍通道走向一栋公共建筑，图表则清晰地展示了2021年至2025年无障碍设施的变化。"
         },
         {
-         "en": "During this period, the proportion of public places with accessible routes in a city rose steadily from 56% to 85%.",
-         "cn": "在此期间，某市设有无障碍通道的公共场所比例从56%稳步上升到85%。"
+         "en": "To be specific, the figure rose from 56% in 2021 to 85% in 2025, an increase of 29 points.",
+         "cn": "具体而言，该比例从2021年的56%升至2025年的85%，提高29个百分点。"
         },
         {
-         "en": "Together, the two images highlight progress toward a more inclusive society.",
-         "cn": "两幅材料共同彰显了社会走向更加包容的进步。"
+         "en": "The rise was steady across the four years, without any noticeable fall.",
+         "cn": "四年间增长平稳，没有明显回落。"
+        },
+        {
+         "en": "Together, the two images highlight a more inclusive society.",
+         "cn": "两幅材料共同彰显了更加包容的社会。"
         }
        ]
       },
@@ -4638,19 +4694,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The cartoon above depicts a person teaching others a basic first-aid skill, while the chart above clearly illustrates the changes in participation in first-aid training from 2021 to 2025. During this period, the proportion of residents aged 18 to 60 in a city who received such training rose steadily from 9% to 32%. These materials highlight the spread of practical knowledge of emergency response.",
+       "v": "The cartoon above depicts a person teaching others a basic first-aid skill, while the chart above clearly illustrates the changes in participation in first-aid training from 2021 to 2025. To be specific, the figure rose from 9% in 2021 to 32% in 2025, an increase of 23 points. The rise was steady across the period, without any noticeable fall. These materials highlight the spread of first-aid skills.",
        "sents": [
         {
          "en": "The cartoon above depicts a person teaching others a basic first-aid skill, while the chart above clearly illustrates the changes in participation in first-aid training from 2021 to 2025.",
          "cn": "上图描绘了一个人正在教他人一项基本急救技能，图表则清晰地展示了2021年至2025年参加急救培训人数的变化。"
         },
         {
-         "en": "During this period, the proportion of residents aged 18 to 60 in a city who received such training rose steadily from 9% to 32%.",
-         "cn": "在此期间，某市18至60岁居民中接受过此类培训的比例从9%稳步上升到32%。"
+         "en": "To be specific, the figure rose from 9% in 2021 to 32% in 2025, an increase of 23 points.",
+         "cn": "具体而言，该比例从2021年的9%升至2025年的32%，提高23个百分点。"
         },
         {
-         "en": "These materials highlight the spread of practical knowledge of emergency response.",
-         "cn": "这些材料凸显了应急实用知识的普及。"
+         "en": "The rise was steady across the period, without any noticeable fall.",
+         "cn": "整个时期增长平稳，没有明显回落。"
+        },
+        {
+         "en": "These materials highlight the spread of first-aid skills.",
+         "cn": "这些材料凸显了急救技能的普及。"
         }
        ]
       },
@@ -4826,19 +4886,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The cartoon above depicts capped graduates flying back from abroad to China, with landmarks of the two countries below, while the chart below clearly illustrates the changes in their numbers from 2010 to 2019. During this period, the annual number of returning students rose from 134,800 to 600,000, more than quadrupling its initial level. Together, the materials highlight the growing appeal of returning home after studying abroad.",
+       "v": "The cartoon above depicts capped graduates flying back from abroad to China, with landmarks of the two countries below, while the chart below clearly illustrates the changes in their numbers from 2010 to 2019. To be specific, returnees rose markedly from 134,800 in 2010 to 600,000 in 2019. Meanwhile, students going abroad rose modestly from 0.4 to 0.7 million during the same period. Together, the materials highlight the appeal of returning home.",
        "sents": [
         {
          "en": "The cartoon above depicts capped graduates flying back from abroad to China, with landmarks of the two countries below, while the chart below clearly illustrates the changes in their numbers from 2010 to 2019.",
          "cn": "上图描绘了戴着学士帽的毕业生从海外飞回中国，下方是两国的地标建筑，下图则清晰地展示了2010年至2019年他们人数的变化。"
         },
         {
-         "en": "During this period, the annual number of returning students rose from 134,800 to 600,000, more than quadrupling its initial level.",
-         "cn": "在此期间，每年回国人数从13.48万上升到60万，升至最初的四倍多。"
+         "en": "To be specific, returnees rose markedly from 134,800 in 2010 to 600,000 in 2019.",
+         "cn": "具体而言，回国人数从2010年的13.48万明显增至2019年的60万。"
         },
         {
-         "en": "Together, the materials highlight the growing appeal of returning home after studying abroad.",
-         "cn": "这些材料共同凸显了留学后回国的吸引力不断增强。"
+         "en": "Meanwhile, students going abroad rose modestly from 0.4 to 0.7 million during the same period.",
+         "cn": "与此同时，出国留学人数同期仅从40万小幅升至70万。"
+        },
+        {
+         "en": "Together, the materials highlight the appeal of returning home.",
+         "cn": "两幅材料共同凸显了回国的吸引力。"
         }
        ]
       },
@@ -5026,15 +5090,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The pie chart above clearly illustrates how young people's exercise habits are distributed: 42% exercise occasionally, 35% do so regularly and 23% hardly ever exercise. The bar chart lists their main reasons for doing so, with improving physical fitness ranking first at 54.1%, followed by relieving stress at 32.3% and improving their physique at 13.6%.",
+       "v": "The pie chart above presents the distribution of young people's exercise habits, with occasional exercise accounting for the largest share. To be specific, occasional exercise accounts for 42%, regular exercise is chosen by 35%, while hardly exercising comes last at 23%. Notably, occasional exercise tops the list, at 42%, followed by regular exercise at 35%. It is apparent from the statistics that improving physical fitness ranks first at 54.1%, followed by relieving stress at 32.3%.",
        "sents": [
         {
-         "en": "The pie chart above clearly illustrates how young people's exercise habits are distributed: 42% exercise occasionally, 35% do so regularly and 23% hardly ever exercise.",
-         "cn": "上述饼图显示，受访年轻人中 42% 偶尔锻炼，35% 经常锻炼，23% 几乎不锻炼。"
+         "en": "The pie chart above presents the distribution of young people's exercise habits, with occasional exercise accounting for the largest share.",
+         "cn": "上面的饼图呈现了年轻人锻炼习惯的分布，其中偶尔锻炼占比最高。"
         },
         {
-         "en": "The bar chart lists their main reasons for doing so, with improving physical fitness ranking first at 54.1%, followed by relieving stress at 32.3% and improving their physique at 13.6%.",
-         "cn": "柱状图列出了他们锻炼的主要原因：强身健体以 54.1% 居首，其次是缓解压力 32.3% 和改善体型 13.6%。"
+         "en": "To be specific, occasional exercise accounts for 42%, regular exercise is chosen by 35%, while hardly exercising comes last at 23%.",
+         "cn": "具体而言，偶尔锻炼占42%，经常锻炼被35%的人选择，而几乎不锻炼以23%位居末位。"
+        },
+        {
+         "en": "Notably, occasional exercise tops the list, at 42%, followed by regular exercise at 35%.",
+         "cn": "值得注意的是，偶尔锻炼居首位，占42%，其后是经常锻炼，占35%。"
+        },
+        {
+         "en": "It is apparent from the statistics that improving physical fitness ranks first at 54.1%, followed by relieving stress at 32.3%.",
+         "cn": "从这些数据可以明显看出，强身健体以54.1%位居首位，其后是缓解压力，占32.3%。"
         }
        ]
       },
@@ -5105,23 +5177,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The two charts above clearly illustrate how college students' exercise habits changed and what lay behind the shift. The first indicates that regular exercisers rose from 22% in 2022 to 58% in 2025. The second shows that keeping fit ranked first at 42%, with stress relief at 28%. Taken together, they suggest a link between wider participation and health-oriented motives.",
+       "v": "The two charts above clearly illustrate how college students' exercise habits changed and what lay behind the shift. To be specific, the proportion of regular exercisers rose from 22% in 2022 to 58% in 2025. Notably, keeping fit ranks first at 42%, followed by stress relief at 28%. It is apparent from the statistics that wider participation is tied to health-oriented motives.",
        "sents": [
         {
          "en": "The two charts above clearly illustrate how college students' exercise habits changed and what lay behind the shift.",
          "cn": "以上两幅图表清晰展示了大学生锻炼习惯的变化及其背后的原因。"
         },
         {
-         "en": "The first indicates that regular exercisers rose from 22% in 2022 to 58% in 2025.",
-         "cn": "第一幅图显示，坚持规律锻炼的学生比例从2022年的22%上升至2025年的58%。"
+         "en": "To be specific, the proportion of regular exercisers rose from 22% in 2022 to 58% in 2025.",
+         "cn": "具体而言，坚持规律锻炼的学生比例从2022年的22%升至2025年的58%。"
         },
         {
-         "en": "The second shows that keeping fit ranked first at 42%, with stress relief at 28%.",
-         "cn": "第二幅图显示，增强体质以42%位居首位，缓解压力占28%。"
+         "en": "Notably, keeping fit ranks first at 42%, followed by stress relief at 28%.",
+         "cn": "值得注意的是，增强体质以42%位居首位，其后是缓解压力，占28%。"
         },
         {
-         "en": "Taken together, they suggest a link between wider participation and health-oriented motives.",
-         "cn": "综合来看，两者提示参与面扩大与动机以健康为主之间存在联系。"
+         "en": "It is apparent from the statistics that wider participation is tied to health-oriented motives.",
+         "cn": "从这些数据可以明显看出，参与面扩大与健康导向的动机密切相关。"
         }
        ]
       },
@@ -5261,19 +5333,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The two charts above clearly illustrate how life expectancy and population aging in China changed from 2004 to 2024. During this period, average life expectancy rose from 72.54 years to 79 years. By contrast, the figure for people aged 60 and above rose from 10.97% to 22%, slightly more than doubling.",
+       "v": "The two charts above clearly illustrate the changes in life expectancy and population aging in China from 2004 to 2024. To be specific, average life expectancy climbed steadily from 72.54 years to 79 years, while the figure for people aged 60 and above rose to 22%. The latter share was more than double its 2004 level of 10.97%. It is apparent from the statistics that the population is aging rapidly.",
        "sents": [
         {
-         "en": "The two charts above clearly illustrate how life expectancy and population aging in China changed from 2004 to 2024.",
+         "en": "The two charts above clearly illustrate the changes in life expectancy and population aging in China from 2004 to 2024.",
          "cn": "以上两幅图表清晰展示了2004至2024年间中国人均寿命和人口老龄化是如何变化的。"
         },
         {
-         "en": "During this period, average life expectancy rose from 72.54 years to 79 years.",
-         "cn": "在此期间，人均预期寿命从72.54岁上升到79岁。"
+         "en": "To be specific, average life expectancy climbed steadily from 72.54 years to 79 years, while the figure for people aged 60 and above rose to 22%.",
+         "cn": "具体而言，人均预期寿命从72.54岁稳步升至79岁，而60岁及以上人口的比例升至22%。"
         },
         {
-         "en": "By contrast, the figure for people aged 60 and above rose from 10.97% to 22%, slightly more than doubling.",
-         "cn": "相比之下，60岁及以上人口比例从10.97%上升到22%，略高于翻倍。"
+         "en": "The latter share was more than double its 2004 level of 10.97%.",
+         "cn": "后一比例是2004年10.97%的两倍多。"
+        },
+        {
+         "en": "It is apparent from the statistics that the population is aging rapidly.",
+         "cn": "从这些数据可以明显看出，人口老龄化正在加速。"
         }
        ]
       },
@@ -5436,23 +5512,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The two charts above clearly illustrate how residents' shopping preferences changed and what lay behind the shift. Online shopping rose from 38% in 2021 to 74% in 2025, while offline shopping fell from 62% to 26%. Among the reasons for choosing online shopping, convenience ranks first at 45%. Lower prices account for 27%, wider product selection 18%, and other reasons 10%.",
+       "v": "The two charts above clearly illustrate how residents' shopping preferences changed and what lay behind the shift. To be specific, online shopping rose from 38% in 2021 to 74% in 2025, while offline shopping fell from 62% to 26%. Notably, convenience ranks first at 45%, followed by lower prices at 27%. It is apparent from the statistics that efficiency and price drive the shift.",
        "sents": [
         {
          "en": "The two charts above clearly illustrate how residents' shopping preferences changed and what lay behind the shift.",
          "cn": "以上两幅图表清晰展示了居民购物方式的变化及其背后的原因。"
         },
         {
-         "en": "Online shopping rose from 38% in 2021 to 74% in 2025, while offline shopping fell from 62% to 26%.",
-         "cn": "线上购物从2021年的38%上升到2025年的74%，而线下购物从62%降至26%。"
+         "en": "To be specific, online shopping rose from 38% in 2021 to 74% in 2025, while offline shopping fell from 62% to 26%.",
+         "cn": "具体而言，线上购物从2021年的38%升至2025年的74%，而线下购物从62%降至26%。"
         },
         {
-         "en": "Among the reasons for choosing online shopping, convenience ranks first at 45%.",
-         "cn": "在选择线上购物的原因中，方便快捷以45%位居首位。"
+         "en": "Notably, convenience ranks first at 45%, followed by lower prices at 27%.",
+         "cn": "值得注意的是，方便快捷以45%位居首位，其后是价格更低，占27%。"
         },
         {
-         "en": "Lower prices account for 27%, wider product selection 18%, and other reasons 10%.",
-         "cn": "价格更低占27%，商品选择多占18%，其他原因占10%。"
+         "en": "It is apparent from the statistics that efficiency and price drive the shift.",
+         "cn": "从这些数据可以明显看出，效率与价格推动了这一转变。"
         }
        ]
       },
@@ -5508,19 +5584,23 @@
      "blocks": [
       {
        "k": "p",
-       "v": "The two pie charts above clearly illustrate how the shares of online and offline ice cream sales in China changed from 2020 to 2021. During this period, the online share rose from 5% to 20%, while the offline share fell from 95% to 80%. Although online sales gained 15 percentage points, offline purchases remained dominant.",
+       "v": "The two pie charts above clearly illustrate how the shares of online and offline ice cream sales in China changed from 2020 to 2021. To be specific, online sales accounted for 5% in 2020, offline sales 95%. By 2021, the figures had shifted to 20% and 80% respectively. It is apparent from the statistics that offline purchases still lead.",
        "sents": [
         {
          "en": "The two pie charts above clearly illustrate how the shares of online and offline ice cream sales in China changed from 2020 to 2021.",
          "cn": "以上两张饼图清晰展示了2020至2021年间中国冰激凌线上与线下销售占比的变化。"
         },
         {
-         "en": "During this period, the online share rose from 5% to 20%, while the offline share fell from 95% to 80%.",
-         "cn": "在此期间，线上占比从5%上升到20%，线下占比则从95%下降到80%。"
+         "en": "To be specific, online sales accounted for 5% in 2020, offline sales 95%.",
+         "cn": "具体而言，2020年线上销售占5%，线下占95%。"
         },
         {
-         "en": "Although online sales gained 15 percentage points, offline purchases remained dominant.",
-         "cn": "尽管线上销售提高了15个百分点，线下购买仍占主导。"
+         "en": "By 2021, the figures had shifted to 20% and 80% respectively.",
+         "cn": "到2021年，两者分别变为20%和80%。"
+        },
+        {
+         "en": "It is apparent from the statistics that offline purchases still lead.",
+         "cn": "从这些数据可以明显看出，线下购买仍占主导。"
         }
        ]
       },

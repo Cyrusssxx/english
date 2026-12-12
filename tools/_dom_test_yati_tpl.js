@@ -112,23 +112,22 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         2026-11-21 补：原先正则只标到 illustrates，how…distributed / the changes in /
         The cartoon above depicts / the figure for 等整段漏掉（用户从截图发现）。 */
   const skelNeed = {
-    6: ['illustrates how', 'are distributed', 'respectively, while', 'On balance,'],
-    7: ['illustrates the changes in', 'During this period,', 'despite a dip', 'figure for', 'fluctuated, peaking at', 'overtook', 'regained the lead', 'On balance,'],
-    8: ['illustrates the changes in', 'the figure for', 'On balance,'],
-    9: ['illustrates how', 'are distributed', 'On balance,'],
-    10: ['the changes in', 'During this period,', 'On balance,'],
-    11: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'the two images highlight', 'On balance,'],
-    12: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'On balance,'],
-    13: ['The cartoon above depicts', 'while the chart below clearly illustrates the changes in', 'the materials highlight', 'On balance,'],
-    14: ['the figure for', 'On balance,'],
-    15: ['The two pie charts above clearly illustrate how', 'On balance,'],
-    // 2026-12-09 首句套骨架后补（NO38 第三段是 In my view，非 On balance）
-    36: ['illustrates how', 'are distributed', 'On balance,'],
-    28: ['illustrate how', 'what lay behind the shift', 'On balance,'],
-    38: ['illustrate how', 'what lay behind the shift', 'In my view,'],
-    // 2027 预测新题：43 套动态单线骨架，44 双图静态分布 + In my view 第三段
-    43: ['illustrates the changes in'],
-    44: ['clearly illustrates how', 'are distributed', 'In my view,'],
+    6: ['presents the distribution of', 'To be specific', 'accounts for', 'is chosen by', 'make up', 'come last at', 'Notably,', 'tops the list', 'It is apparent from the statistics that', 'On balance,'],
+    7: ['illustrates the changes in', 'To be specific', 'despite a dip', 'the figure for', 'fluctuated, peaking at', 'overtook', 'regained the lead', 'On balance,'],
+    8: ['illustrates the changes in', 'To be specific', 'Meanwhile,', 'the figure for', 'On balance,'],
+    9: ['presents job-choice factors', 'accounting for the largest share', 'To be specific', 'Notably,', 'On balance,'],
+    10: ['the changes in', 'To be specific', 'On balance,'],
+    11: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'To be specific', 'the two images highlight', 'On balance,'],
+    12: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'To be specific', 'materials highlight', 'On balance,'],
+    13: ['The cartoon above depicts', 'while the chart below clearly illustrates the changes in', 'Meanwhile,', 'the materials highlight', 'On balance,'],
+    14: ['To be specific', 'the figure for', 'On balance,'],
+    15: ['The two pie charts above clearly illustrate how', 'To be specific', 'On balance,'],
+    // 2026-12-12 新骨架：静态列表用 presents the distribution / To be specific / Notably
+    36: ['presents the distribution of', 'To be specific', 'Notably,', 'It is apparent from the statistics that', 'On balance,'],
+    28: ['illustrate how', 'what lay behind the shift', 'To be specific', 'Notably,', 'On balance,'],
+    38: ['illustrate how', 'what lay behind the shift', 'To be specific', 'Notably,', 'In my view,'],
+    43: ['illustrates the changes in', 'To be specific', 'It is apparent from the statistics that'],
+    44: ['presents the distribution of', 'To be specific', 'Notably,', 'In my view,'],
   };
   let skelBad = [];
   Object.entries(skelNeed).forEach(([no, phrases]) => {

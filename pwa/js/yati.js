@@ -173,6 +173,23 @@ function ytMarkNums(html) {
    填槽＝每篇要换的数据和机制句。这里把骨架片段单独染色，句子剩下的成段实词
    自动判为填槽（浅琥珀），一眼能看出哪些字必须换掉。 */
 const YT_SKEL_SEGS = [
+    // 2026-12-12 按 PDF 重做骨架：静态引入 / To be specific / Notably / 开头末句总结
+    /\bpresents the distribution of\b/i,
+    /\bpresents job-choice factors\b/i,
+    /\baccounting for the largest share\b/i,
+    /\bTo be specific\b/i,
+    /\baccounts? for\b/i,
+    /\bis chosen by\b/i,
+    /\bare chosen by\b/i,
+    /\bmakes? up\b/i,
+    /\bNotably,/i,
+    /\btops? the list\b/i,
+    /\bIt is apparent from the statistics that\b/i,
+    /\bMeanwhile,/i,
+    /\billustrates? the (?:sharp )?changes in\b/i,
+    /\bduring which\b/i,
+    /\bduring the same period\b/i,
+    /\bshows? an increase of\b/i,
     // 首句：illustrates 后面的 how / the changes in 也是模板原样背的一部分，
     // 早期正则只标到 illustrates，把 how … distributed、the changes in 当成填槽漏掉了。
     /\bThe (?:[A-Za-z]+ )?(?:charts?|graphs?|table|pictures?|diagrams?) (?:above|below) clearly illustrates?(?: how| the (?:sharp )?changes in)?/i,
@@ -183,7 +200,7 @@ const YT_SKEL_SEGS = [
     /\bwhile the chart (?:above|below) clearly illustrates?(?: how| the (?:sharp )?changes in)?/i,
     /\b(?:is|are|was|were) distributed\b/i,       // 分布图收尾 how … is distributed（is/are/were 词形）
     /\bThe cartoon above depicts\b/i,            // 双图首句前半（NO11/12/13）
-    /\bthe (?:two )?(?:images|materials) highlight\b/i,  // Together, the two images/materials highlight …
+    /\b(?:the two images|these materials|the materials) highlight\b/i,  // Together, the two images/materials highlight …
     /\bthe figure for\b/i,                       // By contrast, the figure for …
     /\brespectively, while\b/i,                   // … respectively, while … comes last
     /\bThe (?:two |three )?(?:images|materials|pictures) (?:above )?(?:clearly )?(?:illustrate|highlight|show)/i,
