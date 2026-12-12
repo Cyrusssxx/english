@@ -173,14 +173,17 @@ function ytMarkNums(html) {
    填槽＝每篇要换的数据和机制句。这里把骨架片段单独染色，句子剩下的成段实词
    自动判为填槽（浅琥珀），一眼能看出哪些字必须换掉。 */
 const YT_SKEL_SEGS = [
-    // 2026-12-12 按两份 PDF 的公式1：总体描述（with … largest share）+ the percentages of … respectively + 社会现象
-    // 讲义 2026 英二例已注明：公式1 后半句 «Notably … tops the list» 与细节句重复，删掉；占比一个谓语，不逐项换动词。
+    // 2026-12-12 细节句定稿：前两项 … and … account for … respectively，第三项 makes up，末项 comes last at
+    // （respectively 只覆盖一组并列，三处占比词不重复；讲义 2026 英二例已删掉重复的 Notably … tops the list）
     /\bpresents the distribution of\b/i,
     /\bpresents job-choice factors\b/i,
     /\baccounting for the largest share\b/i,
     /\bTo be specific\b/i,
-    /\bthe (?:percentages|proportions|shares|participation rates?) of\b/i,
     /\baccounts? for\b/i,
+    /\bstands? at\b/i,
+    /\bmakes? up\b/i,
+    /\bcomes? last at\b/i,
+    /\bwhile\b/i,
     /\bIt is apparent from the statistics that\b/i,
     /\bMeanwhile,/i,
     /\billustrates? the (?:sharp )?changes in\b/i,
@@ -219,7 +222,7 @@ const YT_SKEL_SEGS = [
     /\bIn contrast,/i,
     /\bNevertheless,/i,
     /\bTogether,/i,
-    /\btakes? the lead\b/i,
+    /\btakes? the lead(?: at)?\b/i,
     /\baccounting for\b/i,
     /\bfollowed by\b/i,
     /\brespectively\b/i,

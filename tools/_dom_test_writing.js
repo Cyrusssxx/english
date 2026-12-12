@@ -122,6 +122,17 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         else pass(`${sid} 含双图骨架`);
     }
 
+    /* ---------- 静态细节句：respectively 只跟前两项，第三项换词，末项 comes last at ---------- */
+    const csSk = ((TPL.sections.find(x => x.id === 'chart_static') || {}).skeletons || [])[0] || {};
+    const csEn = csSk.en || '';
+    if (/the percentages of/.test(csEn)) fail('静态细节句仍是 the percentages of 一锅端');
+    else if (!/\{\{item1\}\} takes the lead at \{\{percent1\}\}, followed by \{\{item2\}\} and \{\{item3\}\} at \{\{percent2\}\} and \{\{percent3\}\} respectively, while \{\{item4\}\} comes last at \{\{percent4\}\}/.test(csEn))
+        fail('静态细节句结构不符: ' + csEn);
+    else pass('静态细节句：首项 takes the lead / 后两项 respectively / 末项 comes last at');
+    const detAlt = (csSk.sents_alt || []).find(x => x.idx === 1);
+    if (!detAlt || detAlt.alts.length < 3) fail('静态细节句缺整句替换池（idx 1）');
+    else pass(`静态细节句挂 ${detAlt.alts.length} 条整句替换（换占比词 + 换衔接词）`);
+
     /* ---------- 场景绑定句：「专用·X」徽标 ---------- */
     const scoped = [...card.querySelectorAll('.wr-scope')];
     const wantScope = (p2.sentences || []).filter(s => s.scope).length;

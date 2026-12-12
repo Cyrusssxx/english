@@ -76,6 +76,24 @@ for (let no = 6; no <= 15; no++) {
 }
 if (badChart.length) fail('图表骨架不符: ' + JSON.stringify(badChart.slice(0, 4)));
 else pass('NO6–15 图表类：首段 clearly illustrates + P2 引入句/Primary/Equally 全部就位，无旧衔接词');
+
+/* 静态细节句（2026-12-12 用户定）：首项 takes the lead，后两项 followed by … respectively，末项 comes last at。 */
+const STATIC_NOS = [6, 9, 27, 29, 34, 35, 36, 37, 44];
+const RESPAIR_NOS = [6, 9, 29, 34, 35, 36, 37];   // 四项/五项题：后两项必须 respectively 成对
+const badDetail = [];
+STATIC_NOS.forEach(no => {
+  const it = flat.find(x => x.no === no);
+  const s1 = ((it && it.blocks[0].sents.find(x => x.en.startsWith('To be specific'))) || {}).en || '';
+  if (!s1) { badDetail.push([no, '缺 To be specific 细节句']); return; }
+  if (/the percentages of/.test(s1)) badDetail.push([no, '仍是 the percentages of 一锅端']);
+  if (!/takes? the lead at/.test(s1)) badDetail.push([no, '首项未用 take(s) the lead at']);
+  if (!/followed by/.test(s1)) badDetail.push([no, '缺讲义衔接词 followed by']);
+  if (!/comes? last at/.test(s1)) badDetail.push([no, '末项未用 come(s) last at']);
+  if (RESPAIR_NOS.includes(no) && !/\d+% and \d+% respectively/.test(s1))
+    badDetail.push([no, 'respectively 未跟后两项成对']);
+});
+if (badDetail.length) fail('静态细节句结构不符: ' + JSON.stringify(badDetail.slice(0, 4)));
+else pass('9 篇静态范文细节句：首项 take(s) the lead / 后两项 respectively / 末项 come(s) last at');
 // 2026-11-21 起：10 篇第三段首尾句全部按题材定制，不再把模板骨架句整句抄进范文。
 // 首句守三条：①On balance 起句 ②十篇互不相同（禁止复制粘贴）③不含模板套话
 //（this is a positive trend / a pattern / praise or blame；原文的 We should bear in mind 也算套话）。

@@ -266,9 +266,9 @@
    "group": "大作文 · 第一段（图表描述）",
    "title": "静态图表第一段",
    "subtitle": "适用：饼图 / 柱状图的占比分布（只比比例，没有时间变化）；总体描述 → the percentages of … account for … respectively → 社会现象",
-   "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share. To be specific, the percentages of {{item1}}, {{item2}}, {{item3}} and {{item4}} account for {{percent1}}, {{percent2}}, {{percent3}} and {{percent4}} respectively. It is apparent from the statistics that {{phenomenon}}.",
-   "cn": "上述 {{chart}} 图呈现了 {{year}} 年 {{topic}} 的分布，其中 {{item1}} 占比最高。具体而言，{{item1}}、{{item2}}、{{item3}} 和 {{item4}} 的占比分别为 {{percent1}}、{{percent2}}、{{percent3}} 和 {{percent4}}。从这些数据可以明显看出，{{phenomenon}}。",
-   "note": "三句一条线：总体描述用 with 点出最大项 → To be specific，the percentages of A, B, C and D account for … respectively 一次列完 → It is apparent from the statistics that + 社会现象收束。讲义公式1 的后半句 Notably … tops the list 与细节句数字重复，2026 英二例已注明删除，这里不再写；占比也不再逐项换动词，respectively 只跟一个复数谓语。",
+   "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share. To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}. It is apparent from the statistics that {{phenomenon}}.",
+   "cn": "上述 {{chart}} 图呈现了 {{year}} 年 {{topic}} 的分布，其中 {{item1}} 占比最高。具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。从这些数据可以明显看出，{{phenomenon}}。",
+   "note": "三句一条线：总体描述用 with 点出最大项 → To be specific 后「首项 takes the lead at … / 后两项 followed by … and … at … respectively / 末项 comes last at …」→ It is apparent from the statistics that + 社会现象收束。respectively 只跟后两项一组并列，四项一起挂或每项都 account for 都会读着重复；讲义公式1 后半句 Notably … tops the list 与细节句数字重复，2026 英二例已注明删除，这里不再写。",
    "sentences": [
     {
      "en": "Taken together, the three largest items make up {{percent total}}.",
@@ -336,39 +336,15 @@
       "trans"
      ],
      [
-      ", the percentages of ",
-      "p"
+      ", ",
+      ""
      ],
      [
       "{{item1}}",
       "t"
      ],
      [
-      ", ",
-      ""
-     ],
-     [
-      "{{item2}}",
-      "t"
-     ],
-     [
-      ", ",
-      ""
-     ],
-     [
-      "{{item3}}",
-      "t"
-     ],
-     [
-      " and ",
-      "p"
-     ],
-     [
-      "{{item4}}",
-      "t"
-     ],
-     [
-      " account for ",
+      " takes the lead at ",
       "p"
      ],
      [
@@ -376,19 +352,27 @@
       "o"
      ],
      [
-      ", ",
-      ""
+      ", followed by ",
+      "trans"
+     ],
+     [
+      "{{item2}}",
+      "t"
+     ],
+     [
+      " and ",
+      "p"
+     ],
+     [
+      "{{item3}}",
+      "t"
+     ],
+     [
+      " at ",
+      "p"
      ],
      [
       "{{percent2}}",
-      "o"
-     ],
-     [
-      ", ",
-      ""
-     ],
-     [
-      "{{percent3}}",
       "o"
      ],
      [
@@ -396,12 +380,28 @@
       "p"
      ],
      [
-      "{{percent4}}",
+      "{{percent3}}",
       "o"
      ],
      [
       " respectively",
       "p"
+     ],
+     [
+      ", while ",
+      "trans"
+     ],
+     [
+      "{{item4}}",
+      "t"
+     ],
+     [
+      " comes last at ",
+      "p"
+     ],
+     [
+      "{{percent4}}",
+      "o"
      ],
      [
       ".",
@@ -437,16 +437,20 @@
      "具体而言"
     ],
     [
-     "the percentages of",
-     "…的占比（主语）"
+     "takes the lead at",
+     "以…位居首位"
     ],
     [
-     "account for",
-     "（复数主语）占"
+     "followed by",
+     "其后是"
     ],
     [
      "respectively",
-     "分别"
+     "分别（只跟后两项）"
+    ],
+    [
+     "comes last at",
+     "以…位居末位"
     ],
     [
      "It is apparent from the statistics that",
@@ -457,17 +461,19 @@
     "presents the distribution of": "shows the distribution of / reveals the distribution of",
     "accounting for the largest share": "taking the largest share / topping the list",
     "To be specific": "Specifically / More specifically",
-    "the percentages of": "the proportions of / the shares of",
-    "account for": "make up / constitute",
-    "respectively": "respectively / separately"
+    "takes the lead at": "ranks first at / tops the list at",
+    "followed by": "trailed by / with … next",
+    "respectively": "respectively / separately",
+    "comes last at": "lags behind at / brings up the rear at",
+    "while": "whereas / and meanwhile"
    },
-   "demo": "The bar chart above presents the distribution of students' gains from a labor practice course, with acquiring relevant knowledge accounting for the largest share. To be specific, the percentages of acquiring relevant knowledge, improving practical skills, feeling comfortable and enhancing cooperation account for 91.3%, 84.8%, 54.4% and 32.6% respectively. It is apparent from the statistics that acquiring relevant knowledge is what students value most.",
+   "demo": "The bar chart above presents the distribution of students' gains from a labor practice course, with acquiring relevant knowledge accounting for the largest share. To be specific, acquiring relevant knowledge takes the lead at 91.3%, followed by improving practical skills and feeling comfortable at 84.8% and 54.4% respectively, while enhancing cooperation comes last at 32.6%. It is apparent from the statistics that acquiring relevant knowledge is what students value most.",
    "skeletons": [
     {
      "label": "① 占比分布（标准静态）",
      "years": "2012 · 2015 · 2016 · 2018 · 2020 · 2021 · 2024 · 2025 · 2026",
-     "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share. To be specific, the percentages of {{item1}}, {{item2}}, {{item3}} and {{item4}} account for {{percent1}}, {{percent2}}, {{percent3}} and {{percent4}} respectively. It is apparent from the statistics that {{phenomenon}}.",
-     "cn": "上述 {{chart}} 图呈现了 {{year}} 年 {{topic}} 的分布，其中 {{item1}} 占比最高。具体而言，{{item1}}、{{item2}}、{{item3}} 和 {{item4}} 的占比分别为 {{percent1}}、{{percent2}}、{{percent3}} 和 {{percent4}}。从这些数据可以明显看出，{{phenomenon}}。",
+     "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share. To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图呈现了 {{year}} 年 {{topic}} 的分布，其中 {{item1}} 占比最高。具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -505,39 +511,15 @@
         "trans"
        ],
        [
-        ", the percentages of ",
-        "p"
+        ", ",
+        ""
        ],
        [
         "{{item1}}",
         "t"
        ],
        [
-        ", ",
-        ""
-       ],
-       [
-        "{{item2}}",
-        "t"
-       ],
-       [
-        ", ",
-        ""
-       ],
-       [
-        "{{item3}}",
-        "t"
-       ],
-       [
-        " and ",
-        "p"
-       ],
-       [
-        "{{item4}}",
-        "t"
-       ],
-       [
-        " account for ",
+        " takes the lead at ",
         "p"
        ],
        [
@@ -545,19 +527,27 @@
         "o"
        ],
        [
-        ", ",
-        ""
+        ", followed by ",
+        "trans"
+       ],
+       [
+        "{{item2}}",
+        "t"
+       ],
+       [
+        " and ",
+        "p"
+       ],
+       [
+        "{{item3}}",
+        "t"
+       ],
+       [
+        " at ",
+        "p"
        ],
        [
         "{{percent2}}",
-        "o"
-       ],
-       [
-        ", ",
-        ""
-       ],
-       [
-        "{{percent3}}",
         "o"
        ],
        [
@@ -565,12 +555,28 @@
         "p"
        ],
        [
-        "{{percent4}}",
+        "{{percent3}}",
         "o"
        ],
        [
         " respectively",
         "p"
+       ],
+       [
+        ", while ",
+        "trans"
+       ],
+       [
+        "{{item4}}",
+        "t"
+       ],
+       [
+        " comes last at ",
+        "p"
+       ],
+       [
+        "{{percent4}}",
+        "o"
        ],
        [
         ".",
@@ -599,12 +605,35 @@
       "the percentages of": "the proportions of / the shares of",
       "account for": "make up / constitute"
      },
-     "demo": "The bar chart above presents the distribution of students' gains from a labor practice course, with acquiring relevant knowledge accounting for the largest share. To be specific, the percentages of acquiring relevant knowledge, improving practical skills, feeling comfortable and enhancing cooperation account for 91.3%, 84.8%, 54.4% and 32.6% respectively. It is apparent from the statistics that acquiring relevant knowledge is what students value most.",
+     "demo": "The bar chart above presents the distribution of students' gains from a labor practice course, with acquiring relevant knowledge accounting for the largest share. To be specific, acquiring relevant knowledge takes the lead at 91.3%, followed by improving practical skills and feeling comfortable at 84.8% and 54.4% respectively, while enhancing cooperation comes last at 32.6%. It is apparent from the statistics that acquiring relevant knowledge is what students value most.",
      "sents_alt": [
+      {
+       "idx": 1,
+       "tag": "细节句 · 占比词与衔接替换",
+       "tips": "首项 takes the lead at，后两项用 followed by … and … at … respectively 合并，末项 comes last at 收尾；respectively 只跟后两项，别四项一起挂。",
+       "alts": [
+        {
+         "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+         "cn": "标准版：首项 takes the lead at，后两项 followed by … respectively，末项 comes last at。"
+        },
+        {
+         "en": "Specifically, {{item1}} ranks first at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, whereas {{item4}} lags behind at {{percent4}}.",
+         "cn": "换开头与末项动词：ranks first at / lags behind at，respectively 仍只跟后两项。"
+        },
+        {
+         "en": "More specifically, {{item1}} tops the list at {{percent1}}, with {{item2}} and {{item3}} standing at {{percent2}} and {{percent3}} respectively, while {{item4}} brings up the rear at {{percent4}}.",
+         "cn": "讲义原词版：tops the list at / standing at / brings up the rear at。"
+        },
+        {
+         "en": "To be specific, {{item1}} accounts for the largest share at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while only {{percent4}} choose {{item4}}.",
+         "cn": "末项改成「只有 …% 选择」的写法，适合最后一项占比很低的题。"
+        }
+       ]
+      },
       {
        "idx": 2,
        "tag": "开头总结句 · 填槽池",
-       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。占比动词按 account for / is chosen by / make up / at 轮换。",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。",
        "alts": [
         {
          "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
@@ -637,8 +666,8 @@
     {
      "label": "② 双图 · 漫画 + 图表",
      "years": "NO11 无障碍 / NO12 急救（漫画给场景、图表给占比）",
-     "en": "The cartoon above depicts {{scene}}, while the {{chart}} chart below presents the distribution of {{topic}} in {{year}}. To be specific, the percentages of {{item1}}, {{item2}}, {{item3}} and {{item4}} account for {{percent1}}, {{percent2}}, {{percent3}} and {{percent4}} respectively. It is apparent from the statistics that {{phenomenon}}.",
-     "cn": "漫画描绘了 {{scene}}，下方的 {{chart}} 图则呈现了 {{year}} 年 {{topic}} 的分布。具体而言，{{item1}}、{{item2}}、{{item3}} 和 {{item4}} 的占比分别为 {{percent1}}、{{percent2}}、{{percent3}} 和 {{percent4}}。从这些数据可以明显看出，{{phenomenon}}。",
+     "en": "The cartoon above depicts {{scene}}, while the {{chart}} chart below presents the distribution of {{topic}} in {{year}}. To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "漫画描绘了 {{scene}}，下方的 {{chart}} 图则呈现了 {{year}} 年 {{topic}} 的分布。具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -680,39 +709,15 @@
         "trans"
        ],
        [
-        ", the percentages of ",
-        "p"
+        ", ",
+        ""
        ],
        [
         "{{item1}}",
         "t"
        ],
        [
-        ", ",
-        ""
-       ],
-       [
-        "{{item2}}",
-        "t"
-       ],
-       [
-        ", ",
-        ""
-       ],
-       [
-        "{{item3}}",
-        "t"
-       ],
-       [
-        " and ",
-        "p"
-       ],
-       [
-        "{{item4}}",
-        "t"
-       ],
-       [
-        " account for ",
+        " takes the lead at ",
         "p"
        ],
        [
@@ -720,19 +725,27 @@
         "o"
        ],
        [
-        ", ",
-        ""
+        ", followed by ",
+        "trans"
+       ],
+       [
+        "{{item2}}",
+        "t"
+       ],
+       [
+        " and ",
+        "p"
+       ],
+       [
+        "{{item3}}",
+        "t"
+       ],
+       [
+        " at ",
+        "p"
        ],
        [
         "{{percent2}}",
-        "o"
-       ],
-       [
-        ", ",
-        ""
-       ],
-       [
-        "{{percent3}}",
         "o"
        ],
        [
@@ -740,12 +753,28 @@
         "p"
        ],
        [
-        "{{percent4}}",
+        "{{percent3}}",
         "o"
        ],
        [
         " respectively",
         "p"
+       ],
+       [
+        ", while ",
+        "trans"
+       ],
+       [
+        "{{item4}}",
+        "t"
+       ],
+       [
+        " comes last at ",
+        "p"
+       ],
+       [
+        "{{percent4}}",
+        "o"
        ],
        [
         ".",
@@ -774,12 +803,35 @@
       "the percentages of": "the proportions of / the shares of",
       "account for": "make up / constitute"
      },
-     "demo": "The cartoon above depicts capped graduates flying back to China, while the chart below presents the distribution of their purposes of returning. To be specific, the percentages of seeking better opportunities, joining family businesses, contributing to local development and pursuing academic work account for 42%, 27%, 19% and 12% respectively. It is apparent from the statistics that most graduates return for better career opportunities.",
+     "demo": "The cartoon above depicts capped graduates flying back to China, while the chart below presents the distribution of their purposes of returning. To be specific, acquiring relevant knowledge takes the lead at 91.3%, followed by improving practical skills and feeling comfortable at 84.8% and 54.4% respectively, while enhancing cooperation comes last at 32.6%. It is apparent from the statistics that most graduates return for better career opportunities.",
      "sents_alt": [
+      {
+       "idx": 1,
+       "tag": "细节句 · 占比词与衔接替换",
+       "tips": "首项 takes the lead at，后两项用 followed by … and … at … respectively 合并，末项 comes last at 收尾；respectively 只跟后两项，别四项一起挂。",
+       "alts": [
+        {
+         "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+         "cn": "标准版：首项 takes the lead at，后两项 followed by … respectively，末项 comes last at。"
+        },
+        {
+         "en": "Specifically, {{item1}} ranks first at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, whereas {{item4}} lags behind at {{percent4}}.",
+         "cn": "换开头与末项动词：ranks first at / lags behind at，respectively 仍只跟后两项。"
+        },
+        {
+         "en": "More specifically, {{item1}} tops the list at {{percent1}}, with {{item2}} and {{item3}} standing at {{percent2}} and {{percent3}} respectively, while {{item4}} brings up the rear at {{percent4}}.",
+         "cn": "讲义原词版：tops the list at / standing at / brings up the rear at。"
+        },
+        {
+         "en": "To be specific, {{item1}} accounts for the largest share at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while only {{percent4}} choose {{item4}}.",
+         "cn": "末项改成「只有 …% 选择」的写法，适合最后一项占比很低的题。"
+        }
+       ]
+      },
       {
        "idx": 2,
        "tag": "开头总结句 · 填槽池",
-       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。占比动词按 account for / is chosen by / make up / at 轮换。",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面按题目换成一句「社会现象」总结；不重复百分比。",
        "alts": [
         {
          "en": "It is apparent from the statistics that travel offers both the pleasure of sightseeing and an escape from stress.",
@@ -2164,6 +2216,22 @@
      "cn": "{{item1}} 从 {{num1}} 升到 {{num2}}，与整体趋势一致。",
      "freq": 3,
      "tag": "数据回扣",
+     "fit": 0,
+     "cat": "万能逻辑"
+    },
+    {
+     "en": "Another driving factor is that entertainment allows people to {{escape}} intense work or study.",
+     "cn": "另一个推动因素是，娱乐能让人{{escape}}紧张的工作或学习。",
+     "freq": 3,
+     "tag": "娱乐抽身",
+     "fit": 0,
+     "cat": "社会与人口"
+    },
+    {
+     "en": "Therefore, these data indicate that most young people choose {{mode1}} rather than {{mode2}}.",
+     "cn": "因此，这些数据表明，大多数年轻人选择{{mode1}}而非{{mode2}}。",
+     "freq": 3,
+     "tag": "数据回扣·定性",
      "fit": 0,
      "cat": "万能逻辑"
     },
