@@ -38,10 +38,10 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   if (src.meta.topics !== 11 || src.meta.entries !== 372 || src.meta.exercises !== 33
       || src.meta.customTopics !== undefined || src.meta.customEntries !== 246 || src.meta.addedEntries !== 9) fail('数据规模 ' + JSON.stringify(src.meta));
   else pass('数据 11 主题 / 372 词句（自有 246 + 新增 9）/ 33 仿写题');
-  if (!/11 个主题 · 372 条词句（含自有 246）（新增 9）/.test(d.getElementById('exSubtitle').textContent)) fail('页头统计未随数据更新: ' + d.getElementById('exSubtitle').textContent);
-  else pass('页头统计由数据驱动');
-  if (d.querySelectorAll('#exTopic option').length !== 12 || d.querySelectorAll('#exSource option').length !== 6 || d.querySelectorAll('#prLevel option').length !== 4) fail('下拉选项数异常');
-  else pass('主题下拉 12 项 / 来源下拉 6 项 / 类型下拉 4 项');
+  if (!/11 个主题 · 372 条词句（含自有 246）（新增 9） · 33 道精编仿写 \+ 372 句范句仿写/.test(d.getElementById('exSubtitle').textContent)) fail('页头统计未随数据更新: ' + d.getElementById('exSubtitle').textContent);
+  else pass('页头统计由数据驱动（含全量范句仿写）');
+  if (d.querySelectorAll('#exTopic option').length !== 12 || d.querySelectorAll('#exSource option').length !== 6 || d.querySelectorAll('#prLevel option').length !== 5) fail('下拉选项数异常');
+  else pass('主题下拉 12 项 / 来源下拉 6 项 / 类型下拉 5 项（含整句仿写）');
   if ([...d.querySelectorAll('#exTopic option')].some(o => /^m[123]$/.test(o.value))) fail('仍存在单独的自有主题');
   else pass('自有句未单开分类');
 
@@ -114,16 +114,59 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
       fail('词句练习页仍残留导出/导入按钮');
   } else pass('词句练习页无独立导出/导入按钮（统一走首页备份）');
 
-  // 4. 仿写练习：题数 / 切题 / 草稿留存 / 参考写法
+  // 4. 仿写练习：全量题池 / 收藏筛选 / 切题 / 草稿留存 / 参考写法
   win.exSwitchTab('practice');
   if (d.getElementById('exPractice').hidden || !d.getElementById('exLibrary').hidden) fail('标签切换失败');
   else pass('标签切换：句子仿写');
-  if (!d.getElementById('prCount').textContent.includes('33')) fail('仿写题数 ' + d.getElementById('prCount').textContent);
-  else pass('仿写题 33 道');
-  const card = d.querySelector('#prCard .ex-pr');
-  if (!card || !card.querySelector('.ex-ref-row') || !card.querySelector('.ex-checks li')) fail('仿写卡片字段不全');
+  const pool = win.EX_PRACTICE_POOL();
+  if (!pool || pool.length !== 405) fail('仿写题池 ' + (pool && pool.length) + ' 条（应 33 + 372 = 405）');
+  else pass('仿写题池覆盖全部句子：33 精编 + 372 范句');
+  if (!d.getElementById('prCount').textContent.includes('405')) fail('仿写题数 ' + d.getElementById('prCount').textContent);
+  else pass('仿写默认题数 405 条');
+  let card = d.querySelector('#prCard .ex-pr');
+  if (!card || !card.querySelector('.ex-pr-task') || !card.querySelector('.ex-pr-pattern') ||
+      !card.querySelector('.ex-ref-row') || !card.querySelector('.ex-checks li')) fail('仿写卡片字段不全');
   else pass('仿写卡片：任务/句式/范句/参考/自查齐全');
-  const firstId = card.dataset.id;
+  if (!card.querySelector('button[data-act="prfav"]')) fail('仿写卡片缺收藏按钮');
+  else pass('仿写卡片支持直接收藏');
+
+  // 只看收藏：词库里收藏的那条范句要能直接在仿写里筛出
+  const favKey = JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]')[0];
+  const favEntry = src.topics.reduce((acc, t) => acc.concat(t.entries.map(e => ({ t, e }))), [])
+    .find(o => o.e.en + '|' + o.e.zh === favKey);
+  d.getElementById('prFavOnly').checked = true;
+  d.getElementById('prFavOnly').dispatchEvent(new win.Event('change', { bubbles: true }));
+  if (!favEntry) fail('找不到收藏对应的词句');
+  else if (!d.getElementById('prCount').textContent.includes('1 条')) fail('仿写只看收藏题数异常: ' + d.getElementById('prCount').textContent);
+  else if (d.querySelector('#prCard .ex-pr').dataset.id !== 'lib:' + favEntry.t.id + ':' + (favEntry.e._pid || 1)) fail('收藏筛选未定位到对应范句');
+  else pass('仿写只看收藏：筛出词库收藏的范句');
+  d.getElementById('prFavOnly').checked = false;
+  d.getElementById('prFavOnly').dispatchEvent(new win.Event('change', { bubbles: true }));
+
+  // 仿写卡片收藏可写回同一份收藏，取消收藏不影响原有数据
+  card = d.querySelector('#prCard .ex-pr');
+  click(card.querySelector('button[data-act="prfav"]'));
+  if (JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]').length !== 2) fail('仿写卡片收藏未写入');
+  else pass('仿写卡片收藏写入同一份收藏');
+  click(d.querySelector('#prCard .ex-pr button[data-act="prfav"]'));
+  if (JSON.parse(win.localStorage.getItem('ex_fav_v1') || '[]').length !== 1) fail('仿写卡片取消收藏失败');
+  else pass('仿写卡片可取消收藏');
+
+  // 类型 / 主题筛选
+  d.getElementById('prLevel').value = '整句仿写';
+  d.getElementById('prLevel').dispatchEvent(new win.Event('change', { bubbles: true }));
+  if (!d.getElementById('prCount').textContent.includes('372')) fail('整句仿写筛选失败: ' + d.getElementById('prCount').textContent);
+  else pass('类型筛选：整句仿写 372 条');
+  d.getElementById('prLevel').value = '';
+  d.getElementById('prLevel').dispatchEvent(new win.Event('change', { bubbles: true }));
+  d.getElementById('prTopic').value = '3';
+  d.getElementById('prTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
+  if (!d.getElementById('prCount').textContent.includes('31')) fail('仿写主题筛选失败: ' + d.getElementById('prCount').textContent);
+  else pass('仿写主题筛选：健康生活 31 条（含 28 句范句）');
+  d.getElementById('prTopic').value = '';
+  d.getElementById('prTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
+
+  const firstId = d.querySelector('#prCard .ex-pr').dataset.id;
   const ta = d.getElementById('prAnswer');
   ta.value = 'My own answer.';
   ta.dispatchEvent(new win.Event('input', { bubbles: true }));
@@ -132,10 +175,6 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   else pass('回写草稿按题号保存');
   click(d.getElementById('prPrev'));
   if (d.getElementById('prAnswer').value !== 'My own answer.') fail('草稿未恢复'); else pass('切回题目恢复草稿');
-  d.getElementById('prTopic').value = '3';
-  d.getElementById('prTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
-  if (!d.getElementById('prCount').textContent.includes('3')) fail('仿写主题筛选失败: ' + d.getElementById('prCount').textContent);
-  else pass('仿写主题筛选：3 道');
 
   // 5. 顶栏入口覆盖率
   const pages = fs.readdirSync(PWA).filter(f =>

@@ -13,8 +13,10 @@
     ];
     let EX = null;
     let favs = new Set();
+    let prPool = [];
     let prList = [];
     let prIdx = 0;
+    const SENT_LEVEL = '整句仿写';
 
     const $ = id => document.getElementById(id);
 
@@ -126,14 +128,55 @@
         else { favs.add(key); say('已收藏'); }
         try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch (e) { /* 隐私模式忽略 */ }
         exRenderLibrary();
+        if ($('exPractice') && !$('exPractice').hidden) {
+            prSaveDraft();
+            exRenderPractice();
+        }
     }
 
     // ── 句子仿写 ─────────────────────────────────────────
+    // 题池 = 33 道精编仿写 + 词库全部例句（每条词句都能仿写）
+    function buildPracticePool() {
+        const items = (EX.exercises || []).map(x => Object.assign({}, x, {
+            kind: 'exercise',
+            favKey: 'ex:' + x.id
+        }));
+        (EX.topics || []).forEach(t => {
+            (t.entries || []).forEach((e, i) => {
+                const model = String(e.example || '').trim();
+                if (!model) return;
+                items.push({
+                    id: 'lib:' + t.id + ':' + (e._pid || i + 1),
+                    topicId: t.id,
+                    kind: 'entry',
+                    level: SENT_LEVEL,
+                    title: e.en || model,
+                    task: '仿照范句，用「' + e.en + '」（' + e.zh + '）写一句自己的英文。',
+                    pattern: model,
+                    model: model,
+                    modelZh: e.exampleZh || '',
+                    role: e.role || '',
+                    source: sourceOf(e),
+                    favKey: favKey(e),
+                    checks: [
+                        '是否用上了「' + e.en + '」？',
+                        '句子结构是否与范句一致？',
+                        '时态、单复数和拼写是否正确？'
+                    ]
+                });
+            });
+        });
+        return items;
+    }
+
     function prFiltered() {
         const topic = $('prTopic').value;
         const level = $('prLevel').value;
-        return (EX.exercises || []).filter(x =>
-            (!topic || x.topicId === topic) && (!level || x.level === level));
+        const onlyFav = $('prFavOnly') && $('prFavOnly').checked;
+        return prPool.filter(x =>
+            (!topic || x.topicId === topic) &&
+            (!level || x.level === level) &&
+            (!onlyFav || favs.has(x.favKey)));
     }
 
     function prSaveDraft() {
@@ -146,7 +189,7 @@
         if (!EX || !$('prCard')) return;
         prList = prFiltered();
         if (prIdx >= prList.length) prIdx = 0;
-        $('prCount').textContent = '共 ' + prList.length + ' 道';
+        $('prCount').textContent = '共 ' + prList.length + ' 条';
         $('prPos').textContent = prList.length ? (prIdx + 1) + ' / ' + prList.length : '0 / 0';
         const box = $('prCard');
         if (!prList.length) {
@@ -157,19 +200,28 @@
         let draft = '';
         try { draft = localStorage.getItem(DRAFT_PREFIX + x.id) || ''; } catch (e) { /* 忽略 */ }
         const t = topicById(x.topicId);
+        const isEntry = x.kind === 'entry';
+        const starred = favs.has(x.favKey);
+        const modelRow = isEntry ? '' :
+            '<p class="ex-ref-row"><b>范句：</b><span lang="en">' + esc(x.model) + '</span></p>';
+        const refRow = x.reference
+            ? '<p class="ex-ref-row"><b>参考写法：</b><span lang="en">' + esc(x.reference) + '</span></p>'
+            : (x.modelZh ? '<p class="ex-ref-row"><b>范句译文：</b><span>' + esc(x.modelZh) + '</span></p>' : '');
         box.innerHTML = '<article class="ex-pr" data-id="' + esc(x.id) + '">' +
             '<div class="ex-pr-head"><span class="ex-pr-level">' + esc(x.level) + '</span>' +
-            '<h3>' + esc(x.title) + '</h3><span class="ex-pr-topic">' + esc(t ? t.title : '') + '</span></div>' +
+            '<h3>' + esc(x.title) + '</h3><span class="ex-pr-topic">' + esc(t ? t.title : '') + '</span>' +
+            '<button type="button" class="ex-icon' + (starred ? ' on' : '') + '" data-act="prfav" data-key="' +
+            esc(x.favKey) + '" title="收藏这句">' + (starred ? '★' : '☆') + '</button></div>' +
             '<p class="ex-pr-task"><b>仿写任务：</b>' + esc(x.task) + '</p>' +
-            '<p class="ex-pr-pattern"><b>句式：</b>' + esc(x.pattern) + '</p>' +
+            '<p class="ex-pr-pattern"><b>' + (isEntry ? '范句：' : '句式：') + '</b>' + esc(x.pattern) + '</p>' +
             '<label class="ex-pr-label" for="prAnswer">我的回写</label>' +
             '<textarea id="prAnswer" class="ex-pr-input" rows="5" maxlength="1000" lang="en" placeholder="按中文提示写一句英文…">' + esc(draft) + '</textarea>' +
             '<details class="ex-ref"><summary>查看参考写法与自查清单</summary>' +
-            '<p class="ex-ref-row"><b>范句：</b><span lang="en">' + esc(x.model) + '</span></p>' +
-            '<p class="ex-ref-row"><b>参考写法：</b><span lang="en">' + esc(x.reference) + '</span></p>' +
+            modelRow + refRow +
             '<ul class="ex-checks">' + (x.checks || []).map(c => '<li>' + esc(c) + '</li>').join('') + '</ul>' +
             '</details>' +
-            '<div class="ex-pr-actions"><button type="button" class="ex-btn" data-act="copyref">复制范句</button>' +
+            '<div class="ex-pr-actions"><button type="button" class="ex-btn" data-act="copyref" data-ref="' +
+            esc(x.reference || x.model) + '">复制范句</button>' +
             '<button type="button" class="ex-btn" data-act="copymine">复制我的仿写</button></div>' +
             '</article>';
     }
@@ -205,14 +257,14 @@
             const act = btn.dataset.act;
             if (act === 'copy' || act === 'copyref' || act === 'copymine') {
                 const row = btn.closest('.ex-item');
-                const card = btn.closest('.ex-pr');
                 const text = act === 'copy' ? (row && row.dataset.en)
-                    : act === 'copyref' ? (card && card.querySelector('.ex-ref-row span').textContent)
+                    : act === 'copyref' ? btn.dataset.ref
                         : ($('prAnswer') && $('prAnswer').value);
                 exCopy(text);
-            } else if (act === 'fav') {
+            } else if (act === 'fav' || act === 'prfav') {
                 const row = btn.closest('.ex-item');
-                if (row) exToggleFav(row.dataset.fav);
+                const key = act === 'fav' ? (row && row.dataset.fav) : btn.dataset.key;
+                exToggleFav(key);
             }
         });
         document.addEventListener('input', e => {
@@ -232,6 +284,7 @@
         });
         $('prTopic').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
         $('prLevel').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
+        if ($('prFavOnly')) $('prFavOnly').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
         $('prPrev').addEventListener('click', () => exMove(-1));
         $('prNext').addEventListener('click', () => exMove(1));
     }
@@ -246,13 +299,15 @@
             return;
         }
         favs = new Set(loadArr(FAV_KEY));
+        prPool = buildPracticePool();
         const m = EX.meta || {};
         const allEntries = (EX.topics || []).reduce((a, t) => a.concat(t.entries || []), []);
         if ($('exSubtitle')) {
             $('exSubtitle').textContent = (m.topics || EX.topics.length) + ' 个主题 · ' +
                 (m.entries || 0) + ' 条词句' + (m.customEntries ? '（含自有 ' + m.customEntries + '）' : '') +
                 (m.addedEntries ? '（新增 ' + m.addedEntries + '）' : '') +
-                ' · ' + (m.exercises || 0) + ' 道仿写题，全部离线可用';
+                ' · ' + (EX.exercises || []).length + ' 道精编仿写 + ' +
+                (prPool.length - (EX.exercises || []).length) + ' 句范句仿写，全部离线可用';
         }
         fillSelect($('exSource'), SOURCES.map(s => ({
             value: s.id,
@@ -260,13 +315,14 @@
         })), '全部来源');
         fillSelect($('exTopic'), EX.topics.map(t => ({ value: t.id, label: t.title })), '全部主题');
         fillSelect($('prTopic'), EX.topics.map(t => ({ value: t.id, label: t.title })), '全部主题');
-        fillSelect($('prLevel'), [...new Set(EX.exercises.map(x => x.level))].map(x => ({ value: x, label: x })), '全部类型');
+        fillSelect($('prLevel'), [...new Set(prPool.map(x => x.level))].map(x => ({ value: x, label: x })), '全部类型');
         exBind();
         exRenderLibrary();
         exRenderPractice();
     }
 
     window.EX_DATA = () => EX;
+    window.EX_PRACTICE_POOL = () => prPool;
     window.exRenderLibrary = exRenderLibrary;
     window.exRenderPractice = exRenderPractice;
     window.exSwitchTab = exSwitchTab;

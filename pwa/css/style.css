@@ -6303,6 +6303,7 @@ html.dark .ex-icon.on { color: #fbbf24; }
 .ex-pr-head h3 { font-size: 1.05rem; }
 .ex-pr-level { font-size: .7rem; color: var(--primary); background: var(--primary-soft); border-radius: 4px; padding: 2px 7px; }
 .ex-pr-topic { font-size: .78rem; color: var(--text-light); margin-left: auto; }
+.ex-pr-head .ex-icon { font-size: 1.15rem; padding: 3px 6px; }
 .ex-pr-task, .ex-pr-pattern { font-size: .94rem; margin-bottom: 6px; line-height: 1.7; }
 .ex-pr-pattern { color: var(--text-light); font-size: .84rem; }
 .ex-pr-label { display: block; font-size: .82rem; color: var(--text-light); margin: 12px 0 5px; }
