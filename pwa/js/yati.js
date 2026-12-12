@@ -173,16 +173,14 @@ function ytMarkNums(html) {
    填槽＝每篇要换的数据和机制句。这里把骨架片段单独染色，句子剩下的成段实词
    自动判为填槽（浅琥珀），一眼能看出哪些字必须换掉。 */
 const YT_SKEL_SEGS = [
-    // 2026-12-12 按 PDF 重做骨架：静态引入 / To be specific（第三项后 respectively）/ 开头末句总结
-    // 原 «Notably … tops the list» 与 To be specific 句数据完全重复，已删句，勿再加回。
+    // 2026-12-12 按两份 PDF 的公式1：总体描述（with … largest share）+ the percentages of … respectively + 社会现象
+    // 讲义 2026 英二例已注明：公式1 后半句 «Notably … tops the list» 与细节句重复，删掉；占比一个谓语，不逐项换动词。
     /\bpresents the distribution of\b/i,
     /\bpresents job-choice factors\b/i,
     /\baccounting for the largest share\b/i,
     /\bTo be specific\b/i,
+    /\bthe (?:percentages|proportions|shares|participation rates?) of\b/i,
     /\baccounts? for\b/i,
-    /\bis chosen by\b/i,
-    /\bare chosen by\b/i,
-    /\bmakes? up\b/i,
     /\bIt is apparent from the statistics that\b/i,
     /\bMeanwhile,/i,
     /\billustrates? the (?:sharp )?changes in\b/i,
@@ -201,7 +199,6 @@ const YT_SKEL_SEGS = [
     /\bThe cartoon above depicts\b/i,            // 双图首句前半（NO11/12/13）
     /\b(?:the two images|these materials|the materials) highlight\b/i,  // Together, the two images/materials highlight …
     /\bthe figure for\b/i,                       // By contrast, the figure for …
-    /\brespectively, while\b/i,                   // … respectively, while … comes last
     /\bThe (?:two |three )?(?:images|materials|pictures) (?:above )?(?:clearly )?(?:illustrate|highlight|show)/i,
     /\bThis phenomenon can be attributed to a combination of factors\./i,
     /\bPrimary among these is(?: that)?/i,
@@ -225,7 +222,6 @@ const YT_SKEL_SEGS = [
     /\btakes? the lead\b/i,
     /\baccounting for\b/i,
     /\bfollowed by\b/i,
-    /\bcomes? last at\b/i,
     /\brespectively\b/i,
     /\bThe findings therefore suggest(?: that)?/i,
     /\bThe figures (?:thus |therefore )?suggest(?: that)?/i,
