@@ -539,6 +539,22 @@
      "freq": 3,
      "tag": "通知致谢",
      "hidden": true
+    },
+    {
+     "en": "We are pleased to announce that {{topic}} will be held in our university.",
+     "cn": "我们很高兴地宣布，我校将举办{{topic}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "通知概况"
+    },
+    {
+     "en": "Attention all students interested in {{topic}} on campus!",
+     "cn": "校园里所有对{{topic}}感兴趣的同学请注意！",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "通知概况"
     }
    ]
   },
@@ -717,6 +733,37 @@
      "freq": 2,
      "tag": "来意·通知",
      "hidden": true
+    },
+    {
+     "en": "This notice is intended to introduce some details of {{topic}}.",
+     "cn": "本通知旨在介绍{{topic}}的一些细节。",
+     "ex": [
+      {
+       "en": "This notice is intended to introduce some details of this contest.",
+       "cn": "本通知旨在介绍本次比赛的一些细节。",
+       "src": "讲义范例"
+      }
+     ],
+     "tier": "ammo",
+     "must": false,
+     "freq": 3,
+     "tag": "通知目的"
+    },
+    {
+     "en": "This notice serves the purpose of introducing {{topic}}.",
+     "cn": "本通知的目的是介绍{{topic}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "通知目的"
+    },
+    {
+     "en": "The relevant matters are hereby notified as follows.",
+     "cn": "现将相关事宜通知如下。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 3,
+     "tag": "通知目的"
     },
     {
      "en": "I would like to introduce {{topic}} and invite you to {{join}} it.",
@@ -1393,7 +1440,8 @@
     "p2_notice_s3",
     "p2_notice_s4",
     "p3"
-   ]
+   ],
+   "note": "通知不写问候句：第一段＝① 通知概况（Please be informed of… / We are pleased to announce that…）＋② 通知目的（This notice is intended to introduce…）。标题居中写 NOTICE，落款写组织名，不写人名。"
   },
   {
    "id": "invite",
@@ -1944,9 +1992,9 @@
      "现将{{topic}}的安排通知如下。"
     ],
     [
-     "p1s2#2",
-     "The event is meant to give students a chance to grow, and everyone is encouraged to join in.",
-     "本次活动旨在给同学们一个成长的机会，欢迎踊跃参与。"
+     "p1s2#13",
+     "This notice is intended to introduce some details of {{topic}}.",
+     "本通知旨在介绍{{topic}}的一些细节。"
     ],
     [
      "p2s1#2",
@@ -1980,7 +2028,7 @@
     ]
    ],
    "cn_paras": [
-    "现将{{topic}}的安排通知如下。本次活动旨在给同学们一个成长的机会，欢迎踊跃参与。",
+    "现将{{topic}}的安排通知如下。本通知旨在介绍{{topic}}的一些细节。",
     "现将本次活动的具体安排通知如下。值得注意的一点是，{{topic}}将在{{time}}举行。全体{{audience}}均须出席。同样重要的是，议程涵盖{{content1}}、{{content2}}和{{content3}}。整场活动大约持续两个小时。最后，全体{{audience}}须遵守{{requirement}}。这能确保活动顺利进行。",
     "有意参与者请尽快{{expect}}，以便{{topic}}得到妥善安排。请据此安排好时间，准时到场。"
    ],
