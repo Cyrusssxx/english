@@ -85,8 +85,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!fb || fb.tagName !== 'SECTION') fail('功能句区不是默认展开的 section');
   if (fb && fb.querySelector('details:not([open])')) fail('功能句区内存在默认收起的 details');
   const db = d.getElementById('swDrillBlock');
-  if (!db || db.tagName !== 'DETAILS' || db.hasAttribute('open')) fail('第二段 50 句块未保持默认收起');
-  else pass('新卡片默认展开 / 第二段 50 句块仍默认收起');
+  if (!db || db.tagName !== 'DETAILS' || !db.hasAttribute('open')) fail('第二段 50 句块未默认展开');
+  else pass('新卡片默认展开 / 第二段 50 句块也默认展开');
 
   const toc = d.querySelector('#swTocList a[data-target="sw_func_p2"]');
   if (!toc) fail('悬浮目录缺第二段卡片入口');

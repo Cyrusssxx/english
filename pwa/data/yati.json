@@ -2987,7 +2987,7 @@
       },
       {
        "k": "p",
-       "v": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
+       "v": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers. This notice is intended to introduce the duties and the way to apply.",
        "sents": [
         {
          "en": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
@@ -3006,16 +3006,20 @@
            }
           ]
          }
+        },
+        {
+         "en": "This notice is intended to introduce the duties and the way to apply.",
+         "cn": "本通知旨在介绍岗位职责与报名方式。"
         }
        ]
       },
       {
        "k": "p",
-       "v": "One point worth noting is that applicants ought to be interested in local culture and communicate well. These qualities help volunteers guide visitors with confidence. Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist at events. The work is varied and never dull. Finally, volunteers will work from 9 a.m. to noon every Saturday in December. Applications from first-year students are also welcome. Training will be provided before the first shift so that everyone feels prepared.",
+       "v": "One point worth noting is that applicants ought to be interested in local culture and communicate well. Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist at events. Finally, volunteers will work from 9 a.m. to noon every Saturday in December. Applications from first-year students are also welcome. Training will be provided before the first shift so that everyone feels prepared.",
        "sents": [
         {
-         "en": "One point worth noting is that applicants ought to be interested in local culture and communicate well. These qualities help volunteers guide visitors with confidence.",
-         "cn": "值得注意的一点是，申请者应对当地文化有兴趣、善于沟通。这些特质能帮助志愿者自信地引导访客。",
+         "en": "One point worth noting is that applicants ought to be interested in local culture and communicate well.",
+         "cn": "值得注意的一点是，申请者应对当地文化有兴趣、善于沟通。",
          "swap": {
           "tag": "招募条件",
           "tips": "条件句用 Applicants should + 并列三项，简洁好读",
@@ -3032,8 +3036,8 @@
          }
         },
         {
-         "en": "Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist at events. The work is varied and never dull.",
-         "cn": "除此之外，入选志愿者将引导访客、介绍文化景点并协助活动。工作内容多样，不会枯燥。"
+         "en": "Beyond that, selected volunteers will guide visitors, introduce cultural attractions and assist at events.",
+         "cn": "除此之外，入选志愿者将引导访客、介绍文化景点并协助活动。"
         },
         {
          "en": "Finally, volunteers will work from 9 a.m. to noon every Saturday in December. Applications from first-year students are also welcome.",
@@ -3088,7 +3092,7 @@
        ]
       }
      ],
-     "words": 130,
+     "words": 128,
      "letterType": "notice",
      "letterTypeLabel": "通知"
     },

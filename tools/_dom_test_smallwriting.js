@@ -54,6 +54,28 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (starts.join(',') !== data.sentence50.groups.map(g => g.from).join(',')) fail('分组起始编号与数据不符: ' + starts.join(','));
   else pass('编号连续：' + starts.join(' / '));
 
+  // 2b. 默认展开 + 按信型自动填 {{topic}}，切型后整块同步
+  const outer = d.getElementById('swDrillBlock');
+  if (!outer || !outer.hasAttribute('open')) fail('第二段 50 句块未默认展开');
+  else pass('第二段 50 句块默认展开');
+  const typeBtns = [...d.querySelectorAll('#swDrill .sw-drill-type')];
+  if (typeBtns.length !== data.types.length) fail('信型填词条 ' + typeBtns.length + ' != ' + data.types.length);
+  else pass('信型填词条 ' + typeBtns.length + ' 个');
+  const t0 = data.types[0].id;
+  const def0 = (data.letters[t0] || {}).topic_def || {};
+  const topic0 = d.querySelector('#swDrill .sw-topic-ph');
+  if (!topic0 || topic0.textContent.trim() !== def0.en) fail('默认信型 topic 未填词: ' + (topic0 && topic0.textContent.trim()));
+  else pass('默认信型 {{topic}} 已填「' + def0.en + '」');
+  const adviceBtn = typeBtns.find(b => b.dataset.t === 'advice');
+  if (!adviceBtn) fail('缺建议信填词按钮');
+  else {
+    adviceBtn.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+    const defA = (data.letters.advice || {}).topic_def || {};
+    const topicA = d.querySelector('#swDrill .sw-topic-ph');
+    if (!topicA || topicA.textContent.trim() !== defA.en) fail('切到建议信后 topic 未同步: ' + (topicA && topicA.textContent.trim()));
+    else pass('切建议信：整块 {{topic}} 同步为「' + defA.en + '」');
+  }
+
   // 3. 中文默认隐藏、按钮可切换
   const box = d.getElementById('swDrill');
   if (!box || box.classList.contains('show-cn')) fail('中文默认未隐藏');

@@ -1093,6 +1093,7 @@ function swLetterInit() {
         swLetterTabs();
         swVariantTabs();
         swLetterRender();
+        swDrillRender();
     });
     const vbox = document.getElementById('swVarTabs');
     if (vbox) vbox.addEventListener('click', e => {
@@ -1248,7 +1249,6 @@ async function swInit() {
     swRenderLegend();
     swRenderSteps();
     swFuncRender();
-    swDrillRender();
     swDrillBind();
     swRenderStats();
     swRenderGuide();
@@ -1256,6 +1256,7 @@ async function swInit() {
     swSyncViewBtns();
     swRender();
     swLetterInit();
+    swDrillRender();
     swBind();
     swTocBind();
     swTocSpy();
@@ -1369,19 +1370,21 @@ if (typeof document !== 'undefined') {
 }
 
 /* ==================== 第二段 50 句 · 讲义高频句清单（背诵主入口） ====================
-   只读 tier=core/must 的句子，按「第一段 / 第二段 / 第三段」分类，段内保留细分小节。
-   纯展示：不写 swKeyMap、不挂 data-k，故不影响既有划词高亮/批注的键位。 */
+   只读 data.sentence50 的 9 组句子；占位符按当前信型的 topic_def / defs 自动填词
+   （用户点芯片选过的词优先）。纯展示：不写 swKeyMap、不挂 data-k。 */
 const SW_DRILL_CN_KEY = 'sw_drill_cn_v1';
 const SW_DRILL_FILL_KEY = 'sw_drill_fill_v1';
 let swDrillCn = false, swDrillFill = false;
 
 /** 把英文里的 {{token}} 变成可点填空（默认遮住，点开显示）；非填空态正常显示芯片 */
-function swDrillEn(en) {
+function swDrillEn(en, defs) {
+    const own = defs || {};
     return String(en == null ? '' : en).split(/(\{\{[^}]+\}\})/g).map(seg => {
         const m = /^\{\{([^}]+)\}\}$/.exec(seg);
         if (!m) return swEsc(seg);
         const tok = m[1];
-        const v = swFillValue(tok);
+        // 用户点芯片选的词 > 当前信型默认词 > 全局默认词
+        const v = swFillValue(tok) || own[tok] || (SW && SW.func_defaults && SW.func_defaults[tok]);
         const filled = !!(v && String(v.en || '').trim());
         const cls = 'sw-drill-ph sw-fill-ph' + (tok === 'topic' ? ' sw-topic-ph' : '') + (filled ? ' is-filled' : '');
         const title = filled
@@ -1410,9 +1413,19 @@ function swDrillRender() {
     const groups = swDrillGroups();
     const cnt = g => (g.subs ? g.subs.reduce((s, x) => s + x.rows.length, 0) : (g.rows || []).length);
     const total = groups.reduce((n, g) => n + cnt(g), 0);
-    let h = '<div class="sw-drill-sum">共 <b>' + total + '</b> 句 · 讲义 9 个功能组，第二段按题型挑 <b>2~3</b> 句塞进骨架，不必全背</div>';
+    const ty = (SW.types || []).find(x => x.id === swType) || {};
+    const L = (SW.letters || {})[swType] || {};
+    const td = L.topic_def;
+    let h = '<div class="sw-drill-sum">共 <b>' + total + '</b> 句 · 讲义 9 个功能组 · 当前题型 <b>'
+        + swEsc(ty.name || swType) + '</b>' + (td ? '，{{topic}}＝<b>' + swEsc(td.en) + '</b>' : '')
+        + ' · 第二段挑 <b>2~3</b> 句塞进骨架，不必全背</div>';
+    h += '<div class="sw-drill-ctrl sw-drill-types"><span>按信型填词：</span>'
+        + (SW.types || []).map(t => '<button type="button" class="sw-vbtn sw-drill-type'
+            + (t.id === swType ? ' on' : '') + '" data-t="' + swEsc(t.id) + '">' + swEsc(t.name) + '</button>').join('')
+        + '</div>';
+    const defs = swLetterDefs();
     h += groups.map(g => {
-        const subs = g.subs || [{ title: '', rows: g.rows || [], start: ((g.rows || [])[0] || {}).it }];
+        const subs = g.subs || [{ title: '', rows: g.rows || [] }];
         return '<details class="sw-drill-grp" open>'
             + '<summary><span class="sw-drill-gt">' + swEsc(g.title) + '</span>'
             + '<span class="sw-drill-gn">' + cnt(g) + ' 句</span></summary>'
@@ -1421,8 +1434,8 @@ function swDrillRender() {
                 return '<div class="sw-drill-sub">'
                     + (s.title ? '<div class="sw-drill-sub-t">' + swEsc(s.title) + '</div>' : '')
                     + '<ol class="sw-drill-list" start="' + start + '">' + s.rows.map(r => '<li class="sw-drill-line">'
-                        + '<div class="sw-drill-en">' + swDrillEn(r.it.en) + '</div>'
-                        + '<div class="sw-drill-cn">' + swPh(r.it.cn || '') + '</div>'
+                        + '<div class="sw-drill-en">' + swDrillEn(r.it.en, defs) + '</div>'
+                        + '<div class="sw-drill-cn">' + swPh(r.it.cn || '', defs) + '</div>'
                         + '</li>').join('') + '</ol></div>';
             }).join('')
             + '</details>';
@@ -1458,7 +1471,21 @@ function swDrillBind() {
     });
     const box = document.getElementById('swDrill');
     if (box) box.addEventListener('click', e => {
-        const ph = e.target.closest && e.target.closest('.sw-drill-ph');
+        if (!e.target.closest) return;
+        const tb = e.target.closest('.sw-drill-type');
+        if (tb) {
+            const t = tb.dataset.t;
+            if (!t || t === swType) return;
+            swType = t;
+            swVariant = '';
+            try { localStorage.setItem(SW_TYPE_KEY, swType); } catch (e2) { /* ignore */ }
+            swLetterTabs();
+            swVariantTabs();
+            swLetterRender();
+            swDrillRender();
+            return;
+        }
+        const ph = e.target.closest('.sw-drill-ph');
         if (ph && swDrillFill) ph.classList.toggle('on');
     });
     try { swDrillCn = localStorage.getItem(SW_DRILL_CN_KEY) === '1'; } catch (e) {}

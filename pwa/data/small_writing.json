@@ -555,6 +555,54 @@
      "must": false,
      "freq": 2,
      "tag": "通知概况"
+    },
+    {
+     "en": "Thanks for your email. I am very glad to hear that {{topic}}.",
+     "cn": "谢谢你的来信。很高兴得知{{topic}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "背景·积极"
+    },
+    {
+     "en": "Thank you for sharing {{topic}} with me. I truly enjoyed it.",
+     "cn": "感谢你与我分享{{topic}}。我真的很喜欢。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "背景·积极"
+    },
+    {
+     "en": "I hope this letter finds you well, and I was delighted to receive your email about {{topic}}.",
+     "cn": "展信佳。很高兴收到你关于{{topic}}的来信。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "背景·通用"
+    },
+    {
+     "en": "I am sorry to hear that {{topic}}, and I understand your concern about it.",
+     "cn": "得知{{topic}}，我很难过，也理解你对此的担忧。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "背景·消极"
+    },
+    {
+     "en": "As a student in the {{field}} Department, it is my honor to inform you that {{topic}}.",
+     "cn": "作为{{field}}系的学生，我很荣幸地通知你{{topic}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "公务自我介绍"
+    },
+    {
+     "en": "I am an undergraduate at a university, majoring in {{field}}.",
+     "cn": "我是一名在校本科生，专业是{{field}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "公务自我介绍"
     }
    ]
   },
@@ -766,6 +814,30 @@
      "tag": "通知目的"
     },
     {
+     "en": "The purpose of this letter is to {{task}}.",
+     "cn": "本信旨在{{task}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "来意·正式"
+    },
+    {
+     "en": "It is my honor to invite you to {{join}} {{topic}}.",
+     "cn": "我很荣幸地邀请你参加{{topic}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "来意·正式"
+    },
+    {
+     "en": "I would like to inquire about {{topic}} and ask for further details.",
+     "cn": "我想询问{{topic}}，并了解进一步的细节。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "来意·正式"
+    },
+    {
      "en": "I would like to introduce {{topic}} and invite you to {{join}} it.",
      "cn": "我写信是想向你介绍{{topic}}，并邀请你来{{join}}。",
      "ex": [
@@ -811,6 +883,30 @@
      "must": false,
      "freq": 3,
      "tag": "活动安排"
+    },
+    {
+     "en": "The details can be listed as follows.",
+     "cn": "具体情况如下。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "过渡"
+    },
+    {
+     "en": "As for the questions you raised, here are my answers.",
+     "cn": "关于你提出的问题，答复如下。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "过渡"
+    },
+    {
+     "en": "Let me answer your questions one by one.",
+     "cn": "让我逐一回答你的问题。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "过渡"
     }
    ]
   },
@@ -1241,6 +1337,78 @@
      "must": false,
      "freq": 2,
      "tag": "收尾"
+    },
+    {
+     "en": "I would like to express my gratitude for your kind consideration of my {{topic}}.",
+     "cn": "感谢你认真考虑我的{{topic}}。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "情感"
+    },
+    {
+     "en": "I hope all the members will enjoy the journey.",
+     "cn": "希望各位都能享受这段旅程。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "情感"
+    },
+    {
+     "en": "For more information about {{topic}}, please do not hesitate to contact me.",
+     "cn": "如需了解{{topic}}的更多信息，请随时与我联系。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "情感"
+    },
+    {
+     "en": "We would appreciate it very much if you could accept our invitation.",
+     "cn": "如蒙应允，我们将不胜感激。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "情感"
+    },
+    {
+     "en": "We hope for your active participation and make this event a grand success.",
+     "cn": "期待大家积极参与，共同使本次活动圆满成功。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "情感"
+    },
+    {
+     "en": "Please give my best regards to your family.",
+     "cn": "请代我向你的家人问好。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "情感"
+    },
+    {
+     "en": "I would be grateful if you could reply at your earliest convenience.",
+     "cn": "如能尽早回复，我将不胜感激。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "期待回信"
+    },
+    {
+     "en": "Your prompt reply will be highly appreciated.",
+     "cn": "非常感谢您的及时回复。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "期待回信"
+    },
+    {
+     "en": "I am looking forward to hearing from you soon.",
+     "cn": "期待很快收到你的来信。",
+     "tier": "ammo",
+     "must": false,
+     "freq": 1,
+     "tag": "期待回信"
     }
    ]
   },
