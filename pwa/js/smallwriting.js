@@ -252,7 +252,7 @@ function swWBind() {
 
 /** 其它 token 的候选填法：每个 2~3 条，少而准；不在表里的 token 只给「自己写」 */
 const SW_FILL_WORDS = {
-    // 第一段「万能意图句」：12 种信型只差这一个动词短语，点芯片瞬时替换，不必背 12 句
+    // 意图候选词（备用）：原「万能意图句」已换成用户指定的万能句，此表留作 {{intent}} 占位符的填词备选
     intent: [
         { en: 'express my gratitude for your kind assistance', cn: '对你的热情帮助表示感谢' },
         { en: 'reply to your email about the plan', cn: '回复你关于该计划的邮件' },

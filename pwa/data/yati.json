@@ -1957,11 +1957,11 @@
       },
       {
        "k": "p",
-       "v": "I hope this message finds you well. I would like to introduce our campus English Corner and invite you to join us.",
+       "v": "I am a student in the English Department at our university. I would like to introduce our campus English Corner and invite you to join us.",
        "sents": [
         {
-         "en": "I hope this message finds you well.",
-         "cn": "希望你一切安好。"
+         "en": "I am a student in the English Department at our university.",
+         "cn": "我是我校英语系的一名学生。"
         },
         {
          "en": "I would like to introduce our campus English Corner and invite you to join us.",
@@ -2064,7 +2064,7 @@
        ]
       }
      ],
-     "words": 130,
+     "words": 134,
      "letterType": "intro",
      "letterTypeLabel": "介绍信"
     },
@@ -2673,11 +2673,11 @@
       },
       {
        "k": "p",
-       "v": "I hope this message finds you well. This letter concerns the English menu in our cafeteria; I would like to suggest a change.",
+       "v": "I am a student at this university. This letter concerns the English menu in our cafeteria; I would like to suggest a change.",
        "sents": [
         {
-         "en": "I hope this message finds you well.",
-         "cn": "希望你一切安好。"
+         "en": "I am a student at this university.",
+         "cn": "我是本校的一名学生。"
         },
         {
          "en": "This letter concerns the English menu in our cafeteria; I would like to suggest a change.",
@@ -2868,22 +2868,12 @@
      "img": "data/yati/48.jpg",
      "blocks": [
       {
-       "k": "p",
+       "k": "h",
        "v": "Notice",
        "sents": [
         {
          "en": "Notice",
          "cn": "通知"
-        }
-       ]
-      },
-      {
-       "k": "p",
-       "v": "December 1, 2026",
-       "sents": [
-        {
-         "en": "December 1, 2026",
-         "cn": "2026 年 12 月 1 日"
         }
        ]
       },
@@ -2944,12 +2934,22 @@
        ]
       },
       {
-       "k": "p",
+       "k": "sign",
        "v": "International Student Office",
        "sents": [
         {
          "en": "International Student Office",
          "cn": "国际学生办公室"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "December 1, 2026",
+       "sents": [
+        {
+         "en": "December 1, 2026",
+         "cn": "2026 年 12 月 1 日"
         }
        ]
       }
@@ -2972,16 +2972,6 @@
         {
          "en": "Notice",
          "cn": "通知"
-        }
-       ]
-      },
-      {
-       "k": "meta",
-       "v": "November 20, 2026",
-       "sents": [
-        {
-         "en": "November 20, 2026",
-         "cn": "2026年11月20日"
         }
        ]
       },
@@ -3088,6 +3078,16 @@
         {
          "en": "Cultural and Tourism Association",
          "cn": "文化与旅游协会"
+        }
+       ]
+      },
+      {
+       "k": "sign",
+       "v": "November 20, 2026",
+       "sents": [
+        {
+         "en": "November 20, 2026",
+         "cn": "2026年11月20日"
         }
        ]
       }
@@ -3817,11 +3817,11 @@
       },
       {
        "k": "p",
-       "v": "I am a regular visitor to the school reading room. It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room.",
+       "v": "I am a student and a regular visitor to the school reading room. It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room.",
        "sents": [
         {
-         "en": "I am a regular visitor to the school reading room.",
-         "cn": "我是学校自习室的常客。"
+         "en": "I am a student and a regular visitor to the school reading room.",
+         "cn": "我是本校学生，也是自习室的常客。"
         },
         {
          "en": "It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room.",
@@ -3924,7 +3924,7 @@
        ]
       }
      ],
-     "words": 135,
+     "words": 138,
      "letterType": "complaint",
      "letterTypeLabel": "投诉信"
     },

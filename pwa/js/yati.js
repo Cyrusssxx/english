@@ -31,6 +31,9 @@ function ytRender() {
     YT_FLAT = [];
     host.innerHTML = groups.map((g, gi) => {
         const meta = YT_GROUP_META[g.id] || { desc: '', color: '#0d9488' };
+        // 每个信函类型的篇数：1~2 篇的小类型段头不独占整行，与卡片并排把一行塞满。
+        const typeCounts = {};
+        (g.items || []).forEach(it => { if (it.letterType) typeCounts[it.letterType] = (typeCounts[it.letterType] || 0) + 1; });
         const cards = (g.items || []).map((it, i) => {
             YT_FLAT.push(it);
             const label = it.letterTypeLabel || '';
@@ -38,8 +41,9 @@ function ytRender() {
             const en = it.en ? `<span class="yt-card-en" title="${ytEsc(it.en)}">${ytEsc(it.en)}</span>` : '';
             // 小作文按信函类型分段（数据层已按优先级排好），段头跨满整行；大作文无 letterType 段头不出现。
             const firstOfType = label && (i === 0 || g.items[i - 1].letterType !== it.letterType);
+            const sepCls = typeCounts[it.letterType] <= 2 ? ' yt-type-sep-inline' : '';
             const sep = firstOfType
-                ? `<div class="yt-type-sep" data-t="${ytEsc(it.letterType)}"><span class="yt-type-sep-n">${ytEsc(label)}</span><span class="yt-type-sep-c"></span></div>` : '';
+                ? `<div class="yt-type-sep${sepCls}" data-t="${ytEsc(it.letterType)}"><span class="yt-type-sep-n">${ytEsc(label)}</span><span class="yt-type-sep-c"></span></div>` : '';
             return sep + `<button type="button" class="yt-card" data-no="${it.no}" data-t="${ytEsc(it.letterType || '')}" data-k="${ytEsc(key)}">
                 <span class="yt-thumb"><img data-src="${ytEsc(it.img)}" alt="第 ${it.no} 题：${ytEsc(it.title)}" loading="lazy" decoding="async"></span>
                 <span class="yt-card-foot">
@@ -549,6 +553,8 @@ function ytOpen(no, fromEl) {
     img.classList.remove('is-in', 'is-err', 'is-loading');
     img.src = it.img;
     img.alt = `第 ${it.no} 题：${it.title}`;
+    img.dataset.lb = it.img;                       // 放大层取原图，换题同步
+    ytLbClose();                                  // 换题先收起上一题的放大层
     const essayEl = document.getElementById('ytMEssay');
     essayEl.innerHTML = ytNotesHtml(it) + ytEssayHtml(it);
     ytRestoreAll();                       // 换题后恢复本题划词高亮（按题号隔离）
@@ -570,7 +576,25 @@ function ytOpen(no, fromEl) {
 }
 
 let ytLastFocus = null;
+/* ==================== 原题图放大层（点图放大 / 点图或 ✕ 关闭） ==================== */
+function ytLbOpen(src, alt) {
+    const box = document.getElementById('ytLightbox');
+    const img = document.getElementById('ytLbImg');
+    if (!box || !img || !src) return;
+    img.src = src;
+    img.alt = alt || '原题图放大';
+    box.hidden = false;
+    document.body.classList.add('yt-lb-open');
+}
+function ytLbClose() {
+    const box = document.getElementById('ytLightbox');
+    if (!box || box.hidden) return;
+    box.hidden = true;
+    document.body.classList.remove('yt-lb-open');
+}
+
 function ytClose() {
+    ytLbClose();
     const box = document.getElementById('ytModal');
     if (!box || box.hidden) return;
     box.hidden = true;

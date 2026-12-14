@@ -5485,6 +5485,15 @@ html.dark .rcw { color: #7fd4c8; }
     background: var(--primary-soft); border-radius: 7px; padding: 3px 10px;
 }
 .yt-type-sep-c { font-size: .69rem; font-weight: 600; color: var(--text-light); }
+/* 1~2 篇的小类型：段头不再跨满整行，作为网格单元与卡片并排，把一行塞满。
+   对齐卡片顶部，保留 dashed 边作为分隔；计数仍随搜索更新（ytFilter 不区分 class）。 */
+.yt-type-sep.yt-type-sep-inline {
+    grid-column: auto; margin: 0; padding: 6px 0; border-bottom: 0;
+    align-self: start; flex-wrap: wrap; gap: 4px 7px;
+    border-right: 1px dashed var(--border); padding-right: 10px;
+}
+.yt-type-sep.yt-type-sep-inline .yt-type-sep-n { font-size: .78rem; padding: 3px 9px; }
+.yt-type-sep.yt-type-sep-inline .yt-type-sep-c { font-size: .66rem; }
 .yt-empty { text-align: center; color: var(--text-light); font-size: .86rem; padding: 30px 0; }
 .yt-err { text-align: center; color: var(--text-light); padding: 40px 0; }
 

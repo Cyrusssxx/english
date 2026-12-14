@@ -939,19 +939,12 @@
     ]
    },
    {
-    "k": "meta",
-    "v": "November 20, 2026",
-    "sents": [
-     "November 20, 2026"
-    ]
-   },
-   {
     "k": "p",
-   "v": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers. This notice is intended to introduce the duties and the way to apply.",
-   "sents": [
-    "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
-    "This notice is intended to introduce the duties and the way to apply."
-   ]
+    "v": "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers. This notice is intended to introduce the duties and the way to apply.",
+    "sents": [
+     "We are pleased to announce that the Cultural and Tourism Association is recruiting student volunteers.",
+     "This notice is intended to introduce the duties and the way to apply."
+    ]
    },
    {
     "k": "p",
@@ -977,6 +970,13 @@
     "v": "Cultural and Tourism Association",
     "sents": [
      "Cultural and Tourism Association"
+    ]
+   },
+   {
+    "k": "sign",
+    "v": "November 20, 2026",
+    "sents": [
+     "November 20, 2026"
     ]
    }
   ]
@@ -1463,9 +1463,9 @@
    },
    {
     "k": "p",
-    "v": "I hope this message finds you well. I would like to introduce our campus English Corner and invite you to join us.",
+    "v": "I am a student in the English Department at our university. I would like to introduce our campus English Corner and invite you to join us.",
     "sents": [
-     "I hope this message finds you well.",
+     "I am a student in the English Department at our university.",
      "I would like to introduce our campus English Corner and invite you to join us."
     ]
    },
@@ -1514,9 +1514,9 @@
    },
    {
     "k": "p",
-    "v": "I am a regular visitor to the school reading room. It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room.",
+    "v": "I am a student and a regular visitor to the school reading room. It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room.",
     "sents": [
-     "I am a regular visitor to the school reading room.",
+     "I am a student and a regular visitor to the school reading room.",
      "It is with great regret that I write to lodge a formal complaint about the seat occupation in the reading room."
     ]
    },
@@ -1735,9 +1735,9 @@
    },
    {
     "k": "p",
-    "v": "I hope this message finds you well. This letter concerns the English menu in our cafeteria; I would like to suggest a change.",
+    "v": "I am a student at this university. This letter concerns the English menu in our cafeteria; I would like to suggest a change.",
     "sents": [
-     "I hope this message finds you well.",
+     "I am a student at this university.",
      "This letter concerns the English menu in our cafeteria; I would like to suggest a change."
     ]
    },
@@ -1880,17 +1880,10 @@
   "title": "英文校园地图纠错通知",
   "blocks": [
    {
-    "k": "p",
+    "k": "h",
     "v": "Notice",
     "sents": [
      "Notice"
-    ]
-   },
-   {
-    "k": "p",
-    "v": "December 1, 2026",
-    "sents": [
-     "December 1, 2026"
     ]
    },
    {
@@ -1919,10 +1912,17 @@
     ]
    },
    {
-    "k": "p",
+    "k": "sign",
     "v": "International Student Office",
     "sents": [
      "International Student Office"
+    ]
+   },
+   {
+    "k": "sign",
+    "v": "December 1, 2026",
+    "sents": [
+     "December 1, 2026"
     ]
    }
   ]

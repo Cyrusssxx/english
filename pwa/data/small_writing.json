@@ -2790,11 +2790,11 @@
    "pool_groups": [
     {
      "name": "先背 · 常用信型",
-     "desc": "按考试频率排：建议 → 通知邀请 → 介绍推荐 → 询问 → 回复；点意图芯片可瞬时换词"
+     "desc": "按考试频率排：建议 → 通知邀请 → 介绍推荐 → 询问 → 回复；首句万能句可直接接第一段末句"
     },
     {
      "name": "备用 · 公务通知",
-     "desc": "公务信补身份，通知补概况+目的；低频信型直接用第一组万能意图句换词"
+     "desc": "公务信补身份，通知补概况+目的；低频信型用首句万能句直接接第一段"
     }
    ],
    "pool": [
@@ -3202,18 +3202,12 @@
      "hidden": true
     },
     {
-     "en": "I would like to {{intent}}.",
-     "cn": "我想{{intent}}。",
-     "tag": "万能意图",
+     "en": "Your active participation and cooperation would be highly appreciated.",
+     "cn": "我们将非常感激您的积极参与与配合。",
+     "tag": "万能句",
      "cat": "先背 · 常用信型",
      "rank": 1,
-     "freq": 3,
-     "def": {
-      "intent": {
-       "en": "offer some practical suggestions on the project",
-       "cn": "就该项目提出几点实用建议"
-      }
-     }
+     "freq": 3
     },
     {
      "en": "Attention all students concerned about {{topic}} on campus!",
