@@ -603,6 +603,14 @@
      "must": false,
      "freq": 1,
      "tag": "公务自我介绍"
+    },
+    {
+     "en": "Attention all students concerned about {{topic}} on campus!",
+     "cn": "校园里所有关注{{topic}}的同学请注意！",
+     "tier": "ammo",
+     "must": false,
+     "freq": 2,
+     "tag": "通知概况"
     }
    ]
   },
@@ -3206,6 +3214,14 @@
        "cn": "就该项目提出几点实用建议"
       }
      }
+    },
+    {
+     "en": "Attention all students concerned about {{topic}} on campus!",
+     "cn": "校园里所有关注{{topic}}的同学请注意！",
+     "tag": "通知概况",
+     "cat": "通知概况+目的",
+     "freq": 2,
+     "hidden": true
     }
    ]
   },

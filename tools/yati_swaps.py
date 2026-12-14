@@ -1538,7 +1538,7 @@ SWAPS = {
          ]},
     ],
     48: [
-        {'match': 'The International Student Office is preparing a new edition',
+        {'match': 'Attention all international students using the English campus map!',
          'tag': '通知·概况',
          'alts': [
              {'en': 'We are pleased to announce that the International Student Office is updating the English campus map.',
