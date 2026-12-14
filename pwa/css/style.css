@@ -33,6 +33,9 @@
     --primary-soft2: #a7f3e4;
 }
 
+/* 全局字号档位：顶栏 ⚙ 设置里 A−/A＋ 调；默认 17px（浏览器默认 16px 之上大一档） */
+html { font-size: var(--ui-root-font, 17px); }
+
 html.dark {
     --bg: #10201e;
     --card-bg: #1a2c2a;
@@ -4060,7 +4063,7 @@ html.dark .wr-legend-tok { color: #8fb4d8; background: rgba(124, 192, 255, .09);
 }
 
 /* 作文页整体字号放大一档（只作用于本页，不影响其它页面） */
-html.wr-zoom { font-size: 17px; }
+html.wr-zoom { font-size: var(--ui-root-font, 17px); }
 
 /* ===== 划词浮条（照搬 408 notes 页：4 色圆点 + 📝批注 + ✕） ===== */
 .hl-toolbar {
@@ -6607,3 +6610,8 @@ html.dark .sd-wc { color: var(--text); }
     .sd-table .sd-en { font-size: .9rem; }
 }
 
+
+/* ===== 顶栏 ⚙ 设置：字体档位 + 数据导出（2026-12-14） ===== */
+.ui-fs-btns { display: inline-flex; gap: 5px; }
+.ui-fs-btns .ss-key { min-width: 40px; }
+.ss-key.wide { width: 100%; text-align: center; }

@@ -1891,6 +1891,12 @@ function renderArtSettings() {
                 .map(([k, label]) => `<div class="ss-row"><span class="ss-act">${label}</span>
                     <button class="ss-toggle${L[k] ? ' on' : ''}" onclick="toggleSigLayer('${k}')">${L[k] ? '开' : '关'}</button></div>`).join('');
         })()}
+        <div class="ss-title">字体大小 <span class="ss-tip ui-font-val">${(() => { const S = [16,17,18,19,20]; return S[Math.min(S.length - 1, Math.max(0, parseInt(localStorage.getItem('uiFontScale') || '1', 10) || 1))] + 'px'; })()}</span></div>
+        <div class="ss-row"><span class="ss-act">页面字号</span>
+            <span class="ui-fs-btns"><button class="ss-key" onclick="uiFontStep(-1)">A−</button><button class="ss-key" onclick="uiFontStep(1)">A＋</button></span></div>
+        <div class="ss-title">数据导出</div>
+        <div class="ss-row"><button class="ss-key wide" onclick="uiExportBackup()">导出备份（全部数据）</button></div>
+        <div class="ss-row"><button class="ss-key wide" onclick="uiExportWrong()">导出错题 CSV</button></div>
         <div class="ss-title">标注备份</div>
         <div class="ss-row"><button class="ss-key" onclick="Annot.exportAnnot()">导出标注</button></div>
         <div class="ss-row"><button class="ss-key" onclick="document.getElementById('annImport').click()">导入标注</button></div>

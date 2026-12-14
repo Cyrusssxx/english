@@ -895,3 +895,82 @@ if (typeof window !== 'undefined') {
     const ar = active.getBoundingClientRect();
     links.scrollLeft += (ar.left + ar.width / 2) - (lr.left + lr.width / 2);
 })();
+
+// ============ 顶栏 ⚙ 设置：字体大小 + 数据导出（2026-12-14） ============
+// 字体档位全局生效（--ui-root-font），默认 17px（比浏览器默认大一档）；
+// 导出走 storage.js 的 backupExport / exportWrong，未加载存储层的页面按需动态加载。
+(function () {
+    if (typeof window === 'undefined' || !document.body) return;
+    const FONT_KEY = 'uiFontScale';
+    const SIZES = [16, 17, 18, 19, 20];
+    function fontIdx() {
+        const v = parseInt(localStorage.getItem(FONT_KEY) || '1', 10);
+        return Number.isFinite(v) && v >= 0 && v < SIZES.length ? v : 1;
+    }
+    function applyFont() {
+        document.documentElement.style.setProperty('--ui-root-font', SIZES[fontIdx()] + 'px');
+    }
+    applyFont();
+
+    window.uiFontStep = function (d) {
+        const next = Math.max(0, Math.min(SIZES.length - 1, fontIdx() + d));
+        localStorage.setItem(FONT_KEY, String(next));
+        applyFont();
+        document.querySelectorAll('.ui-font-val').forEach(el => { el.textContent = SIZES[next] + 'px'; });
+        if (typeof window.renderArtSettings === 'function' && !document.getElementById('uiSettings')) renderArtSettings();
+    };
+
+    // 未加载 storage.js 的页面（押题/小作文/带练/词库等）按需加载后再导出
+    function withStorage(fn) {
+        if (typeof window.backupExport === 'function' && typeof window.exportWrong === 'function') { fn(); return; }
+        if (window.__uiStorageLoading) { window.__uiStorageLoading.then(fn); return; }
+        window.__uiStorageLoading = new Promise((resolve, reject) => {
+            const s = document.createElement('script');
+            s.src = 'js/storage.js';
+            s.onload = resolve;
+            s.onerror = () => reject(new Error('存储模块加载失败'));
+            document.head.appendChild(s);
+        });
+        window.__uiStorageLoading.then(fn).catch(e => toast('加载存储模块失败：' + e.message));
+    }
+    window.uiExportBackup = function () { withStorage(() => window.backupExport()); };
+    window.uiExportWrong = function () { withStorage(() => window.exportWrong()); };
+
+    // 精读页已有自己的 ⚙ 设置面板，在 article.js 内扩展，此处不重复注入
+    if (document.getElementById('artSettingsBtn')) return;
+
+    const tools = document.querySelector('.nav-tools');
+    if (!tools) return;
+    const btn = document.createElement('button');
+    btn.className = 'nav-switch';
+    btn.id = 'uiSettingsBtn';
+    btn.title = '设置：字体大小、导出备份/错题';
+    btn.setAttribute('onclick', 'event.stopPropagation();toggleUiSettings()');
+    btn.textContent = '⚙ 设置';
+    tools.appendChild(btn);
+
+    const panel = document.createElement('div');
+    panel.className = 'float-panel';
+    panel.id = 'uiSettings';
+    panel.hidden = true;
+    panel.innerHTML = `
+        <div class="ss-title">字体大小 <span class="ss-tip ui-font-val">${SIZES[fontIdx()]}px</span></div>
+        <div class="ss-row"><span class="ss-act">页面字号</span>
+            <span class="ui-fs-btns"><button class="ss-key" onclick="uiFontStep(-1)">A−</button><button class="ss-key" onclick="uiFontStep(1)">A＋</button></span></div>
+        <div class="ss-title">数据导出</div>
+        <div class="ss-row"><button class="ss-key wide" onclick="uiExportBackup()">导出备份（全部数据）</button></div>
+        <div class="ss-row"><button class="ss-key wide" onclick="uiExportWrong()">导出错题 CSV</button></div>`;
+    panel.addEventListener('click', e => e.stopPropagation());
+    document.body.appendChild(panel);
+
+    window.toggleUiSettings = function () {
+        if (panel.hidden) panel.hidden = false;
+        else panel.hidden = true;
+    };
+    window.hideUiSettings = function () { panel.hidden = true; };
+    document.addEventListener('click', e => {
+        if (panel.hidden) return;
+        if (e.target.closest && (e.target.closest('#uiSettings') || e.target.closest('#uiSettingsBtn'))) return;
+        panel.hidden = true;
+    });
+})();
