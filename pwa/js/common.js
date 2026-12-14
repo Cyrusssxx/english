@@ -658,6 +658,7 @@ function wrCancelPopTimers() {
     if (_wrSwTimer) { clearTimeout(_wrSwTimer); _wrSwTimer = null; }
     if (_wrUpgTimer) { clearTimeout(_wrUpgTimer); _wrUpgTimer = null; }
     if (_wrTopicTimer) { clearTimeout(_wrTopicTimer); _wrTopicTimer = null; }
+    if (typeof wrSwClearIntent === 'function') wrSwClearIntent();
 }
 
 /* ==================== 整句可替换气泡（押题范文 / 模板骨架共用，2026-11-21） ====================
@@ -667,11 +668,23 @@ function wrCancelPopTimers() {
    .wr-swap 是句子级替换，鼠标停留 320ms 才弹（2026-11-28 从 140ms 调大：太灵敏，想先点词查译时气泡抢弹出）；
    点词卡入口会先调 wrCancelPopTimers 撤掉待弹计时，保证点词优先。 */
 let _wrSwPop = null, _wrSwTimer = null, _wrSwEl = null;
+// 来源锁：气泡固定视口顶部，鼠标从下方绿框移向气泡必经上方绿框。
+// 途经绿框的 mouseover 不得抢走气泡内容，否则看到的始终是「上面那句」的替换（2026-12-15）。
+let _wrSwHoverEl = null, _wrSwIntentTimer = null, _wrSwPopHover = false;
+const _WR_SW_GRACE = 800;   // 离开来源后的宽限：够鼠标走到顶部气泡，气泡 mouseenter 会清掉计时
+const _WR_SW_INTENT = 700;  // 气泡开着时停到另一句多久才算「真想看这句」（途经远小于此值）
+
+function wrSwClearIntent() {
+    if (_wrSwIntentTimer) { clearTimeout(_wrSwIntentTimer); _wrSwIntentTimer = null; }
+}
 
 function wrSwClose() {
+    wrSwClearIntent();
     if (_wrSwTimer) { clearTimeout(_wrSwTimer); _wrSwTimer = null; }
     if (_wrSwPop) { _wrSwPop.remove(); _wrSwPop = null; }
     if (_wrSwEl) { _wrSwEl.classList.remove('active'); _wrSwEl = null; }
+    _wrSwHoverEl = null;
+    _wrSwPopHover = false;
 }
 
 function wrSwShow(el) {
@@ -683,6 +696,7 @@ function wrSwShow(el) {
     wrCloseWordPops();                                        // 顶部卡与点词卡互斥，不叠两层
     el.classList.add('active');
     _wrSwEl = el;
+    _wrSwHoverEl = el;
 
     const pop = document.createElement('div');
     pop.className = 'wr-upg-pop wr-swap-pop';
@@ -706,9 +720,12 @@ function wrSwShow(el) {
     wrPopPlace(pop, el);
 
     pop.addEventListener('mouseenter', () => {
+        _wrSwPopHover = true;
+        wrSwClearIntent();                 // 鼠标已进气泡＝确认看的是这一句，取消待切换
         if (_wrSwTimer) { clearTimeout(_wrSwTimer); _wrSwTimer = null; }
     });
     pop.addEventListener('mouseleave', () => {
+        _wrSwPopHover = false;
         _wrSwTimer = setTimeout(wrSwClose, 200);
     });
 }
@@ -726,7 +743,19 @@ if (typeof document !== 'undefined') {
         }
         const sw = e.target.closest('.wr-swap, .yt-swap');
         if (sw && sw.getAttribute('data-swap')) {
-            if (_wrSwEl === sw && _wrSwPop) return;      // 句内移动不重建
+            // 气泡已开：途经其它绿框不切换内容（尤其鼠标正从下方句子移向顶部气泡时，
+            // 会穿过上方绿框）。只有停稳 _WR_SW_INTENT ms 且没进气泡，才算真想看那句。
+            if (_wrSwPop) {
+                if (_wrSwEl === sw || _wrSwPopHover) { wrSwClearIntent(); return; }
+                if (_wrSwIntentTimer && _wrSwHoverEl === sw) return;   // 同一句已排定，别重置计时
+                wrSwClearIntent();
+                _wrSwHoverEl = sw;
+                _wrSwIntentTimer = setTimeout(() => {
+                    _wrSwIntentTimer = null;
+                    if (_wrSwPop && !_wrSwPopHover && _wrSwHoverEl === sw) wrSwShow(sw);
+                }, _WR_SW_INTENT);
+                return;
+            }
             if (_wrSwTimer) { clearTimeout(_wrSwTimer); _wrSwTimer = null; }
             if (_wrUpgPop) wrCloseUpgPop();
             _wrSwTimer = setTimeout(() => wrSwShow(sw), 320);
@@ -741,7 +770,14 @@ if (typeof document !== 'undefined') {
         }
         const sw = e.target.closest('.wr-swap, .yt-swap');
         if (sw && !(e.relatedTarget && sw.contains(e.relatedTarget))) {
-            _wrSwTimer = setTimeout(wrSwClose, 220);
+            if (_wrSwPop) wrSwClearIntent();              // 离开途经句＝放弃「看这句」的意图
+            if (_wrSwTimer) { clearTimeout(_wrSwTimer); _wrSwTimer = null; }
+            // 气泡开着且鼠标去往另一绿框/顶部气泡：给足行程宽限，途中 mouseover 气泡会清计时。
+            // 真离开到正文/空白处仍按 220ms 收起，保证「移开即消失」的老行为不变。
+            const rt = e.relatedTarget;
+            const heading = !!_wrSwPop && !!rt && !!rt.closest
+                && !!(rt.closest('.wr-swap, .yt-swap, .wr-upg-pop'));
+            _wrSwTimer = setTimeout(wrSwClose, heading ? _WR_SW_GRACE : 220);
         }
     });
 
