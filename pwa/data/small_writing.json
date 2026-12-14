@@ -907,6 +907,66 @@
      "must": false,
      "freq": 1,
      "tag": "过渡"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "It is advisable to {{action}}, which can help you {{benefit}}.",
+     "cn": "建议你{{action}}，这能帮助你{{benefit}}。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "Given the fact that {{cause}}, it would be wise for us to {{action}}.",
+     "cn": "鉴于{{cause}}这一事实，我们{{action}}才是明智的。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "I wonder if you could {{expect}} so that I can {{gain}}.",
+     "cn": "不知你能否{{expect}}，以便我能{{gain}}。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "We could have more chances to {{gain}} if you improve {{topic}}.",
+     "cn": "如果你改进{{topic}}，我们就能有更多机会{{gain}}。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "We are in great need of {{subject}}, which can help us {{gain}}.",
+     "cn": "我们非常需要{{subject}}，它能帮助我们{{gain}}。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "Without your generous help, I would not have made such progress in {{field}}.",
+     "cn": "如果没有你的鼎力相助，我不可能在{{field}}方面取得这样的进步。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "Without your generous help, I would not have had such a wonderful experience.",
+     "cn": "如果没有你的鼎力相助，我不可能有如此美好的经历。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "To make up for it, I am ready to correct the mistake at once.",
+     "cn": "为了弥补这一点，我愿意立即改正错误。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "I would highly recommend {{subject}} for its {{advantage}} and {{quality}}.",
+     "cn": "我强烈推荐{{subject}}，因为它兼具{{advantage}}与{{quality}}。"
+    },
+    {
+     "tier": "ammo",
+     "tag": "讲义·通用过渡",
+     "en": "{{topic}} allows you to experience different cultures and social customs.",
+     "cn": "{{topic}}能让你体验不同的文化与社会习俗。"
     }
    ]
   },
