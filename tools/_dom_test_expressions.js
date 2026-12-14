@@ -176,6 +176,24 @@ try { win.eval(commonJs); win.eval(exJs); } catch (e) { fail('脚本执行异常
   click(d.getElementById('prPrev'));
   if (d.getElementById('prAnswer').value !== 'My own answer.') fail('草稿未恢复'); else pass('切回题目恢复草稿');
 
+  // 4b. 筛选状态持久化：改动 → 写入 localStorage → 清空 → 模拟刷新恢复
+  d.getElementById('exTopic').value = '3';
+  d.getElementById('exTopic').dispatchEvent(new win.Event('change', { bubbles: true }));
+  d.getElementById('exSource').value = 'added';
+  d.getElementById('exSource').dispatchEvent(new win.Event('change', { bubbles: true }));
+  d.getElementById('prLevel').value = '整句仿写';
+  d.getElementById('prLevel').dispatchEvent(new win.Event('change', { bubbles: true }));
+  win.exSwitchTab('practice');
+  let saved = null;
+  try { saved = JSON.parse(win.localStorage.getItem('ex_filter_v1') || 'null'); } catch (e) {}
+  if (!saved || saved.tab !== 'practice' || saved.exTopic !== '3' || saved.exSource !== 'added' || saved.prLevel !== '整句仿写') fail('筛选未写入 localStorage: ' + JSON.stringify(saved));
+  else pass('筛选状态写入 localStorage（含当前面板）');
+  ['exTopic', 'exSource', 'prLevel'].forEach(id => { d.getElementById(id).value = ''; });
+  win.exRestoreFilters();
+  if (d.getElementById('exTopic').value !== '3' || d.getElementById('exSource').value !== 'added' || d.getElementById('prLevel').value !== '整句仿写'
+      || !d.querySelector('.ex-tab[data-tab="practice"]').classList.contains('active')) fail('刷新后筛选未恢复');
+  else pass('刷新后筛选恢复（主题/来源/类型/面板）');
+
   // 5. 顶栏入口覆盖率
   const pages = fs.readdirSync(PWA).filter(f =>
     f.endsWith('.html') && fs.readFileSync(path.join(PWA, f), 'utf8').includes('<div class="nav-links">'));

@@ -4,6 +4,7 @@
 
     const FAV_KEY = 'ex_fav_v1';
     const DRAFT_PREFIX = 'ex_pr_v1:';
+    const FILTER_KEY = 'ex_filter_v1';
     const SOURCES = [
         { id: 'site', label: '原站词句' },
         { id: 'big_tpl', label: '大作文模板' },
@@ -59,6 +60,29 @@
         if (!sel) return;
         sel.innerHTML = '<option value="">' + esc(allLabel) + '</option>' + list.map(x =>
             '<option value="' + esc(x.value) + '">' + esc(x.label) + '</option>').join('');
+    }
+
+    // ── 筛选状态持久化（刷新后保留，2026-12-14） ─────────────────────────
+    const FILTER_IDS = ['exTopic', 'exSource', 'exSearch', 'exFavOnly', 'prTopic', 'prLevel', 'prFavOnly'];
+    function exSaveFilters() {
+        const state = { tab: document.querySelector('.ex-tab.active') ? document.querySelector('.ex-tab.active').dataset.tab : 'library' };
+        FILTER_IDS.forEach(id => {
+            const el = $(id);
+            if (!el) return;
+            state[id] = el.type === 'checkbox' ? el.checked : el.value;
+        });
+        try { localStorage.setItem(FILTER_KEY, JSON.stringify(state)); } catch (e) { /* 忽略 */ }
+    }
+    function exRestoreFilters() {
+        let s = {};
+        try { s = JSON.parse(localStorage.getItem(FILTER_KEY) || '{}') || {}; } catch (e) { s = {}; }
+        FILTER_IDS.forEach(id => {
+            const el = $(id);
+            if (!el || s[id] === undefined) return;
+            if (el.type === 'checkbox') el.checked = !!s[id];
+            else el.value = s[id];
+        });
+        if (s.tab === 'practice') exSwitchTab('practice');
     }
 
     // ── 主题词库 ─────────────────────────────────────────
@@ -245,6 +269,7 @@
             b.setAttribute('aria-selected', on ? 'true' : 'false');
         });
         if (!lib) exRenderPractice();
+        exSaveFilters();
     }
 
     // ── 事件 ─────────────────────────────────────────────
@@ -273,7 +298,10 @@
         ['exTopic', 'exSource', 'exSearch', 'exFavOnly'].forEach(id => {
             const el = $(id);
             if (!el) return;
-            el.addEventListener(id === 'exSearch' ? 'input' : 'change', exRenderLibrary);
+            el.addEventListener(id === 'exSearch' ? 'input' : 'change', () => {
+                exRenderLibrary();
+                exSaveFilters();
+            });
         });
         $('exClear').addEventListener('click', () => {
             $('exTopic').value = '';
@@ -281,10 +309,12 @@
             $('exSearch').value = '';
             $('exFavOnly').checked = false;
             exRenderLibrary();
+            exSaveFilters();
         });
-        $('prTopic').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
-        $('prLevel').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
-        if ($('prFavOnly')) $('prFavOnly').addEventListener('change', () => { prIdx = 0; exRenderPractice(); });
+        const prChange = () => { prIdx = 0; exRenderPractice(); exSaveFilters(); };
+        $('prTopic').addEventListener('change', prChange);
+        $('prLevel').addEventListener('change', prChange);
+        if ($('prFavOnly')) $('prFavOnly').addEventListener('change', prChange);
         $('prPrev').addEventListener('click', () => exMove(-1));
         $('prNext').addEventListener('click', () => exMove(1));
     }
@@ -317,6 +347,7 @@
         fillSelect($('prTopic'), EX.topics.map(t => ({ value: t.id, label: t.title })), '全部主题');
         fillSelect($('prLevel'), [...new Set(prPool.map(x => x.level))].map(x => ({ value: x, label: x })), '全部类型');
         exBind();
+        exRestoreFilters();
         exRenderLibrary();
         exRenderPractice();
     }
@@ -324,6 +355,7 @@
     window.EX_DATA = () => EX;
     window.EX_PRACTICE_POOL = () => prPool;
     window.exRenderLibrary = exRenderLibrary;
+    window.exRestoreFilters = exRestoreFilters;
     window.exRenderPractice = exRenderPractice;
     window.exSwitchTab = exSwitchTab;
     window.exMove = exMove;

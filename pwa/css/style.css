@@ -154,7 +154,8 @@ html.dark .nav-note { color: var(--text); }
 .nav-tools {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 14px;
+    flex-shrink: 0;
 }
 
 .nav-timer {
@@ -162,6 +163,7 @@ html.dark .nav-note { color: var(--text); }
     color: var(--text-light);
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
+    flex-shrink: 0;
 }
 
 /* 导航栏查词输入框（精读页） */
@@ -204,7 +206,14 @@ html.dark .nav-search {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: all 0.2s;
+    flex: 0 0 28px;
+    outline: none;
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.nav-timer-btn:focus-visible {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px var(--primary-soft);
 }
 
 .nav-timer-btn:hover {
