@@ -3915,5 +3915,314 @@
   "ammo": 43,
   "freq3": 43,
   "guide": 17
+ },
+ "sentence50": {
+  "title": "第二段 50 个高频句（讲义）",
+  "groups": [
+   {
+    "title": "活动的基本信息",
+    "from": 1,
+    "items": [
+     {
+      "no": 1,
+      "en": "{{topic}} will be held at {{place}} at {{time1}} on {{time}}.",
+      "cn": "{{topic}}将于{{time}}{{time1}}在{{place}}举行。"
+     },
+     {
+      "no": 2,
+      "en": "{{topic}} is scheduled to take place at {{place}} from {{time1}} to {{time2}}.",
+      "cn": "{{topic}}定于{{time1}}至{{time2}}在{{place}}举行。"
+     },
+     {
+      "no": 3,
+      "en": "The opening ceremony for {{topic}} will be held at {{place}} at {{time1}}.",
+      "cn": "{{topic}}的开幕式将于{{time1}}在{{place}}举行。"
+     },
+     {
+      "no": 4,
+      "en": "On {{time}}, {{topic}} will be held at {{place}}, starting at {{time1}}.",
+      "cn": "{{time}}，{{topic}}将在{{place}}举行，{{time1}}开始。"
+     }
+    ]
+   },
+   {
+    "title": "活动的主题目的",
+    "from": 5,
+    "items": [
+     {
+      "no": 5,
+      "en": "The theme of {{topic}} is {{theme}}.",
+      "cn": "{{topic}}的主题是{{theme}}。"
+     },
+     {
+      "no": 6,
+      "en": "The purpose of {{topic}} is to {{purpose}}.",
+      "cn": "{{topic}}的目的是{{purpose}}。"
+     },
+     {
+      "no": 7,
+      "en": "{{topic}} aims to promote an in-depth discussion on {{theme}}.",
+      "cn": "{{topic}}旨在促进关于{{theme}}的深入讨论。"
+     },
+     {
+      "no": 8,
+      "en": "{{topic}} is held under the theme of \"{{theme}}\".",
+      "cn": "{{topic}}在“{{theme}}”的主题下举行。"
+     }
+    ]
+   },
+   {
+    "title": "活动的参与范围",
+    "from": 9,
+    "items": [
+     {
+      "no": 9,
+      "en": "{{topic}} is expected to draw wide participation from {{audience}}.",
+      "cn": "预计{{topic}}将吸引{{audience}}的广泛参与。"
+     },
+     {
+      "no": 10,
+      "en": "Students of all grades are eligible for {{topic}}, including international students.",
+      "cn": "所有年级的学生都有资格参加{{topic}}，包括留学生。"
+     },
+     {
+      "no": 11,
+      "en": "We have invited leading figures from various fields, including {{audience}}.",
+      "cn": "我们邀请了各领域的领军人物，包括{{audience}}。"
+     },
+     {
+      "no": 12,
+      "en": "{{topic}} will welcome a host of distinguished guests, including leading experts in {{field}}.",
+      "cn": "{{topic}}将迎来众多贵宾，包括{{field}}领域的顶尖专家。"
+     }
+    ]
+   },
+   {
+    "title": "活动的流程环节",
+    "from": 13,
+    "items": [
+     {
+      "no": 13,
+      "en": "Activities such as {{session1}} and {{session2}} will be held to inspire enthusiasm for {{theme}}.",
+      "cn": "将举办{{session1}}、{{session2}}等活动，以激发大家对{{theme}}的热情。"
+     },
+     {
+      "no": 14,
+      "en": "Participants will be divided into teams for a challenge designed to build teamwork.",
+      "cn": "参与者将分成小组，参加以培养团队协作为目的的挑战。"
+     },
+     {
+      "no": 15,
+      "en": "{{topic}} will open with {{session1}}, followed by {{session2}} and a closing discussion.",
+      "cn": "{{topic}}将以{{session1}}开场，随后是{{session2}}和闭幕讨论。"
+     },
+     {
+      "no": 16,
+      "en": "After the opening ceremony, {{topic}} will feature {{session1}} and {{session2}}.",
+      "cn": "开幕式之后，{{topic}}将安排{{session1}}和{{session2}}。"
+     }
+    ]
+   },
+   {
+    "title": "活动的奖品收获",
+    "from": 17,
+    "items": [
+     {
+      "no": 17,
+      "en": "The experience will be memorable, and the prize will be worth keeping.",
+      "cn": "这段经历将令人难忘，奖品也值得珍藏。"
+     },
+     {
+      "no": 18,
+      "en": "The top three will receive awards and trophies, and all shortlisted participants will receive bonus points.",
+      "cn": "前三名将获得奖状和奖杯，所有入围者将获得加分。"
+     },
+     {
+      "no": 19,
+      "en": "During {{topic}}, you will meet like-minded people and enjoy a great time together.",
+      "cn": "在{{topic}}期间，你将结识志同道合的人，一起度过愉快时光。"
+     },
+     {
+      "no": 20,
+      "en": "{{topic}} will let you contribute to our university while gaining experience in {{field}}.",
+      "cn": "{{topic}}将使你为学校作出贡献，同时获得{{field}}方面的经验。"
+     }
+    ]
+   },
+   {
+    "title": "推荐对象",
+    "from": 21,
+    "items": [
+     {
+      "no": 21,
+      "en": "Located in {{place}}, {{subject}} is one of the most popular sites in the world.",
+      "cn": "{{subject}}位于{{place}}，是世界上最受欢迎的景点之一。"
+     },
+     {
+      "no": 22,
+      "en": "Written by {{organizer}}, {{subject}} is one of the most popular books in the world.",
+      "cn": "{{subject}}由{{organizer}}所著，是世界上最受欢迎的书之一。"
+     },
+     {
+      "no": 23,
+      "en": "Shen Kuo, an ancient Chinese scientist, achieved remarkable accomplishments in many fields.",
+      "cn": "中国古代科学家沈括在许多领域都取得了卓越成就。"
+     },
+     {
+      "no": 24,
+      "en": "Planned by {{organizer}}, {{topic}} is one of the most popular activities in our university.",
+      "cn": "{{topic}}由{{organizer}}策划，是我校最受欢迎的活动之一。"
+     },
+     {
+      "no": 25,
+      "en": "While {{topic}} has advantages in {{field}}, {{subject}} offers a deeper experience.",
+      "cn": "虽然{{topic}}在{{field}}方面有优势，但{{subject}}能带来更深刻的体验。"
+     },
+     {
+      "no": 26,
+      "en": "I would highly recommend {{subject}} for its {{advantage}} and {{quality}}.",
+      "cn": "我强烈推荐{{subject}}，因为它具有{{advantage}}和{{quality}}。"
+     },
+     {
+      "no": 27,
+      "en": "What makes {{subject}} worth recommending is the unique experience it offers, including {{session}}.",
+      "cn": "{{subject}}值得推荐之处，在于它提供的独特体验，其中包括{{session}}。"
+     }
+    ]
+   },
+   {
+    "title": "能力展示和要求",
+    "from": 28,
+    "items": [
+     {
+      "no": 28,
+      "en": "Over the past few years, I have excelled in my role, as shown by the awards I have received.",
+      "cn": "过去几年我一直在岗位上表现出色，所获奖项可以证明这一点。"
+     },
+     {
+      "no": 29,
+      "en": "I am self-motivated and can stay focused in a fast-paced environment.",
+      "cn": "我自律性强，能在快节奏环境中保持专注。"
+     },
+     {
+      "no": 30,
+      "en": "I work well in teams and often help integrate different viewpoints.",
+      "cn": "我善于团队合作，常帮助整合不同观点。"
+     },
+     {
+      "no": 31,
+      "en": "Selected candidates will assist in conducting surveys and analyzing data on {{theme}}.",
+      "cn": "入选者将协助开展{{theme}}方面的调查，并对数据加以分析。"
+     },
+     {
+      "no": 32,
+      "en": "The role requires the ability to analyze problems and carry out practical solutions.",
+      "cn": "该岗位要求具备分析问题和落实可行方案的能力。"
+     },
+     {
+      "no": 33,
+      "en": "Candidates should be enthusiastic about {{theme}} and have sound organizational skills.",
+      "cn": "候选人应对{{theme}}有热情，并具备良好的组织能力。"
+     }
+    ]
+   },
+   {
+    "title": "感谢和道歉",
+    "from": 34,
+    "items": [
+     {
+      "no": 34,
+      "en": "I am grateful to you for your generous help during {{time}}.",
+      "cn": "感谢你在{{time}}期间给予我的慷慨帮助。"
+     },
+     {
+      "no": 35,
+      "en": "It was your {{quality}} that enabled me to {{gain}}.",
+      "cn": "正是你的{{quality}}让我能够{{gain}}。"
+     },
+     {
+      "no": 36,
+      "en": "Without your generous help, I would not have made such progress in {{field}}.",
+      "cn": "没有你的慷慨帮助，我不会在{{field}}方面取得这样的进步。"
+     },
+     {
+      "no": 37,
+      "en": "Without your generous help, I would not have had such a wonderful experience.",
+      "cn": "没有你的慷慨帮助，我不会拥有如此美好的经历。"
+     },
+     {
+      "no": 38,
+      "en": "All of us hope to improve our ability under your guidance.",
+      "cn": "我们都希望在您的指导下提升自己的能力。"
+     },
+     {
+      "no": 39,
+      "en": "To make up for it, I am ready to correct the mistake at once.",
+      "cn": "为了弥补，我准备立即纠正这个错误。"
+     },
+     {
+      "no": 40,
+      "en": "I assure you that I have learned a lesson and will take steps to prevent a repeat.",
+      "cn": "我向你保证，我已从中吸取教训，并将采取措施防止此类事情再次发生。"
+     }
+    ]
+   },
+   {
+    "title": "通用型",
+    "from": 41,
+    "items": [
+     {
+      "no": 41,
+      "en": "We are in great need of {{subject}}, which can help us {{gain}}.",
+      "cn": "我们急需{{subject}}，它能帮助我们{{gain}}。"
+     },
+     {
+      "no": 42,
+      "en": "Due to {{cause}}, it is hard for us to {{task}}.",
+      "cn": "由于{{cause}}，我们很难{{task}}。"
+     },
+     {
+      "no": 43,
+      "en": "I wonder if you could {{expect}} so that I can {{gain}}.",
+      "cn": "我想知道你能否{{expect}}，以便我{{gain}}。"
+     },
+     {
+      "no": 44,
+      "en": "We could have more chances to {{gain}} if you improve {{topic}}.",
+      "cn": "如果你改进{{topic}}，我们就能有更多机会{{gain}}。"
+     },
+     {
+      "no": 45,
+      "en": "It is advisable to {{action}}, which can help you {{benefit}}.",
+      "cn": "{{action}}是明智的，这能帮你{{benefit}}。"
+     },
+     {
+      "no": 46,
+      "en": "Given the fact that {{cause}}, it would be wise for us to {{action}}.",
+      "cn": "鉴于{{cause}}这一事实，我们{{action}}才是明智的。"
+     },
+     {
+      "no": 47,
+      "en": "{{topic}} provides a unique opportunity to explore your creativity.",
+      "cn": "{{topic}}提供了一个探索创造力的独特机会。"
+     },
+     {
+      "no": 48,
+      "en": "Everyone agrees that your {{quality}} is the key to a satisfactory outcome.",
+      "cn": "大家都认为你的{{quality}}是取得满意结果的关键。"
+     },
+     {
+      "no": 49,
+      "en": "{{topic}} allows you to experience different cultures and social customs.",
+      "cn": "{{topic}}能让你体验不同的文化和社会习俗。"
+     },
+     {
+      "no": 50,
+      "en": "I am confident that students will not only learn from you but also draw inspiration from your example.",
+      "cn": "我相信学生们不仅会向您学习，还会从您的榜样中汲取灵感。"
+     }
+    ]
+   }
+  ]
  }
 }

@@ -1,5 +1,5 @@
 /* 真实 DOM 验证小作文「功能句骨架 + 弹药池」：照大作文 wrSectionCard 格式，默认展开。
-   守：3 张段落卡 / 骨架与句池都在 / 分组与连续编号 / 建议三步法那两句在 / 24 句必背仍默认收起。 */
+   守：3 张段落卡 / 骨架与句池都在 / 分组与连续编号 / 建议三步法那两句在 / 第二段 50 句块仍默认收起。 */
 const fs = require('fs');
 const path = require('path');
 const { JSDOM } = require('E:/deps_cache/jsdom-test/node_modules/jsdom');
@@ -85,8 +85,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!fb || fb.tagName !== 'SECTION') fail('功能句区不是默认展开的 section');
   if (fb && fb.querySelector('details:not([open])')) fail('功能句区内存在默认收起的 details');
   const db = d.getElementById('swDrillBlock');
-  if (!db || db.tagName !== 'DETAILS' || db.hasAttribute('open')) fail('24 句必背未保持默认收起');
-  else pass('新卡片默认展开 / 24 句必背仍默认收起');
+  if (!db || db.tagName !== 'DETAILS' || db.hasAttribute('open')) fail('第二段 50 句块未保持默认收起');
+  else pass('新卡片默认展开 / 第二段 50 句块仍默认收起');
 
   const toc = d.querySelector('#swTocList a[data-target="sw_func_p2"]');
   if (!toc) fail('悬浮目录缺第二段卡片入口');

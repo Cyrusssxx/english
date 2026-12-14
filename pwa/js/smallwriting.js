@@ -1368,7 +1368,7 @@ if (typeof document !== 'undefined') {
     });
 }
 
-/* ==================== 24 句必背 · 集中清单（背诵主入口） ====================
+/* ==================== 第二段 50 句 · 讲义高频句清单（背诵主入口） ====================
    只读 tier=core/must 的句子，按「第一段 / 第二段 / 第三段」分类，段内保留细分小节。
    纯展示：不写 swKeyMap、不挂 data-k，故不影响既有划词高亮/批注的键位。 */
 const SW_DRILL_CN_KEY = 'sw_drill_cn_v1';
@@ -1394,54 +1394,37 @@ function swDrillEn(en) {
     }).join('');
 }
 
-/** 按段落取必背句，分三段；每段内保留细分小节（小节只是标题，不再各自折叠） */
+/** 讲义「第二段 50 个高频句」：按 data.sentence50 的 9 个功能组直出 */
 function swDrillGroups() {
-    const pick = (bankId) => {
-        const b = swBank(bankId);
-        if (!b) return [];
-        return (b.items || []).map((it, i) => ({ it: it, key: bankId + '#' + i }))
-            .filter(x => x.it.tier === 'core' || x.it.tier === 'must');
-    };
-    const sub = (title, bankIds) => {
-        const rows = bankIds.flatMap(pick);
-        return rows.length ? { title: title, rows: rows } : null;
-    };
-    // 第一段：问候 + 来意
-    const p1 = [sub('问候 / 自我介绍', ['p1s1']), sub('表明来意', ['p1s2'])].filter(Boolean);
-    // 第二段：通用引出 + 各类型 s2/s3
-    const p2 = [sub('通用引出', ['p2s1'])];
-    (SW.types || []).forEach(t => {
-        const s = sub(t.name, (t.banks || []).filter(id => /^p2_/.test(id)));
-        if (s) p2.push(s);
-    });
-    // 第三段：收尾
-    const p3 = [sub('收尾 / 客套', ['p3'])].filter(Boolean);
-    return [
-        { title: '第一段 · 开头', core: true, subs: p1 },
-        { title: '第二段 · 主体', core: false, subs: p2.filter(Boolean) },
-        { title: '第三段 · 收尾', core: true, subs: p3 },
-    ];
+    const s50 = SW && SW.sentence50;
+    if (!(s50 && s50.groups && s50.groups.length)) return [];
+    return s50.groups.map(g => ({
+        title: g.title,
+        rows: (g.items || []).map(it => ({ it: it, key: 's50#' + it.no }))
+    }));
 }
 
 function swDrillRender() {
     const box = document.getElementById('swDrill');
     if (!box || !SW) return;
     const groups = swDrillGroups();
-    const total = groups.reduce((n, g) => n + g.subs.reduce((s, x) => s + x.rows.length, 0), 0);
-    let h = '<div class="sw-drill-sum">共 <b>' + total + '</b> 句 · ⭐⭐ 骨架 4 句全信通用 + ⭐ 必背每类型 2 句'
-        + ' · <b>' + (SW.stats ? (SW.stats.core_words + SW.stats.must_words) : 398) + '</b> 词，30 天约 '
-        + (SW.stats ? ((SW.stats.core_words + SW.stats.must_words) / 30).toFixed(1) : '13.3') + ' 词/天</div>';
+    const cnt = g => (g.subs ? g.subs.reduce((s, x) => s + x.rows.length, 0) : (g.rows || []).length);
+    const total = groups.reduce((n, g) => n + cnt(g), 0);
+    let h = '<div class="sw-drill-sum">共 <b>' + total + '</b> 句 · 讲义 9 个功能组，第二段按题型挑 <b>2~3</b> 句塞进骨架，不必全背</div>';
     h += groups.map(g => {
-        const n = g.subs.reduce((s, x) => s + x.rows.length, 0);
+        const subs = g.subs || [{ title: '', rows: g.rows || [], start: ((g.rows || [])[0] || {}).it }];
         return '<details class="sw-drill-grp" open>'
             + '<summary><span class="sw-drill-gt">' + swEsc(g.title) + '</span>'
-            + '<span class="sw-drill-gn">' + n + ' 句</span></summary>'
-            + g.subs.map(s => '<div class="sw-drill-sub">'
-                + '<div class="sw-drill-sub-t">' + swEsc(s.title) + '</div>'
-                + '<ol class="sw-drill-list">' + s.rows.map(r => '<li class="sw-drill-line">'
-                    + '<div class="sw-drill-en">' + swDrillEn(r.it.en) + '</div>'
-                    + '<div class="sw-drill-cn">' + swPh(r.it.cn || '') + '</div>'
-                    + '</li>').join('') + '</ol></div>').join('')
+            + '<span class="sw-drill-gn">' + cnt(g) + ' 句</span></summary>'
+            + subs.map(s => {
+                const start = (s.rows[0] && s.rows[0].it && s.rows[0].it.no) || 1;
+                return '<div class="sw-drill-sub">'
+                    + (s.title ? '<div class="sw-drill-sub-t">' + swEsc(s.title) + '</div>' : '')
+                    + '<ol class="sw-drill-list" start="' + start + '">' + s.rows.map(r => '<li class="sw-drill-line">'
+                        + '<div class="sw-drill-en">' + swDrillEn(r.it.en) + '</div>'
+                        + '<div class="sw-drill-cn">' + swPh(r.it.cn || '') + '</div>'
+                        + '</li>').join('') + '</ol></div>';
+            }).join('')
             + '</details>';
     }).join('');
     box.innerHTML = h;
@@ -1535,7 +1518,7 @@ function swTocItems() {
     const push = (lv, id, text) => { if (document.getElementById(id)) items.push({ lv: lv, id: id, text: text }); };
     push(1, 'swLetterBlock', '整信背诵');
     (SW && SW.func_cards || []).forEach(c => push(1, c.id, c.title.replace('小作文 · ', '')));
-    push(1, 'swDrillBlock', '24 句必背');
+    push(1, 'swDrillBlock', '第二段 50 句');
     push(1, 'swLegend', '占位符图例');
     push(1, 'swStepsTitle', '小作文怎么拼');
     push(1, 'swGuideBlock', '真题适配表');

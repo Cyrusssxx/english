@@ -1,5 +1,5 @@
 /* 真实 DOM 验证小作文页：jsdom 加载 HTML + 执行 smallwriting.js，mock fetch 返回真实 small_writing.json。
-   守：24 句必背集中清单 / 填空自测 / 中文切换 / 衔接词口径一致。 */
+   守：第二段 50 句清单（讲义 9 组）/ 填空自测 / 中文切换 / 衔接词口径一致。 */
 const fs = require('fs');
 const path = require('path');
 const { JSDOM } = require('E:/deps_cache/jsdom-test/node_modules/jsdom');
@@ -33,25 +33,26 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   await wait(250);
   const data = JSON.parse(swjson);
 
-  // 1. 集中清单渲染出全部必背句
+  // 1. 讲义 50 句清单渲染出全部句子
   const lines = [...d.querySelectorAll('#swDrill .sw-drill-line')];
-  const expected = data.banks.reduce((n, b) => n + (b.items || []).filter(x => x.tier === 'core' || x.tier === 'must').length, 0);
-  if (lines.length !== expected) fail('必背句 DOM 数 ' + lines.length + ' != 数据 ' + expected);
-  else pass('集中清单渲染 ' + lines.length + ' 句必背（core+must）');
+  const expected = (data.sentence50.groups || []).reduce((n, g) => n + (g.items || []).length, 0);
+  if (lines.length !== expected) fail('50 句 DOM 数 ' + lines.length + ' != 数据 ' + expected);
+  else if (expected !== 50) fail('讲义句数 ' + expected + ' != 50');
+  else pass('清单渲染 ' + lines.length + ' 句（讲义 1~50）');
 
-  // 2. 按段落分三组（第一段/第二段/第三段），默认全展开
+  // 2. 按讲义 9 个功能组分组，默认全展开，编号连续 1~50
   const grps = [...d.querySelectorAll('#swDrill .sw-drill-grp')];
   const gtitles = grps.map(g => (g.querySelector('.sw-drill-gt') || {}).textContent || '');
-  if (grps.length !== 3) fail('段落分组数错: ' + grps.length + '（应 3）');
-  else pass('按段落分 3 组');
-  ['第一段', '第二段', '第三段'].forEach(t => {
-    if (!gtitles.some(x => x.indexOf(t) >= 0)) fail('缺段落组标题: ' + t);
+  if (grps.length !== 9) fail('功能分组数错: ' + grps.length + '（应 9）');
+  else pass('按讲义功能分 9 组');
+  ['活动的基本信息', '活动的主题目的', '通用型'].forEach(t => {
+    if (!gtitles.some(x => x.indexOf(t) >= 0)) fail('缺功能组标题: ' + t);
   });
-  if (grps.some(g => !g.hasAttribute('open'))) fail('段落组未全部默认展开');
-  else pass('三组标题齐全（第一段/第二段/第三段）且默认全展开');
-  const subs = d.querySelectorAll('#swDrill .sw-drill-sub-t');
-  if (!subs.length) fail('段内缺细分小节标题');
-  else pass('段内保留细分小节 ' + subs.length + ' 个');
+  if (grps.some(g => !g.hasAttribute('open'))) fail('功能组未全部默认展开');
+  else pass('9 组标题齐全且默认全展开');
+  const starts = [...d.querySelectorAll('#swDrill .sw-drill-list')].map(o => Number(o.getAttribute('start') || 1));
+  if (starts.join(',') !== data.sentence50.groups.map(g => g.from).join(',')) fail('分组起始编号与数据不符: ' + starts.join(','));
+  else pass('编号连续：' + starts.join(' / '));
 
   // 3. 中文默认隐藏、按钮可切换
   const box = d.getElementById('swDrill');
