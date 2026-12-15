@@ -1278,7 +1278,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -1475,52 +1475,52 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "that group "
+        "x": "that group",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "accounts for "
+        "x": " takes the lead, accounting for ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "64%, "
+        "x": "64%, ",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": "followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "those aged 40 or younger "
+        "x": "those aged 40 or younger",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "33.3%, "
+        "x": "33.3%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "while "
+        "x": ", while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "the group over 50 "
+        "x": "the group over 50",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "comes last at "
+        "x": " comes last, making up ",
+        "k": null
        },
        {
-        "t": "o",
-        "x": "10%."
+        "x": "10%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -3085,7 +3085,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -3301,68 +3301,44 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "gifts for family and friends "
+        "x": "gifts for family and friends take the lead, accounting for 40%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "account for "
+        "x": ", followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "40%, "
+        "x": "dinners with relatives and transportation",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "dinners with relatives "
+        "x": "20% and 20% respectively",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": ", while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "transportation "
+        "x": "other spending",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " comes last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "20% "
-       },
-       {
-        "t": "t",
-        "x": "and "
-       },
-       {
-        "t": "s",
-        "x": "20% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "other spending "
-       },
-       {
-        "t": "t",
-        "x": "comes last at "
-       },
-       {
-        "t": "o",
-        "x": "20%."
+        "x": "20%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -3703,7 +3679,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -3924,68 +3900,52 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "appreciating the scenery "
+        "x": "appreciating the scenery",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "accounts for "
+        "x": " takes the lead, accounting for ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "37%, "
+        "x": "37%, ",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": "followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "relieving pressure "
+        "x": "relieving pressure and other aims",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "other aims "
+        "x": "33%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " and 15% respectively, while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "33% "
+        "x": "fostering independence",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " comes last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "15% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "fostering independence "
-       },
-       {
-        "t": "t",
-        "x": "comes last at "
-       },
-       {
-        "t": "o",
-        "x": "6%."
+        "x": "6%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -5027,7 +4987,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -5243,68 +5203,44 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "distinctive features "
+        "x": "distinctive features take the lead, accounting for 36.3%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "account for "
+        "x": ", followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "36.3%, "
+        "x": "service and the dining environment",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "service "
+        "x": "26.8% and 23.8% respectively",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": ", while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "the dining environment "
+        "x": "other factors",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " come last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "26.8% "
-       },
-       {
-        "t": "t",
-        "x": "and "
-       },
-       {
-        "t": "s",
-        "x": "23.8% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "other factors "
-       },
-       {
-        "t": "t",
-        "x": "come last at "
-       },
-       {
-        "t": "o",
-        "x": "4.7%."
+        "x": "4.7%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -6309,7 +6245,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -6530,68 +6466,52 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "reading for knowledge "
+        "x": "reading for knowledge",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "accounts for "
+        "x": " takes the lead, accounting for ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "59.5%, "
+        "x": "59.5%, ",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": "followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "killing time "
+        "x": "killing time and obtaining information",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "obtaining information "
+        "x": "21.3%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " and 17.0% respectively, while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "21.3% "
+        "x": "other purposes",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " come last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "17.0% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "other purposes "
-       },
-       {
-        "t": "t",
-        "x": "come last at "
-       },
-       {
-        "t": "o",
-        "x": "2.2%."
+        "x": "2.2%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -6959,7 +6879,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -7180,68 +7100,52 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "exercising on one's own "
+        "x": "exercising on one's own",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "accounts for "
+        "x": " takes the lead, accounting for ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "54.3%, "
+        "x": "54.3%, ",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": "followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "exercising with friends "
+        "x": "exercising with friends and exercising with family",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "exercising with family "
+        "x": "47.7%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " and 23.9% respectively, while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "47.7% "
+        "x": "team sports",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " come last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "23.9% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "team sports "
-       },
-       {
-        "t": "t",
-        "x": "come last at "
-       },
-       {
-        "t": "o",
-        "x": "15.8%."
+        "x": "15.8%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -8895,7 +8799,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -9111,68 +9015,52 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "gaining relevant knowledge "
+        "x": "gaining relevant knowledge",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "accounts for "
+        "x": " takes the lead, accounting for ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "91.3%, "
+        "x": "91.3%, ",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": "followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "improving practical ability "
+        "x": "improving practical ability and obtaining cheerful moods",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "obtaining cheerful moods "
+        "x": "84.8%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " and 54.4% respectively, while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "84.8% "
+        "x": "enhancing cooperative ability",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " comes last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "54.4% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "enhancing cooperative ability "
-       },
-       {
-        "t": "t",
-        "x": "comes last at "
-       },
-       {
-        "t": "o",
-        "x": "32.6%."
+        "x": "32.6%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -9513,7 +9401,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -9729,68 +9617,52 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "watching television "
+        "x": "watching television",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "accounts for "
+        "x": " takes the lead, accounting for ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "90.8%, "
+        "x": "90.8%, ",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": "followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "taking walks "
+        "x": "taking walks and planting flowers",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "planting flowers "
+        "x": "68.3%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " and 34.7% respectively, while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "68.3% "
+        "x": "playing chess",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " comes last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "34.7% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "playing chess "
-       },
-       {
-        "t": "t",
-        "x": "comes last at "
-       },
-       {
-        "t": "o",
-        "x": "18.4%."
+        "x": "18.4%.",
+        "k": null
        }
       ],
       "spans_cn": [
@@ -10131,7 +10003,7 @@
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -10347,68 +10219,52 @@
      {
       "spans": [
        {
-        "t": "t",
-        "x": "To be specific, "
+        "x": "To be specific, ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "satisfying curiosity "
+        "x": "satisfying curiosity",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "accounts for "
+        "x": " takes the lead, accounting for ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "54.6%, "
+        "x": "54.6%, ",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "followed by "
+        "x": "followed by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "improving observation skills "
+        "x": "improving observation skills and enhancing physical fitness",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " chosen by ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "enhancing physical fitness "
+        "x": "54.5%",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "at "
+        "x": " and 33.2% respectively, while ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "54.5% "
+        "x": "strengthening parent-child interaction",
+        "k": null
        },
        {
-        "t": "t",
-        "x": "and "
+        "x": " comes last, making up ",
+        "k": null
        },
        {
-        "t": "s",
-        "x": "33.2% "
-       },
-       {
-        "t": "t",
-        "x": "respectively, while "
-       },
-       {
-        "t": "s",
-        "x": "strengthening parent-child interaction "
-       },
-       {
-        "t": "t",
-        "x": "comes last at "
-       },
-       {
-        "t": "o",
-        "x": "31.2%."
+        "x": "31.2%.",
+        "k": null
        }
       ],
       "spans_cn": [

@@ -77,22 +77,22 @@ for (let no = 6; no <= 15; no++) {
 if (badChart.length) fail('图表骨架不符: ' + JSON.stringify(badChart.slice(0, 4)));
 else pass('NO6–15 图表类：首段 clearly illustrates + P2 引入句/Primary/Equally 全部就位，无旧衔接词');
 
-/* 静态细节句（2026-12-15 用户定稿）：四项占比词各异 accounts for / (?:is|are) chosen by / makes up / comes last at。 */
+/* 静态细节句（2026-12-16 用户定稿）：takes the lead, accounting for / followed by … chosen by … respectively / comes last, making up。 */
 const STATIC_NOS = [6, 9, 27, 29, 34, 35, 36, 37, 44];
-const RESPAIR_NOS = [6, 9, 29, 34, 35, 36, 37];   // 四项/五项题：须有 (?:is|are) chosen by + makes up
+const RESPAIR_NOS = [6, 9, 29, 34, 35, 36, 37];   // 四项/五项题：须有 followed by … and … chosen by … respectively
 const badDetail = [];
 STATIC_NOS.forEach(no => {
   const it = flat.find(x => x.no === no);
   const s1 = ((it && it.blocks[0].sents.find(x => x.en.startsWith('To be specific'))) || {}).en || '';
   if (!s1) { badDetail.push([no, '缺 To be specific 细节句']); return; }
   if (/the percentages of|accounting for the largest share/.test(s1)) badDetail.push([no, '仍是旧口径']);
-  if (!/ accounts? for [\d.]+%/.test(s1)) badDetail.push([no, '首项未用 accounts for']);
-  if (!/comes? last at/.test(s1)) badDetail.push([no, '末项未用 come(s) last at']);
-  if (RESPAIR_NOS.includes(no) && !/ (?:is|are) chosen by [\d.]+%, .+ makes? up [\d.]+%/.test(s1))
-    badDetail.push([no, '缺 (?:is|are) chosen by + makes up']);
+  if (!/(?:takes|take) the lead, accounting for [\d.]+%/.test(s1)) badDetail.push([no, '首项未用 take(s) the lead, accounting for']);
+  if (!/comes? last, making up [\d.]+%/.test(s1)) badDetail.push([no, '末项未用 come(s) last, making up']);
+  if (RESPAIR_NOS.includes(no) && !/followed by .+ and .+ chosen by [\d.]+% and [\d.]+% respectively/.test(s1))
+    badDetail.push([no, '缺 followed by … and … chosen by … respectively']);
 });
 if (badDetail.length) fail('静态细节句结构不符: ' + JSON.stringify(badDetail.slice(0, 4)));
-else pass('9 篇静态范文细节句：accounts for / (?:is|are) chosen by / makes up / comes last at');
+else pass('9 篇静态范文细节句：take(s) the lead, accounting for / followed by … chosen by … respectively / come(s) last, making up');
 // 2026-11-21 起：10 篇第三段首尾句全部按题材定制，不再把模板骨架句整句抄进范文。
 // 首句守三条：①On balance 起句 ②十篇互不相同（禁止复制粘贴）③不含模板套话
 //（this is a positive trend / a pattern / praise or blame；原文的 We should bear in mind 也算套话）。

@@ -4748,10 +4748,10 @@
    "directions": "Write an essay based on the chart below. In your essay, you should 1) describe and interpret the chart, and 2) give your comments. Write your answer in about 150 words on the ANSWER SHEET. (15 points)",
    "directions_cn": "根据下面的图表写一篇短文。在你的短文中，你应该1) 描述并解读图表，并2) 发表你的评论。你应在答题卡上写约150词的答案。（15分）",
    "apply": {
-    "apply_en": "The bar chart above clearly illustrates how the leisure activities of the elderly are distributed. To be specific, watching television accounts for 90.8%, taking walks is chosen by 68.3%, planting flowers makes up 34.7%, while playing chess comes last at 18.4%. It is apparent from the statistics that watching television is the most popular leisure activity among the elderly.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that longer life expectancy has changed how families plan for their later years. Equally important, as household incomes have grown, retirement life has moved from a luxury to an everyday necessity. A further driver is that people now judge retirement life by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that leisure activity is of profound significance to quality of life in later years. With such steps in place, the gains should last rather than fade as attention shifts.",
-    "apply_cn": "上述柱状图清晰地展示了本次调查中老年人休闲活动的分布。看电视占 90.8%，散步被 68.3% 的人选择，种花占 34.7%，而下棋则以 18.4% 位居末位。从这些数据可以明显看出，看电视是老年人最受欢迎的休闲活动。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，寿命的延长改变了家庭对晚年的规划。同样重要的是，随着家庭收入提高，退休生活已从奢侈品变成日常必需。另一个推动因素是，如今，人们评判退休生活的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，休闲活动对晚年生活质量具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
+    "apply_en": "The bar chart above clearly illustrates how the leisure activities of the elderly are distributed. To be specific, watching television takes the lead, accounting for 90.8%, followed by taking walks and planting flowers chosen by 68.3% and 34.7% respectively, while playing chess comes last, making up 18.4%. It is apparent from the statistics that watching television is the most popular leisure activity among the elderly.\n\nThis phenomenon can be attributed to a combination of factors. Primary among these is that longer life expectancy has changed how families plan for their later years. Equally important, as household incomes have grown, retirement life has moved from a luxury to an everyday necessity. A further driver is that people now judge retirement life by what it does for them rather than by what others think.\n\nOn balance, there is a growing consensus that leisure activity is of profound significance to quality of life in later years. With such steps in place, the gains should last rather than fade as attention shifts.",
+    "apply_cn": "上述柱状图清晰地展示了本次调查中老年人休闲活动的分布。看电视以 90.8% 位居首位，其后是散步和种花，分别被 68.3% 和 34.7% 的人选择，而下棋则以 18.4% 位居末位。从这些数据可以明显看出，看电视是老年人最受欢迎的休闲活动。\n\n这一现象可归因于多种因素的综合作用。其中首要的一条是，寿命的延长改变了家庭对晚年的规划。同样重要的是，随着家庭收入提高，退休生活已从奢侈品变成日常必需。另一个推动因素是，如今，人们评判退休生活的标准是它能为自己带来什么，而非他人的看法。\n\n总的来说，越来越多的人认同，休闲活动对晚年生活质量具有深远的意义。有了这些举措，成效有望延续，而不至于随关注度转移而消退。",
     "tips": [
-     "静态图、占比分布 → 用**静态骨架**：presents …；To be specific 后 item1 accounts for … / 后两项 at … respectively / item4 comes last at …；末句 It is apparent from the statistics that + 社会现象。",
+     "静态图、占比分布 → 用**静态骨架**：clearly illustrates how … is distributed；To be specific 后固定为 item1 takes the lead, accounting for … / followed by item2 和 item3 chosen by … respectively / item4 comes last, making up …；末句 It is apparent from the statistics that + 社会现象。",
      "数据要点：watching television 占 90.8%；taking walks 占 68.3%；planting flowers 占 34.7%；playing chess 占 18.4%。数值与图逐个核对，别漏最大值。",
      "第二段套 **第二段 · 原因（机制句池）**：句池挑「人口结构」「收入」「观念」；本段骨架 1 句 + 句池 3 句 ≈ 67 词。",
      "第三段用 **正面版**（共识 + 意义）：On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}；{{field}} 填题目涉及的具体方面，别用空泛词；只挑 2 个主体。"
@@ -4856,7 +4856,7 @@
       "src": "静态图表第一段 · 模板第1句"
      },
      {
-      "en": "To be specific, {{item1}} accounts for {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+      "en": "To be specific, {{item1}} takes the lead, accounting for {{percent1}}, followed by {{item2}} and {{item3}} chosen by {{percent2}} and {{percent3}} respectively, while {{item4}} comes last, making up {{percent4}}.",
       "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
       "src": "静态图表第一段 · 模板第2句"
      },

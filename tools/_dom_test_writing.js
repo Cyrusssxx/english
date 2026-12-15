@@ -122,13 +122,13 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         else pass(`${sid} 含双图骨架`);
     }
 
-    /* ---------- 静态细节句（2026-12-15 定稿）：四项占比词各异，末项 comes last at ---------- */
+    /* ---------- 静态细节句（2026-12-16 用户定稿）：takes the lead, accounting for / followed by … chosen by … respectively / comes last, making up ---------- */
     const csSk = ((TPL.sections.find(x => x.id === 'chart_static') || {}).skeletons || [])[0] || {};
     const csEn = csSk.en || '';
     if (/the percentages of|accounting for the largest share/.test(csEn)) fail('静态细节句仍是旧口径（the percentages of / with 分句）');
-    else if (!/\{\{item1\}\} accounts for \{\{percent1\}\}, \{\{item2\}\} (?:is|are) chosen by \{\{percent2\}\}, \{\{item3\}\} makes up \{\{percent3\}\}, while \{\{item4\}\} comes last at \{\{percent4\}\}/.test(csEn))
+    else if (!/\{\{item1\}\} takes the lead, accounting for \{\{percent1\}\}, followed by \{\{item2\}\} and \{\{item3\}\} chosen by \{\{percent2\}\} and \{\{percent3\}\} respectively, while \{\{item4\}\} comes last, making up \{\{percent4\}\}/.test(csEn))
         fail('静态细节句结构不符: ' + csEn);
-    else pass('静态细节句：accounts for / (?:is|are) chosen by / makes up / comes last at');
+    else pass('静态细节句：takes the lead, accounting for / followed by … chosen by … respectively / comes last, making up');
     const detAlt = (csSk.sents_alt || []).find(x => x.idx === 1);
     if (!detAlt || detAlt.alts.length < 3) fail('静态细节句缺整句替换池（idx 1）');
     else pass(`静态细节句挂 ${detAlt.alts.length} 条整句替换（换占比词 + 换衔接词）`);
@@ -177,11 +177,11 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         const p1 = ps[0] || '', p3 = ps[2] || '';
         if (staticYears.has(y)) {
             if (!/clearly illustrates how/.test(p1)) p1Bad.push(y + '(静态首句)');
-            else if (!/ accounts? for [\d.]+%/.test(p1)) p1Bad.push(y + '(accounts for)');
+            else if (!/(?:takes|take) the lead, accounting for [\d.]+%/.test(p1)) p1Bad.push(y + '(takes lead)');
             else if (y === '2012') {
-                if (!/ (?:is|are) chosen by [\d.]+%, while .+ comes last at /.test(p1)) p1Bad.push(y + '(三项 degrade)');
-            } else if (!/ (?:is|are) chosen by [\d.]+%, .+ makes? up [\d.]+%, while /.test(p1)) p1Bad.push(y + '(多样化占比)');
-            if (!/(?:comes|come) last at /.test(p1)) p1Bad.push(y + '(comes last)');
+                if (!/followed by .+ chosen by [\d.]+%, while .+ comes? last, making up /.test(p1)) p1Bad.push(y + '(三项 degrade)');
+            } else if (!/followed by .+ and .+ chosen by [\d.]+% and [\d.]+% respectively, while /.test(p1)) p1Bad.push(y + '(固定衔接)');
+            if (!/(?:comes|come) last, making up /.test(p1)) p1Bad.push(y + '(comes last)');
             if (!/It is apparent from the statistics that /.test(p1)) p1Bad.push(y + '(总结句)');
         } else {
             if (!/clearly illustrates the changes in/.test(p1)) p1Bad.push(y + '(动态首句)');
