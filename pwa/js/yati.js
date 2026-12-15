@@ -179,7 +179,8 @@ function ytMarkNums(html) {
 const YT_SKEL_SEGS = [
     // 2026-12-12 细节句定稿：前两项 … and … account for … respectively，第三项 makes up，末项 comes last at
     // （respectively 只覆盖一组并列，三处占比词不重复；讲义 2026 英二例已删掉重复的 Notably … tops the list）
-    /\bpresents the distribution of\b/i,
+    /\bclearly illustrates? how\b/i,
+    /\bclearly illustrates? the changes in\b/i,
     /\bpresents job-choice factors\b/i,
     /\baccounting for the largest share\b/i,
     /\bTo be specific\b/i,

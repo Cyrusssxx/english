@@ -176,7 +176,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         const ps = String(AP[y].apply_en || '').split('\n\n');
         const p1 = ps[0] || '', p3 = ps[2] || '';
         if (staticYears.has(y)) {
-            if (!/presents the distribution of/.test(p1)) p1Bad.push(y + '(静态首句)');
+            if (!/clearly illustrates how/.test(p1)) p1Bad.push(y + '(静态首句)');
             else if (!/ accounts? for [\d.]+%/.test(p1)) p1Bad.push(y + '(accounts for)');
             else if (y === '2012') {
                 if (!/ (?:is|are) chosen by [\d.]+%, while .+ comes last at /.test(p1)) p1Bad.push(y + '(三项 degrade)');
@@ -184,7 +184,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
             if (!/(?:comes|come) last at /.test(p1)) p1Bad.push(y + '(comes last)');
             if (!/It is apparent from the statistics that /.test(p1)) p1Bad.push(y + '(总结句)');
         } else {
-            if (!/illustrates the changes in/.test(p1)) p1Bad.push(y + '(动态首句)');
+            if (!/clearly illustrates the changes in/.test(p1)) p1Bad.push(y + '(动态首句)');
             else if (!/during which |during the same period/.test(p1)) p1Bad.push(y + '(走势)');
             else if (!/It is apparent from the statistics that /.test(p1)) p1Bad.push(y + '(总结句)');
             else if (['2011','2014','2019'].includes(y) && !/By contrast, .+ fell from /.test(p1)) p1Bad.push(y + '(一升一降)');

@@ -112,9 +112,9 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         2026-11-21 补：原先正则只标到 illustrates，how…distributed / the changes in /
         The cartoon above depicts / the figure for 等整段漏掉（用户从截图发现）。 */
   const skelNeed = {
-    6: ['presents the distribution of', 'To be specific', 'accounts for', 'chosen by', 'make up', 'come last at', 'It is apparent from the statistics that', 'On balance,'],
-    7: ['illustrates the changes in', 'To be specific', 'despite a dip', 'the figure for', 'fluctuated, peaking at', 'overtook', 'regained the lead', 'On balance,'],
-    8: ['illustrates the changes in', 'To be specific', 'Meanwhile,', 'the figure for', 'On balance,'],
+    6: ['clearly illustrates how', 'To be specific', 'accounts for', 'chosen by', 'make up', 'come last at', 'It is apparent from the statistics that', 'On balance,'],
+    7: ['clearly illustrates the changes in', 'To be specific', 'despite a dip', 'the figure for', 'fluctuated, peaking at', 'overtook', 'regained the lead', 'On balance,'],
+    8: ['clearly illustrates the changes in', 'To be specific', 'Meanwhile,', 'the figure for', 'On balance,'],
     9: ['presents job-choice factors', 'To be specific', 'accounts for', 'chosen by', 'makes up', 'comes last at', 'On balance,'],
     10: ['the changes in', 'To be specific', 'On balance,'],
     11: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'To be specific', 'the two images highlight', 'On balance,'],
@@ -123,11 +123,11 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     14: ['To be specific', 'the figure for', 'On balance,'],
     15: ['The two pie charts above clearly illustrate how', 'To be specific', 'On balance,'],
     // 2026-12-12 细节句定稿：前两项 … and … respectively / 第三项 makes up / 末项 comes last at
-    36: ['presents the distribution of', 'To be specific', 'accounts for', 'chosen by', 'makes up', 'comes last at', 'It is apparent from the statistics that', 'On balance,'],
+    36: ['clearly illustrates how', 'To be specific', 'accounts for', 'chosen by', 'makes up', 'comes last at', 'It is apparent from the statistics that', 'On balance,'],
     28: ['illustrate how', 'what lay behind the shift', 'To be specific', 'On balance,'],
     38: ['illustrate how', 'what lay behind the shift', 'To be specific', 'In my view,'],
-    43: ['illustrates the changes in', 'To be specific', 'It is apparent from the statistics that'],
-    44: ['presents the distribution of', 'To be specific', 'accounts for', 'chosen by', 'comes last at', 'In my view,'],
+    43: ['clearly illustrates the changes in', 'To be specific', 'It is apparent from the statistics that'],
+    44: ['clearly illustrates how', 'To be specific', 'accounts for', 'chosen by', 'comes last at', 'In my view,'],
   };
   let skelBad = [];
   Object.entries(skelNeed).forEach(([no, phrases]) => {
