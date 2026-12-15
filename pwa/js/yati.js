@@ -184,6 +184,7 @@ const YT_SKEL_SEGS = [
     /\baccounting for the largest share\b/i,
     /\bTo be specific\b/i,
     /\baccounts? for\b/i,
+    /\b(?:is|are) chosen by\b/i,
     /\bstands? at\b/i,
     /\bmakes? up\b/i,
     /\bcomes? last at\b/i,

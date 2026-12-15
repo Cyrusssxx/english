@@ -1273,12 +1273,12 @@
   "wc": 178,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -1439,7 +1439,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -1447,7 +1447,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -1484,7 +1484,7 @@
        },
        {
         "t": "t",
-        "x": "takes the lead at "
+        "x": "accounts for "
        },
        {
         "t": "s",
@@ -3080,12 +3080,12 @@
   "wc": 167,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -3249,7 +3249,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -3257,7 +3257,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -3310,7 +3310,7 @@
        },
        {
         "t": "t",
-        "x": "take the lead at "
+        "x": "account for "
        },
        {
         "t": "s",
@@ -3698,12 +3698,12 @@
   "wc": 172,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -3872,7 +3872,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -3880,7 +3880,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -3933,7 +3933,7 @@
        },
        {
         "t": "t",
-        "x": "takes the lead at "
+        "x": "accounts for "
        },
        {
         "t": "s",
@@ -5022,12 +5022,12 @@
   "wc": 168,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -5191,7 +5191,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -5199,7 +5199,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -5252,7 +5252,7 @@
        },
        {
         "t": "t",
-        "x": "take the lead at "
+        "x": "account for "
        },
        {
         "t": "s",
@@ -6304,12 +6304,12 @@
   "wc": 180,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -6478,7 +6478,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -6486,7 +6486,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -6539,7 +6539,7 @@
        },
        {
         "t": "t",
-        "x": "takes the lead at "
+        "x": "accounts for "
        },
        {
         "t": "s",
@@ -6954,12 +6954,12 @@
   "wc": 177,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -7128,7 +7128,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -7136,7 +7136,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -7189,7 +7189,7 @@
        },
        {
         "t": "t",
-        "x": "takes the lead at "
+        "x": "accounts for "
        },
        {
         "t": "s",
@@ -8890,12 +8890,12 @@
   "wc": 167,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -9059,7 +9059,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -9067,7 +9067,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -9120,7 +9120,7 @@
        },
        {
         "t": "t",
-        "x": "takes the lead at "
+        "x": "accounts for "
        },
        {
         "t": "s",
@@ -9508,12 +9508,12 @@
   "wc": 171,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -9677,7 +9677,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -9685,7 +9685,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -9738,7 +9738,7 @@
        },
        {
         "t": "t",
-        "x": "takes the lead at "
+        "x": "accounts for "
        },
        {
         "t": "s",
@@ -10126,12 +10126,12 @@
   "wc": 168,
   "key_phrases": [
    {
-    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}, with {{item1}} accounting for the largest share.",
+    "en": "The {{chart}} chart above presents the distribution of {{topic}} in {{year}}.",
     "cn": "上述 {{chart}} 图呈现了 {{year}} 的 {{topic}} 分布，其中 {{item1}} 占比最高。",
     "src": "静态图表第一段 · 模板第1句"
    },
    {
-    "en": "To be specific, {{item1}} takes the lead at {{percent1}}, followed by {{item2}} and {{item3}} at {{percent2}} and {{percent3}} respectively, while {{item4}} comes last at {{percent4}}.",
+    "en": "To be specific, {{item1}} accounts for {{percent1}}, {{item2}} is chosen by {{percent2}}, {{item3}} makes up {{percent3}}, while {{item4}} comes last at {{percent4}}.",
     "cn": "具体而言，{{item1}} 以 {{percent1}} 位居首位，其后是 {{item2}} 和 {{item3}}，分别占 {{percent2}} 和 {{percent3}}，而 {{item4}} 则以 {{percent4}} 位居末位。",
     "src": "静态图表第一段 · 模板第2句"
    },
@@ -10295,7 +10295,7 @@
        },
        {
         "t": "t",
-        "x": "with "
+        "x": ""
        },
        {
         "t": "s",
@@ -10303,7 +10303,7 @@
        },
        {
         "t": "t",
-        "x": "accounting for the largest share."
+        "x": "accounts for p1."
        }
       ],
       "spans_cn": [
@@ -10356,7 +10356,7 @@
        },
        {
         "t": "t",
-        "x": "takes the lead at "
+        "x": "accounts for "
        },
        {
         "t": "s",
