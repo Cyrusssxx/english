@@ -1008,8 +1008,8 @@
     {
      "label": "② 一条线在走",
      "years": "2013 · 2023",
-     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which it rose steadily. To be specific, the figure climbed gradually from {{num1}} to {{num2}}, showing an increase of {{delta}}. The rise was modest at first and became marked in the later years. It is apparent from the statistics that {{phenomenon}}.",
-     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其间该数据稳步上升。具体而言，该数据从 {{num1}} 逐步升至 {{num2}}，增幅为 {{delta}}。前段增长温和，后几年才明显加快。从这些数据可以明显看出，{{phenomenon}}。",
+     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which it rose steadily. To be specific, the figure climbed gradually from {{num1}} in {{time1}} to {{num2}} in {{time2}}, showing an increase of {{delta}}. The rise was modest at first and became marked in the later years. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其间该数据稳步上升。具体而言，该数据从 {{time1}} 年的 {{num1}} 逐步升至 {{time2}} 年的 {{num2}}，增幅为 {{delta}}。前段增长温和，后几年才明显加快。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -1055,7 +1055,7 @@
         "p"
        ],
        [
-        " from {{num1}} to {{num2}}",
+        " from {{num1}} in {{time1}} to {{num2}} in {{time2}}",
         "o"
        ],
        [
@@ -1103,7 +1103,8 @@
      "alts": {
       "illustrates the changes in": "shows the changes in / presents the changes in",
       "increased markedly": "rose sharply / climbed significantly",
-      "Meanwhile": "However / By contrast"
+      "Meanwhile": "However / By contrast",
+      "from {{num1}} in {{time1}} to {{num2}} in {{time2}}": "from {{num1}} to {{num2}}（简写，不强调年份时）"
      },
      "demo": "2023 真题：The line chart above clearly illustrates the changes in the health literacy rate of Chinese residents from 2012 to 2021, during which it rose steadily. To be specific, the figure climbed gradually from 8.80% to 25.40%, showing an increase of 16.60 percentage points. The rise was modest at first and became marked in the later years. It is apparent from the statistics that health literacy has improved markedly over the period.",
      "sents_alt": [
