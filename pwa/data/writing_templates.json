@@ -667,8 +667,8 @@
    "group": "大作文 · 第一段（图表描述）",
    "title": "动态图表第一段",
    "subtitle": "适用：折线 / 柱状图中事物随时间变化；统一用「引入 → To be specific 给数据 → Meanwhile / However 补对比」，不再干巴平铺",
-   "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period.",
-   "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。",
+   "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which both witnessed a steady upward trend. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. Meanwhile, {{item2}} rose modestly from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
+   "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，两者均呈稳步上升趋势。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。与此同时，{{item2}} 同期仅从 {{num3}} 小幅升至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
    "note": "先认走势再选骨架：单线用 ②；一升一降把 ① 的 rose modestly 改成 fell / declined，衔接词换 However；三个事物只写对比最鲜明的两个，第三个放句池补。字数够时可在段末补 It is apparent from the statistics that {{phenomenon}}. 开头最后一句固定用 It is apparent from the statistics that + {{phenomenon}}，点句子气泡可从填槽池挑一句换掉。",
    "sentences": [
     {
@@ -760,11 +760,11 @@
       "trans"
      ],
      [
-      "{{item1}}",
+      "both",
       "t"
      ],
      [
-      " rose most sharply",
+      " witnessed a steady upward trend",
       "p"
      ],
      [
@@ -813,6 +813,20 @@
      ],
      [
       " during the same period",
+      "o"
+     ],
+     [
+      ".",
+      ""
+     ]
+    ],
+    [
+     [
+      "It is apparent from the statistics that ",
+      "trans"
+     ],
+     [
+      "{{phenomenon}}",
       "o"
      ],
      [
@@ -1129,8 +1143,8 @@
     {
      "label": "③ 一升一降（单图）",
      "years": "2011 · 2014 · 2019",
-     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which {{item1}} rose most sharply. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. By contrast, {{item2}} fell from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
-     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中 {{item1}} 的上升最为显著。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。相比之下，{{item2}} 同期从 {{num3}} 降至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
+     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which the two moved in opposite directions. To be specific, {{item1}} increased markedly from {{num1}} to {{num2}}. By contrast, {{item2}} fell from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其中两者走势相反。具体而言，{{item1}} 从 {{num1}} 明显增至 {{num2}}。相比之下，{{item2}} 同期从 {{num3}} 降至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
      "struct": [
       [
        [
@@ -1154,11 +1168,7 @@
         "trans"
        ],
        [
-        "{{item1}}",
-        "t"
-       ],
-       [
-        " rose most sharply",
+        "the two moved in opposite directions",
         "p"
        ],
        [
@@ -1235,7 +1245,7 @@
       "Meanwhile": "However / By contrast",
       "By contrast": "In contrast / Conversely"
      },
-     "demo": "The bar chart above clearly illustrates the changes in the market shares of Chinese, Japanese and American car brands from 2008 to 2009, during which Chinese brands rose most sharply. To be specific, Chinese brands increased markedly from 26% to 31%. By contrast, Japanese brands fell from 35% to 26% during the same period. It is apparent from the statistics that domestic brands are gaining ground at the expense of Japanese brands.",
+     "demo": "The bar chart above clearly illustrates the changes in the market shares of Chinese, Japanese and American car brands from 2008 to 2009, during which the two moved in opposite directions. To be specific, Chinese brands increased markedly from 26% to 31%. By contrast, Japanese brands fell from 35% to 26% during the same period. It is apparent from the statistics that domestic brands are gaining ground at the expense of Japanese brands.",
      "sents_alt": [
       {
        "idx": 3,
@@ -1269,6 +1279,242 @@
        ]
       }
      ]
+    },
+    {
+     "label": "④ 两条线（都在降）",
+     "years": "示例",
+     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which both witnessed a steady downward trend. To be specific, {{item1}} decreased markedly from {{num1}} to {{num2}}. Meanwhile, {{item2}} fell modestly from {{num3}} to {{num4}} during the same period. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，两者均呈稳步下降趋势。具体而言，{{item1}} 从 {{num1}} 明显降至 {{num2}}。与此同时，{{item2}} 同期仅从 {{num3}} 小幅降至 {{num4}}。从这些数据可以明显看出，{{phenomenon}}。",
+     "struct": [
+      [
+       [
+        "The {{chart}} chart above",
+        "t"
+       ],
+       [
+        " illustrates",
+        "p"
+       ],
+       [
+        " the changes in {{topic}}",
+        "o"
+       ],
+       [
+        " from {{time1}} to {{time2}}",
+        "o"
+       ],
+       [
+        ", during which ",
+        "trans"
+       ],
+       [
+        "both",
+        "t"
+       ],
+       [
+        " witnessed a steady downward trend",
+        "p"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "To be specific",
+        "trans"
+       ],
+       [
+        ", {{item1}}",
+        "t"
+       ],
+       [
+        " decreased markedly",
+        "p"
+       ],
+       [
+        " from {{num1}} to {{num2}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "Meanwhile",
+        "trans"
+       ],
+       [
+        ", {{item2}}",
+        "t"
+       ],
+       [
+        " fell modestly",
+        "p"
+       ],
+       [
+        " from {{num3}} to {{num4}}",
+        "o"
+       ],
+       [
+        " during the same period",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ]
+     ],
+     "alts": {
+      "decreased markedly": "declined sharply / fell significantly",
+      "fell modestly": "declined slightly / dropped gently",
+      "steady downward trend": "consistent downward trend"
+     },
+     "demo": "示例：The line chart above clearly illustrates the changes in newspaper circulation from 2010 to 2020, during which both witnessed a steady downward trend. To be specific, print circulation decreased markedly from 3 million to 0.8 million. Meanwhile, digital subscriptions fell modestly from 2 million to 1.5 million during the same period. It is apparent from the statistics that traditional media is losing ground to new platforms.",
+     "sents_alt": [
+      {
+       "idx": 3,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面换成一句「社会现象」总结；不要复述百分比。",
+       "alts": [
+        {
+         "en": "It is apparent from the statistics that traditional reading habits are giving way to digital ones.",
+         "cn": "从这些数据可以明显看出，传统阅读习惯正让位于数字化方式。"
+        },
+        {
+         "en": "It is apparent from the statistics that the decline reflects a broader shift in how people spend their time.",
+         "cn": "从这些数据可以明显看出，这一下降反映出人们时间分配方式的整体转变。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "⑤ 起伏波动（单线图）",
+     "years": "示例",
+     "en": "The {{chart}} chart above clearly illustrates the changes in {{topic}} from {{time1}} to {{time2}}, during which it rose to a peak and then fell back. To be specific, the figure climbed from {{num1}} to a peak of {{num2}}, before declining to {{num3}} by {{time2}}. It is apparent from the statistics that {{phenomenon}}.",
+     "cn": "上述 {{chart}} 图展示了 {{time1}} 至 {{time2}} 年间 {{topic}} 的变化，其间先升至高点后回落。具体而言，该数据从 {{num1}} 升至峰值 {{num2}}，随后回落至 {{time2}} 年的 {{num3}}。从这些数据可以明显看出，{{phenomenon}}。",
+     "struct": [
+      [
+       [
+        "The {{chart}} chart above",
+        "t"
+       ],
+       [
+        " illustrates",
+        "p"
+       ],
+       [
+        " the changes in {{topic}}",
+        "o"
+       ],
+       [
+        " from {{time1}} to {{time2}}",
+        "o"
+       ],
+       [
+        ", during which ",
+        "trans"
+       ],
+       [
+        "it",
+        "t"
+       ],
+       [
+        " rose to a peak and then fell back",
+        "p"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "To be specific",
+        "trans"
+       ],
+       [
+        ", the figure",
+        "t"
+       ],
+       [
+        " climbed",
+        "p"
+       ],
+       [
+        " from {{num1}}",
+        "o"
+       ],
+       [
+        " to a peak of {{num2}}",
+        "o"
+       ],
+       [
+        ", before declining to {{num3}} by {{time2}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ],
+      [
+       [
+        "It is apparent from the statistics that ",
+        "trans"
+       ],
+       [
+        "{{phenomenon}}",
+        "o"
+       ],
+       [
+        ".",
+        ""
+       ]
+      ]
+     ],
+     "alts": {
+      "rose to a peak and then fell back": "peaked and then declined / rose before dipping",
+      "climbed": "rose / increased",
+      "before declining to": "before dropping to / then falling to"
+     },
+     "demo": "示例：The line chart above clearly illustrates the changes in daily screen time among teenagers from 2018 to 2022, during which it rose to a peak and then fell back. To be specific, the figure climbed from 3 hours to a peak of 5.5 hours, before declining to 4 hours by 2022. It is apparent from the statistics that awareness of screen overuse has begun to take effect.",
+     "sents_alt": [
+      {
+       "idx": 2,
+       "tag": "开头总结句 · 填槽池",
+       "tips": "固定骨架是 It is apparent from the statistics that，后面换成一句「社会现象」总结；不要复述数值。",
+       "alts": [
+        {
+         "en": "It is apparent from the statistics that the turning point reflects growing public awareness.",
+         "cn": "从这些数据可以明显看出，这一转折反映出公众意识的提升。"
+        },
+        {
+         "en": "It is apparent from the statistics that the trend has begun to reverse in recent years.",
+         "cn": "从这些数据可以明显看出，这一趋势近年已开始逆转。"
+        }
+       ]
+      }
+     ]
     }
    ],
    "alts": {
@@ -1276,7 +1522,7 @@
     "increased markedly": "rose sharply / climbed significantly",
     "Meanwhile": "However / By contrast"
    },
-   "demo": "The bar chart above clearly illustrates the changes in graduates' choices from 2013 to 2018, during which the proportion pursuing further study rose most sharply. To be specific, that proportion increased markedly from 26.3% to 34.0%. Meanwhile, the share entering the workforce fell from 68.1% to 60.7% during the same period."
+   "demo": "2017 真题：The line chart above clearly illustrates the changes in the number of museums and museum visitors from 2013 to 2015, during which both witnessed a steady upward trend. To be specific, visitor numbers increased markedly from 640 million to 780 million. Meanwhile, museum numbers rose modestly from 4,165 to 4,692 during the same period. It is apparent from the statistics that museum visits have grown much faster than museum numbers.\n2022 真题：The bar chart above clearly illustrates the changes in express delivery volume from 2018 to 2020, during which both witnessed a steady upward trend. To be specific, the rural figure increased markedly from 12 billion pieces to 30 billion pieces. Meanwhile, the national total rose modestly from 51 billion pieces to 83 billion pieces during the same period. It is apparent from the statistics that rural express delivery has become an increasing share of the national total."
   },
   {
    "id": "cartoon",
