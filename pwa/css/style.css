@@ -4721,6 +4721,7 @@ html.dark .wr-alt b { color: #5eead4; }
     margin-top: 8px; padding: 8px 12px;
     background: var(--primary-soft); border-left: 3px solid var(--primary);
     border-radius: 6px; font-size: .92rem; line-height: 1.7; color: var(--text);
+    white-space: pre-line; /* 多段真题 demo 用 \n 分隔换行 */
 }
 .wr-demo b, .rc-demo b { color: var(--primary-dark); margin-right: 8px; font-size: .8rem; }
 html.dark .wr-demo, html.dark .rc-demo { background: rgba(13, 148, 136, .12); }
