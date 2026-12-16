@@ -1139,6 +1139,23 @@ def main():
         for _a, _b in _RENUM.items():
             v = v.replace(_a, _b)
         r['v'] = v
+    # 2026-12-16 用户定：骨架区不提供双图/双图画，只保留单图骨架。
+    for _sec in d['sections']:
+        if 'skeletons' in _sec:
+            _sec['skeletons'] = [k for k in _sec['skeletons']
+                                 if '双图' not in k.get('label', '') and '两幅图' not in k.get('label', '')]
+    for _i, _sk in enumerate(next(s['skeletons'] for s in d['sections'] if s['id'] == 'chart_dynamic')):
+        _lab = _sk['label']
+        if _lab and _lab[0] in '①②③④⑤⑥⑦':
+            _lab = _lab[1:].lstrip()
+        _sk['label'] = '①②③'[_i] + ' ' + _lab
+    next(s for s in d['sections'] if s['id'] == 'cartoon')['subtitle'] = (
+        '适用：单幅漫画（英一题型，英二不考）——一套骨架')
+    for _row in d.get('flow', []):
+        if len(_row) > 2 and '四套走势骨架' in _row[2]:
+            _row[2] = '静态 → 用「静态骨架」；动态 → 三套走势骨架里选一套：' \
+                      '<b>两条线</b>（都在涨，默认）/ <b>一条线</b>（只有一个事物）/ <b>一升一降</b>。' \
+                      '若中途反超 / 分段加速，点骨架里的整句替换换上。选错骨架整段都会别扭。'
     json.dump(d, io.open(TPL, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
     def wc(t):

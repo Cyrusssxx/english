@@ -113,9 +113,9 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         The cartoon above depicts / the figure for 等整段漏掉（用户从截图发现）。 */
   const skelNeed = {
     6: ['clearly illustrates how', 'To be specific', 'takes the lead, accounting for', 'followed by', 'chosen by', 'come last, making up', 'It is apparent from the statistics that', 'On balance,'],
-    7: ['clearly illustrates the changes in', 'To be specific', 'despite a dip', 'the figure for', 'fluctuated, peaking at', 'overtook', 'regained the lead', 'On balance,'],
+    7: ['clearly illustrates the changes in', 'To be specific', 'despite a dip', 'the figure for', 'fluctuated, peaking at', 'It is apparent from the statistics that', 'On balance,'],
     8: ['clearly illustrates the changes in', 'To be specific', 'Meanwhile,', 'the figure for', 'On balance,'],
-    9: ['presents job-choice factors', 'To be specific', 'takes the lead, accounting for', 'followed by', 'chosen by', 'comes last, making up', 'On balance,'],
+    9: ['presents job-choice factors', 'To be specific', 'takes the lead, accounting for', 'followed by', 'chosen by', 'comes last, making up', 'It is apparent from the statistics that', 'On balance,'],
     10: ['the changes in', 'To be specific', 'On balance,'],
     11: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'To be specific', 'the two images highlight', 'On balance,'],
     12: ['The cartoon above depicts', 'while the chart above clearly illustrates the changes in', 'To be specific', 'materials highlight', 'On balance,'],
@@ -127,7 +127,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     28: ['illustrate how', 'what lay behind the shift', 'To be specific', 'On balance,'],
     38: ['illustrate how', 'what lay behind the shift', 'To be specific', 'In my view,'],
     43: ['clearly illustrates the changes in', 'To be specific', 'It is apparent from the statistics that'],
-    44: ['clearly illustrates how', 'To be specific', 'takes the lead, accounting for', 'followed by', 'chosen by', 'comes last, making up', 'In my view,'],
+    44: ['clearly illustrates how', 'To be specific', 'takes the lead, accounting for', 'followed by', 'chosen by', 'comes last, making up', 'It is apparent from the statistics that', 'In my view,'],
   };
   let skelBad = [];
   Object.entries(skelNeed).forEach(([no, phrases]) => {
@@ -142,8 +142,9 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (/purposes of continuing education/.test(skel6)) fail('填槽内容被误标为骨架');
   else pass('填槽内容未被误标（purposes of continuing education 不在骨架内）');
 
-  // NO7 新增的「回落 + 反超」规则不得误标别篇（这些片段只出现在 NO7）
-  const ripple = ['despite a dip', 'fluctuated', 'overtook', 'regained the lead'];
+  // NO7 的「回落」骨架规则不得误标别篇（这些片段只出现在 NO7）
+  // 2026-12-16：overtook/regained 结论句已改背后信息，规则移除，此处同步
+  const ripple = ['despite a dip', 'fluctuated'];
   let spill = [];
   for (const no of [6, 8, 9, 10, 11, 12, 13, 14, 15]) {
     window.ytOpen(no);
@@ -151,7 +152,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     ripple.forEach(p => { if (t.includes(p)) spill.push(`NO${no}:${p}`); });
   }
   if (spill.length) fail('回落/反超骨架规则误标别篇: ' + spill.join(' '));
-  else pass('回落/反超 4 条骨架规则只命中 NO7，别篇零误标');
+  else pass('回落 2 条骨架规则只命中 NO7，别篇零误标');
   // NO7 第一段数据本体不得被标蓝
   window.ytOpen(7);
   const skel7 = [...d.querySelectorAll('#ytMEssay .yt-skel')].map(x => x.textContent).join(' ');

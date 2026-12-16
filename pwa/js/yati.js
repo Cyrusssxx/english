@@ -193,6 +193,7 @@ const YT_SKEL_SEGS = [
     /\bcomes? last(?: at|, making up)\b/i,
     /\bwhile\b/i,
     /\bIt is apparent from the statistics that\b/i,
+    /\bIt is apparent that\b/i,   // 变体兜底（NO9 曾漏 from the statistics，整句没标蓝）
     /\bMeanwhile,/i,
     /\billustrates? the (?:sharp )?changes in\b/i,
     /\bduring which\b/i,
@@ -216,12 +217,11 @@ const YT_SKEL_SEGS = [
     /\bEqually important,/i,
     /\bA further driver is(?: that)?/i,
     /\bDuring this period,/i,
-    // 动态骨架③「双线波动 · 有回落 + 反超」（NO7 燃油车 vs 新能源）：只标这套骨架特有的固定片段。
+    // 动态骨架③「双线波动 · 有回落」（NO7 燃油车 vs 新能源）：只标这套骨架特有的固定片段。
     // 数据句动词 rose from / fell from 仍不标（模板多套写法，标了误导，且 NO10/13/14 会误伤）。
+    // 2026-12-16：结论句「反超/重新领先」已改为背后信息概括句，overtook/regained 规则移除。
     /\bdespite a (?:slight|brief)? ?(?:decline|dip)\b/i,
     /\bfluctuated,? peaking at\b/i,
-    /\bovertook\b/i,
-    /\bregained the lead\b/i,
     // 第三段开头：模板 para3 三套骨架的 trans 都是 On balance（十篇范文全用），
     // 早先只列了 During this period / By contrast 这类第二段连接词，把它漏了。
     /\bOn balance,/i,

@@ -299,6 +299,22 @@ def main():
                               'import json, os, io, re, importlib.util, copy', 1)
         stat['src'] += 1
 
+    # 2026-12-16 用户定：骨架区不提供双图，本脚本只保留范文首句同步功能。
+    _removed = 0
+    for _sec in tpl['sections']:
+        if 'skeletons' in _sec:
+            _before = len(_sec['skeletons'])
+            _sec['skeletons'] = [k for k in _sec['skeletons']
+                                  if '双图' not in k.get('label', '') and '两幅图' not in k.get('label', '')]
+            _removed += _before - len(_sec['skeletons'])
+    _dyn_skeletons = next(s for s in tpl['sections'] if s['id'] == 'chart_dynamic')['skeletons']
+    for _i, _sk in enumerate(_dyn_skeletons):
+        _lab = _sk['label']
+        if _lab and _lab[0] in '①②③④⑤⑥⑦':
+            _lab = _lab[1:].lstrip()
+        _sk['label'] = '①②③'[_i] + ' ' + _lab if _i < 3 else _lab
+    if _removed:
+        stat['dyn_add'] += _removed
     print('统计：动态骨架 +%d / 图画 section +%d / 范文英文首句 %d / 中文首句 %d / 真源片段 %d'
           % (stat['dyn_add'], stat['cartoon'], stat['en'], stat['cn'], stat['src']))
     if DRY:

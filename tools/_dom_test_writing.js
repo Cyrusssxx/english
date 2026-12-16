@@ -110,7 +110,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     else if (flat.querySelector('.wr-pool-group')) fail('chart_static 被误分组');
     else pass('第一段句池仍平铺（无 pool_groups 不分组）');
 
-    /* ---------- 第一段：双图骨架（2026-11-20 补，覆盖 NO11-14）---------- */
+    /* ---------- 第一段：双图骨架已移除（2026-12-16 用户定，只保留单图）---------- */
     for (const sid of ['chart_static', 'chart_dynamic']) {
         const sec = TPL.sections.find(x => x.id === sid);
         const el = d.getElementById(sid);
@@ -118,9 +118,12 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         const got = el ? el.querySelectorAll('.wr-skel').length : 0;
         if (got !== want) fail(`${sid} 渲染 ${got} 套骨架，应为 ${want}`);
         else pass(`${sid} 骨架 ${got} 套并列`);
-        if (!(sec.skeletons || []).some(k => /双图/.test(k.label))) fail(`${sid} 缺「双图」骨架（漫画+图表 / 两张图表）`);
-        else pass(`${sid} 含双图骨架`);
+        if ((sec.skeletons || []).some(k => /双图|两幅图/.test(k.label))) fail(`${sid} 仍残留双图骨架`);
+        else pass(`${sid} 无双图骨架`);
     }
+    const cartoonSec = TPL.sections.find(x => x.id === 'cartoon');
+    if ((cartoonSec.skeletons || []).some(k => /双图|两幅图/.test(k.label))) fail('cartoon 仍残留双图画骨架');
+    else pass('cartoon 无双图画骨架');
 
     /* ---------- 静态细节句（2026-12-16 用户定稿）：takes the lead, accounting for / followed by … chosen by … respectively / comes last, making up ---------- */
     const csSk = ((TPL.sections.find(x => x.id === 'chart_static') || {}).skeletons || [])[0] || {};

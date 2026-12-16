@@ -207,10 +207,10 @@ function checkData(d, label, hasPh) {
     if (p3rows !== 6) fail(`第三段骨架可替换句 ${p3rows}，应为 6（三套 × 首尾）`);
     else pass('第三段三套骨架各 2 句均有整句替换');
     const staticRows = (sec('chart_static').skeletons || []).reduce((a, v) => a + (v.sents_alt || []).length, 0);
-    if (staticRows < 3) fail(`第一段静态骨架可替换句 ${staticRows}，偏少`);
-    else pass(`第一段骨架 ${staticRows} 句可替换（开篇 + 数据句 + 双图开篇）`);
+    if (staticRows < 2) fail(`第一段静态骨架可替换句 ${staticRows}，偏少`);
+    else pass(`第一段骨架 ${staticRows} 句可替换（开篇 + 数据句）`);
     const dynRows = (sec('chart_dynamic').skeletons || []).reduce((a, v) => a + (v.sents_alt || []).length, 0);
-    if (dynRows < 4) fail(`第一段动态骨架可替换句 ${dynRows}，偏少`);
+    if (dynRows < 3) fail(`第一段动态骨架可替换句 ${dynRows}，偏少`);
     else pass(`第一段动态骨架 ${dynRows} 句可替换（各套开篇 + 走势句）`);
     if (!(sec('para2_why').framework || [])[0].swap) fail('第二段引入句缺整句替换');
     else pass('第二段引入句挂上整句替换');
