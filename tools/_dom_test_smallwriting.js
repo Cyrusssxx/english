@@ -237,6 +237,30 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (stray.length) fail('非主体卡出现思路块: ' + stray.join(','));
   else pass('仅第二段主体卡有思路块');
 
+  // 弹药句池通用优先（2026-12-18）：各卡每组内 ★ 非增（★★★ 通用 → ★★ 常用 → ★ 专场）
+  const gBad = [];
+  ['sw_func_p1', 'sw_func_p2', 'sw_func_p3'].forEach(id => {
+    const card = d.querySelector('#' + id);
+    if (!card) { gBad.push(id + ' 未渲染'); return; }
+    [...card.querySelectorAll('.wr-pool-group')].forEach(g => {
+      const name = ((g.querySelector('.wr-pool-name') || {}).textContent || '').trim();
+      const fr = [...g.querySelectorAll('.wr-sent .wr-freq')].map(x => x.textContent.length);
+      for (let k = 1; k < fr.length; k++) if (fr[k] > fr[k - 1]) gBad.push(`${id}/${name} 第${k + 1}条 ${fr[k]}星排在 ${fr[k - 1]}星后`);
+    });
+    const all = [...card.querySelectorAll('.wr-sents .wr-sent')];
+    if (all.length && ((all[0].querySelector('.wr-freq') || {}).textContent || '').length < 3) gBad.push(id + ' 首句不是 ★★★');
+  });
+  if (gBad.length) fail('小作文句池未按通用性排序: ' + gBad.join('; '));
+  else pass('小作文句池各组内 ★ 降序，首句为 ★★★ 通用句');
+  // 第一段「先背 · 常用信型」组：3 星句全部排在 2 星句前面
+  const p1Back = d.querySelector('#sw_func_p1 .wr-pool-group');
+  if (p1Back) {
+    const fr = [...p1Back.querySelectorAll('.wr-sent .wr-freq')].map(x => x.textContent.length);
+    const first2 = fr.indexOf(2);
+    if (first2 >= 0 && fr.slice(first2).some(x => x === 3)) fail('第一段先背组 3 星未全部前置');
+    else pass('第一段「先背 · 常用信型」：★★★ 全部前置（' + fr.filter(x => x === 3).length + ' 条）');
+  }
+
   console.log(ok ? '\nALL PASS' : '\nSOME FAILED');
   process.exit(ok ? 0 : 1);
 })();

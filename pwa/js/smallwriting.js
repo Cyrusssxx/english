@@ -1311,7 +1311,9 @@ function swFuncRender() {
     box.innerHTML = SW.func_cards.map(card => {
         const pool = (card.pool || []).filter(s => !s.hidden);
         const groups = (card.pool_groups || []).filter(g => pool.some(s => s.cat === g.name));
-        const rest = pool.filter(s => !groups.some(g => g.name === s.cat));
+        // 通用优先（2026-12-18）：★★★ 通用 → ★★ 常用 → ★ 专场；同星再按 rank 升序
+        const byGeneral = (a, b) => ((b.freq || 0) - (a.freq || 0)) || ((a.rank || 99) - (b.rank || 99));
+        const rest = pool.filter(s => !groups.some(g => g.name === s.cat)).sort(byGeneral);
         let no = 0;
         const sentItem = s => `
             <li class="wr-sent">
@@ -1319,8 +1321,7 @@ function swFuncRender() {
                 <div class="wr-sent-cn">${swFuncPh(s.cn, s.def)}</div>
             </li>`;
         const groupHtml = g => {
-            const list = pool.filter(s => s.cat === g.name)
-                .sort((a, b) => (a.rank || 99) - (b.rank || 99));
+            const list = pool.filter(s => s.cat === g.name).sort(byGeneral);
             return `<div class="wr-pool-group">
                         <div class="wr-pool-head"><span class="wr-pool-name">${swEsc(g.name)}</span>${g.desc ? `<span class="wr-pool-desc">${swEsc(g.desc)}</span>` : ''}<span class="wr-pool-n">${list.length}</span></div>
                         <ol class="wr-sent-list">${list.map(sentItem).join('')}</ol>

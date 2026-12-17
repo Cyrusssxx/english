@@ -838,10 +838,16 @@ function wrWords(t) {
 }
 
 function wrSectionCard(sec) {
-    // 适配面优先展示：按 fit（17 年方案引用年数，适配越多排越前）降序，fit 相同再按考频 ★ 降序
+    // 通用优先展示（2026-12-18）：专用句(scope)沉底 → 考频 ★★★ 通用 → ★★ 常用 → ★ 专场 → 同星按 fit（适配年数）降序
     // 句池来源：pool_all（第三段三套骨架共用的合并池）优先，否则 sentences
     const srcPool = sec.pool_all || sec.sentences || [];
-    const pool = srcPool.slice().sort((a, b) => (b.fit ?? (b.freq || 2)) - (a.fit ?? (a.freq || 2)));
+    const pool = srcPool.slice().sort((a, b) => {
+        const sa = a.scope ? 1 : 0, sb = b.scope ? 1 : 0;
+        if (sa !== sb) return sa - sb;
+        const fa = a.freq || 2, fb = b.freq || 2;
+        if (fa !== fb) return fb - fa;
+        return (b.fit ?? fb) - (a.fit ?? fa);
+    });
     // 句池分类（2026-11-20）：有 pool_groups 就按类分组渲染，组内仍按 fit 降序；没有就平铺，向后兼容
     const sentItem = (s, no) => `
         <li class="wr-sent">

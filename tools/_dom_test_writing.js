@@ -118,16 +118,34 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     if (total !== n2) fail(`句池渲染 ${total} 条，应为 ${n2}`);
     else pass(`${n2} 条一句不丢（共 ${total} 条）`);
 
-    // 组内 fit 降序
+    // 组内通用优先（2026-12-18）：专用(scope)沉底；★★★ → ★★ → ★；同星按 fit 降序
     const orderBad = [];
     groups.forEach((g, i) => {
-        const tagOfNo = {};
-        (p2.sentences || []).forEach(s => { tagOfNo[s.tag] = s.fit ?? 0; });
-        const fits = [...g.querySelectorAll('.wr-tag')].map(t => tagOfNo[t.textContent] ?? -1);
-        for (let k = 1; k < fits.length; k++) if (fits[k] > fits[k - 1]) orderBad.push(`${names[i]} 第${k + 1}条 fit ${fits[k]} > 上一条 ${fits[k - 1]}`);
+        const rows = [...g.querySelectorAll('.wr-sent')].map(el => ({
+            freq: ((el.querySelector('.wr-freq') || {}).textContent || '').length,
+            scope: !!el.querySelector('.wr-scope'),
+            tag: ((el.querySelector('.wr-tag') || {}).textContent || ''),
+        }));
+        for (let k = 1; k < rows.length; k++) {
+            const prev = rows[k - 1], cur = rows[k];
+            if (prev.scope && !cur.scope) orderBad.push(`${names[i]} 第${k}条专用句未沉底`);
+            if (!prev.scope && cur.scope) continue;
+            if (cur.freq > prev.freq) orderBad.push(`${names[i]} 第${k + 1}条 ${cur.freq}星排在 ${prev.freq}星后`);
+        }
+        if (rows.length && (rows[0].scope || rows[0].freq < 3)) orderBad.push(`${names[i]} 首条不是通用句(${rows[0].freq}星${rows[0].scope ? '·专用' : ''})`);
     });
-    if (orderBad.length) fail('组内未按 fit 降序: ' + orderBad.join('; '));
-    else pass('各组组内均按 fit 降序');
+    if (orderBad.length) fail('组内未按通用性排序: ' + orderBad.join('; '));
+    else pass('各组组内通用优先：★★★ 在前、★ 在后、专用句沉底');
+    // 平铺段（第一段 / 第三段负面/双面）同样通用优先
+    const flatBad = [];
+    ['chart_static', 'chart_dynamic', 'para3_negative', 'para3_neutral'].forEach(id => {
+        const el = d.getElementById(id);
+        if (!el) return;
+        const fr = [...el.querySelectorAll('.wr-sent .wr-freq')].map(x => x.textContent.length);
+        for (let k = 1; k < fr.length; k++) if (fr[k] > fr[k - 1]) flatBad.push(`${id} 第${k + 1}条 ${fr[k]}星`);
+    });
+    if (flatBad.length) fail('平铺段未按 ★ 降序: ' + flatBad.join('; '));
+    else pass('平铺段（第一段/第三段）句池 ★ 降序');
 
     // 全局编号连续不重复（分组后不能每组都从 1 开始）
     const nos = [...card.querySelectorAll('.wr-sent-no')].map(x => x.textContent.trim());
