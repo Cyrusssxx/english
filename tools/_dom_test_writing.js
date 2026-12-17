@@ -55,6 +55,17 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     if (!card) { fail('第二段卡片未渲染（#para2_why）'); }
     else pass('第二段卡片已渲染');
 
+    // 分类思路块：与真源类数一致，且必须在弹药句池上方
+    const ideaBoxes = card ? card.querySelectorAll('.wr-ideas .wr-idea-group') : [];
+    const wantIdeas = p2.idea_groups || [];
+    if (ideaBoxes.length !== wantIdeas.length) fail(`分类思路 ${ideaBoxes.length} 类，应为 ${wantIdeas.length}`);
+    else pass(`分类思路 ${ideaBoxes.length} 类，与真源一致`);
+    const ideaBox = card && card.querySelector('.wr-ideas');
+    const ammoBox = card && card.querySelector('.wr-sents');
+    if (!ideaBox || !ammoBox || !(ideaBox.compareDocumentPosition(ammoBox) & 4))
+        fail('分类思路块未放在弹药句池上方');
+    else pass('分类思路块在弹药句池上方');
+
     const groups = card ? card.querySelectorAll('.wr-pool-group') : [];
     const expectG = (p2.pool_groups || []).length;
     if (groups.length !== expectG) fail(`分组数 ${groups.length}，应为 ${expectG}`);

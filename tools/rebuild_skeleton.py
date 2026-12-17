@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import copy
+from para2_ideas import IDEAS as P2_IDEAS
 
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -990,6 +991,7 @@ def main():
         'sentences': [_with_scope({'en': e, 'cn': c, 'freq': f, 'tag': t, 'fit': P2_FIT.get(t, 0),
                                    'cat': MECH_CAT[t]}, e) for f, t, e, c in MECH],
         'pool_groups': [{'name': n, 'desc': d} for n, d in MECH_GROUPS],
+        'idea_groups': P2_IDEAS,
         'phrases': [
             ['be attributed to', '归因于（P2 引入句）'],
             ['within reach', '够得着、负担得起'],

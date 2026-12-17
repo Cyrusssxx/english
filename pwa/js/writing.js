@@ -873,6 +873,15 @@ function wrSectionCard(sec) {
     }
 
     const tips = (sec.tips || []).map(x => `<li>${wrEsc(x)}</li>`).join('');
+    /* 第二段原因：按分类给思路链，放在弹药句池上方（2026-12-17） */
+    const ideaGroups = sec.idea_groups || [];
+    const ideaHtml = ideaGroups.length ? `<div class="wr-ideas">
+        <div class="wr-ideas-title">🧭 第二段 · 原因：按分类找思路 <span>先定 2 类，再去下面句池挑句子</span></div>
+        <div class="wr-ideas-grid">${ideaGroups.map(g => `<div class="wr-idea-group">
+            <div class="wr-idea-name">${wrEsc(g.name)}</div>
+            <div class="wr-idea-lines">${(g.lines || []).map(x => `<span class="wr-idea-line">${wrEsc(x)}</span>`).join('')}</div>
+        </div>`).join('')}</div>
+    </div>` : '';
     const body = wrTplBody(sec.en, sec.cn, sec.en_struct);
     const skels = sec.skeletons || null;
     const skW = skels ? skels.map(v => wrWords(v.en)) : null;
@@ -940,6 +949,7 @@ function wrSectionCard(sec) {
             <div class="wr-en">${neg.enHtml}</div>
             <div class="wr-cn">${neg.cnHtml}</div>
         </div>` : ''}
+        ${ideaHtml}
         ${sents ? `<div class="wr-sents"><div class="wr-sents-title">⚡ 弹药句池（挑 1~2 句接在骨架后面，共 ${nS} 句${nGrp ? ` · 分 ${nGrp} 类` : ''}）
                     <span class="wr-sents-legend"><b>★★★</b> 通用 · 跨话题都能接，优先挑；<b>★★</b> 常用；<b>★</b> 专场${nGrp ? '；<b>挑法</b> 先扫「万能逻辑」，再进题目所属的那一类' : ''}</span></div>${sents}</div>` : ''}
         ${sec.note ? `<div class="wr-note-inline">💡 ${wrHl(sec.note)}</div>` : ''}
