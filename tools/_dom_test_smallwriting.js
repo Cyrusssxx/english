@@ -197,6 +197,30 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (lost.length) fail('hidden 句的整信正文丢失: ' + lost.join(','));
   else pass('hidden 句的整信引用仍在（' + hiddenRefs.length + ' 处，正文完整）');
 
+  // 第二段主体：分类思路块渲染在弹药句池上方，类数/分类名与真源一致
+  const p2Card = d.querySelector('#sw_func_p2');
+  const p2Data = (data.func_cards || []).find(c => c.id === 'sw_func_p2');
+  const wantIdeas = (p2Data && p2Data.idea_groups) || [];
+  const ideaBoxes = p2Card ? p2Card.querySelectorAll('.wr-ideas .wr-idea-group') : [];
+  if (!wantIdeas.length) fail('真源 sw_func_p2 无 idea_groups');
+  else if (ideaBoxes.length !== wantIdeas.length) fail('分类思路 DOM ' + ideaBoxes.length + ' 类，应为 ' + wantIdeas.length);
+  else pass('分类思路 ' + ideaBoxes.length + ' 类，与真源一致');
+  const idNams = [...ideaBoxes].map(x => x.querySelector('.wr-idea-name') && x.querySelector('.wr-idea-name').textContent);
+  const badNames = wantIdeas.map(g => g.name).filter(n => idNams.indexOf(n) < 0);
+  if (badNames.length) fail('分类名缺失: ' + badNames.join(','));
+  else pass('分类名齐全: ' + idNams.join(' / '));
+  const ideaBox = p2Card && p2Card.querySelector('.wr-ideas');
+  const ammoBox = p2Card && p2Card.querySelector('.wr-sents');
+  if (!ideaBox || !ammoBox || !(ideaBox.compareDocumentPosition(ammoBox) & 4)) fail('分类思路块未在弹药句池上方');
+  else pass('分类思路块在弹药句池上方');
+  // p1/p3 不应出现思路块
+  const stray = ['sw_func_p1', 'sw_func_p3'].filter(id => {
+    const c = d.querySelector('#' + id);
+    return c && c.querySelector('.wr-ideas');
+  });
+  if (stray.length) fail('非主体卡出现思路块: ' + stray.join(','));
+  else pass('仅第二段主体卡有思路块');
+
   console.log(ok ? '\nALL PASS' : '\nSOME FAILED');
   process.exit(ok ? 0 : 1);
 })();
