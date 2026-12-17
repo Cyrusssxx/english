@@ -873,11 +873,17 @@ function wrSectionCard(sec) {
     }
 
     const tips = (sec.tips || []).map(x => `<li>${wrEsc(x)}</li>`).join('');
-    /* 第二段原因：按分类给思路链，放在弹药句池上方（2026-12-17） */
+    /* 第二段原因：5 条万能原因前置（优先背），其余分类放句池上方（2026-12-17） */
     const ideaGroups = sec.idea_groups || [];
-    const ideaHtml = ideaGroups.length ? `<div class="wr-ideas">
-        <div class="wr-ideas-title">🧭 第二段 · 原因：按分类找思路 <span>先定 2 类，再去下面句池挑句子</span></div>
-        <div class="wr-ideas-grid">${ideaGroups.map(g => `<div class="wr-idea-group">
+    const uniGroup = ideaGroups.find(g => g.name === '万能逻辑') || null;
+    const restIdeaGroups = uniGroup ? ideaGroups.filter(g => g !== uniGroup) : ideaGroups;
+    const uniHtml = uniGroup ? `<div class="wr-uni">
+        <div class="wr-uni-head"><span class="wr-uni-badge">⭐ 优先背</span><span class="wr-uni-title">第二段 · 5 条万能原因</span><span class="wr-uni-sub">任何图表题先从这里挑 2~3 条展开，全部背熟</span></div>
+        <ol class="wr-uni-list">${(uniGroup.lines || []).map((x, i) => `<li class="wr-uni-item"><span class="wr-uni-no">${i + 1}</span><span>${wrEsc(x)}</span></li>`).join('')}</ol>
+    </div>` : '';
+    const ideaHtml = restIdeaGroups.length ? `<div class="wr-ideas">
+        <div class="wr-ideas-title">${uniGroup ? `🧭 其余 ${restIdeaGroups.length} 类 · 按分类补充思路` : '🧭 第二段 · 原因：按分类找思路'} <span>${uniGroup ? '万能原因背完后，按题目所属类别补充' : '先定 2 类，再去下面句池挑句子'}</span></div>
+        <div class="wr-ideas-grid">${restIdeaGroups.map(g => `<div class="wr-idea-group">
             <div class="wr-idea-name">${wrEsc(g.name)}</div>
             <div class="wr-idea-lines">${(g.lines || []).map(x => `<span class="wr-idea-line">${wrEsc(x)}</span>`).join('')}</div>
         </div>`).join('')}</div>
@@ -933,6 +939,7 @@ function wrSectionCard(sec) {
             </div>
             <button class="wr-copy" onclick="wrShowPhrases('${wrEsc(sec.id)}')" title="本段有用词组/短句（英中对照）">✨ 精句</button>
         </div>
+        ${uniHtml}
         <div class="wr-tpl">
             <div class="wr-tpl-bar">
                 <span class="wr-tpl-tag">${skels ? '⭐ 必背骨架（先看走势，选一套）' : '⭐ 必背骨架（背熟这段，结构就稳了）'}</span>

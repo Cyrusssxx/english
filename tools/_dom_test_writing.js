@@ -55,16 +55,36 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     if (!card) { fail('第二段卡片未渲染（#para2_why）'); }
     else pass('第二段卡片已渲染');
 
-    // 分类思路块：与真源类数一致，且必须在弹药句池上方
+    // 5 条万能原因前置：第二段最顶部、骨架前、全部渲染，且不在下方分类重复
+    const uni = (p2.idea_groups || []).find(g => g.name === '万能逻辑');
+    const uniBox = card && card.querySelector('.wr-uni');
+    const uniItems = uniBox ? [...uniBox.querySelectorAll('.wr-uni-item')] : [];
+    if (!uni || !uniBox) fail('第二段缺 5 条万能原因前置块');
+    else if (uniItems.length !== 5 || uniItems.length !== (uni.lines || []).length) fail(`万能原因渲染 ${uniItems.length} 条，应为 ${uni.lines.length}`);
+    else if (uniItems.map(x => x.lastElementChild.textContent).join('|') !== uni.lines.join('|')) fail('万能原因文字与真源不一致');
+    else pass(`5 条万能原因前置（${uniItems.length} 条全文一致）`);
+    const tplBox = card && card.querySelector('.wr-tpl');
+    if (uniBox && tplBox && !(uniBox.compareDocumentPosition(tplBox) & 4)) fail('万能原因块未放在第二段骨架前面');
+    else pass('万能原因块位于第二段骨架之前');
+
+    // 其余分类思路块：去掉万能逻辑后的类数一致，且在弹药句池上方
     const ideaBoxes = card ? card.querySelectorAll('.wr-ideas .wr-idea-group') : [];
-    const wantIdeas = p2.idea_groups || [];
+    const wantIdeas = (p2.idea_groups || []).filter(g => g.name !== '万能逻辑');
     if (ideaBoxes.length !== wantIdeas.length) fail(`分类思路 ${ideaBoxes.length} 类，应为 ${wantIdeas.length}`);
-    else pass(`分类思路 ${ideaBoxes.length} 类，与真源一致`);
+    else pass(`其余分类思路 ${ideaBoxes.length} 类，与真源一致`);
     const ideaBox = card && card.querySelector('.wr-ideas');
+    if (ideaBox && ideaItemsIncludeUni(ideaBox)) fail('万能逻辑在下方分类重复出现');
+    else pass('万能逻辑不在下方分类重复');
     const ammoBox = card && card.querySelector('.wr-sents');
     if (!ideaBox || !ammoBox || !(ideaBox.compareDocumentPosition(ammoBox) & 4))
         fail('分类思路块未放在弹药句池上方');
     else pass('分类思路块在弹药句池上方');
+    if (uniBox && ideaBox && !(uniBox.compareDocumentPosition(ideaBox) & 4))
+        fail('万能原因块未放在其余分类前面');
+    else pass('万能原因块在其余分类之前');
+    function ideaItemsIncludeUni(el) {
+        return [...el.querySelectorAll('.wr-idea-name')].some(x => x.textContent.trim() === '万能逻辑');
+    }
 
     const groups = card ? card.querySelectorAll('.wr-pool-group') : [];
     const expectG = (p2.pool_groups || []).length;
