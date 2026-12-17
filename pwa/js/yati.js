@@ -166,7 +166,8 @@ function ytNotesHtml(it) {
         `</div>`;
 }
 
-/* 小作文二/三段写作思路链：只显示中文链，隐藏题眼（hiddenTopic）不渲染。 */
+/* 小作文二/三段写作思路链：只显示中文链，隐藏题眼（hiddenTopic）不渲染。
+   2026-12-17 晚：对齐小作文页 —— 思路链前置到范文最前 + ⭐ 优先背高亮。 */
 function ytThinkingHtml(it) {
     const t = it.thinking;
     if (!t) return '';
@@ -174,7 +175,9 @@ function ytThinkingHtml(it) {
         ? `<div class="yt-think"><b>${label}</b><span>${arr.map(ytEsc).join(' → ')}</span></div>`
         : '';
     const h = line('第二段思路', t.p2) + line('第三段思路', t.p3);
-    return h ? `<div class="yt-thinks">${h}</div>` : '';
+    return h ? `<div class="yt-thinks yt-thinks-top">
+        <div class="wr-uni-head"><span class="wr-uni-badge">⭐ 优先背</span><span class="wr-uni-title">小作文 · 二/三段思路链</span><span class="wr-uni-sub">先背熟这两条思路链，再看下面范文</span></div>
+        ${h}</div>` : '';
 }
 
 /* 范文渲染：英文整段在上，中文整段在下（默认隐藏，点工具栏按钮展开）。
@@ -572,7 +575,7 @@ function ytOpen(no, fromEl) {
     img.dataset.lb = it.img;                       // 放大层取原图，换题同步
     ytLbClose();                                  // 换题先收起上一题的放大层
     const essayEl = document.getElementById('ytMEssay');
-    essayEl.innerHTML = ytNotesHtml(it) + ytThinkingHtml(it) + ytEssayHtml(it);
+    essayEl.innerHTML = ytThinkingHtml(it) + ytNotesHtml(it) + ytEssayHtml(it);
     ytRestoreAll();                       // 换题后恢复本题划词高亮（按题号隔离）
     essayEl.scrollTop = 0;
     const cnBtn = document.getElementById('ytCnBtn');
@@ -1086,7 +1089,7 @@ async function ytInit() {
             if (YT_CUR >= 0 && YT_FLAT[YT_CUR]) {
                 const e = document.getElementById('ytMEssay');
                 if (e) {
-                    e.innerHTML = ytNotesHtml(YT_FLAT[YT_CUR]) + ytThinkingHtml(YT_FLAT[YT_CUR]) + ytEssayHtml(YT_FLAT[YT_CUR]);
+                    e.innerHTML = ytThinkingHtml(YT_FLAT[YT_CUR]) + ytNotesHtml(YT_FLAT[YT_CUR]) + ytEssayHtml(YT_FLAT[YT_CUR]);
                     // 重渲染会新建译块与对照块；按钮若已开，按按钮状态恢复，避免文案与内容脱节
                     const sentBtn = document.getElementById('ytSentBtn');
                     const cnBtn = document.getElementById('ytCnBtn');

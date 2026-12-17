@@ -5673,6 +5673,15 @@ html.dark .yt-notes { background: rgba(13, 148, 136, .12); }
 .yt-think b { flex: 0 0 auto; color: var(--primary); font-size: .74rem; font-weight: 800; }
 .yt-think span { font-size: .78rem; line-height: 1.65; color: var(--text-light); }
 
+/* 押题弹层：思路链前置优先背（2026-12-17 晚，对齐小作文页） */
+.yt-thinks-top {
+    padding: 11px 13px; margin-bottom: 13px;
+    background: var(--primary-soft); border: 1px solid var(--primary);
+}
+.yt-thinks-top .yt-think b { color: var(--primary-dark); }
+html.dark .yt-thinks-top .yt-think b { color: #5eead4; }
+.yt-thinks-top .yt-think span { color: var(--text); font-size: .8rem; }
+
 @media (max-width: 640px) {
     .yt-card-en { font-size: .68rem; -webkit-line-clamp: 1; }
     .yt-notes { padding: 9px 11px; margin-bottom: 13px; }

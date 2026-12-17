@@ -208,6 +208,22 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   const thinkLines = d.querySelectorAll('#ytMEssay .yt-think');
   if (thinkLines.length !== 2) fail('NO32 思路链渲染 ' + thinkLines.length + ' 行');
   else pass('小作文弹层渲染二/两段思路链');
+  // 思路链前置 + 优先背高亮：在范文之前，且带徽标/高亮类
+  const thinkBox = d.querySelector('#ytMEssay .yt-thinks');
+  const firstEssay = d.querySelector('#ytMEssay .yt-en');
+  if (!thinkBox || !firstEssay || !(thinkBox.compareDocumentPosition(firstEssay) & 4)) fail('思路链未前置在范文之前');
+  else if (!thinkBox.classList.contains('yt-thinks-top') || !thinkBox.querySelector('.wr-uni-badge')) fail('思路链缺优先背样式/徽标');
+  else if (d.querySelector('#ytMEssay').firstElementChild !== thinkBox) fail('思路链未排到弹层最前');
+  else pass('思路链前置在范文最前，带优先背高亮');
+  // 有「图内文字」的小作文：思路链也排在 notes 之前
+  const card45 = cards.find(c => c.dataset.no === '45');
+  if (card45) {
+    card45.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+    const tb45 = d.querySelector('#ytMEssay .yt-thinks');
+    const nt45 = d.querySelector('#ytMEssay .yt-notes');
+    if (!tb45 || !nt45 || !(tb45.compareDocumentPosition(nt45) & 4)) fail('NO45 思路链未排在图内文字之前');
+    else pass('NO45 思路链排在图内文字之前');
+  }
   const card36 = cards.find(c => c.dataset.no === '36');
   if (card36) card36.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
   const hidden = all.find(i => i.no === 36).hiddenTopic;
