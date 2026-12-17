@@ -918,8 +918,8 @@ FUNC_CARDS = [
              {
               "name": "通知邀请",
               "tip": "学生会办活动 · 身份开头 + 高兴通知 + 双动作目的",
-              "en": "Notice\nAs a student in our department, it gives me great pleasure to inform you that {{activity}} will be held. I would like to explain the arrangements and encourage you to take part.",
-              "cn": "通知\n作为我们系的学生，很高兴通知大家，将举办{{activity}}。我想向大家说明安排，并鼓励大家参加。",
+              "en": "Notice\nAs a student in our department, it gives me great pleasure to inform you that {{activity}} will be held in our university. I would like to explain the arrangements and encourage you to take part.",
+              "cn": "通知\n作为我们系的学生，很高兴通知大家，我校将举办{{activity}}。我想向大家说明安排，并鼓励大家参加。",
               "def": {
                "activity": {
                 "en": "the Traditional Culture Week",
