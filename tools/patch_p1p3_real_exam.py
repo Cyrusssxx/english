@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """按 4.27 真题带练 14 篇范文重写 p1 开头 / p3 结尾骨架。
 
-开头 = 称呼 + 背景句 + 目的句（一句 and 并列两个动作）
+开头（2026-12-18 统一形式）= 称呼 + 「It gives me great pleasure to + 来意」+ 「I would like to + 双动作目的」
+6 套全部同形式，固定两句正文，方便一天速成。
 结尾 = 情感/请求句 + I am looking forward to hearing from you soon + 落款
 不复活 I am writing to；p2 不动。同步真源 small_writing_extra.py + JSON。
 """
@@ -13,22 +14,22 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NL = chr(10)
 
 P1 = [
-    {'name': '建议信', 'tip': '回复朋友 / 学弟学妹 · 得知背景 + 双动作目的，固定两句正文',
-     'en': 'Dear {{name}},' + NL + 'I am very glad to hear that you are seeking advice on {{topic}}. I would like to offer some practical suggestions and tell you what has worked for me.',
+    {'name': '建议信', 'tip': '回复朋友 / 学弟学妹 · 高兴得知 + 双动作目的，固定两句正文',
+     'en': 'Dear {{name}},' + NL + 'It gives me great pleasure to learn that you are seeking advice on {{topic}}. I would like to offer some practical suggestions and tell you what has worked for me.',
      'cn': '亲爱的{{name}}：' + NL + '很高兴得知你正就{{topic}}寻求建议。我想提供几条实用建议，并说说我的有效做法。',
      'def': {'name': {'en': 'Jack', 'cn': '杰克'},
              'topic': {'en': 'how to improve your English', 'cn': '如何提高英语'}}},
-    {'name': '通知邀请', 'tip': '学生会办活动 · 通知概况 + 双动作目的，固定两句正文',
-     'en': 'Notice' + NL + 'It is my pleasure to inform you that {{activity}} will be held in our university. This notice is intended to explain the arrangements and encourage you to take part.',
-     'cn': '通知' + NL + '很高兴通知大家，我校将举办{{activity}}。本通知旨在说明安排并鼓励大家参加。',
+    {'name': '通知邀请', 'tip': '学生会办活动 · 高兴通知 + 双动作目的，固定两句正文',
+     'en': 'Notice' + NL + 'It gives me great pleasure to inform you that {{activity}} will be held in our university. I would like to explain the arrangements and encourage you to take part.',
+     'cn': '通知' + NL + '很高兴通知大家，我校将举办{{activity}}。我想向大家说明安排，并鼓励大家参加。',
      'def': {'activity': {'en': 'the Traditional Culture Week', 'cn': '传统文化周'}}},
-    {'name': '倡议书', 'tip': '呼吁低碳 / 节约 · 背景影响 + 双动作号召，固定两句正文',
-     'en': 'Dear fellow students,' + NL + 'As {{problem}} becomes increasingly severe, our daily lives are being affected. I would like to call on everyone to take action and make small changes starting today.',
-     'cn': '亲爱的同学们：' + NL + '随着{{problem}}日益严重，我们的日常生活正受到影响。我想号召大家行动起来，从今天做起。',
+    {'name': '倡议书', 'tip': '呼吁低碳 / 节约 · 高兴分享 + 双动作号召，固定两句正文',
+     'en': 'Dear fellow students,' + NL + 'It gives me great pleasure to share my thoughts on {{problem}} with you. I would like to call on everyone to take action and make small changes starting today.',
+     'cn': '亲爱的同学们：' + NL + '很高兴和大家分享我对{{problem}}的看法。我想号召大家行动起来，从今天做起。',
      'def': {'problem': {'en': 'environmental pollution', 'cn': '环境污染'}}},
-    {'name': '邀请信', 'tip': '主动邀请 · 身份背景 + 双动作目的，固定两句正文',
-     'en': 'Dear {{name}},' + NL + 'As a student in our department, it is my honor to inform you that {{activity}} will be held. I would like to invite you to join us and share the details with you.',
-     'cn': '亲爱的{{name}}：' + NL + '作为我们系的学生，我很荣幸通知你，{{activity}}将举行。我想邀请你参加，并向你说明细节。',
+    {'name': '邀请信', 'tip': '主动邀请 · 高兴邀请 + 双动作目的，固定两句正文',
+     'en': 'Dear {{name}},' + NL + 'It gives me great pleasure to invite you to {{activity}}. I would like to share the details with you and explain the arrangements.',
+     'cn': '亲爱的{{name}}：' + NL + '很高兴邀请你参加{{activity}}。我想向你说明细节和安排。',
      'def': {'name': {'en': 'Jack', 'cn': '杰克'},
              'activity': {'en': 'an English speech contest', 'cn': '一场英语演讲比赛'}}},
     {'name': '推荐信', 'tip': '主动推荐 · 高兴背景 + 双动作目的，固定两句正文',
@@ -36,9 +37,9 @@ P1 = [
      'cn': '亲爱的{{name}}：' + NL + '我很高兴向你推荐{{item}}。我想说明推荐理由，并分享我的亲身体验。',
      'def': {'name': {'en': 'Jack', 'cn': '杰克'},
              'item': {'en': 'a useful book', 'cn': '一本有用的书'}}},
-    {'name': '询问信', 'tip': '主动询问 · 寒暄 + 双动作目的，固定两句正文',
-     'en': 'Dear {{name}},' + NL + 'I hope this letter finds you well. I would like to ask for some information about {{topic}} and seek your advice on how to proceed.',
-     'cn': '亲爱的{{name}}：' + NL + '希望你一切都好。我想询问{{topic}}的相关信息，并请教你该如何进行。',
+    {'name': '询问信', 'tip': '主动询问 · 高兴来信 + 双动作目的，固定两句正文',
+     'en': 'Dear {{name}},' + NL + 'It gives me great pleasure to write to you about {{topic}}. I would like to ask for some information and seek your advice on how to proceed.',
+     'cn': '亲爱的{{name}}：' + NL + '很高兴就{{topic}}写信给你。我想询问一些信息，并请教你接下来该怎么做。',
      'def': {'name': {'en': 'Jack', 'cn': '杰克'},
              'topic': {'en': 'the training program', 'cn': '培训项目'}}},
 ]
