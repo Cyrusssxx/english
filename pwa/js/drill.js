@@ -70,9 +70,18 @@
 
     function renderPrompt(p) {
         $('sdPromptTag').textContent = p.prompt.tag;
+        /* 大作文题目带原图；小作文无图则跳过 */
+        const fig = p.prompt.img
+            ? '<figure class="sd-prompt-fig">' +
+                '<a href="' + esc(p.prompt.img) + '" target="_blank" rel="noopener">' +
+                    '<img src="' + esc(p.prompt.img) + '" loading="lazy" alt="' + esc(p.year) + ' 年英语二大作文图表">' +
+                '</a>' +
+                (p.prompt.caption ? '<figcaption>' + esc(p.prompt.caption) + '</figcaption>' : '') +
+              '</figure>'
+            : '';
         $('sdPrompt').innerHTML =
             '<p class="sd-prompt-en">' + nl(p.prompt.en) + '</p>' +
-            '<p class="sd-prompt-cn">' + esc(p.prompt.cn) + '</p>';
+            '<p class="sd-prompt-cn">' + esc(p.prompt.cn) + '</p>' + fig;
     }
 
     function renderStep1(s) {

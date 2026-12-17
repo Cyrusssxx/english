@@ -106,6 +106,15 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
   else pass('大作文 7 篇：' + bigYears);
   const byb = d.querySelectorAll('#sdYearbar .sd-year');
   if (byb.length !== 7) fail('大作文年份按钮 ' + byb.length); else pass('大作文年份切换 7 个');
+  // 大作文题目逐年带图，图片路径需真实存在
+  for (let i = 0; i < bigSrc.papers.length; i++) {
+    click(d.querySelectorAll('#sdYearbar .sd-year')[i]); await wait(10);
+    const fig = d.querySelector('#sdPrompt .sd-prompt-fig img');
+    const want = bigSrc.papers[i].prompt.img;
+    if (!fig || fig.getAttribute('src') !== want) fail(bigSrc.papers[i].year + ' 题目图缺失或错配');
+    else if (!fs.existsSync(path.join(PWA, want))) fail(bigSrc.papers[i].year + ' 图片文件不存在 ' + want);
+  }
+  pass('大作文 7 篇题目均带真实图表');
   if (!d.querySelector('[data-sd-mode="big"]').classList.contains('on')) fail('大作文未选中态'); else pass('大作文选中态');
   if (win.localStorage.getItem('sd_mode') !== 'big') fail('模式未持久化'); else pass('模式切换持久化');
   const bsecs = d.querySelectorAll('#sdSteps > section.sd-block');
@@ -119,6 +128,7 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
   click(d.querySelector('[data-sd-mode="small"]'));
   await wait(120);
   if (d.querySelectorAll('#sdYearbar .sd-year').length !== 7 || !d.querySelector('#sd-step-3 .sd-sal')) fail('切回小作文异常'); else pass('切回小作文正常');
+  if (d.querySelector('#sdPrompt .sd-prompt-fig')) fail('小作文题目不应带图表'); else pass('小作文题目不带图表');
 
   console.log(ok ? '\nDRILL DOM ALL PASS' : '\nDRILL DOM HAS FAILURES');
   process.exit(ok ? 0 : 1);
