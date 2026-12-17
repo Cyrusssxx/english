@@ -1,9 +1,9 @@
 {
  "meta": {
-  "title": "英语二小作文带练 · 7 篇",
-  "kicker": "AI 归来《小作文代表性真题带练 V4》· 英语二 2010–2024",
+  "title": "英语二小作文带练 · 12 篇",
+  "kicker": "AI 归来《小作文代表性真题带练 V4》+ 本站补 5 年 · 英语二 2010–2025",
   "desc": "顶部切年份，一篇五步走完：审题 → 选句 → 默写 → 辐射 → 升级。第三、五步已按本站《小作文功能句库》骨架重写：蓝色是模板原句照抄，黄色是按题目填的内容。",
-  "sourceNote": "题目原文取自本站各年英语二 Part A；带练步骤出自讲义 PDF 第 22–36 页；模板句出自本站小作文功能句库。"
+  "sourceNote": "题目原文取自本站各年英语二 Part A；带练步骤出自讲义 PDF 第 22–36 页（其中 2020–2023、2025 按同格式由本站真题数据与模板库补齐）；模板句出自本站小作文功能句库。"
  },
  "papers": [
   {
@@ -1083,6 +1083,768 @@
    "wordCount": 109
   },
   {
+   "year": 2020,
+   "type": "介绍 + 建议",
+   "level": "★★★",
+   "pages": "—",
+   "prompt": {
+    "tag": "2020 · 英语二 Part A · 介绍 + 建议 · 难度 ★★★",
+    "en": "Suppose you are planning a tour of a historical site for a group of international students. Write them an email to 1) tell them about the site, and 2) give them some tips for the tour. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. (10 points)",
+    "cn": "假设你正在为一群国际学生策划一次历史遗迹参观。给他们写一封电子邮件：1）介绍该遗迹；2）给出一些参观建议。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>一群国际学生</b>，你为他们安排一次历史遗迹参观。核心动作是「<b>介绍 + 建议</b>」：先介绍该遗迹（位置、规模、价值），再给出参观建议。",
+     "thinking": "第一段说明「受托安排参观 + 介绍古迹并发建议」；第二段介绍兵马俑（位置与规模 → 历史价值）+ 给两条参观建议；第三段祝愿旅途愉快。",
+     "thinking2": "介绍位置与规模 → 点明历史价值 → 建议避开公共假日 → 补充租语音导览",
+     "thinking3": "祝愿合口味 → 祝大家旅途愉快"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 介绍 + 建议）",
+     "note": "本题不在讲义 PDF 内。左列原句取自真题范文，右侧是本站《小作文功能句库》的同功能骨架；写的时候只用右边。三句分工：介绍位置与规模 → 点明历史价值 → 给一条具体参观建议。",
+     "rows": [
+      {
+       "func": "介绍类（位置 + 规模）",
+       "pdf": "Located to the east of downtown Xi'an, the Terracotta Army is a massive collection of life-size clay warriors and horses buried in the tomb of China's First Emperor.",
+       "no": "无逐字对应",
+       "tpl": "[[Located to the east of downtown Xi'an,]] the Terracotta Army [[is a massive collection of]] life-size clay warriors and horses buried in the tomb of China's First Emperor.",
+       "tplCn": "兵马俑位于西安市区东部，是埋葬在中国首位皇帝陵墓中的一大批等身陶俑陶马。"
+      },
+      {
+       "func": "介绍类（点明价值）",
+       "pdf": "It offers a fascinating glimpse into the country's glorious past.",
+       "no": "模板第1句",
+       "tpl": "It [[offers a fascinating glimpse into]] the country's glorious past.",
+       "tplCn": "它让人得以一窥这个国家辉煌的过去。"
+      },
+      {
+       "func": "建议类（参观建议）",
+       "pdf": "To get a better view of these breathtaking sculptures, you may consider avoiding public holidays in China or setting out early if you have to visit the museum on those days.",
+       "no": "模板第2句",
+       "tpl": "[[In particular, you are advised to]] avoid public holidays [[around]] the date of your visit [[so that you can]] get a better view of these sculptures.",
+       "tplCn": "具体来说，建议你围绕参观日期避开公共假日，这样能更好地欣赏这些雕塑。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "真题范文先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear Friends,\n\nI'm so delighted that you trust me to arrange your trip. I'm writing to inform you of the historical attraction to visit—the Terracotta Army, one of the greatest archaeological discoveries of all time—and share some travel tips.\n\nLocated to the east of downtown Xi'an, the Terracotta Army is a massive collection of life-size clay warriors and horses buried in the tomb of China's First Emperor. It offers a fascinating glimpse into the country's glorious past. To get a better view of these breathtaking sculptures, you may consider avoiding public holidays in China or setting out early if you have to visit the museum on those days. In addition, it's also advisable to rent a multilingual audio guide at the ticket office, which will certainly make your trip informative.\n\nHope this trip suits your taste and that you all enjoy it.\n\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的朋友们：\n很高兴你们信任我来安排旅行。我写信是想告诉你们将要参观的历史名胜——有史以来最伟大的考古发现之一，兵马俑——并分享一些旅行建议。\n兵马俑位于西安市区的东部，是中国首位皇帝陵墓中埋葬的一大批真人大小的陶制兵马。它使人们得以心醉神迷地领略中国的辉煌历史。想要获得更好的视角来欣赏这些令人叹为观止的雕像，你们可以考虑避开中国的公共假日，或者如果迫不得已要在公共假日去参观兵马俑博物馆，可以考虑提早出发。此外，最好在售票处租一个多语言的语音向导，这无疑会使你们在旅行中增长见闻。\n希望这次旅行符合你们的喜好，祝大家旅途愉快。\n\n诚挚的，\n李明",
+     "salutation": "Dear Friends,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "非常荣幸你们信任我来安排这次历史遗迹参观。在这封信里，我想向你们介绍西安的兵马俑，并分享一些参观建议。",
+       "sents": [
+        {
+         "en": "[[I am deeply honored that you trust me to]] arrange your tour of a historical site.",
+         "cn": "非常荣幸你们信任我来安排这次历史遗迹参观。",
+         "src": "第一段 · 首句（回应信任 + 安排）"
+        },
+        {
+         "en": "[[In this letter, I would like to introduce]] the Terracotta Army in Xi'an to you [[and share some practical tips for the tour.]]",
+         "cn": "在这封信里，我想向你们介绍西安的兵马俑，并分享一些参观建议。",
+         "src": "第一段 · 来意句骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "兵马俑位于西安市区东部，是埋葬在中国首位皇帝陵墓中的一大批等身陶俑陶马。它让人得以一窥这个国家辉煌的过去。具体来说，建议你围绕参观日期避开公共假日，这样能更好地欣赏这些雕塑。此外，也建议租一个多语言语音导览，这无疑会让你们的参观更有收获。",
+       "sents": [
+        {
+         "en": "[[Located to the east of downtown Xi'an,]] the Terracotta Army [[is a massive collection of]] life-size clay warriors and horses buried in the tomb of China's First Emperor.",
+         "cn": "兵马俑位于西安市区东部，是埋葬在中国首位皇帝陵墓中的一大批等身陶俑陶马。",
+         "src": "第二段 · 介绍类 位置 + 规模骨架"
+        },
+        {
+         "en": "It [[offers a fascinating glimpse into]] the country's glorious past.",
+         "cn": "它让人得以一窥这个国家辉煌的过去。",
+         "src": "第二段 · 介绍类 价值句骨架"
+        },
+        {
+         "en": "[[In particular, you are advised to]] avoid public holidays [[around]] the date of your visit [[so that you can]] get a better view of these sculptures.",
+         "cn": "具体来说，建议你围绕参观日期避开公共假日，这样能更好地欣赏这些雕塑。",
+         "src": "第二段 · 建议类 建议句骨架"
+        },
+        {
+         "en": "[[In addition, it is also advisable to]] rent a multilingual audio guide, [[which will certainly make your trip more informative.]]",
+         "cn": "此外，也建议租一个多语言语音导览，这无疑会让你们的参观更有收获。",
+         "src": "第二段 · 建议类 补充句骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "我衷心希望这次旅行符合你们的喜好，祝你们大家都玩得开心。",
+       "sents": [
+        {
+         "en": "[[I sincerely hope that]] this trip [[will suit your taste and that you will all enjoy it.]]",
+         "cn": "我衷心希望这次旅行符合你们的喜好，祝你们大家都玩得开心。",
+         "src": "第三段 · 收尾祝愿骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "本题两问 = 「介绍古迹 + 给参观建议」：第二段前两句介绍（位置 / 规模 / 价值），后两句给建议，别只介绍不给建议。",
+      "介绍写具体：位置（east of downtown Xi'an）+ 规模（8,000 life-size clay soldiers）+ 价值（glimpse into the glorious past），比只写 famous 有效。",
+      "建议句用 To get a better view..., you may consider... / In addition, it is also advisable to...，一条建议带一个效果就够。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2017 英二",
+       "type": "介绍 + 说明",
+       "level": "★★★★"
+      },
+      {
+       "year": "2022 英二",
+       "type": "介绍 + 邀请",
+       "level": "★★★"
+      },
+      {
+       "year": "2024 英二",
+       "type": "介绍 + 征询",
+       "level": "★★★★★"
+      }
+     ],
+     "note": "同一套骨架：I am deeply honored that you trust me to → In this letter, I would like to introduce → Located ... is a massive collection of → It offers a fascinating glimpse into → In addition, it is also advisable to ..."
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 介绍古迹 + 旅行建议",
+     "note": "左侧真题范文原句仅作对照，右侧为本站模板替换版。介绍位置用 Located in ...，价值用 It offers a fascinating glimpse into ...，补充建议用 In addition, it is also advisable to ...。",
+     "rows": [
+      {
+       "pdf": "Located to the east of downtown Xi'an, the Terracotta Army is a massive collection of life-size clay warriors and horses buried in the tomb of China's First Emperor.",
+       "cn": "兵马俑位于西安市区东部，是埋葬在中国首位皇帝陵墓中的一大批等身陶俑陶马。（介绍位置与规模）",
+       "where": "第二段",
+       "tpl": "[[Located to the east of downtown Xi'an,]] the Terracotta Army [[is a massive collection of]] life-size clay warriors and horses.",
+       "tplCn": "兵马俑位于西安市区东部，是一大批等身陶俑陶马。",
+       "src": "第二段 · 介绍类 位置 + 规模骨架"
+      },
+      {
+       "pdf": "It offers a fascinating glimpse into the country's glorious past.",
+       "cn": "它让人得以一窥这个国家辉煌的过去。（介绍价值）",
+       "where": "第二段",
+       "tpl": "[[One point worth noting is that]] it [[offers a fascinating glimpse into]] the country's glorious past.",
+       "tplCn": "值得注意的一点是，它让人得以一窥这个国家辉煌的过去。",
+       "src": "第二段 · 介绍类 价值句骨架"
+      },
+      {
+       "pdf": "To get a better view of these breathtaking sculptures, you may consider avoiding public holidays in China or setting out early if you have to visit the museum on those days.",
+       "cn": "为了更好地欣赏这些雕塑，你可以考虑避开公共假日，或只能假日参观时尽早出发。（参观建议一）",
+       "where": "第二段",
+       "tpl": "[[In particular, you are advised to]] avoid public holidays [[around]] the date of your visit [[so that you can]] get a better view of these sculptures.",
+       "tplCn": "具体来说，建议你围绕参观日期避开公共假日，这样能更好地欣赏这些雕塑。",
+       "src": "第二段 · 建议类 第二句骨架"
+      },
+      {
+       "pdf": "In addition, it's also advisable to rent a multilingual audio guide at the ticket office, which will certainly make your trip informative.",
+       "cn": "此外，也建议在售票处租一个多语言语音导览，这无疑会让参观更有收获。（参观建议二）",
+       "where": "第二段",
+       "tpl": "[[In addition, it is also advisable to]] rent a multilingual audio guide at the ticket office, [[which will certainly make your trip more informative.]]",
+       "tplCn": "此外，也建议在售票处租一个多语言语音导览，这无疑会让你们的参观更有收获。",
+       "src": "第二段 · 建议类 补充句骨架"
+      },
+      {
+       "pdf": "Hope this trip suits your taste and that you all enjoy it.",
+       "cn": "希望这次旅行合你们的口味，祝大家玩得开心。（收尾祝愿）",
+       "where": "第三段",
+       "tpl": "[[I sincerely hope that]] this trip [[will suit your taste and that you will all enjoy it.]]",
+       "tplCn": "我衷心希望这次旅行符合你们的喜好，祝你们大家都玩得开心。",
+       "src": "第三段 · 收尾祝愿骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 140
+  },
+  {
+   "year": 2021,
+   "type": "邀请 + 说明",
+   "level": "★★★",
+   "pages": "—",
+   "prompt": {
+    "tag": "2021 · 英语二 Part A · 邀请 + 说明 · 难度 ★★★",
+    "en": "Suppose you are organizing an online meeting. Write an email to Jack, an international student, to 1) invite him to participate, and 2) tell him the details. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. (10 points)",
+    "cn": "假设你正在组织一场线上会议。给国际学生 Jack 写一封电子邮件：1）邀请他参加；2）告知他会议细节。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>国际学生 Jack</b>，你正在组织一场线上会议。核心动作是「<b>邀请 + 说明</b>」：邀请他参会，并交代会议时间、平台与主题。",
+     "thinking": "第一段表明「组织者身份 + 邀请参会 + 时间平台」；第二段说明会议主题与意义 + 邀请他分享见解；第三段说明安排见附件 + 期盼接受邀请。",
+     "thinking2": "交代会议主题（本国著名作家）→ 说明会议意义（接触多元文化）→ 强调跨文化交流 → 邀请分享中英文学差异",
+     "thinking3": "安排见附件 → 期盼接受邀请"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 说明主题 + 发出邀请）",
+     "note": "本题不在讲义 PDF 内。左列原句取自真题范文，右侧是本站《小作文功能句库》的同功能骨架；写的时候只用右边。三句分工：交代主题与目的 → 说明活动意义 → 邀请他分享见解。",
+     "rows": [
+      {
+       "func": "介绍类（主题 + 目的）",
+       "pdf": "With the theme of A Famous Writer from Your Country, this meeting aims to expose our participants to writers and works from a wide variety of cultures.",
+       "no": "模板第1句",
+       "tpl": "[[Themed around]] a famous writer from your own country, the meeting [[aims to]] expose participants to writers from diverse cultures.",
+       "tplCn": "本次会议以来自贵国的著名作家为主题，旨在让参与者接触不同文化的作家。"
+      },
+      {
+       "func": "邀请类（活动意义）",
+       "pdf": "Attendees from diverse cultural backgrounds will gather to engage in cross-cultural exchanges and enhance their understanding of literature.",
+       "no": "模板第3句",
+       "tpl": "[[Equally importantly,]] attendees from diverse cultural backgrounds [[will gather to]] engage in cross-cultural exchanges.",
+       "tplCn": "同样重要的是，来自不同文化背景的参会者将齐聚一堂，开展跨文化交流。"
+      },
+      {
+       "func": "邀请类（发出邀请 + 收益）",
+       "pdf": "As a literary enthusiast, you are very welcome to share your insights into the differences between English and Chinese literature.",
+       "no": "模板第1句",
+       "tpl": "[[In particular, as a literary enthusiast, you are very welcome to]] share your insights into the differences between English and Chinese literature, [[which will surely enrich our discussion.]]",
+       "tplCn": "具体而言，作为文学爱好者，非常欢迎你分享对英汉文学差异的见解，这无疑会丰富我们的讨论。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "真题范文先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear Jack,\n\nAs an organizer of our monthly reading session, I am writing to invite you to our online meeting scheduled for next Friday from 2 p.m. to 4 p.m. via Zoom.\n\nWith the theme of A Famous Writer from Your Country, this meeting aims to expose our participants to writers and works from a wide variety of cultures. Attendees from diverse cultural backgrounds will gather to engage in cross-cultural exchanges and enhance their understanding of literature. As a literary enthusiast, you are very welcome to share your insights into the differences between English and Chinese literature.\n\nOur meeting arrangements are attached for your reference. We will be very pleased if you could accept our invitation.\n\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的杰克：\n\n作为月度读书会的组织者，我写这封信是为了邀请你参加我们的在线会议，会议定于下周五下午2点至4点通过Zoom召开。\n\n本次读书会以“介绍本国一位著名作家”为主题，旨在让参会者接触到不同文化的作家和作品。来自不同文化背景的参会者将齐聚一堂进行跨文化交流，增进对文学的了解。我们非常欢迎作为文学爱好者的你向大家分享你对英汉文学差异的见解。\n\n随信附上我们的会议安排以供参考。如果你能接受我们的邀请，我们将非常高兴。\n\n诚挚的，\n李明",
+     "salutation": "Dear Jack,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "希望收到此信时你一切安好。作为月度读书会的组织者，我想邀请你参加定于下周五下午 2 点至 4 点通过 Zoom 举行的线上会议。",
+       "sents": [
+        {
+         "en": "[[I hope this message finds you well.]]",
+         "cn": "希望收到此信时你一切安好。",
+         "src": "第一段 · 问候句（模板第 1 句）"
+        },
+        {
+         "en": "[[As the organizer of our monthly reading session, I would like to]] invite you to our online meeting scheduled for next Friday from 2 p.m. to 4 p.m. via Zoom.",
+         "cn": "作为月度读书会的组织者，我想邀请你参加定于下周五下午 2 点至 4 点通过 Zoom 举行的线上会议。",
+         "src": "第一段 · 来意 + 邀请骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "本次会议以来自贵国的著名作家为主题，旨在让参与者接触不同文化的作家。同样重要的是，来自不同文化背景的参会者将齐聚一堂，开展跨文化交流。具体而言，作为文学爱好者，非常欢迎你分享对英汉文学差异的见解，这无疑会丰富我们的讨论。",
+       "sents": [
+        {
+         "en": "[[Themed around]] a famous writer from your own country, the meeting [[aims to]] expose participants to writers from diverse cultures.",
+         "cn": "本次会议以来自贵国的著名作家为主题，旨在让参与者接触不同文化的作家。",
+         "src": "第二段 · 介绍类 主题 + 目的骨架"
+        },
+        {
+         "en": "[[Equally importantly,]] attendees from diverse cultural backgrounds [[will gather to]] engage in cross-cultural exchanges.",
+         "cn": "同样重要的是，来自不同文化背景的参会者将齐聚一堂，开展跨文化交流。",
+         "src": "第二段 · 邀请类 活动意义骨架"
+        },
+        {
+         "en": "[[In particular, as a literary enthusiast, you are very welcome to]] share your insights into the differences between English and Chinese literature, [[which will surely enrich our discussion.]]",
+         "cn": "具体而言，作为文学爱好者，非常欢迎你分享对英汉文学差异的见解，这无疑会丰富我们的讨论。",
+         "src": "第二段 · 邀请类 发出邀请骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "随信附上会议安排，供你参考。如果你能接受我们的邀请，我们将非常高兴。",
+       "sents": [
+        {
+         "en": "[[Please find the meeting arrangements attached for your reference.]]",
+         "cn": "随信附上会议安排，供你参考。",
+         "src": "第三段 · 告知安排骨架"
+        },
+        {
+         "en": "[[We would be very pleased if you could]] accept our invitation.",
+         "cn": "如果你能接受我们的邀请，我们将非常高兴。",
+         "src": "第三段 · 收尾 / 客套骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "本题两问 = 「邀请参会 + 告知细节」：第二段先交代会议主题（A Famous Writer from Your Country），再讲意义并邀请他分享。",
+      "细节要落地：时间（next Friday from 2 p.m. to 4 p.m.）+ 平台（via Zoom）+ 主题，缺一项都算「没说细节」。",
+      "收益写具体：share your insights into the differences between English and Chinese literature，比只说 learn a lot 更能拿分。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2013 英二",
+       "type": "告知 + 邀请",
+       "level": "★★"
+      },
+      {
+       "year": "2022 英二",
+       "type": "介绍 + 邀请",
+       "level": "★★★"
+      },
+      {
+       "year": "2025 英二",
+       "type": "介绍 + 邀请",
+       "level": "★★★★"
+      }
+     ],
+     "note": "同一套骨架：As the organizer of ..., I would like to invite you to → Themed around ..., the meeting aims to → Equally importantly, ... with diverse backgrounds will gather to → In particular, you are welcome to ... → We would be very pleased if you could accept our invitation."
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 邀请参会 + 说明细节",
+     "note": "左侧真题范文原句仅作对照，右侧为本站模板替换版。邀请句用 It gives me great pleasure to invite you to ...，主题句用 Themed around ...，意义句用 Equally importantly ...，收尾用 I would appreciate it very much if you could ...。",
+     "rows": [
+      {
+       "pdf": "As an organizer of our monthly reading session, I am writing to invite you to our online meeting scheduled for next Friday from 2 p.m. to 4 p.m. via Zoom.",
+       "cn": "作为月度读书会的组织者，我写信邀请你参加定于下周五下午 2 点至 4 点通过 Zoom 举行的线上会议。（邀请 + 时间平台）",
+       "where": "第一段",
+       "tpl": "[[It gives me great pleasure to invite you to]] our online meeting scheduled for next Friday from 2 p.m. to 4 p.m. via Zoom.",
+       "tplCn": "很高兴邀请你参加定于下周五下午 2 点至 4 点通过 Zoom 举行的线上会议。",
+       "src": "第一段 · It gives me great pleasure 骨架"
+      },
+      {
+       "pdf": "With the theme of A Famous Writer from Your Country, this meeting aims to expose our participants to writers and works from a wide variety of cultures.",
+       "cn": "本次会议以「来自贵国的著名作家」为主题，旨在让参会者接触不同文化的作家与作品。（主题 + 目的）",
+       "where": "第二段",
+       "tpl": "[[Themed around]] a famous writer from your own country, the meeting [[aims to]] expose participants to writers from diverse cultures.",
+       "tplCn": "本次会议以来自贵国的著名作家为主题，旨在让参与者接触不同文化的作家。",
+       "src": "第二段 · 主题句骨架"
+      },
+      {
+       "pdf": "Attendees from diverse cultural backgrounds will gather to engage in cross-cultural exchanges and enhance their understanding of literature.",
+       "cn": "来自不同文化背景的参会者将齐聚一堂，开展跨文化交流，增进对文学的理解。（活动意义）",
+       "where": "第二段",
+       "tpl": "[[Equally importantly,]] attendees from diverse cultural backgrounds [[will gather to]] engage in cross-cultural exchanges.",
+       "tplCn": "同样重要的是，来自不同文化背景的参会者将齐聚一堂，开展跨文化交流。",
+       "src": "第二段 · 邀请类 第三句骨架"
+      },
+      {
+       "pdf": "As a literary enthusiast, you are very welcome to share your insights into the differences between English and Chinese literature.",
+       "cn": "作为文学爱好者，非常欢迎你分享对英汉文学差异的见解。（邀请分享）",
+       "where": "第二段",
+       "tpl": "[[In particular, as a literary enthusiast, you are very welcome to]] share your insights into the differences between English and Chinese literature.",
+       "tplCn": "具体而言，作为文学爱好者，非常欢迎你分享对英汉文学差异的见解。",
+       "src": "第二段 · 邀请类 第二句骨架"
+      },
+      {
+       "pdf": "We will be very pleased if you could accept our invitation.",
+       "cn": "如果你能接受我们的邀请，我们将非常高兴。（收尾）",
+       "where": "第三段",
+       "tpl": "[[I would appreciate it very much if you could]] accept our invitation by next Wednesday.",
+       "tplCn": "如果你能在下周三前接受我们的邀请，我将不胜感激。",
+       "src": "第三段 · 收尾 / 客套 骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 119
+  },
+  {
+   "year": 2022,
+   "type": "介绍 + 邀请",
+   "level": "★★★",
+   "pages": "—",
+   "prompt": {
+    "tag": "2022 · 英语二 Part A · 介绍 + 邀请 · 难度 ★★★",
+    "en": "Suppose you are planning a campus food festival. Write an email to the international students in your university to 1) introduce the food festival, and 2) invite them to participate. You should write about 100 words on the ANSWER SHEET. Do not use your own name. Use \"Li Ming\" instead. (10 points)",
+    "cn": "假设你正在策划一场校园美食节。给本校国际学生写一封电子邮件：1）介绍美食节；2）邀请他们参加。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>本校国际学生</b>，你正在策划一场校园美食节。核心动作是「<b>介绍 + 邀请</b>」：介绍美食节的时间地点与活动内容，并邀请他们参加。",
+     "thinking": "第一段表明「介绍美食节 + 发出邀请」；第二段介绍美食节（时间地点 → 美食内容 → 邀请参与烹饪 → 现场体验）+ 邀请参加；第三段号召参加、期待参与。",
+     "thinking2": "交代时间地点 → 介绍美食内容 → 邀请分组做家乡菜 → 说明现场品尝体验",
+     "thinking3": "号召不要错过 → 期待参与"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 时间地点 + 活动内容 + 邀请）",
+     "note": "本题不在讲义 PDF 内。左列原句取自真题范文，右侧是本站《小作文功能句库》的同功能骨架；写的时候只用右边。三句分工：交代活动时间地点 → 介绍美食内容 → 邀请参加并说明亮点。",
+     "rows": [
+      {
+       "func": "通知类（时间 + 地点）",
+       "pdf": "There will be a multicultural food festival at the Main Dining Hall from 10 a.m. to 3 p.m. on May 27th.",
+       "no": "模板第2句",
+       "tpl": "[[One point worth noting is that]] the food festival [[will take place at]] the Main Dining Hall [[from 10 a.m. to 3 p.m. on May 27th.]]",
+       "tplCn": "值得注意的一点是，美食节将于 5 月 27 日上午 10 点至下午 3 点在主食堂举行。"
+      },
+      {
+       "func": "介绍类（活动内容）",
+       "pdf": "The event features a variety of local specialties, ranging from traditional homely delicacies to popular street snacks, all elaborately prepared by our catering staff.",
+       "no": "模板第1句",
+       "tpl": "[[The event features]] a variety of local specialties, [[ranging from]] traditional homely delicacies [[to]] popular street snacks.",
+       "tplCn": "本次活动主打各类地方特色美食，从传统家常小吃到人气街头小吃。"
+      },
+      {
+       "func": "邀请类（发出邀请 + 亮点）",
+       "pdf": "If interested, you are also encouraged to cook your hometown dishes in groups with the ingredients provided on site.",
+       "no": "模板第1句",
+       "tpl": "[[In particular, I would be delighted to invite you to]] cook your hometown dishes in groups with the ingredients provided on site, [[which will definitely be a highlight of the event.]]",
+       "tplCn": "具体而言，我非常高兴邀请你们利用现场提供的食材分组烹饪家乡菜，这绝对会成为活动的一大亮点。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "真题范文先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear international students,\n\nThere will be a multicultural food festival at the Main Dining Hall from 10 a.m. to 3 p.m. on May 27th. You are cordially invited to this occasion.\n\nThe event features a variety of local specialties, ranging from traditional homely delicacies to popular street snacks, all elaborately prepared by our catering staff. If interested, you are also encouraged to cook your hometown dishes in groups with the ingredients provided on site. This will definitely be a highlight of the event. After preparation, all participants can move along the booths, sampling these delicious foods with cheerful music.\n\nDon't miss this golden opportunity to get a taste of different cultures and experience more joy in life! We keenly look forward to your participation.\n\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的留学生们：\n\n5月27日上午10点至下午3点在主食堂将会举办一场多元文化美食节。诚邀你们一起参加。\n\n本次活动主打各种地方特色美食，有传统家常菜肴，也有人气街头小吃，均由食堂餐饮人员精心准备。此外，如果感兴趣的话，也鼓励你们利用现场提供的食材烹饪自己的家乡菜。这绝对会成为活动的一大亮点。制作完成后，所有参与者可以伴着欢快的音乐，挨个摊位品尝美食。\n\n不要错过这次尝试各种不同文化、体验更多生活乐趣的绝佳机会！我们热切期盼你们的到来。\n\n诚挚的，\n李明",
+     "salutation": "Dear international students,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "希望收到此信时你一切安好。在这封信里，我想向你们介绍我们的校园美食节，并邀请你们参加。",
+       "sents": [
+        {
+         "en": "[[I hope this message finds you well.]]",
+         "cn": "希望收到此信时你一切安好。",
+         "src": "第一段 · 问候句（模板第 1 句）"
+        },
+        {
+         "en": "[[In this letter, I would like to introduce]] our campus food festival to you [[and invite you to join us.]]",
+         "cn": "在这封信里，我想向你们介绍我们的校园美食节，并邀请你们参加。",
+         "src": "第一段 · 来意句骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "值得注意的一点是，美食节将于 5 月 27 日上午 10 点至下午 3 点在主食堂举行。本次活动主打各类地方特色美食，从传统家常小吃到人气街头小吃。具体而言，我非常高兴邀请你们利用现场提供的食材分组烹饪家乡菜，这绝对会成为活动的一大亮点。同样重要的是，所有参与者可以伴着欢快的音乐挨个摊位品尝这些美食。",
+       "sents": [
+        {
+         "en": "[[One point worth noting is that]] the food festival [[will take place at]] the Main Dining Hall [[from 10 a.m. to 3 p.m. on May 27th.]]",
+         "cn": "值得注意的一点是，美食节将于 5 月 27 日上午 10 点至下午 3 点在主食堂举行。",
+         "src": "第二段 · 通知类 时间地点骨架"
+        },
+        {
+         "en": "[[The event features]] a variety of local specialties, [[ranging from]] traditional homely delicacies [[to]] popular street snacks.",
+         "cn": "本次活动主打各类地方特色美食，从传统家常小吃到人气街头小吃。",
+         "src": "第二段 · 介绍类 内容骨架"
+        },
+        {
+         "en": "[[In particular, I would be delighted to invite you to]] cook your hometown dishes in groups with the ingredients provided on site, [[which will definitely be a highlight of the event.]]",
+         "cn": "具体而言，我非常高兴邀请你们利用现场提供的食材分组烹饪家乡菜，这绝对会成为活动的一大亮点。",
+         "src": "第二段 · 邀请类 发出邀请骨架"
+        },
+        {
+         "en": "[[Equally importantly,]] all participants [[can move along the booths and sample]] these delicious foods with cheerful music.",
+         "cn": "同样重要的是，所有参与者可以伴着欢快的音乐挨个摊位品尝这些美食。",
+         "src": "第二段 · 邀请类 补充体验骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "不要错过这个品尝不同文化、体验更多生活乐趣的绝佳机会！我们热切期待你们的参与。",
+       "sents": [
+        {
+         "en": "[[Don't miss this golden opportunity to]] get a taste of different cultures and experience more joy in life!",
+         "cn": "不要错过这个品尝不同文化、体验更多生活乐趣的绝佳机会！",
+         "src": "第三段 · 号召收尾骨架"
+        },
+        {
+         "en": "[[We keenly look forward to]] your participation.",
+         "cn": "我们热切期待你们的参与。",
+         "src": "第三段 · 期待参与骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "本题两问 = 「介绍美食节 + 邀请参加」：第二段先交代时间地点（Main Dining Hall, May 27th），再讲活动内容并发出邀请。",
+      "内容写具体：ranging from traditional homely delicacies to popular street snacks，比只写 delicious food 更能拿分。",
+      "写给留学生群体用 Dear international students,；收尾用 We keenly look forward to your participation. 比 Thank you 更扣题。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2017 英二",
+       "type": "介绍 + 说明",
+       "level": "★★★★"
+      },
+      {
+       "year": "2020 英二",
+       "type": "介绍 + 建议",
+       "level": "★★★"
+      },
+      {
+       "year": "2021 英二",
+       "type": "邀请 + 说明",
+       "level": "★★★"
+      }
+     ],
+     "note": "同一套骨架：In this letter, I would like to introduce → One point worth noting is that ... will take place at ... → The event features ... → In particular, I would be delighted to invite you to ... → Don't miss this golden opportunity to ..."
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 介绍美食节 + 邀请参加",
+     "note": "左侧真题范文原句仅作对照，右侧为本站模板替换版。活动内容用 The event features ...，亮点用 This will definitely be ...，收尾号召用 Don't miss this golden opportunity to ...。",
+     "rows": [
+      {
+       "pdf": "There will be a multicultural food festival at the Main Dining Hall from 10 a.m. to 3 p.m. on May 27th.",
+       "cn": "5 月 27 日上午 10 点至下午 3 点，主食堂将举办一场多元文化美食节。（时间地点）",
+       "where": "第二段",
+       "tpl": "[[One point worth noting is that]] the food festival [[will take place at]] the Main Dining Hall [[from 10 a.m. to 3 p.m. on May 27th.]]",
+       "tplCn": "值得注意的一点是，美食节将于 5 月 27 日上午 10 点至下午 3 点在主食堂举行。",
+       "src": "第二段 · 通知类 时间地点骨架"
+      },
+      {
+       "pdf": "The event features a variety of local specialties, ranging from traditional homely delicacies to popular street snacks.",
+       "cn": "活动主打各类地方特色美食，从传统家常小吃到人气街头小吃。（活动内容）",
+       "where": "第二段",
+       "tpl": "[[The event features]] a variety of local specialties, [[ranging from]] traditional homely delicacies [[to]] popular street snacks.",
+       "tplCn": "活动主打各类地方特色美食，从传统家常小吃到人气街头小吃。",
+       "src": "第二段 · 介绍类 内容骨架"
+      },
+      {
+       "pdf": "If interested, you are also encouraged to cook your hometown dishes in groups with the ingredients provided on site.",
+       "cn": "如果感兴趣，也鼓励你们利用现场提供的食材分组烹饪家乡菜。（邀请参与）",
+       "where": "第二段",
+       "tpl": "[[In particular, I would be delighted to invite you to]] cook your hometown dishes in groups with the ingredients provided on site.",
+       "tplCn": "具体而言，我非常高兴邀请你们利用现场提供的食材分组烹饪家乡菜。",
+       "src": "第二段 · 邀请类 第二句骨架"
+      },
+      {
+       "pdf": "This will definitely be a highlight of the event.",
+       "cn": "这绝对会成为活动的一大亮点。（强调亮点）",
+       "where": "第二段",
+       "tpl": "[[This will definitely be]] a highlight of the event.",
+       "tplCn": "这绝对会成为活动的一大亮点。",
+       "src": "第二段 · 强调句骨架"
+      },
+      {
+       "pdf": "Don't miss this golden opportunity to get a taste of different cultures and experience more joy in life!",
+       "cn": "不要错过这个品尝不同文化、体验更多生活乐趣的绝佳机会！（收尾号召）",
+       "where": "第三段",
+       "tpl": "[[Don't miss this golden opportunity to]] get a taste of different cultures and experience more joy in life!",
+       "tplCn": "不要错过这个品尝不同文化、体验更多生活乐趣的绝佳机会！",
+       "src": "第三段 · 号召收尾骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 143
+  },
+  {
+   "year": 2023,
+   "type": "建议 + 理由",
+   "level": "★★★",
+   "pages": "—",
+   "prompt": {
+    "tag": "2023 · 英语二 Part A · 建议 + 理由 · 难度 ★★★",
+    "en": "An art exhibition and a robot show are to be held on Sunday, and your friend David asks you which one he should go to. Write him an email to 1) make a suggestion, and 2) give your reason(s). Write your answer in about 100 words on the ANSWER SHEET. Do not use your own name in your email; use \"Li Ming\" instead. (10 points)",
+    "cn": "周日将举办一场艺术展和一场机器人展，你的朋友 David 问你应该去看哪一个。给他写一封电子邮件：1）提出建议；2）给出理由。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>朋友 David</b>，他在艺术展和机器人展之间犹豫。核心动作是「<b>建议 + 理由</b>」：明确建议去看机器人展，并给出两条理由。",
+     "thinking": "第一段回应来信、点出对方纠结 + 明确表态；第二段给理由一（看前沿自动化机器 + 互动人形机器人）+ 理由二（接触研究者 + 利于专业发展）；第三段希望建议有用、祝周末愉快。",
+     "thinking2": "理由一：展出前沿自动化机器（最期待互动人形机器人）→ 科技迷不容错过 → 理由二：汇集研究者分享见解 → 有助计算机编程专业发展",
+     "thinking3": "希望建议有用 → 祝周末愉快"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 明确表态 + 两条理由）",
+     "note": "本题不在讲义 PDF 内。左列原句取自真题范文，右侧是本站《小作文功能句库》的同功能骨架；写的时候只用右边。「二选一」先明确表态，再给两条理由。",
+     "rows": [
+      {
+       "func": "观点类（明确表态）",
+       "pdf": "It seems to me that the latter is a better choice.",
+       "no": "模板第2句",
+       "tpl": "[[It seems to me that]] the latter is a better choice.",
+       "tplCn": "依我看，后者是更好的选择。"
+      },
+      {
+       "func": "理由类（理由一）",
+       "pdf": "For one thing, it is said that a wide range of automated machines equipped with cutting-edge technologies will be on display at this event, among which an interactive humanoid robot is most anticipated.",
+       "no": "模板第1句",
+       "tpl": "[[For one thing, it is said that]] a wide range of automated machines equipped with cutting-edge technologies [[will be on display at this event, among which]] an interactive humanoid robot is most anticipated.",
+       "tplCn": "一方面，据悉本次展会将展出大量配备前沿技术的自动化机器，其中最受期待的是一款可互动的人形机器人。"
+      },
+      {
+       "func": "理由类（理由二）",
+       "pdf": "For another, the robot show will bring together researchers and innovators in related fields to share insights.",
+       "no": "模板第1句",
+       "tpl": "[[For another,]] the robot show [[will bring together]] researchers and innovators in related fields [[to share insights.]]",
+       "tplCn": "另一方面，机器人展将汇集相关领域的研究者和创新者分享见解。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "真题范文先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear David,\n\nI am so glad to hear from you. You mentioned in your previous email that you are torn between visiting an art exhibition and a robot show this Sunday. It seems to me that the latter is a better choice.\n\nFor one thing, it is said that a wide range of automated machines equipped with cutting-edge technologies will be on display at this event, among which an interactive humanoid robot is most anticipated. For tech lovers like you, this is an opportunity not to be missed. For another, the robot show will bring together researchers and innovators in related fields to share insights. Trying to establish contact with them is definitely conducive to your professional development in computer programming.\n\nI hope my suggestion will help you make up your mind. Have a wonderful weekend!\n\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的戴维：\n很高兴收到你的来信。你之前在邮件中说自己在纠结这周日是去参观艺术展还是机器人秀。依我看，后者是更好的选择。\n一方面，听说这次活动将展示各种各样配备前沿技术的自动化机器，其中最值得期待的是一款可以与之进行互动的人形机器人。对于像你这样的科技迷而言，这种机会不容错过。另一方面，此次机器人秀将汇集相关领域的研究者及创新者分享见解。试着和他们建立联系肯定对你在计算机编程方面的专业发展有益。\n希望我的建议能够帮助你拿定主意。周末愉快！\n诚挚的，\n李明",
+     "salutation": "Dear David,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "非常高兴收到你的来信。你之前在邮件中提到，这周日在艺术展和机器人展之间难以取舍。依我看，后者是更好的选择。",
+       "sents": [
+        {
+         "en": "[[I am so delighted to receive your letter.]]",
+         "cn": "非常高兴收到你的来信。",
+         "src": "第一段 · 回信首句（模板第 2 句）"
+        },
+        {
+         "en": "[[You mentioned in your previous email that]] you are torn between an art exhibition and a robot show this Sunday.",
+         "cn": "你之前在邮件中提到，这周日在艺术展和机器人展之间难以取舍。",
+         "src": "第一段 · 承接来信骨架"
+        },
+        {
+         "en": "[[It seems to me that]] the latter is a better choice.",
+         "cn": "依我看，后者是更好的选择。",
+         "src": "第一段 · 明确表态骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "一方面，据悉本次展会将展出大量配备前沿技术的自动化机器，其中最受期待的是一款可互动的人形机器人。同样重要的是，对于像你这样的科技迷来说，这是不容错过的机会。另一方面，机器人展将汇集相关领域的研究者和创新者分享见解。试着与他们建立联系，肯定对你在计算机编程方面的专业发展有益。",
+       "sents": [
+        {
+         "en": "[[For one thing, it is said that]] a wide range of automated machines equipped with cutting-edge technologies [[will be on display at this event, among which]] an interactive humanoid robot is most anticipated.",
+         "cn": "一方面，据悉本次展会将展出大量配备前沿技术的自动化机器，其中最受期待的是一款可互动的人形机器人。",
+         "src": "第二段 · 理由一骨架"
+        },
+        {
+         "en": "[[Equally importantly, for tech lovers like you, this is an opportunity not to be missed.]]",
+         "cn": "同样重要的是，对于像你这样的科技迷来说，这是不容错过的机会。",
+         "src": "第二段 · 理由一评价骨架"
+        },
+        {
+         "en": "[[For another,]] the robot show [[will bring together]] researchers and innovators in related fields [[to share insights.]]",
+         "cn": "另一方面，机器人展将汇集相关领域的研究者和创新者分享见解。",
+         "src": "第二段 · 理由二骨架"
+        },
+        {
+         "en": "[[Trying to establish contact with them is definitely conducive to]] your professional development in computer programming.",
+         "cn": "试着与他们建立联系，肯定对你在计算机编程方面的专业发展有益。",
+         "src": "第二段 · 理由二价值骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "我衷心希望我的建议能帮你拿定主意。周末愉快！",
+       "sents": [
+        {
+         "en": "[[I sincerely hope that]] my suggestion [[will help you make up your mind. Have a wonderful weekend!]]",
+         "cn": "我衷心希望我的建议能帮你拿定主意。周末愉快！",
+         "src": "第三段 · 收尾祝愿骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "「二选一」必须明确表态：the latter is a better choice，不要写 it depends。",
+      "理由给两条就够：一条讲现场看前沿机器（automated machines + an interactive humanoid robot），一条讲能接触研究者、利于专业发展。",
+      "回信型开头用 I am so delighted to receive your letter.，比 I hope this message finds you well. 更贴场景。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2019 英二",
+       "type": "建议 + 告知",
+       "level": "★★★"
+      },
+      {
+       "year": "2011 英二",
+       "type": "建议（祝贺 + 建议）",
+       "level": "★★"
+      },
+      {
+       "year": "2018 英二",
+       "type": "道歉 + 解释 + 建议",
+       "level": "★★"
+      }
+     ],
+     "note": "同一套骨架：I am so delighted to receive your letter → You mentioned in your previous email that ... → It seems to me that ... → For one thing, it is said that ... → For another, ... will bring together ... → I sincerely hope that ..."
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 明确表态 + 两条理由",
+     "note": "左侧真题范文原句仅作对照，右侧为本站模板替换版。承接来信用 You mentioned in your previous email that ...，理由用 For one thing / For another，收尾用 I sincerely hope that ...。",
+     "rows": [
+      {
+       "pdf": "I am so glad to hear from you.",
+       "cn": "很高兴收到你的来信。（回信首句）",
+       "where": "第一段",
+       "tpl": "[[I am so delighted to receive your letter.]]",
+       "tplCn": "非常高兴收到你的来信。",
+       "src": "第一段 · 回信首句骨架"
+      },
+      {
+       "pdf": "You mentioned in your previous email that you are torn between visiting an art exhibition and a robot show this Sunday.",
+       "cn": "你之前在邮件里提到，这周日在艺术展和机器人展之间难以取舍。（承接来信）",
+       "where": "第一段",
+       "tpl": "[[You mentioned in your previous email that]] you are torn between an art exhibition and a robot show this Sunday.",
+       "tplCn": "你之前在邮件中提到，这周日在艺术展和机器人展之间难以取舍。",
+       "src": "第一段 · 承接来信骨架"
+      },
+      {
+       "pdf": "For one thing, it is said that a wide range of automated machines equipped with cutting-edge technologies will be on display at this event.",
+       "cn": "一方面，据悉本次活动将展出大量配备前沿技术的自动化机器。（理由一）",
+       "where": "第二段",
+       "tpl": "[[For one thing, it is said that]] a wide range of automated machines equipped with cutting-edge technologies [[will be on display at this event.]]",
+       "tplCn": "一方面，据悉本次活动将展出大量配备前沿技术的自动化机器。",
+       "src": "第二段 · 理由一骨架"
+      },
+      {
+       "pdf": "For another, the robot show will bring together researchers and innovators in related fields to share insights.",
+       "cn": "另一方面，机器人展将汇集相关领域的研究者和创新者分享见解。（理由二）",
+       "where": "第二段",
+       "tpl": "[[For another,]] the robot show [[will bring together]] researchers and innovators in related fields [[to share insights.]]",
+       "tplCn": "另一方面，机器人展将汇集相关领域的研究者和创新者分享见解。",
+       "src": "第二段 · 理由二骨架"
+      },
+      {
+       "pdf": "I hope my suggestion will help you make up your mind.",
+       "cn": "希望我的建议能帮你下定决心。（收尾）",
+       "where": "第三段",
+       "tpl": "[[I sincerely hope that]] my suggestion [[will help you make up your mind.]]",
+       "tplCn": "我衷心希望我的建议能帮你拿定主意。",
+       "src": "第三段 · 收尾祝愿骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 137
+  },
+  {
    "year": 2024,
    "type": "介绍 + 征询",
    "level": "★★★★★",
@@ -1272,6 +2034,212 @@
     }
    ],
    "wordCount": 95
+  },
+  {
+   "year": 2025,
+   "type": "介绍 + 邀请",
+   "level": "★★★★",
+   "pages": "—",
+   "prompt": {
+    "tag": "2025 · 英语二 Part A · 介绍 + 邀请 · 难度 ★★★★",
+    "en": "Suppose you are planning a short play based on a classic Chinese novel. Write your friend John an email to 1) introduce the play, and 2) invite him to take part in it. Write your answer in about 100 words on the ANSWER SHEET. Do not sign your own name in your email; use \"Li Ming\" instead. (10 points)",
+    "cn": "假设你正在策划一部改编自中国古典小说的短剧。给朋友 John 写一封电子邮件：1）介绍这部短剧；2）邀请他参演。写约 100 词，署名用「Li Ming」。（10 分）"
+   },
+   "steps": [
+    {
+     "no": 1,
+     "title": "审题分析 + 写作思路",
+     "analysis": "收信人是<b>朋友 John</b>，你正在策划一部改编自中国古典小说的短剧。核心动作是「<b>介绍 + 邀请</b>」：介绍这部短剧（来源、内容、价值），并邀请他参演。",
+     "thinking": "第一段表明「介绍短剧 + 邀请参演」；第二段介绍短剧（改编来源与开拍时间 → 剧情内容 → 特点与价值）+ 肯定他的演技、发出邀请；第三段期盼加入、期待回复。",
+     "thinking2": "改编自《三国演义》→ 12 月 30 日开拍 → 展现谋略 / 忠义 / 英雄气概 → 情节丰富、蕴含智慧 → 请他参演",
+     "thinking3": "期盼加入 → 期待早日回复"
+    },
+    {
+     "no": 2,
+     "title": "选择第二段核心句式方案（三句话 · 介绍短剧 + 发出邀请）",
+     "note": "本题不在讲义 PDF 内。左列原句取自真题范文，右侧是本站《小作文功能句库》的同功能骨架；写的时候只用右边。三句分工：介绍来源与开拍时间 → 介绍内容与价值 → 发出参演邀请。",
+     "rows": [
+      {
+       "func": "介绍类（来源 + 时间）",
+       "pdf": "The play is adapted from The Romance of the Three Kingdoms, which will start filming on December 30th.",
+       "no": "模板第2句",
+       "tpl": "The play [[is adapted from]] The Romance of the Three Kingdoms, [[which will start filming on]] December 30th.",
+       "tplCn": "这部短剧改编自《三国演义》，将于 12 月 30 日开拍。"
+      },
+      {
+       "func": "介绍类（内容 + 价值）",
+       "pdf": "It will show the great stories of strategy, loyalty and heroism from this classic Chinese novel.",
+       "no": "模板第1句",
+       "tpl": "[[It will show the great stories of]] strategy, loyalty and heroism [[from this classic Chinese novel.]]",
+       "tplCn": "它将展现这部中国经典小说中关于谋略、忠义与英雄气概的伟大故事。"
+      },
+      {
+       "func": "邀请类（发出邀请 + 理由）",
+       "pdf": "Considering your love for Chinese culture, I believe your excellent acting skills and passion for the arts will make the plot in the play vivid.",
+       "no": "模板第1句",
+       "tpl": "[[I would be delighted to invite you to]] take a role in the play, [[since]] your excellent acting skills and passion for the arts [[will make the plot vivid.]]",
+       "tplCn": "我非常高兴邀请你出演这部短剧中的一个角色，因为你出色的演技和对艺术的热情会让剧情生动起来。"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "title": "开始默写（10 分钟）· 用我的模板骨架替换",
+     "instruction": "真题范文先自己默写一遍，再对照下面的模板替换版。点任意句子看中文。",
+     "pdfEn": "Dear John,\n\nI'm currently planning a short play. I'm writing to invite you to act in the play.\n\nThe play is adapted from The Romance of the Three Kingdoms, which will start filming on December 30th. It will show the great stories of strategy, loyalty and heroism from this classic Chinese novel. It not only has attractive plots and rich characters, but also contains profound wisdom, and it provides a great opportunity to explore Chinese culture.\n\nConsidering your love for Chinese culture, I believe your excellent acting skills and passion for the arts will make the plot in the play vivid. I would appreciate it if you could join us. Look forward to your early reply.\n\nYours sincerely,\nLi Ming",
+     "pdfCn": "亲爱的约翰：\n我正在策划一部短剧。我写信是想邀请你参演这部剧。\n该剧改编自《三国演义》，将于12月30日开始拍摄。它将展现这部中国经典小说中关于谋略、忠诚与英雄主义的伟大故事。它不但有着引人入胜的情节和丰富的人物形象，而且蕴含着深刻的智慧，为体验中国文化提供了一个非常好的机会。\n鉴于你对中国文化的热爱，我相信你出色的演技和对艺术的热情会让剧中的情节生动逼真。如果你能加入我们，我将不胜感激。期待你的早日回复。\n你真诚的\n李明",
+     "salutation": "Dear John,",
+     "close": "Yours sincerely,\nLi Ming",
+     "paras": [
+      {
+       "no": 1,
+       "cn": "希望收到此信时你一切安好。在这封信里，我想向你介绍一部改编自中国古典小说的短剧，并邀请你参演。",
+       "sents": [
+        {
+         "en": "[[I hope this message finds you well.]]",
+         "cn": "希望收到此信时你一切安好。",
+         "src": "第一段 · 问候句（模板第 1 句）"
+        },
+        {
+         "en": "[[In this letter, I would like to introduce]] a short play based on a classic Chinese novel to you [[and invite you to take part in it.]]",
+         "cn": "在这封信里，我想向你介绍一部改编自中国古典小说的短剧，并邀请你参演。",
+         "src": "第一段 · 来意句骨架"
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "cn": "这部短剧改编自《三国演义》，将于 12 月 30 日开拍。它将展现这部中国经典小说中关于谋略、忠义与英雄气概的伟大故事。它不仅有引人入胜的情节和丰富的人物，还蕴含深刻的智慧。它提供了探索中国文化的绝佳机会，这无疑会加深你对中国文化的理解。我非常高兴邀请你出演这部短剧中的一个角色，因为你出色的演技和对艺术的热情会让剧情生动起来。",
+       "sents": [
+        {
+         "en": "The play [[is adapted from]] The Romance of the Three Kingdoms, [[which will start filming on]] December 30th.",
+         "cn": "这部短剧改编自《三国演义》，将于 12 月 30 日开拍。",
+         "src": "第二段 · 介绍类 来源 + 时间骨架"
+        },
+        {
+         "en": "[[It will show the great stories of]] strategy, loyalty and heroism [[from this classic Chinese novel.]]",
+         "cn": "它将展现这部中国经典小说中关于谋略、忠义与英雄气概的伟大故事。",
+         "src": "第二段 · 介绍类 内容骨架"
+        },
+        {
+         "en": "It [[not only has]] attractive plots and rich characters, [[but also contains]] profound wisdom.",
+         "cn": "它不仅有引人入胜的情节和丰富的人物，还蕴含深刻的智慧。",
+         "src": "第二段 · 介绍类 特点骨架（not only...but also）"
+        },
+        {
+         "en": "It [[provides a great opportunity to]] explore Chinese culture, [[which will surely deepen your understanding of it.]]",
+         "cn": "它提供了探索中国文化的绝佳机会，这无疑会加深你对中国文化的理解。",
+         "src": "第二段 · 介绍类 价值骨架"
+        },
+        {
+         "en": "[[I would be delighted to invite you to]] take a role in the play, [[since]] your excellent acting skills and passion for the arts [[will make the plot vivid.]]",
+         "cn": "我非常高兴邀请你出演这部短剧中的一个角色，因为你出色的演技和对艺术的热情会让剧情生动起来。",
+         "src": "第二段 · 邀请类 发出邀请 + 理由骨架"
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "cn": "如果你能加入我们，我将不胜感激。期待你的早日回复。",
+       "sents": [
+        {
+         "en": "[[I would appreciate it if you could]] join us.",
+         "cn": "如果你能加入我们，我将不胜感激。",
+         "src": "第三段 · 收尾 / 客套骨架"
+        },
+        {
+         "en": "[[I look forward to]] your early reply.",
+         "cn": "期待你的早日回复。",
+         "src": "第三段 · 期待回复骨架"
+        }
+       ]
+      }
+     ],
+     "tips": [
+      "本题两问 = 「介绍短剧 + 邀请参演」：第二段先用四句介绍（来源时间 / 剧情 / 特点 / 价值），再发出邀请。",
+      "介绍写具体：改编自 The Romance of the Three Kingdoms + 12 月 30 日开拍 + 谋略、忠义、英雄气概（strategy, loyalty and heroism），都是内容分。",
+      "邀请给理由：his excellent acting skills and passion for the arts will make the plot vivid，比只说 please join us 更有说服力。"
+     ]
+    },
+    {
+     "no": 4,
+     "title": "举一反三（同类信型辐射）",
+     "rows": [
+      {
+       "year": "2021 英二",
+       "type": "邀请 + 说明",
+       "level": "★★★"
+      },
+      {
+       "year": "2022 英二",
+       "type": "介绍 + 邀请",
+       "level": "★★★"
+      },
+      {
+       "year": "2020 英二",
+       "type": "介绍 + 建议",
+       "level": "★★★"
+      }
+     ],
+     "note": "同一套骨架：In this letter, I would like to introduce → From a practical perspective, ... is adapted from ... → It will show the great stories of ... → One point worth noting is that it not only has ..., but also contains ... → I would be delighted to invite you to ..."
+    },
+    {
+     "no": 5,
+     "title": "补充升级功能句 · 介绍短剧 + 邀请参演",
+     "note": "左侧真题范文原句仅作对照，右侧为本站模板替换版。来源句用 The play is adapted from ...，内容句用 It will show ...，递进句用 not only ... but also ...，收尾用 I would appreciate it if you could ...。",
+     "rows": [
+      {
+       "pdf": "I'm currently planning a short play. I'm writing to invite you to act in the play.",
+       "cn": "我正在策划一部短剧，写信是想邀请你参演。（来意）",
+       "where": "第一段",
+       "tpl": "[[In this letter, I would like to introduce]] a short play based on a classic Chinese novel to you [[and invite you to take part in it.]]",
+       "tplCn": "在这封信里，我想向你介绍一部改编自中国古典小说的短剧，并邀请你参演。",
+       "src": "第一段 · 来意句骨架"
+      },
+      {
+       "pdf": "The play is adapted from The Romance of the Three Kingdoms, which will start filming on December 30th.",
+       "cn": "该剧改编自《三国演义》，将于 12 月 30 日开拍。（来源 + 时间）",
+       "where": "第二段",
+       "tpl": "[[From a practical perspective,]] the play [[is adapted from]] The Romance of the Three Kingdoms, [[which will start filming on]] December 30th.",
+       "tplCn": "从实用的角度看，这部短剧改编自《三国演义》，将于 12 月 30 日开拍。",
+       "src": "第二段 · 介绍类 来源 + 时间骨架"
+      },
+      {
+       "pdf": "It will show the great stories of strategy, loyalty and heroism from this classic Chinese novel.",
+       "cn": "它将展现这部中国经典小说中关于谋略、忠义与英雄气概的伟大故事。（内容）",
+       "where": "第二段",
+       "tpl": "[[It will show the great stories of]] strategy, loyalty and heroism [[from this classic Chinese novel.]]",
+       "tplCn": "它将展现这部中国经典小说中关于谋略、忠义与英雄气概的伟大故事。",
+       "src": "第二段 · 介绍类 内容骨架"
+      },
+      {
+       "pdf": "It not only has attractive plots and rich characters, but also contains profound wisdom, and it provides a great opportunity to explore Chinese culture.",
+       "cn": "它不仅有吸引人的情节和丰富的人物，还蕴含深刻智慧，是探索中国文化的好机会。（递进价值）",
+       "where": "第二段",
+       "tpl": "[[One point worth noting is that]] it [[not only has]] attractive plots and rich characters, [[but also contains]] profound wisdom.",
+       "tplCn": "值得注意的一点是，它不仅有引人入胜的情节和丰富的人物，还蕴含深刻的智慧。",
+       "src": "第二段 · not only...but also 骨架"
+      },
+      {
+       "pdf": "Considering your love for Chinese culture, I believe your excellent acting skills and passion for the arts will make the plot in the play vivid.",
+       "cn": "鉴于你对中国文化的热爱，我相信你出色的演技和对艺术的热情会让剧情生动逼真。（邀请理由）",
+       "where": "第二段",
+       "tpl": "[[Equally importantly,]] your excellent acting skills and passion for the arts [[will make the plot vivid.]]",
+       "tplCn": "同样重要的是，你出色的演技和对艺术的热情会让剧情生动起来。",
+       "src": "第二段 · 评价 + 邀请铺垫骨架"
+      },
+      {
+       "pdf": "I would appreciate it if you could join us. Look forward to your early reply.",
+       "cn": "如果你能加入我们，我将不胜感激。期待你的早日回复。（收尾）",
+       "where": "第三段",
+       "tpl": "[[I would appreciate it if you could]] join us. [[I look forward to]] your early reply.",
+       "tplCn": "如果你能加入我们，我将不胜感激。期待你的早日回复。",
+       "src": "第三段 · 收尾 + 期待回复骨架"
+      }
+     ]
+    }
+   ],
+   "wordCount": 144
   }
  ]
 }

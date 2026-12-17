@@ -1,5 +1,5 @@
 /* 带练页 DOM 回归：jsdom 加载 drill.html + common.js/drill.js，mock fetch 用真实 small_drill.json。
-   覆盖：7 篇切换 / 五步渲染 / 骨架高亮 / 无 I am writing / 点句译文 / 复制。 */
+   覆盖：12 篇切换 / 五步渲染 / 骨架高亮 / 无 I am writing / 点句译文 / 复制。 */
 const fs = require('fs');
 const path = require('path');
 const { JSDOM } = require('E:/deps_cache/jsdom-test/node_modules/jsdom');
@@ -43,12 +43,12 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
   const missing = pages.filter(f => !fs.readFileSync(path.join(PWA, f), 'utf8').includes('href="drill.html"'));
   if (missing.length) fail('顶栏缺带练入口: ' + missing.join(',')); else pass(pages.length + ' 个页面均有「带练」入口');
 
-  // 2. 数据规模：英语二 7 篇，年份齐全
+  // 2. 数据规模：英语二 12 篇，年份齐全
   const years = src.papers.map(p => p.year);
-  if (years.join(',') !== '2010,2013,2014,2017,2018,2019,2024') fail('年份异常: ' + years.join(','));
-  else pass('英语二 7 篇：' + years.join(' / '));
+  if (years.join(',') !== '2010,2013,2014,2017,2018,2019,2020,2021,2022,2023,2024,2025') fail('年份异常: ' + years.join(','));
+  else pass('英语二 12 篇：' + years.join(' / '));
   const yb = d.querySelectorAll('#sdYearbar .sd-year');
-  if (yb.length !== 7) fail('年份切换按钮 ' + yb.length); else pass('年份切换 7 个');
+  if (yb.length !== 12) fail('年份切换按钮 ' + yb.length); else pass('年份切换 12 个');
   if (!yb[0].classList.contains('on')) fail('首篇未选中'); else pass('默认选中 2010');
   if (d.querySelectorAll('#sdStepbar .sd-step-link').length !== 5) fail('步骤 chips 异常'); else pass('五步 chips');
 
@@ -78,7 +78,7 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
     const tbl = d.querySelector('#sd-step-2').textContent + d.querySelector('#sd-step-5').textContent;
     if (tbl.includes('[[')) fail(p.year + ' 表格残留 [[]] 标记');
   }
-  pass('7 篇逐篇：五步 / 骨架 / 词数 / 替换句全清 I am writing / 无裸标记');
+  pass('12 篇逐篇：五步 / 骨架 / 词数 / 替换句全清 I am writing / 无裸标记');
 
   // 4. 交互（回到 2019，用已知句子断言）
   click(d.querySelectorAll('#sdYearbar .sd-year')[5]);
@@ -131,7 +131,7 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
   // 切回小作文，确认仍正常
   click(d.querySelector('[data-sd-mode="small"]'));
   await wait(120);
-  if (d.querySelectorAll('#sdYearbar .sd-year').length !== 7 || !d.querySelector('#sd-step-3 .sd-sal')) fail('切回小作文异常'); else pass('切回小作文正常');
+  if (d.querySelectorAll('#sdYearbar .sd-year').length !== 12 || !d.querySelector('#sd-step-3 .sd-sal')) fail('切回小作文异常'); else pass('切回小作文正常');
   if (d.querySelector('#sdPrompt .sd-prompt-fig')) fail('小作文题目不应带图表'); else pass('小作文题目不带图表');
 
   console.log(ok ? '\nDRILL DOM ALL PASS' : '\nDRILL DOM HAS FAILURES');
