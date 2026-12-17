@@ -34,6 +34,10 @@ CN = CN_MOD.CN
 _spec2 = importlib.util.spec_from_file_location('yati_swaps', SWAP_FILE)
 SW_MOD = importlib.util.module_from_spec(_spec2); _spec2.loader.exec_module(SW_MOD)
 SWAPS = SW_MOD.SWAPS
+THINK_FILE = os.path.join(ROOT, 'tools', 'yati_thinking.py')
+_spec3 = importlib.util.spec_from_file_location('yati_thinking', THINK_FILE)
+TH_MOD = importlib.util.module_from_spec(_spec3); _spec3.loader.exec_module(TH_MOD)
+THINK, HIDDEN_TOPIC = TH_MOD.THINKING, TH_MOD.HIDDEN_TOPIC
 
 # ── 分组排版（用户 2026-11-30 最终定：恢复原题型 6 组，组内按真题概率排序）──
 # 小作文题号集合：NO32 是大作文之后补的小作文，NO31 是大作文，不能用 no>=19 连续区间判定。
@@ -107,6 +111,23 @@ for _it in Y['groups'][1]['items']:
     _tid, _tname = SMALL_LETTER_TYPE[_it['no']]
     _it['letterType'] = _tid
     _it['letterTypeLabel'] = _tname
+
+# 小作文二/三段思路链 + 隐藏题眼（用户 2026-12-17 定）；大作文只核对图表，不写思路链。
+if set(THINK) != SMALL_NOS:
+    raise SystemExit('思路链题号与小作文题号不齐: %s' % sorted(set(THINK) ^ SMALL_NOS))
+for _g in Y['groups']:
+    for _it in _g.get('items') or []:
+        _no = _it['no']
+        if _no in THINK:
+            _it['thinking'] = {'p2': list(THINK[_no]['p2']), 'p3': list(THINK[_no]['p3'])}
+        elif 'thinking' in _it:
+            _it.pop('thinking', None)
+        if _no in HIDDEN_TOPIC:
+            _it['hiddenTopic'] = HIDDEN_TOPIC[_no]
+            for _n in _it.get('notes') or []:  # 题眼只在数据里，不进「图内文字 · 英文写法」
+                _n.pop('en', None)
+        elif 'hiddenTopic' in _it:
+            _it.pop('hiddenTopic', None)
 if isinstance(Y.get('meta'), dict):
     Y['meta']['title'] = '作文押题 %d 篇' % len(_item_by_no)
     Y['meta']['desc'] = '押题精选 %d 道原题 + 配套范文' % len(_item_by_no)

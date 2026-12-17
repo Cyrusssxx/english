@@ -89,7 +89,10 @@
             '<h2 class="sw-h2"><span class="sd-step-no">1</span> ' + esc(s.title) + '</h2>' +
             '<div class="sd-cards">' +
                 '<div class="sd-card"><h3>审题分析</h3><p>' + rich(s.analysis) + '</p></div>' +
-                '<div class="sd-card"><h3>写作思路</h3><p>' + rich(s.thinking) + '</p></div>' +
+                '<div class="sd-card"><h3>写作思路</h3><p>' + rich(s.thinking) + '</p>' +
+                    (s.thinking2 ? '<p class="sd-think"><b>第二段</b>' + esc(s.thinking2) + '</p>' : '') +
+                    (s.thinking3 ? '<p class="sd-think"><b>第三段</b>' + esc(s.thinking3) + '</p>' : '') +
+                '</div>' +
             '</div></section>';
     }
 

@@ -5663,11 +5663,22 @@ html.dark .yt-notes { background: rgba(13, 148, 136, .12); }
     display: block; font-size: .845rem; color: var(--text); line-height: 1.55;
     font-family: var(--font-en);
 }
+/* 弹层：二/三段写作思路链（小作文） */
+.yt-thinks {
+    margin: 0 0 14px; padding: 9px 13px; border-radius: 10px;
+    background: var(--card-bg); border: 1px solid var(--border);
+}
+.yt-think { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; }
+.yt-think + .yt-think { border-top: 1px dashed var(--border); }
+.yt-think b { flex: 0 0 auto; color: var(--primary); font-size: .74rem; font-weight: 800; }
+.yt-think span { font-size: .78rem; line-height: 1.65; color: var(--text-light); }
 
 @media (max-width: 640px) {
     .yt-card-en { font-size: .68rem; -webkit-line-clamp: 1; }
     .yt-notes { padding: 9px 11px; margin-bottom: 13px; }
     .yt-note-en { font-size: .81rem; }
+    .yt-thinks { padding: 8px 10px; margin-bottom: 12px; }
+    .yt-think span { font-size: .75rem; }
 }
 
 /* ---------- 范文重点词：.kw 常驻标记 + 点击与 .word 同一套反馈 ---------- */
@@ -6515,6 +6526,8 @@ html.dark .sd-year.on b { color: var(--text); }
 .sd-card h3 { margin: 0 0 7px; font-size: .92rem; color: var(--primary); }
 .sd-card p { margin: 0; font-size: .9rem; line-height: 1.85; color: var(--text); }
 .sd-card b { color: var(--primary-dark); }
+.sd-card p.sd-think { margin-top: 6px; font-size: .82rem; color: var(--text-light); }
+.sd-card p.sd-think b { margin-right: 6px; color: var(--primary); font-size: .75rem; }
 html.dark .sd-card b { color: var(--text); }
 
 /* 表格：桌面按列，手机转卡片 */

@@ -79,6 +79,15 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (!sepOk) fail('类型分段内题号与数据不符 ' + JSON.stringify(segmentOf));
   else pass('每段题号连续且与类型一致');
 
+  // 2f. 1~2 篇的小类型段头加 inline class（不跨满整行，与卡片并排塞满一行）；>=3 篇保持跨行。
+  const wrongInline = seps.filter(sep => {
+    const n = t1.items.filter(x => x.letterType === sep.dataset.t).length;
+    const isInline = sep.classList.contains('yt-type-sep-inline');
+    return (n <= 2) !== isInline;
+  });
+  if (wrongInline.length) fail('段头 inline 标注与篇数不符: ' + wrongInline.map(s => s.dataset.t).join(','));
+  else pass('小类型(<=2篇)段头 inline 塞满一行，大类型(>=3篇)跨行');
+
   // 3. 默认全部收起
   const openedGrp = grps.filter(g => g.open).length;
   if (openedGrp) fail('默认展开的分组数 ' + openedGrp);
@@ -183,6 +192,30 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   d.getElementById('ytPrev').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
   d.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape' }));
   if (!modal.hidden) fail('Esc 未关闭弹层'); else pass('Esc 关闭弹层');
+
+  // 8b. 二/三段思路链（仅小作文）+ 大作文图表 + 隐藏题眼不渲染
+  const all = data.groups.flatMap(g => g.items);
+  const smalls = all.filter(i => i.thinking);
+  if (smalls.length !== 19) fail('思路链条目 ' + smalls.length + ' != 19');
+  else pass('19 篇小作文均有二/三段思路链');
+  const badThink = smalls.filter(i => !Array.isArray(i.thinking.p2) || !Array.isArray(i.thinking.p3));
+  if (badThink.length) fail('思路链结构异常 ' + badThink.map(i => i.no).join(','));
+  const badImg = all.filter(i => !i.thinking && (!i.img || !fs.existsSync(path.join(PWA, i.img))));
+  if (badImg.length) fail('大作文图表缺失 ' + badImg.map(i => i.no).join(','));
+  else pass('30 篇大作文图表路径均存在');
+  const card32 = cards.find(c => c.dataset.no === '32');
+  if (card32) card32.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  const thinkLines = d.querySelectorAll('#ytMEssay .yt-think');
+  if (thinkLines.length !== 2) fail('NO32 思路链渲染 ' + thinkLines.length + ' 行');
+  else pass('小作文弹层渲染二/两段思路链');
+  const card36 = cards.find(c => c.dataset.no === '36');
+  if (card36) card36.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  const hidden = all.find(i => i.no === 36).hiddenTopic;
+  const notes36 = d.querySelector('#ytMEssay .yt-notes').textContent;
+  if (!hidden) fail('NO36 隐藏题眼缺失');
+  else if (notes36.indexOf(hidden) >= 0) fail('NO36 隐藏题眼被渲染');
+  else if (d.querySelector('#ytMEssay .yt-think')) fail('大作文不应显示思路链');
+  else pass('大作文不显示思路链，隐藏题眼不渲染');
 
   // 9. 导航
   const navYati = d.querySelector('.nav-link[href="yati.html"]');

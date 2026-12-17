@@ -161,8 +161,20 @@ function ytNotesHtml(it) {
     const ns = it.notes || [];
     if (!ns.length) return '';
     return `<div class="yt-notes"><p class="yt-notes-h">图内文字 · 英文写法</p>` +
-        ns.map(n => `<div class="yt-note"><span class="yt-note-zh">${ytEsc(n.zh)}</span><span class="yt-note-en">${ytEsc(n.en)}</span></div>`).join('') +
+        ns.map(n => `<div class="yt-note"><span class="yt-note-zh">${ytEsc(n.zh)}</span>` +
+            (n.en ? `<span class="yt-note-en">${ytEsc(n.en)}</span>` : '') + `</div>`).join('') +
         `</div>`;
+}
+
+/* 小作文二/三段写作思路链：只显示中文链，隐藏题眼（hiddenTopic）不渲染。 */
+function ytThinkingHtml(it) {
+    const t = it.thinking;
+    if (!t) return '';
+    const line = (label, arr) => Array.isArray(arr) && arr.length
+        ? `<div class="yt-think"><b>${label}</b><span>${arr.map(ytEsc).join(' → ')}</span></div>`
+        : '';
+    const h = line('第二段思路', t.p2) + line('第三段思路', t.p3);
+    return h ? `<div class="yt-thinks">${h}</div>` : '';
 }
 
 /* 范文渲染：英文整段在上，中文整段在下（默认隐藏，点工具栏按钮展开）。
@@ -560,7 +572,7 @@ function ytOpen(no, fromEl) {
     img.dataset.lb = it.img;                       // 放大层取原图，换题同步
     ytLbClose();                                  // 换题先收起上一题的放大层
     const essayEl = document.getElementById('ytMEssay');
-    essayEl.innerHTML = ytNotesHtml(it) + ytEssayHtml(it);
+    essayEl.innerHTML = ytNotesHtml(it) + ytThinkingHtml(it) + ytEssayHtml(it);
     ytRestoreAll();                       // 换题后恢复本题划词高亮（按题号隔离）
     essayEl.scrollTop = 0;
     const cnBtn = document.getElementById('ytCnBtn');
@@ -1074,7 +1086,7 @@ async function ytInit() {
             if (YT_CUR >= 0 && YT_FLAT[YT_CUR]) {
                 const e = document.getElementById('ytMEssay');
                 if (e) {
-                    e.innerHTML = ytNotesHtml(YT_FLAT[YT_CUR]) + ytEssayHtml(YT_FLAT[YT_CUR]);
+                    e.innerHTML = ytNotesHtml(YT_FLAT[YT_CUR]) + ytThinkingHtml(YT_FLAT[YT_CUR]) + ytEssayHtml(YT_FLAT[YT_CUR]);
                     // 重渲染会新建译块与对照块；按钮若已开，按按钮状态恢复，避免文案与内容脱节
                     const sentBtn = document.getElementById('ytSentBtn');
                     const cnBtn = document.getElementById('ytCnBtn');

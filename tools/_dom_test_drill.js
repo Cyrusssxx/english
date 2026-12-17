@@ -59,6 +59,9 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
     await wait(10);
     const secs = d.querySelectorAll('#sdSteps > section.sd-block');
     if (secs.length !== 5) fail(p.year + ' 步骤数 ' + secs.length);
+    if (!p.steps[0].thinking2 || !p.steps[0].thinking3) fail(p.year + ' 二/三段思路链缺失');
+    const thinks = d.querySelectorAll('#sd-step-1 .sd-think');
+    if (thinks.length !== 2) fail(p.year + ' 思路链渲染 ' + thinks.length + ' 行');
     const sents = d.querySelectorAll('#sd-step-3 [data-sd-sent]');
     if (!sents.length) fail(p.year + ' 第三步无句子');
     const wc = d.querySelector('#sd-step-3 .sd-wc');
@@ -119,6 +122,7 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
   if (win.localStorage.getItem('sd_mode') !== 'big') fail('模式未持久化'); else pass('模式切换持久化');
   const bsecs = d.querySelectorAll('#sdSteps > section.sd-block');
   if (bsecs.length !== 5) fail('大作文五步 ' + bsecs.length); else pass('大作文五步齐全');
+  if (d.querySelector('#sd-step-1 .sd-think')) fail('大作文不应显示小作文思路链'); else pass('大作文不显示二/三段思路链');
   const bSent = d.querySelectorAll('#sd-step-3 [data-sd-sent]');
   if (!bSent.length) fail('大作文默写句未渲染'); else pass('大作文默写句 ' + bSent.length + ' 句');
   if (d.querySelector('#sd-step-3 .sd-sal') || d.querySelector('#sd-step-3 .sd-sig')) fail('大作文残留信件称呼落款'); else pass('大作文无称呼落款');
