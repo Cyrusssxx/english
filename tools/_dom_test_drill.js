@@ -7,6 +7,7 @@ const { JSDOM } = require('E:/deps_cache/jsdom-test/node_modules/jsdom');
 const PWA = path.join(__dirname, '..', 'pwa');
 const html = fs.readFileSync(path.join(PWA, 'drill.html'), 'utf8');
 const data = fs.readFileSync(path.join(PWA, 'data/small_drill.json'), 'utf8');
+const bigData = fs.readFileSync(path.join(PWA, 'data/big_drill.json'), 'utf8');
 const commonJs = fs.readFileSync(path.join(PWA, 'js/common.js'), 'utf8');
 const drillJs = fs.readFileSync(path.join(PWA, 'js/drill.js'), 'utf8');
 
@@ -20,7 +21,7 @@ const dom = new JSDOM(html, { runScripts: 'outside-only', url: 'http://localhost
 const win = dom.window;
 const d = win.document;
 win.fetch = url => {
-  const body = url === 'data/small_drill.json' ? data : null;
+  const body = url === 'data/small_drill.json' ? data : (url === 'data/big_drill.json' ? bigData : null);
   return Promise.resolve({ ok: body !== null, status: body !== null ? 200 : 404, json: () => Promise.resolve(JSON.parse(body || '{}')) });
 };
 win.HTMLElement.prototype.scrollIntoView = function () {};
@@ -91,7 +92,33 @@ try { win.eval(commonJs); win.eval(drillJs); } catch (e) { fail('脚本执行异
   if (!copied) fail('复制未触发'); else pass('复制模板替换版');
 
   // 5. 年份记忆
-  if (win.localStorage.getItem('sd_year') !== '2019') fail('年份未持久化'); else pass('年份选择持久化');
+  if (win.localStorage.getItem('sd_year_small') !== '2019') fail('年份未持久化'); else pass('年份选择持久化（按模式分区）');
+
+  // 6. 大作文/小作文切换
+  const modeBtns = d.querySelectorAll('#sdModebar [data-sd-mode]');
+  if (modeBtns.length !== 2) fail('切换按钮 ' + modeBtns.length); else pass('左上角大小作文切换按钮');
+  if (!d.querySelector('[data-sd-mode="small"]').classList.contains('on')) fail('默认非小作文'); else pass('默认小作文选中');
+  click(d.querySelector('[data-sd-mode="big"]'));
+  await wait(120);
+  const bigSrc = JSON.parse(bigData);
+  const bigYears = bigSrc.papers.map(p => String(p.year)).join(',');
+  if (bigYears !== '2012,2016,2017,2022,2023,2024,2025') fail('大作文章节年份异常: ' + bigYears);
+  else pass('大作文 7 篇：' + bigYears);
+  const byb = d.querySelectorAll('#sdYearbar .sd-year');
+  if (byb.length !== 7) fail('大作文年份按钮 ' + byb.length); else pass('大作文年份切换 7 个');
+  if (!d.querySelector('[data-sd-mode="big"]').classList.contains('on')) fail('大作文未选中态'); else pass('大作文选中态');
+  if (win.localStorage.getItem('sd_mode') !== 'big') fail('模式未持久化'); else pass('模式切换持久化');
+  const bsecs = d.querySelectorAll('#sdSteps > section.sd-block');
+  if (bsecs.length !== 5) fail('大作文五步 ' + bsecs.length); else pass('大作文五步齐全');
+  const bSent = d.querySelectorAll('#sd-step-3 [data-sd-sent]');
+  if (!bSent.length) fail('大作文默写句未渲染'); else pass('大作文默写句 ' + bSent.length + ' 句');
+  if (d.querySelector('#sd-step-3 .sd-sal') || d.querySelector('#sd-step-3 .sd-sig')) fail('大作文残留信件称呼落款'); else pass('大作文无称呼落款');
+  const bSkel = d.querySelectorAll('#sd-step-3 .sd-skel');
+  if (!bSkel.length) fail('大作文骨架高亮缺失'); else pass('大作文骨架高亮 ' + bSkel.length + ' 处');
+  // 切回小作文，确认仍正常
+  click(d.querySelector('[data-sd-mode="small"]'));
+  await wait(120);
+  if (d.querySelectorAll('#sdYearbar .sd-year').length !== 7 || !d.querySelector('#sd-step-3 .sd-sal')) fail('切回小作文异常'); else pass('切回小作文正常');
 
   console.log(ok ? '\nDRILL DOM ALL PASS' : '\nDRILL DOM HAS FAILURES');
   process.exit(ok ? 0 : 1);

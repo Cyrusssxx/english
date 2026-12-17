@@ -1,4 +1,4 @@
-/* 小作文带练页：data/small_drill.json 驱动，英语二 7 篇。
+/* 带练页：大作文 data/big_drill.json / 小作文 data/small_drill.json，左上角切换。
    顶部切年份，一篇五步。第三、五步句子按本站模板骨架重写。 */
 (function () {
     'use strict';
@@ -6,6 +6,9 @@
     const $ = id => document.getElementById(id);
     let D = null;
     let cur = 0;
+    let mode = 'small'; // big | small
+    const DATA_FILE = { big: 'data/big_drill.json', small: 'data/small_drill.json' };
+    const YEAR_KEY = { big: 'sd_year_big', small: 'sd_year_small' };
     const STEP_LABEL = ['审题', '选句', '默写', '辐射', '升级'];
 
     function esc(s) {
@@ -41,14 +44,14 @@
 
     function loadCur() {
         try {
-            const y = Number(localStorage.getItem('sd_year'));
+            const y = Number(localStorage.getItem(YEAR_KEY[mode]));
             const i = D.papers.findIndex(p => p.year === y);
             return i >= 0 ? i : 0;
         } catch (e) { return 0; }
     }
 
     function saveCur() {
-        try { localStorage.setItem('sd_year', String(D.papers[cur].year)); } catch (e) { /* 无痕模式忽略 */ }
+        try { localStorage.setItem(YEAR_KEY[mode], String(D.papers[cur].year)); } catch (e) { /* 无痕模式忽略 */ }
     }
 
     function buildYearbar() {
@@ -133,8 +136,8 @@
             '</details>' +
             '<div class="sd-legend">蓝色 = 模板骨架照抄；黄色 = 按题目填的内容。点句子看中文。</div>' +
             '<div class="sd-letter">' +
-                '<div class="sd-sal">' + esc(s.salutation) + '</div>' + paras +
-                '<div class="sd-sig">' + nl(s.close) + '</div>' +
+                (s.salutation ? '<div class="sd-sal">' + esc(s.salutation) + '</div>' : '') + paras +
+                (s.close ? '<div class="sd-sig">' + nl(s.close) + '</div>' : '') +
             '</div>' +
             '<ul class="sd-tips">' + tips + '</ul>' +
             '</section>';
@@ -166,13 +169,14 @@
 
     function copyLetter() {
         const s = D.papers[cur].steps[2];
-        const lines = [s.salutation, ''];
+        const lines = [];
+        if (s.salutation) lines.push(s.salutation, '');
         s.paras.forEach(p => {
             p.sents.forEach(x => lines.push(plain(x.en)));
             lines.push('');
         });
-        lines.push(s.close);
-        const text = lines.join('\n');
+        if (s.close) lines.push(s.close);
+        const text = lines.join('\n').trim();
         if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(text).then(() => say('已复制模板替换版'), () => fallbackCopy(text));
         } else fallbackCopy(text);
@@ -215,6 +219,13 @@
         links.forEach(a => a.classList.toggle('on', a.dataset.sdStep === active));
     }
 
+    function buildModebar() {
+        document.querySelectorAll('[data-sd-mode]').forEach(b => {
+            b.classList.toggle('on', b.dataset.sdMode === mode);
+            b.setAttribute('aria-selected', String(b.dataset.sdMode === mode));
+        });
+    }
+
     function bind() {
         $('sdYearbar').addEventListener('click', e => {
             const b = e.target.closest('[data-sd-year]');
@@ -225,6 +236,16 @@
             window.scrollTo(0, 0);
         });
         document.addEventListener('click', e => {
+            const mb = e.target.closest('[data-sd-mode]');
+            if (mb) {
+                const m = mb.dataset.sdMode;
+                if (m !== mode) {
+                    mode = m;
+                    try { localStorage.setItem('sd_mode', m); } catch (e) { /* 无痕模式忽略 */ }
+                    loadData();
+                }
+                return;
+            }
             const sent = e.target.closest('[data-sd-sent]');
             if (sent) { sent.classList.toggle('open'); return; }
             const pc = e.target.closest('[data-sd-para-cn]');
@@ -247,15 +268,21 @@
         $('sdTitle').textContent = '✍️ ' + D.meta.title;
         $('sdDesc').textContent = D.meta.desc;
         $('sdSource').textContent = '来源：' + D.meta.sourceNote;
+        buildModebar();
         cur = loadCur();
-        bind();
         renderPaper();
     }
 
-    fetch('data/small_drill.json', { cache: 'no-cache' })
-        .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-        .then(d => { D = d; render(); })
-        .catch(err => {
-            $('sdPrompt').innerHTML = '<p class="sd-err">带练数据加载失败：' + esc(err.message) + '</p>';
-        });
+    function loadData() {
+        fetch(DATA_FILE[mode], { cache: 'no-cache' })
+            .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+            .then(d => { D = d; render(); })
+            .catch(err => {
+                $('sdPrompt').innerHTML = '<p class="sd-err">带练数据加载失败：' + esc(err.message) + '</p>';
+            });
+    }
+
+    try { if (localStorage.getItem('sd_mode') === 'big') mode = 'big'; } catch (e) { /* 无痕模式忽略 */ }
+    bind();
+    loadData();
 })();
