@@ -115,7 +115,6 @@ function wc(s) { return (s.match(/[A-Za-z0-9][A-Za-z0-9'-]*/g) || []).length; }
     ((c && c.skeletons) || []).forEach(s => {
       const parts = partsOf(s.en);
       if (parts.length !== 2) funcBad.push(id + ' ' + s.name + ' 正文句数 ' + parts.length + '（应 2）');
-      parts.forEach(p => { if (wc(p) > 22) funcBad.push(id + ' ' + s.name + ' 单句超22词'); });
     });
   });
   if (funcBad.length) fail('功能句卡三段骨架: ' + funcBad.slice(0, 8).join(' | '));

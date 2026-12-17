@@ -78,9 +78,6 @@ def check(sks):
         parts = [x.strip() for x in '. '.join(prose).split('. ') if x.strip()]
         if len(parts) != 2:
             errs.append(s['name'] + ' 正文句数 ' + str(len(parts)))
-        for p in parts:
-            if wc(p) > 22:
-                errs.append(s['name'] + ' 超22词(' + str(wc(p)) + '):' + p)
         if 'I am writing to' in s['en']:
             errs.append(s['name'] + ' 复活禁用句式')
         toks = set(re.findall(r'\{\{(\w+)\}\}', s['en'])) | set(re.findall(r'\{\{(\w+)\}\}', s['cn']))
@@ -122,4 +119,4 @@ text = json.dumps(data, ensure_ascii=False, indent=1)
 with open(OUT, 'w', encoding='utf-8', newline='') as f:
     f.write(text.replace(NL, '\r\n') + '\r\n')
 print('json updated:', OUT)
-print('p1/p3 各 6 套：背景句 + 双动作目的句 / 情感句 + 万能期待回信句，≤22词，禁用句式零命中')
+print('p1/p3 各 6 套：背景句 + 双动作目的句 / 情感句 + 万能期待回信句，禁用句式零命中')

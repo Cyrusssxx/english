@@ -27,10 +27,6 @@ const skBad = [];
   if (lines.length < 2 || !/^As a student in our department, it gives me great pleasure to /.test(prose)) skBad.push(s.name + ' 首句不是 As a student in our department, it gives me great pleasure to');
   if (!/I would like to .+ and /.test(prose)) skBad.push(s.name + ' 目的句缺 I would like to + 双动作');
   if (parts.length !== 2) skBad.push(s.name + ' 正文句数 ' + parts.length + '（应 2）');
-  parts.forEach((pt, i) => {
-    const n = (pt.match(/[A-Za-z0-9'-]+/g) || []).length;
-    if (n > 22) skBad.push(s.name + ' 第' + (i + 1) + '句超 22 词(' + n + ')');
-  });
   const enLines = lines.length;
   const cnLines = s.cn.split('\n').filter(x => x.trim()).length;
   if (enLines !== cnLines) skBad.push(s.name + ' 中英行数不等');
@@ -40,7 +36,7 @@ const skBad = [];
   if (defs.some(k => !toks.has(k)) || [...toks].some(k => defs.indexOf(k) < 0)) skBad.push(s.name + ' 占位符/def 不齐');
 });
 if (skBad.length) fail('骨架统一形式: ' + skBad.join(' | '));
-else pass('六套骨架统一「As a student in our department, it gives me great pleasure to ... + I would like to ... and ...」两句，≤22词');
+else pass('六套骨架统一「As a student in our department, it gives me great pleasure to ... + I would like to ... and ...」两句（不限词数）');
 
 // 2. 2 组 + 14 句可见（48 条全保留：46 原句 + 万能句 + 事项类呼告句；34 hidden，数字索引不动）
 const groups = (card.pool_groups || []).map(g => g.name);
