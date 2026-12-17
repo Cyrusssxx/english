@@ -10,16 +10,21 @@ const fail = m => { ok = false; console.log('FAIL ' + m); };
 const card = (data.func_cards || []).find(c => c.id === 'sw_func_p1');
 if (!card) { fail('缺 sw_func_p1 卡'); process.exit(1); }
 
-// 1. 第一段 6 套必背骨架统一形式（2026-12-18）：称呼/标题 + 「It gives me great pleasure to ...」+「I would like to ... and ...」
+// 1. 第一段 6 套必背骨架统一形式（2026-12-18）：称呼/标题 + 「As a student in our department, it gives me great pleasure to ...」+「I would like to ... and ...」
 const names = (card.skeletons || []).map(s => s.name);
 if (names.join('/') !== '建议信/通知邀请/倡议书/邀请信/推荐信/询问信') fail('骨架场景名不对: ' + names.join('/'));
 else pass('六套场景骨架：建议信 / 通知邀请 / 倡议书 / 邀请信 / 推荐信 / 询问信');
+// 第一段顶部「⭐ 优先背 · 万能开头公式」数据
+const pb = card.priority_block;
+if (!pb || !Array.isArray(pb.lines) || pb.lines.length !== 3 || pb.lines[0].indexOf('As a student in our department, it gives me great pleasure to') < 0)
+  fail('缺少 priority_block 万能开头公式');
+else pass('第一段 priority_block：身份 → 高兴来意 → 双动作目的');
 const skBad = [];
 (card.skeletons || []).forEach(s => {
   const lines = s.en.split('\n').filter(x => x.trim());
   const prose = lines.slice(1).join(' ');
   const parts = prose.split('. ').filter(Boolean);
-  if (lines.length < 2 || !/^It gives me great pleasure to /.test(prose)) skBad.push(s.name + ' 首句不是 It gives me great pleasure to');
+  if (lines.length < 2 || !/^As a student in our department, it gives me great pleasure to /.test(prose)) skBad.push(s.name + ' 首句不是 As a student in our department, it gives me great pleasure to');
   if (!/I would like to .+ and /.test(prose)) skBad.push(s.name + ' 目的句缺 I would like to + 双动作');
   if (parts.length !== 2) skBad.push(s.name + ' 正文句数 ' + parts.length + '（应 2）');
   parts.forEach((pt, i) => {
@@ -35,7 +40,7 @@ const skBad = [];
   if (defs.some(k => !toks.has(k)) || [...toks].some(k => defs.indexOf(k) < 0)) skBad.push(s.name + ' 占位符/def 不齐');
 });
 if (skBad.length) fail('骨架统一形式: ' + skBad.join(' | '));
-else pass('六套骨架统一「It gives me great pleasure to ... + I would like to ... and ...」两句，≤22词');
+else pass('六套骨架统一「As a student in our department, it gives me great pleasure to ... + I would like to ... and ...」两句，≤22词');
 
 // 2. 2 组 + 14 句可见（48 条全保留：46 原句 + 万能句 + 事项类呼告句；34 hidden，数字索引不动）
 const groups = (card.pool_groups || []).map(g => g.name);

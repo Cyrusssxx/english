@@ -1337,6 +1337,12 @@ function swFuncRender() {
                 <div class="wr-idea-lines">${(g.lines || []).map(x => `<span class="wr-idea-line">${swEsc(x)}</span>`).join('')}</div>
             </div>`).join('')}</div>
         </div>` : '';
+        // 第一段顶部：⭐ 优先背 · 万能开头公式（2026-12-18）
+        const prio = card.priority_block;
+        const prioHtml = prio ? `<div class="wr-uni wr-prio">
+            <div class="wr-uni-head"><span class="wr-uni-badge">${swEsc(prio.badge || '⭐ 优先背')}</span><span class="wr-uni-title">${swEsc(prio.title || '')}</span>${prio.sub ? `<span class="wr-uni-sub">${swEsc(prio.sub)}</span>` : ''}</div>
+            <ol class="wr-uni-list">${(prio.lines || []).map((x, i) => `<li class="wr-uni-item"><span class="wr-uni-no">${i + 1}</span><span>${swEsc(x)}</span></li>`).join('')}</ol>
+        </div>` : '';
         const skCount = (card.skeletons || []).length;
         const skSel = swSkelSelected(card, skCount || 1);
         return `
@@ -1351,6 +1357,7 @@ function swFuncRender() {
                     </div>
                 </div>
             </div>
+            ${prioHtml}
             ${ideaHtml}
             <div class="wr-tpl" data-skel-box="${swEsc(card.id)}">${swSkelHtml(card, skSel)}</div>
             <div class="wr-sents">

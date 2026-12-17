@@ -218,6 +218,17 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   else pass('分类思路块前置在骨架上方（优先背）');
   if (!ideaBox || !ideaBox.classList.contains('wr-ideas-top') || !ideaBox.querySelector('.wr-uni-badge')) fail('思路块缺前置高亮样式/优先背徽标');
   else pass('思路块带优先背徽标与高亮样式');
+  // 第一段顶部：⭐ 优先背 · 万能开头公式（.wr-prio）渲染在骨架前，三行与真源一致
+  const p1Card = d.querySelector('#sw_func_p1');
+  const p1Data = (data.func_cards || []).find(c => c.id === 'sw_func_p1');
+  const prioBox = p1Card && p1Card.querySelector('.wr-prio');
+  const prioItems = prioBox ? [...prioBox.querySelectorAll('.wr-uni-item')] : [];
+  const wantPrio = (p1Data && p1Data.priority_block && p1Data.priority_block.lines) || [];
+  if (!prioBox || !prioBox.querySelector('.wr-uni-badge')) fail('第一段缺优先背万能开头公式块');
+  else if (prioItems.length !== wantPrio.length || prioItems.map(x => x.lastElementChild.textContent).join('|') !== wantPrio.join('|')) fail('第一段万能开头公式文字/行数不符');
+  else if (!(prioBox.compareDocumentPosition(p1Card.querySelector('.wr-tpl')) & 4)) fail('第一段万能开头公式未排在骨架之前');
+  else pass('第一段优先背万能开头公式：' + prioItems.length + ' 行，位于骨架上方');
+
   // p1/p3 不应出现思路块
   const stray = ['sw_func_p1', 'sw_func_p3'].filter(id => {
     const c = d.querySelector('#' + id);

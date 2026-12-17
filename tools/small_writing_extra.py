@@ -891,6 +891,8 @@ FUNC_CARDS = [
         'id': 'sw_func_p1',
         'title': '小作文 · 第一段（开头）',
         'subtitle': '问候 + 背景 + 写信目的',
+        # 2026-12-18：第一段顶部「⭐ 优先背 · 万能开头公式」（对齐第二段万能原因/思路链前置）
+        'priority_block': {"badge": "⭐ 优先背", "title": "第一段 · 万能开头公式", "sub": "6 套骨架都套这一条：身份开头 → 高兴来意 → 双动作目的", "lines": ["As a student in our department, it gives me great pleasure to + 来意.", "I would like to + 动作 1 and 动作 2.", "来意动词 6 选 1：learn 建议 / inform 通知 / share 倡议 / invite 邀请 / recommend 推荐 / write 询问"]},
         'skeleton': {
             'en': 'I hope this message finds you well. I would like to {{purpose}} about {{topic}}.',
             'cn': '展信好。我想就{{topic}}{{purpose}}。',
@@ -899,9 +901,9 @@ FUNC_CARDS = [
         'skeletons': [
              {
               "name": "建议信",
-              "tip": "回复朋友 / 学弟学妹 · 高兴得知 + 双动作目的，固定两句正文",
-              "en": "Dear {{name}},\nIt gives me great pleasure to learn that you are seeking advice on {{topic}}. I would like to offer some practical suggestions and tell you what has worked for me.",
-              "cn": "亲爱的{{name}}：\n很高兴得知你正就{{topic}}寻求建议。我想提供几条实用建议，并说说我的有效做法。",
+              "tip": "回复朋友 / 学弟学妹 · 身份开头 + 高兴得知 + 双动作目的",
+              "en": "Dear {{name}},\nAs a student in our department, it gives me great pleasure to learn that you are seeking advice on {{topic}}. I would like to offer some practical suggestions and tell you what has worked for me.",
+              "cn": "亲爱的{{name}}：\n作为我们系的学生，很高兴得知你正就{{topic}}寻求建议。我想提供几条实用建议，并说说我的有效做法。",
               "def": {
                "name": {
                 "en": "Jack",
@@ -915,9 +917,9 @@ FUNC_CARDS = [
              },
              {
               "name": "通知邀请",
-              "tip": "学生会办活动 · 高兴通知 + 双动作目的，固定两句正文",
-              "en": "Notice\nIt gives me great pleasure to inform you that {{activity}} will be held in our university. I would like to explain the arrangements and encourage you to take part.",
-              "cn": "通知\n很高兴通知大家，我校将举办{{activity}}。我想向大家说明安排，并鼓励大家参加。",
+              "tip": "学生会办活动 · 身份开头 + 高兴通知 + 双动作目的",
+              "en": "Notice\nAs a student in our department, it gives me great pleasure to inform you that {{activity}} will be held. I would like to explain the arrangements and encourage you to take part.",
+              "cn": "通知\n作为我们系的学生，很高兴通知大家，将举办{{activity}}。我想向大家说明安排，并鼓励大家参加。",
               "def": {
                "activity": {
                 "en": "the Traditional Culture Week",
@@ -927,9 +929,9 @@ FUNC_CARDS = [
              },
              {
               "name": "倡议书",
-              "tip": "呼吁低碳 / 节约 · 高兴分享 + 双动作号召，固定两句正文",
-              "en": "Dear fellow students,\nIt gives me great pleasure to share my thoughts on {{problem}} with you. I would like to call on everyone to take action and make small changes starting today.",
-              "cn": "亲爱的同学们：\n很高兴和大家分享我对{{problem}}的看法。我想号召大家行动起来，从今天做起。",
+              "tip": "呼吁低碳 / 节约 · 身份开头 + 高兴分享 + 双动作号召",
+              "en": "Dear fellow students,\nAs a student in our department, it gives me great pleasure to share my thoughts on {{problem}} with you. I would like to call on everyone to take action and make small changes starting today.",
+              "cn": "亲爱的同学们：\n作为我们系的学生，很高兴和大家分享我对{{problem}}的看法。我想号召大家行动起来，从今天做起。",
               "def": {
                "problem": {
                 "en": "environmental pollution",
@@ -939,9 +941,9 @@ FUNC_CARDS = [
              },
              {
               "name": "邀请信",
-              "tip": "主动邀请 · 高兴邀请 + 双动作目的，固定两句正文",
-              "en": "Dear {{name}},\nIt gives me great pleasure to invite you to {{activity}}. I would like to share the details with you and explain the arrangements.",
-              "cn": "亲爱的{{name}}：\n很高兴邀请你参加{{activity}}。我想向你说明细节和安排。",
+              "tip": "主动邀请 · 身份开头 + 高兴邀请 + 双动作目的",
+              "en": "Dear {{name}},\nAs a student in our department, it gives me great pleasure to invite you to {{activity}}. I would like to share the details with you and explain the arrangements.",
+              "cn": "亲爱的{{name}}：\n作为我们系的学生，很高兴邀请你参加{{activity}}。我想向你说明细节和安排。",
               "def": {
                "name": {
                 "en": "Jack",
@@ -955,9 +957,9 @@ FUNC_CARDS = [
              },
              {
               "name": "推荐信",
-              "tip": "主动推荐 · 高兴背景 + 双动作目的，固定两句正文",
-              "en": "Dear {{name}},\nIt gives me great pleasure to recommend {{item}} to you. I would like to explain the reasons and share my personal experience with it.",
-              "cn": "亲爱的{{name}}：\n我很高兴向你推荐{{item}}。我想说明推荐理由，并分享我的亲身体验。",
+              "tip": "主动推荐 · 身份开头 + 高兴推荐 + 双动作目的",
+              "en": "Dear {{name}},\nAs a student in our department, it gives me great pleasure to recommend {{item}} to you. I would like to explain the reasons and share my personal experience with it.",
+              "cn": "亲爱的{{name}}：\n作为我们系的学生，很高兴向你推荐{{item}}。我想说明推荐理由，并分享我的亲身体验。",
               "def": {
                "name": {
                 "en": "Jack",
@@ -971,9 +973,9 @@ FUNC_CARDS = [
              },
              {
               "name": "询问信",
-              "tip": "主动询问 · 高兴来信 + 双动作目的，固定两句正文",
-              "en": "Dear {{name}},\nIt gives me great pleasure to write to you about {{topic}}. I would like to ask for some information and seek your advice on how to proceed.",
-              "cn": "亲爱的{{name}}：\n很高兴就{{topic}}写信给你。我想询问一些信息，并请教你接下来该怎么做。",
+              "tip": "主动询问 · 身份开头 + 高兴来信 + 双动作目的",
+              "en": "Dear {{name}},\nAs a student in our department, it gives me great pleasure to write to you about {{topic}}. I would like to ask for some information and seek your advice on how to proceed.",
+              "cn": "亲爱的{{name}}：\n作为我们系的学生，很高兴就{{topic}}写信给你。我想询问一些信息，并请教你接下来该怎么做。",
               "def": {
                "name": {
                 "en": "Jack",
