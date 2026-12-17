@@ -1328,10 +1328,10 @@ function swFuncRender() {
         };
         const poolHtml = groups.map(groupHtml).join('')
             + (rest.length ? `<div class="wr-pool-group"><div class="wr-pool-head"><span class="wr-pool-name">其他</span><span class="wr-pool-n">${rest.length}</span></div><ol class="wr-sent-list">${rest.map(sentItem).join('')}</ol></div>` : '');
-        // 分类思路链：第二段主体卡有 idea_groups，放在弹药句池上方（对齐大作文 para2_why）
+        // 分类思路链：第二段主体卡有 idea_groups，前置到骨架之前（对齐大作文 para2_why 5 条万能原因，2026-12-17）
         const ideaGroups = card.idea_groups || [];
-        const ideaHtml = ideaGroups.length ? `<div class="wr-ideas">
-            <div class="wr-ideas-title">🧭 按分类找思路 <span>先定 1 类，再去下面句池挑句子</span></div>
+        const ideaHtml = ideaGroups.length ? `<div class="wr-ideas wr-ideas-top">
+            <div class="wr-uni-head"><span class="wr-uni-badge">⭐ 优先背</span><span class="wr-uni-title">第二段 · ${ideaGroups.length} 类思路链</span><span class="wr-uni-sub">先背熟这 ${ideaGroups.length} 类思路链，再去下面骨架和句池挑句子</span></div>
             <div class="wr-ideas-grid">${ideaGroups.map(g => `<div class="wr-idea-group">
                 <div class="wr-idea-name">${swEsc(g.name)}</div>
                 <div class="wr-idea-lines">${(g.lines || []).map(x => `<span class="wr-idea-line">${swEsc(x)}</span>`).join('')}</div>
@@ -1351,8 +1351,8 @@ function swFuncRender() {
                     </div>
                 </div>
             </div>
-            <div class="wr-tpl" data-skel-box="${swEsc(card.id)}">${swSkelHtml(card, skSel)}</div>
             ${ideaHtml}
+            <div class="wr-tpl" data-skel-box="${swEsc(card.id)}">${swSkelHtml(card, skSel)}</div>
             <div class="wr-sents">
                 <div class="wr-sents-title">⚡ 弹药句池（挑 1~2 句接在骨架后面，共 ${pool.length} 句${groups.length ? ` · 分 ${groups.length} 类` : ''}）
                     <span class="wr-sents-legend"><b>★★★</b> 通用 · 跨话题都能接，优先挑；<b>★★</b> 常用；<b>★</b> 专场${groups.length ? '；<b>挑法</b> 先扫「建议·三步法」，再进题目所属那一类' : ''}</span>

@@ -197,7 +197,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (lost.length) fail('hidden 句的整信正文丢失: ' + lost.join(','));
   else pass('hidden 句的整信引用仍在（' + hiddenRefs.length + ' 处，正文完整）');
 
-  // 第二段主体：分类思路块渲染在弹药句池上方，类数/分类名与真源一致
+  // 第二段主体：分类思路块前置到骨架上方（优先背），类数/分类名与真源一致
   const p2Card = d.querySelector('#sw_func_p2');
   const p2Data = (data.func_cards || []).find(c => c.id === 'sw_func_p2');
   const wantIdeas = (p2Data && p2Data.idea_groups) || [];
@@ -210,9 +210,14 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   if (badNames.length) fail('分类名缺失: ' + badNames.join(','));
   else pass('分类名齐全: ' + idNams.join(' / '));
   const ideaBox = p2Card && p2Card.querySelector('.wr-ideas');
+  const skelBox = p2Card && p2Card.querySelector('.wr-tpl');
   const ammoBox = p2Card && p2Card.querySelector('.wr-sents');
   if (!ideaBox || !ammoBox || !(ideaBox.compareDocumentPosition(ammoBox) & 4)) fail('分类思路块未在弹药句池上方');
   else pass('分类思路块在弹药句池上方');
+  if (!ideaBox || !skelBox || !(ideaBox.compareDocumentPosition(skelBox) & 4)) fail('分类思路块未前置到骨架上方');
+  else pass('分类思路块前置在骨架上方（优先背）');
+  if (!ideaBox || !ideaBox.classList.contains('wr-ideas-top') || !ideaBox.querySelector('.wr-uni-badge')) fail('思路块缺前置高亮样式/优先背徽标');
+  else pass('思路块带优先背徽标与高亮样式');
   // p1/p3 不应出现思路块
   const stray = ['sw_func_p1', 'sw_func_p3'].filter(id => {
     const c = d.querySelector('#' + id);

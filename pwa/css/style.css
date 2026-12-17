@@ -5871,6 +5871,15 @@ html.dark .wr-ideas-title { color: #7cc0ff; }
 .wr-idea-name { margin-bottom: 4px; font-size: .78rem; font-weight: 800; color: var(--primary); }
 .wr-idea-lines { display: flex; flex-direction: column; gap: 2px; }
 .wr-idea-line { font-size: .76rem; line-height: 1.6; color: var(--text-light); }
+/* 小作文第二段：思路链前置到骨架之前（优先背，2026-12-17） */
+.wr-ideas-top {
+    margin-top: 2px; padding: 12px 14px;
+    background: var(--primary-soft); border: 1px solid var(--primary);
+}
+.wr-ideas-top .wr-idea-group { background: var(--card-bg); }
+.wr-ideas-top .wr-idea-name { font-size: .82rem; }
+.wr-ideas-top .wr-idea-line { font-size: .8rem; color: var(--text); }
+
 @media (max-width: 760px) {
     .wr-ideas-grid { grid-template-columns: 1fr; }
     .wr-ideas-title span { display: block; margin-left: 0; }
