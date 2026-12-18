@@ -279,14 +279,23 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         pass('负面 / 中性版不再单独出卡，数据保留给套用链路');
     }
 
-    // 三套骨架前移并列
+    // 四套骨架前移并列（2026-12-18：新增现状版放第 2，负面版挪最后）
     const skels = p3card ? p3card.querySelectorAll('.wr-skel') : [];
-    if (skels.length !== 3) fail(`第三段骨架卡 ${skels.length} 套，应为 3`);
-    else pass('三套骨架并列前移（正面 / 负面 / 双面）');
+    if (skels.length !== 4) fail(`第三段骨架卡 ${skels.length} 套，应为 4`);
+    else pass('四套骨架并列前移（正面 / 现状 / 双面 / 负面）');
     const skelLabels = [...skels].map(x => (x.querySelector('.wr-skel-label') || {}).textContent || '');
-    if (!/正面/.test(skelLabels[0] || '') || !/负面/.test(skelLabels[1] || '') || !/双面/.test(skelLabels[2] || ''))
+    if (!/① 正面/.test(skelLabels[0] || '') || !/② 现状/.test(skelLabels[1] || '')
+        || !/③ 双面/.test(skelLabels[2] || '') || !/④ 负面/.test(skelLabels[3] || ''))
         fail('骨架顺序不对: ' + skelLabels.join(' | '));
-    else pass('骨架顺序 = 正面 → 负面 → 双面');
+    else pass('骨架顺序 = 正面 → 现状 → 双面 → 负面');
+    const curSk = (p3.skeletons || [])[1] || {};
+    if (!/clear picture of \{\{topic\}\}/.test(curSk.en || '')
+        || !/directed where they matter most/.test(curSk.en || '')
+        || !/\{\{field\}\}/.test(curSk.en || ''))
+        fail('现状版骨架句不对: ' + (curSk.en || '').slice(0, 80));
+    else if (!/现状版/.test(skels[1].textContent) || !/clear picture/.test(skels[1].textContent))
+        fail('现状版骨架未渲染到页面');
+    else pass('② 现状版骨架 = 分布现状 + 投入落点（含 topic / field 槽）');
 
     // 正面版首句 = 「共识 + 意义」句式（2026-12-12 用户定），必须带 {{field}} 槽
     const P3C_EN = 'On balance, there is a growing consensus that {{topic}} is of profound significance to {{field}}.';

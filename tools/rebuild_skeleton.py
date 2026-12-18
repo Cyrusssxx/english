@@ -497,6 +497,20 @@ P3_MID = [
            S(' as seriously as the gains are pursued', 'o'), S('.', '')]]),
 ]
 
+# ── 现状版（2026-12-18 追加）──
+# 静态分布 / 因素排序 / 目的占比题（真题 2015/2016/2018/2020/2021/2024/2025/2026，押题 9 篇）：
+# 既无上升趋势也非负面，套正面「profound significance」或双面「gains and costs」都是硬造褒贬。
+P3_CUR = [
+    sent('On balance, the figures offer a clear picture of {{topic}}.',
+         '总的来说，这些数据清晰呈现了 {{topic}} 的现状。',
+         [[S('On balance', 'trans'), S(', the figures', 't'), S(' offer', 'p'),
+           S(' a clear picture of {{topic}}', 'o'), S('.', '')]]),
+    sent('Acting on these findings, efforts in {{field}} can be directed where they matter most.',
+         '基于这些发现，{{field}} 方面的投入才能落到最需要的地方。',
+         [[S('Acting on these findings', 'trans'), S(', efforts in {{field}}', 't'), S(' can be directed', 'p'),
+           S(' where they matter most', 'o'), S('.', '')]]),
+]
+
 # 高级衔接词（替代 First and foremost / Furthermore / To sum up 等烂大街写法；同篇不重样）
 P2_LINKERS = [
     {'banned': 'First and foremost / The first one is', 'better': 'Primary among these is ... / The most immediate factor is ... / Chief among them is ...'},
@@ -689,24 +703,30 @@ def _p3_card(label, years, sents, alts, demo):
 
 
 P3_SKELS = [
-    _p3_card('① 正面版 · 共识与意义', '上升 / 普及类：2010 高数、2015 手机阅读、2017 博物馆、2023 老龄化',
+    _p3_card('① 正面版 · 共识与意义', '上升 / 普及类：2010 手机用户、2013 兼职比例、2017 博物馆、2022 快递量、2023 健康素养',
              P3_POS,
              {'there is a growing consensus': 'it is now widely agreed',
               'is of profound significance to': 'matters a great deal to / carries real weight for',
               'should last': 'are likely to last / should endure',
               'With such steps in place': 'If these measures are sustained'},
              '拼法：立场（{{topic}} / {{field}} 按题目填）→ 从句池挑 1~2 句对策 → 收束回扣对策。'),
-    _p3_card('② 负面版 · 问题要治', '负面类：2012 员工满意度，或数据里出现低值项 / 负增长',
-             P3_NEG,
-             {'a real problem': 'a genuine concern / a clear weakness',
-              'for good': 'for good / once and for all'},
-             '拼法：立场 → 挑 1~2 句对策 → 收束回扣对策；不再预测「会恶化」。'),
-    _p3_card('③ 双面版 · 利弊并陈', '双面题 / 现状分布题：老龄化、择业因素、线上线下占比',
+    _p3_card('② 现状版 · 分布与取向', '静态分布 / 因素排序 / 目的占比：2015 花销、2016 旅游目的、2018 餐厅因素、2020 手机阅读、2021 锻炼方式、2024 劳动课、2025 老年休闲、2026 户外活动',
+             P3_CUR,
+             {'a clear picture of': 'an outline of / a clear view of',
+              'Acting on these findings': 'Building on what the figures show / With these findings in mind',
+              'can be directed where they matter most': 'can be targeted at what people value most'},
+             '拼法：立场（{{topic}} 按题目填）→ 从句池挑 1~2 句对策 → 收束把投入落到数据指向的重点；不硬贴好坏。'),
+    _p3_card('③ 双面版 · 利弊并陈', '一升一降 / 有得有失：2011 品牌份额、2014 城乡人口、2019 毕业去向；押题 NO14 老龄化、NO15 线上线下占比',
              P3_MID,
              {'both gains and costs': 'both benefits and drawbacks / gains as well as costs',
               'The real test': 'What matters most / The decisive question',
               'managed as seriously as the gains are pursued': 'treated with the same care as the gains'},
              '拼法：立场承认两面 → 正负两版句池都能挑 → 收束给条件判断（代价有没有被同等对待）；不写「福祉还是负担」。'),
+    _p3_card('④ 负面版 · 问题要治', '负面 / 低值突出：2012 员工满意度，或数据里出现负增长',
+             P3_NEG,
+             {'a real problem': 'a genuine concern / a clear weakness',
+              'for good': 'for good / once and for all'},
+             '拼法：立场 → 挑 1~2 句对策 → 收束回扣对策；不再预测「会恶化」。'),
 ]
 
 # ══════════ 三·B、模板句「整句替换」（2026-11-21）══════════
@@ -819,6 +839,23 @@ TPL_SWAPS = [
           'cn': '如果这些措施得以持续，成效有望保持而不至于消退。'},
          {'en': 'Sustained effort of this kind would keep the gains from slipping away.',
           'cn': '这样持续用力，成效才不会悄然流失。'},
+     ]},
+    # ── 第三段 · 现状版（静态分布 / 因素排序 / 目的占比）──
+    {'match': 'On balance, the figures offer a clear picture of {{topic}}',
+     'tag': '第三段立场', 'tips': '现状分布题开场：先客观呈现分布，不硬贴好坏',
+     'alts': [
+         {'en': 'On balance, the figures show clearly what {{topic}} looks like today.',
+          'cn': '总的来说，这些数据清晰展示了 {{topic}} 当下的现状。'},
+         {'en': 'Taken as a whole, the figures reveal the current state of {{topic}}.',
+          'cn': '综合来看，这些数据揭示了 {{topic}} 的现状。'},
+     ]},
+    {'match': 'Acting on these findings, efforts in {{field}}',
+     'tag': '第三段收尾', 'tips': '收束回扣对策：把投入对准数据里最看重的那几项',
+     'alts': [
+         {'en': 'With these findings in view, efforts in {{field}} can go where they are needed most.',
+          'cn': '看清这些发现，{{field}} 方面的投入就能用到最需要的地方。'},
+         {'en': 'If efforts in {{field}} follow these findings, support will reach the people who need it most.',
+          'cn': '如果 {{field}} 方面的投入能依这些发现而行，支持就能落到最需要的人身上。'},
      ]},
     # ── 第三段 · 负面版 ──
     {'match': 'On balance, the figures reveal a genuine problem with {{topic}}',
@@ -1008,8 +1045,8 @@ def main():
 
     # 第三段
     s = by_id['para3_positive']
-    s['title'] = '第三段 · 立场 + 对策（三套骨架选一）'
-    s['subtitle'] = '正面 / 负面 / 双面三套骨架并列，下面一份句池三套通用'
+    s['title'] = '第三段 · 立场 + 对策（四套骨架选一）'
+    s['subtitle'] = '正面 / 现状 / 双面 / 负面四套骨架并列，下面一份句池四套通用'
     set_skeleton(s, P3_POS)
     s['alts'] = {'there is a growing consensus': 'it is now widely agreed',
                  'is of profound significance to': 'matters a great deal to / carries real weight for',
@@ -1017,12 +1054,12 @@ def main():
                  'With such steps in place': 'If these measures are sustained'}
     s['linkers'] = P3_LINKERS
     s['framework'] = P3_FW_POS           # 保留给 apply 链路；页面用 skeletons 的 demo 讲拼法
-    s['skeletons'] = P3_SKELS            # 三套骨架前移并列
+    s['skeletons'] = P3_SKELS            # 四套骨架前移并列（正面 / 现状 / 双面 / 负面）
     s['pool_all'] = merge_p3_pool()      # 26 条合并句池（仅展示；sentences 保持原样供 apply 取句）
     s['pool_groups'] = [{'name': n, 'desc': d} for n, d in P3_GROUPS]
     s['sentences'] = [_with_scope({'en': e, 'cn': c, 'freq': f, 'tag': t, 'fit': P3P_FIT.get(t, 0)}, e) for f, t, e, c in SUBJ_POS + P3_EXTRA]
-    s['tips'] = ['三套骨架按题目极性选一套，不要混用：趋势向好选①，问题要治选②，两面都成立（双面 / 现状分布）选③。',
-                 '骨架只给首尾两句，中间对策从句池挑 1~2 句，三套拼起来约 45~70 词。',
+    s['tips'] = ['四套骨架按题目走势选一套，不要混用：上升/普及选①，静态分布/因素排序选②，一升一降/有得有失选③，真负面选④。',
+                 '骨架只给首尾两句，中间对策从句池挑 1~2 句，四套拼起来约 45~70 词。',
                  '同一条 tag 在正/负两版里是两种语气（如「个人」正面写「选适合自己的」、负面写「管好自己的习惯」），按骨架极性挑。',
                  '首尾句里的 {{field}} 填「某方面」：经济、就业、教育、健康、环境、日常生活等，必须是名词短语，不要写 it / this。',
                  '首尾句里的 {{topic}} 务必按题目替换；别留 this / it / a pattern 这类不指名对象的空话。']
@@ -1089,9 +1126,9 @@ def main():
     _assigned = sum(1 for t in _tags if MECH_CAT[t] in _names)
     assert _assigned == len(_tags), '有 %d 条机制句没落到展示分组' % (len(_tags) - _assigned)
 
-    # 第三段：三套骨架 + 一份合并句池的断言
+    # 第三段：四套骨架 + 一份合并句池的断言
     _p3 = by_id['para3_positive']
-    assert len(_p3['skeletons']) == 3, '第三段骨架应 3 套，实际 %d' % len(_p3['skeletons'])
+    assert len(_p3['skeletons']) == 4, '第三段骨架应 4 套，实际 %d' % len(_p3['skeletons'])
     _p3tags = [t for f, t, e, c in SUBJ_POS + SUBJ_NEG + P3_EXTRA]
     _p3miss = [t for t in _p3tags if t not in P3_CAT]
     assert not _p3miss, '第三段句未归组：%s' % _p3miss
@@ -1101,8 +1138,8 @@ def main():
     for _n, _ in P3_GROUPS:
         assert any(x['cat'] == _n for x in _pool), '第三段分组「%s」是空组' % _n
     assert all(x['cat'] in {n for n, _ in P3_GROUPS} for x in _pool), '有句子落到未定义的组'
-    # 三套骨架拼回去必须与各段 en 一致（防止 _p3_card 写错）
-    for _i, (_sk, _src) in enumerate(zip(_p3['skeletons'], (P3_POS, P3_NEG, P3_MID))):
+    # 四套骨架拼回去必须与各段 en 一致（防止 _p3_card 写错）
+    for _i, (_sk, _src) in enumerate(zip(_p3['skeletons'], (P3_POS, P3_CUR, P3_MID, P3_NEG))):
         assert _sk['en'] == ' '.join(x['en'] for x in _src), '第 %d 套骨架 en 拼回不一致' % (_i + 1)
     assert _p3.get('render_in') is None and by_id['para3_negative'].get('render_in') == 'para3_positive'
 
