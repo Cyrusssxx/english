@@ -971,6 +971,21 @@ if (typeof window !== 'undefined') {
     }
     window.uiExportBackup = function () { withStorage(() => window.backupExport()); };
     window.uiExportWrong = function () { withStorage(() => window.exportWrong()); };
+    // 导入备份（含词句练习收藏 ex_fav_v1，合并去重不覆盖本机）
+    window.uiImportBackup = function () {
+        let inp = document.getElementById('bakImportUi');
+        if (!inp) {
+            inp = document.createElement('input');
+            inp.type = 'file';
+            inp.id = 'bakImportUi';
+            inp.accept = '.json,application/json';
+            inp.style.display = 'none';
+            inp.addEventListener('change', () => withStorage(() => window.backupImport(inp)));
+            document.body.appendChild(inp);
+        }
+        inp.value = '';
+        inp.click();
+    };
 
     // 精读页已有自己的 ⚙ 设置面板，在 article.js 内扩展，此处不重复注入
     if (document.getElementById('artSettingsBtn')) return;
@@ -993,8 +1008,9 @@ if (typeof window !== 'undefined') {
         <div class="ss-title">字体大小 <span class="ss-tip ui-font-val">${SIZES[fontIdx()]}px</span></div>
         <div class="ss-row"><span class="ss-act">页面字号</span>
             <span class="ui-fs-btns"><button class="ss-key" onclick="uiFontStep(-1)">A−</button><button class="ss-key" onclick="uiFontStep(1)">A＋</button></span></div>
-        <div class="ss-title">数据导出</div>
+        <div class="ss-title">数据导出 / 导入</div>
         <div class="ss-row"><button class="ss-key wide" onclick="uiExportBackup()">导出备份（全部数据）</button></div>
+        <div class="ss-row"><button class="ss-key wide" onclick="uiImportBackup()">导入备份（含词句收藏）</button></div>
         <div class="ss-row"><button class="ss-key wide" onclick="uiExportWrong()">导出错题 CSV</button></div>`;
     panel.addEventListener('click', e => e.stopPropagation());
     document.body.appendChild(panel);
