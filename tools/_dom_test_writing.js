@@ -170,6 +170,17 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
         if ((sec.skeletons || []).some(k => /双图|两幅图/.test(k.label))) fail(`${sid} 仍残留双图骨架`);
         else pass(`${sid} 无双图骨架`);
     }
+    // 动态图 ⑥ 一升一平（2026-12-18）：一条涨 + 另一条几乎不变
+    const dynSec = TPL.sections.find(x => x.id === 'chart_dynamic') || {};
+    const sk6 = (dynSec.skeletons || []).find(x => /⑥/.test(x.label || '') && /一升一平/.test(x.label || ''));
+    if (!sk6) fail('动态图缺 ⑥ 一升一平（单图）骨架');
+    else if (!/rose steadily while \{\{item2\}\} remained almost unchanged/.test(sk6.en) || !/edged up only slightly/.test(sk6.en))
+        fail('⑥ 一升一平骨架句式不对: ' + sk6.en);
+    else if (!/⑥/.test(dynSec.note || '')) fail('chart_dynamic.note 未写 ⑥ 选骨架指引');
+    else pass('动态图 ⑥ 一升一平（单图）：一条涨 while 另一条几乎不变，note 已含指引');
+    if (dynSec.skeletons && dynSec.skeletons.length !== 6) fail('动态图骨架 ' + dynSec.skeletons.length + ' 套，应为 6');
+    else pass('动态图 6 套骨架：双涨 / 单线 / 一升一降 / 双降 / 起伏 / 一升一平');
+
     const cartoonSec = TPL.sections.find(x => x.id === 'cartoon');
     if ((cartoonSec.skeletons || []).some(k => /双图|两幅图/.test(k.label))) fail('cartoon 仍残留双图画骨架');
     else pass('cartoon 无双图画骨架');
