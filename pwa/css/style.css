@@ -4192,6 +4192,15 @@ html.dark .wr-badge-top { color: #fbbf24; background: rgba(245, 158, 11, .18); }
     border-radius: 4px; padding: 0 5px; white-space: nowrap;
 }
 html.dark .wr-tag { color: #5eead4; }
+/* 努力/投入型垫底句：二段第 3 条，接第三段 With such steps（2026-12-18） */
+.wr-effort {
+    flex: 0 0 auto; align-self: flex-start; margin-top: 2px;
+    font-size: .68rem; font-weight: 700; line-height: 1.5;
+    color: #9a3412; background: rgba(251, 146, 60, .16);
+    border: 1px solid rgba(251, 146, 60, .38);
+    border-radius: 4px; padding: 0 5px; white-space: nowrap;
+}
+html.dark .wr-effort { color: #fdba74; background: rgba(251, 146, 60, .14); border-color: rgba(251, 146, 60, .32); }
 
 /* 动态第一段：3 套走势骨架 */
 .wr-skel {

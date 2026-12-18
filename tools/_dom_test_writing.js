@@ -204,6 +204,13 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
     if (scoped.some(x => !x.textContent.startsWith('专用·'))) fail('专用徽标文案不对（应为 专用·X）');
     else pass('专用徽标文案 = 专用·话题');
 
+    /* ---------- 努力/投入型垫底句：「努力·垫底」徽标（2026-12-18） ---------- */
+    const effEls = [...card.querySelectorAll('.wr-effort')];
+    const wantEff = (p2.sentences || []).filter(s => s.effort).length;
+    if (effEls.length !== wantEff) fail(`努力·垫底徽标 ${effEls.length} 个，应为 ${wantEff}`);
+    else if (!effEls.length) fail('句池没有 effort 垫底句');
+    else pass(`努力·垫底徽标 ${effEls.length} 个（公共投入 / 措施落地 / 持续投入）`);
+
     // 被标专用的句子不能靠 fit 置顶（否则「万能」假象又回来了）
     const topFit = {};
     (p2.sentences || []).forEach(s => { topFit[s.cat] = Math.max(topFit[s.cat] ?? -1, s.fit ?? 0); });
